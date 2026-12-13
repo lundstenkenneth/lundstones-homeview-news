@@ -2,6 +2,116 @@
   "police": {
     "messageThreads": [
       {
+        "id": "26b876",
+        "district": "Nordland Politidistrikt",
+        "districtId": 210,
+        "category": "Ro og orden",
+        "municipality": "Bodø",
+        "area": "Sentrum",
+        "createdOn": "2026-12-13T22:50:25.6651758+00:00",
+        "updatedOn": "2026-12-13T22:50:25.6651758+00:00",
+        "lastMessageOn": "2026-12-13T22:50:25.6649697+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26b876-0",
+            "text": "Politiet rykket ut etter melding om utagerende mann ved et utested. Mannen fremsatte trusler overfor vakter på stedet. Politiet har bortvist mannen frem til i morgen kl. 0800. Så fremst mannen forholder seg til politiets pålegg blir det ingen ytterligere tiltak fra politiet.",
+            "createdOn": "2026-12-13T22:50:25.6649697+00:00",
+            "updatedOn": "2026-12-13T22:50:25.713685+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26m170",
+        "district": "Sør-Øst Politidistrikt",
+        "districtId": 204,
+        "category": "Brann",
+        "municipality": "Larvik",
+        "area": "Hummerbakkveien",
+        "createdOn": "2026-12-13T22:42:09.7313144+00:00",
+        "updatedOn": "2026-12-13T22:46:57.4892343+00:00",
+        "lastMessageOn": "2026-12-13T22:46:57.4892343+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26m170-0",
+            "text": "23:35 Melding om brann fra bolig. Det er en melder som ser dette på lang avstand. Nødetaten på vei.",
+            "createdOn": "2026-12-13T22:42:09.7310909+00:00",
+            "updatedOn": "2026-12-13T22:42:09.7798468+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26m170-2",
+            "text": "Flere meldinger fra samme sted. Full fyr i en enebolig.",
+            "createdOn": "2026-12-13T22:46:57.4892343+00:00",
+            "updatedOn": "2026-12-13T22:46:57.4892343+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "2657m0",
+        "district": "Øst Politidistrikt",
+        "districtId": 202,
+        "category": "Voldshendelse",
+        "municipality": "Lillestrøm",
+        "area": "Strømmen",
+        "createdOn": "2026-12-13T22:43:35.3046109+00:00",
+        "updatedOn": "2026-12-13T22:43:35.3046109+00:00",
+        "lastMessageOn": "2026-12-13T22:43:35.3043975+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "2657m0-0",
+            "text": "Vi er framme ved et utested i Strømmen etter melding om vold. En person er påført skader. Ambulanse er også på stedet. Vi er i aktivt søk etter en person som har vært involvert i voldshendelsen.",
+            "createdOn": "2026-12-13T22:43:35.3043975+00:00",
+            "updatedOn": "2026-12-13T22:43:35.3677446+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26xw8t",
+        "district": "Vest Politidistrikt",
+        "districtId": 207,
+        "category": "Andre hendelser",
+        "municipality": "Bergen",
+        "area": "Flesland",
+        "createdOn": "2026-12-13T21:52:47.3730324+00:00",
+        "updatedOn": "2026-12-13T22:39:19.9682352+00:00",
+        "lastMessageOn": "2026-12-13T22:39:19.9682352+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26xw8t-0",
+            "text": "Nødetatene er nå på Flesland. Fly fra Widerøe med 59 passasjerer meldte fra om røykutvikling i kabinen. Det ble satt full beredskap. Flyet landet uten problemer og samtlige ombord ble evakuert. De oppholder seg nå i en buss på flyplassen. Brannv jobber med å lokalisere kilden for røyken. En del passasjerer har blitt eksponert for røyk, helse vil undersøke disse.",
+            "createdOn": "2026-12-13T21:52:47.3728138+00:00",
+            "updatedOn": "2026-12-13T21:52:47.4515709+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26xw8t-2",
+            "text": "Brannv har undersøkt flyet. Mulig at røyken kan stamme fra en AC generator i den ene motoren. Alle passasjerene på 54 stk og et mannskapet på 4 har blitt eksponert for røyk, samtlige sendes sendes videre til HUS for en nærmere medisinsk undersøkelse. Noen er sendt i amb, det er også rekv busser som skal transportere dem til HUS.",
+            "createdOn": "2026-12-13T22:39:19.9682352+00:00",
+            "updatedOn": "2026-12-13T22:39:19.9682352+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "265n9m",
         "district": "Vest Politidistrikt",
         "districtId": 207,
@@ -27,47 +137,6 @@
             "text": "Bilberger har hentet den ene bilen, men må tilbake for å hente det andre kjøretøyet. Brannv dirigerer trafikken.",
             "createdOn": "2026-12-13T21:18:48.4159116+00:00",
             "updatedOn": "2026-12-13T21:18:48.4159116+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26c4bm",
-        "district": "Nordland Politidistrikt",
-        "districtId": 210,
-        "category": "Brann",
-        "municipality": "Saltdal",
-        "area": "Rognan, Sandbakkveien",
-        "createdOn": "2026-12-13T19:53:21.8306816+00:00",
-        "updatedOn": "2026-12-13T20:36:16.0051296+00:00",
-        "lastMessageOn": "2026-12-13T20:36:16.0051296+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26c4bm-0",
-            "text": "Nødetatene rykker ut til melding om bilbrann. 2 personer skal ha vært i bilen. Personene er ikke skadd. Oppdateres her.",
-            "createdOn": "2026-12-13T19:53:21.8304637+00:00",
-            "updatedOn": "2026-12-13T19:53:21.877119+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26c4bm-1",
-            "text": "Brannmannskaper er på stedet og har fått slukket brannen.",
-            "createdOn": "2026-12-13T20:13:38.1431426+00:00",
-            "updatedOn": "2026-12-13T20:13:38.1431426+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26c4bm-2",
-            "text": "Politiet er på stedet. I samtale med fører av bilen. Fremkommer at det har begynt å brenne under bilen. Politiet har sikret foto av skadene. Sak opprettes.",
-            "createdOn": "2026-12-13T20:36:16.0051296+00:00",
-            "updatedOn": "2026-12-13T20:36:16.0051296+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -139,77 +208,22 @@
         ]
       },
       {
-        "id": "2600b0",
+        "id": "2688ft",
         "district": "Møre og Romsdal Politidistrikt",
         "districtId": 208,
-        "category": "Trafikk",
+        "category": "Ro og orden",
         "municipality": "Ålesund",
-        "area": "Moa",
-        "createdOn": "2026-12-13T19:34:27.7871963+00:00",
-        "updatedOn": "2026-12-13T19:34:27.7871963+00:00",
-        "lastMessageOn": "2026-12-13T19:34:27.786997+00:00",
-        "isActive": true,
+        "area": "Sentrum",
+        "createdOn": "2026-12-13T22:37:25.5528981+00:00",
+        "updatedOn": "2026-12-13T22:37:28.370632+00:00",
+        "lastMessageOn": "2026-12-13T22:37:25.5526915+00:00",
+        "isActive": false,
         "messages": [
           {
-            "id": "2600b0-0",
-            "text": "En mann i 30-årene fra Søre Sunnmøre anmeldes for ruskjøring.",
-            "createdOn": "2026-12-13T19:34:27.786997+00:00",
-            "updatedOn": "2026-12-13T19:34:27.8351481+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "269vct",
-        "district": "Nordland Politidistrikt",
-        "districtId": 210,
-        "category": "Trafikk",
-        "municipality": "Narvik",
-        "area": "Sentrum, E6 / Brugata",
-        "createdOn": "2026-12-13T19:26:42.9443433+00:00",
-        "updatedOn": "2026-12-13T19:26:42.9443433+00:00",
-        "lastMessageOn": "2026-12-13T19:26:42.9424267+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "269vct-0",
-            "text": "Politiet har rykket ut etter melding om en buss som står fast på stedet. Viser seg at bussen har fått feil med bremsene. Bilberger varsles av eier slik at E6 frigjøres. VTS orientert og tar over på stedet.",
-            "createdOn": "2026-12-13T19:26:42.9424267+00:00",
-            "updatedOn": "2026-12-13T19:26:43.0224924+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26zrc6",
-        "district": "Nordland Politidistrikt",
-        "districtId": 210,
-        "category": "Trafikk",
-        "municipality": "Bodø",
-        "area": "City Nord",
-        "createdOn": "2026-12-13T19:00:11.2399987+00:00",
-        "updatedOn": "2026-12-13T19:06:01.9696133+00:00",
-        "lastMessageOn": "2026-12-13T19:06:01.9696133+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26zrc6-0",
-            "text": "Politiet  har stanset en personbil etter at de gjenkjente føreren. Politiet mistenkte at føreren ikke har gyldig førerkort. Vedkommende har vært tatt en rekke ganger tidligere for kjøring uten førerkort. Bilen han kjørte er nå tatt i beslag, for at vedkommende ikke skal kjøre bilen igjen. Sak opprettes.",
-            "createdOn": "2026-12-13T19:00:11.2396897+00:00",
-            "updatedOn": "2026-12-13T19:00:11.2897345+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26zrc6-1",
-            "text": "Fører var en mann.",
-            "createdOn": "2026-12-13T19:06:01.9696133+00:00",
-            "updatedOn": "2026-12-13T19:06:01.9696133+00:00",
+            "id": "2688ft-0",
+            "text": "Politiet ble kontaktet av ansatte på et av byens hoteller, da de hadde to uønskede personer innom som ikke tilhørte hotellet. Da patruljen kom fram lå personene, to menn i hhv 30- og 40-årene, og sov i en sofa i lobbyen. Begge to fremstod ruset. De er bortvist fra sentrum, og begge anmeldes for besittelse av narkotika. Den ene mannen blir i tillegg anmeldt for besittelse av et knokjern.",
+            "createdOn": "2026-12-13T22:37:25.5526915+00:00",
+            "updatedOn": "2026-12-13T22:37:25.6003737+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -372,6 +386,47 @@
         ]
       },
       {
+        "id": "26c4bm",
+        "district": "Nordland Politidistrikt",
+        "districtId": 210,
+        "category": "Brann",
+        "municipality": "Saltdal",
+        "area": "Rognan, Sandbakkveien",
+        "createdOn": "2026-12-13T19:53:21.8306816+00:00",
+        "updatedOn": "2026-12-13T22:47:02.4175816+00:00",
+        "lastMessageOn": "2026-12-13T20:36:16.0051296+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26c4bm-0",
+            "text": "Nødetatene rykker ut til melding om bilbrann. 2 personer skal ha vært i bilen. Personene er ikke skadd. Oppdateres her.",
+            "createdOn": "2026-12-13T19:53:21.8304637+00:00",
+            "updatedOn": "2026-12-13T19:53:21.877119+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26c4bm-1",
+            "text": "Brannmannskaper er på stedet og har fått slukket brannen.",
+            "createdOn": "2026-12-13T20:13:38.1431426+00:00",
+            "updatedOn": "2026-12-13T20:13:38.1431426+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26c4bm-2",
+            "text": "Politiet er på stedet. I samtale med fører av bilen. Fremkommer at det har begynt å brenne under bilen. Politiet har sikret foto av skadene. Sak opprettes.",
+            "createdOn": "2026-12-13T20:36:16.0051296+00:00",
+            "updatedOn": "2026-12-13T20:36:16.0051296+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "266jd0",
         "district": "Vest Politidistrikt",
         "districtId": 207,
@@ -477,6 +532,29 @@
         ]
       },
       {
+        "id": "2600b0",
+        "district": "Møre og Romsdal Politidistrikt",
+        "districtId": 208,
+        "category": "Trafikk",
+        "municipality": "Ålesund",
+        "area": "Moa",
+        "createdOn": "2026-12-13T19:34:27.7871963+00:00",
+        "updatedOn": "2026-12-13T22:28:31.338758+00:00",
+        "lastMessageOn": "2026-12-13T19:34:27.786997+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "2600b0-0",
+            "text": "En mann i 30-årene fra Søre Sunnmøre anmeldes for ruskjøring.",
+            "createdOn": "2026-12-13T19:34:27.786997+00:00",
+            "updatedOn": "2026-12-13T19:34:27.8351481+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "2652jm",
         "district": "Møre og Romsdal Politidistrikt",
         "districtId": 208,
@@ -502,6 +580,61 @@
             "text": "Ein person følges opp vidare av lokalt helsevesen. Sak vert oppretta.",
             "createdOn": "2026-12-13T19:29:38.9116794+00:00",
             "updatedOn": "2026-12-13T19:29:38.9116794+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "269vct",
+        "district": "Nordland Politidistrikt",
+        "districtId": 210,
+        "category": "Trafikk",
+        "municipality": "Narvik",
+        "area": "Sentrum, E6 / Brugata",
+        "createdOn": "2026-12-13T19:26:42.9443433+00:00",
+        "updatedOn": "2026-12-13T22:47:06.4322826+00:00",
+        "lastMessageOn": "2026-12-13T19:26:42.9424267+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "269vct-0",
+            "text": "Politiet har rykket ut etter melding om en buss som står fast på stedet. Viser seg at bussen har fått feil med bremsene. Bilberger varsles av eier slik at E6 frigjøres. VTS orientert og tar over på stedet.",
+            "createdOn": "2026-12-13T19:26:42.9424267+00:00",
+            "updatedOn": "2026-12-13T19:26:43.0224924+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26zrc6",
+        "district": "Nordland Politidistrikt",
+        "districtId": 210,
+        "category": "Trafikk",
+        "municipality": "Bodø",
+        "area": "City Nord",
+        "createdOn": "2026-12-13T19:00:11.2399987+00:00",
+        "updatedOn": "2026-12-13T22:47:16.470256+00:00",
+        "lastMessageOn": "2026-12-13T19:06:01.9696133+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26zrc6-0",
+            "text": "Politiet  har stanset en personbil etter at de gjenkjente føreren. Politiet mistenkte at føreren ikke har gyldig førerkort. Vedkommende har vært tatt en rekke ganger tidligere for kjøring uten førerkort. Bilen han kjørte er nå tatt i beslag, for at vedkommende ikke skal kjøre bilen igjen. Sak opprettes.",
+            "createdOn": "2026-12-13T19:00:11.2396897+00:00",
+            "updatedOn": "2026-12-13T19:00:11.2897345+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26zrc6-1",
+            "text": "Fører var en mann.",
+            "createdOn": "2026-12-13T19:06:01.9696133+00:00",
+            "updatedOn": "2026-12-13T19:06:01.9696133+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -3085,137 +3218,18 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "263zc5",
-        "district": "Vest Politidistrikt",
-        "districtId": 207,
-        "category": "Voldshendelse",
-        "municipality": "Bergen",
-        "area": "Torget",
-        "createdOn": "2026-12-13T02:14:07.9080066+00:00",
-        "updatedOn": "2026-12-13T03:13:41.090951+00:00",
-        "lastMessageOn": "2026-12-13T03:13:39.4005754+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "263zc5-0",
-            "text": "Kl 0311 meldt om at flere personer sloss utenfor Zachariasbryggen. Politiet er på stedet.",
-            "createdOn": "2026-12-13T02:14:07.9078063+00:00",
-            "updatedOn": "2026-12-13T02:14:08.2304033+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "263zc5-1",
-            "text": "En mann og en dame bortvist fra stedet.",
-            "createdOn": "2026-12-13T03:13:39.4005754+00:00",
-            "updatedOn": "2026-12-13T03:13:39.4005754+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26b55b",
-        "district": "Møre og Romsdal Politidistrikt",
-        "districtId": 208,
-        "category": "Trafikk",
-        "municipality": "Ulstein",
-        "area": "",
-        "createdOn": "2026-12-13T03:13:25.1620948+00:00",
-        "updatedOn": "2026-12-13T03:13:42.7548352+00:00",
-        "lastMessageOn": "2026-12-13T03:13:25.1618877+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26b55b-0",
-            "text": "Ca kl. 02:30 stoppet politiet en bil i Ulsteinvik sentrum. Under kontrollen oppfattet patruljen fører som ruspåvirket, og det lå synlig brukerutstyr for narkotika i bilen. Fører, en mann i 30-årene, har måttet avgi blodprøve og fått førerkortet sitt beslaglagt.",
-            "createdOn": "2026-12-13T03:13:25.1618877+00:00",
-            "updatedOn": "2026-12-13T03:13:25.2497831+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26w5l6",
-        "district": "Agder Politidistrikt",
-        "districtId": 205,
-        "category": "Voldshendelse",
-        "municipality": "Lindesnes",
-        "area": "Mandal",
-        "createdOn": "2026-12-13T03:08:28.5264363+00:00",
-        "updatedOn": "2026-12-13T03:39:44.28255+00:00",
-        "lastMessageOn": "2026-12-13T03:08:28.5262429+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26w5l6-0",
-            "text": "Kl 0204, vekter ber om bistand, slagsmål ved utested. Politiet kom i kontakt med en blodig ung mann, ikke behov for legetilsyn. Mistenkte, mann i 20 åra, hadde forlatt stedet, men ble pågrepet klokken 0354 og kjøres til arresten. Fornærmede ble også kjørt til arresten, da han tidligere på kvelden hadde blitt bortvist fra Mandal sentrum, og brutt dette.",
-            "createdOn": "2026-12-13T03:08:28.5262429+00:00",
-            "updatedOn": "2026-12-13T03:08:28.6101075+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "267p6c",
-        "district": "Finnmark Politidistrikt",
-        "districtId": 212,
-        "category": "Ro og orden",
-        "municipality": "Hammerfest",
-        "area": "Sentrum",
-        "createdOn": "2026-12-13T03:06:38.842909+00:00",
-        "updatedOn": "2026-12-13T11:33:19.7126797+00:00",
-        "lastMessageOn": "2026-12-13T03:06:38.8427013+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "267p6c-0",
-            "text": "Patruljen observerte en person som opptrådte aggressivt overfor andre utenfor et utested i sentrum. Ble bedt gjentatte ganger om å forlate sentrum, men svarte med å hisse seg opp og være ufin mot patruljen. Spyttet også en politibetjent i ansiktet under inkvirering i cellebil. Vedkommende innbringes arrest og må overnatte der. Anmeldes for forulemping av offentlig tjenesteperson, brudd på politiets pålegg og vold mot offentlig tjenesteperson.",
-            "createdOn": "2026-12-13T03:06:38.8427013+00:00",
-            "updatedOn": "2026-12-13T03:06:38.8914996+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26jg65",
-        "district": "Vest Politidistrikt",
-        "districtId": 207,
-        "category": "Ro og orden",
-        "municipality": "Bergen",
-        "area": "Torget",
-        "createdOn": "2026-12-13T02:59:23.5562535+00:00",
-        "updatedOn": "2026-12-13T03:12:43.4771428+00:00",
-        "lastMessageOn": "2026-12-13T02:59:23.5560467+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26jg65-0",
-            "text": "Kl 0319 ble en mann i 20-årene innbrakt i drukkenskapsarresten etter bråk på Zachariasbryggen. Mannen var tidligere bortvist. Sak opprettes.",
-            "createdOn": "2026-12-13T02:59:23.5560467+00:00",
-            "updatedOn": "2026-12-13T02:59:23.605579+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
     {
-      "title": "BT: Flesland stengt",
+      "title": "Fanget blinkskuddet – i natt kan du også få se det",
+      "link": "https://www.vg.no/nyheter/i/nLAkdx/meteorregn-her-kan-du-se-det?utm_medium=rss",
+      "pubDate": "Sun, 13 Dec 2026 21:51:23 GMT"
+    },
+    {
+      "title": "Flesland stengt for flytrafikk – 58 til sykehus",
       "link": "https://www.vg.no/nyheter/i/Vx1lzV/bergen-lufthavn-stengt?utm_medium=rss",
       "pubDate": "Sun, 13 Dec 2026 21:47:45 GMT"
     },
@@ -3308,11 +3322,6 @@
       "title": "Først skjøt de kalvene – så moren",
       "link": "https://www.vg.no/nyheter/i/WmO4Mr/sint-elgku-og-to-kalver-felt-i-bodoe?utm_medium=rss",
       "pubDate": "Sun, 13 Dec 2026 16:42:29 GMT"
-    },
-    {
-      "title": "Norsk dartbragd: Cor Dekker videre i VM etter snuoperasjon",
-      "link": "https://www.vg.no/sport/i/Ebp0Pl/norsk-dartbragd-cor-dekker-videre-i-vm-etter-snuoperasjon?utm_medium=rss",
-      "pubDate": "Sun, 13 Dec 2026 16:36:37 GMT"
     }
   ],
   "guardian": [
@@ -3392,9 +3401,9 @@
       "pubDate": "Thu, 10 Dec 2026 01:56:53 GMT"
     },
     {
-      "title": "Bondi anniversary latest updates: governor general says lifesavers showed ‘what courage looks like’ as hundreds gather on beach to commemorate attack",
+      "title": "Bondi anniversary latest updates: wreaths laid for victims at Bondi Pavilion; PM tells Jewish Australians ‘you do not stand alone’",
       "link": "https://www.theguardian.com/australia-news/live/2026/dec/14/bondi-beach-terror-attack-one-year-anniversary-ntwnfb",
-      "pubDate": "Sun, 13 Dec 2026 21:27:25 GMT"
+      "pubDate": "Sun, 13 Dec 2026 22:34:05 GMT"
     },
     {
       "title": "Two dead and three in hospital after Sydney dance music festival Epik, where pill-testing was available",
@@ -3420,15 +3429,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-13T21:49:16.558678+00:00"
+      "updated": "2026-12-13T22:52:17.376442+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-13T21:49:16.976609+00:00"
+      "updated": "2026-12-13T22:52:19.450381+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-13T21:49:17.081179+00:00"
+      "updated": "2026-12-13T22:52:19.576840+00:00"
     }
   }
 }
