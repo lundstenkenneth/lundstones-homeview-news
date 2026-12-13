@@ -2,38 +2,6 @@
   "police": {
     "messageThreads": [
       {
-        "id": "26tk90",
-        "district": "Sør-Øst Politidistrikt",
-        "districtId": 204,
-        "category": "Trafikk",
-        "municipality": "Larvik",
-        "area": "E18 Hedrum",
-        "createdOn": "2026-12-13T20:34:04.5141479+00:00",
-        "updatedOn": "2026-12-13T20:41:10.222337+00:00",
-        "lastMessageOn": "2026-12-13T20:41:10.222337+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26tk90-0",
-            "text": "Politiet blir nedringt av publikum om en personbil som kjører i feil retning på E18 i området Larvik / Sandefjord. Bilen skal kjøre mot Oslo i sørgående løp. Politiet har stengt sydgående løp ved Sandefjord. Samtlige påkjøringer til E18 er stengt av vegtrafikksentralen i området. Oppdateres.",
-            "createdOn": "2026-12-13T20:34:04.5139496+00:00",
-            "updatedOn": "2026-12-13T20:35:14.8016874+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Edited"
-          },
-          {
-            "id": "26tk90-1",
-            "text": "E18 er nå åpnet for trafikk igjen. Politiet har ikke lokalisert riktig bil, men den er ikke lenger på E18. Politiet søker etter bilen med flere patruljer.",
-            "createdOn": "2026-12-13T20:41:10.222337+00:00",
-            "updatedOn": "2026-12-13T20:41:10.222337+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
         "id": "265n9m",
         "district": "Vest Politidistrikt",
         "districtId": 207,
@@ -41,8 +9,8 @@
         "municipality": "Øygarden",
         "area": "Fv 561 Blomøyvegen V/Steinsvatnet",
         "createdOn": "2026-12-13T20:37:35.2560054+00:00",
-        "updatedOn": "2026-12-13T20:37:35.2560054+00:00",
-        "lastMessageOn": "2026-12-13T20:37:35.255744+00:00",
+        "updatedOn": "2026-12-13T21:18:48.4159116+00:00",
+        "lastMessageOn": "2026-12-13T21:18:48.4159116+00:00",
         "isActive": true,
         "messages": [
           {
@@ -50,6 +18,15 @@
             "text": "Kl 2035: Trafikkulykke, to kjøretøy involvert, kun bilførere i kjøretøyene. Brannv er på stedet. Begge førerne er våkne og oppegående, men en har vondt i ryggen og den andre har smerter i en arm. De to blir sjekket av amb. Bilberger er bestilt.",
             "createdOn": "2026-12-13T20:37:35.255744+00:00",
             "updatedOn": "2026-12-13T20:37:35.3029217+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "265n9m-1",
+            "text": "Bilberger har hentet den ene bilen, men må tilbake for å hente det andre kjøretøyet. Brannv dirigerer trafikken.",
+            "createdOn": "2026-12-13T21:18:48.4159116+00:00",
+            "updatedOn": "2026-12-13T21:18:48.4159116+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -162,61 +139,6 @@
         ]
       },
       {
-        "id": "262b9t",
-        "district": "Vest Politidistrikt",
-        "districtId": 207,
-        "category": "Trafikk",
-        "municipality": "Øygarden",
-        "area": "Søre Fjellavegen",
-        "createdOn": "2026-12-13T20:19:06.0490723+00:00",
-        "updatedOn": "2026-12-13T20:19:06.0490723+00:00",
-        "lastMessageOn": "2026-12-13T20:19:06.0488583+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "262b9t-0",
-            "text": "Kl 2055: Brannv og politi rykker ut etter en bil har kjørt av veien litt sør for Gardstjørna. Bilen ligger på taket, fører er ute av bilen. Brannv er på stedet. Bilfører fremstår fysisk uskadd. Ulykken skal ha skjedd i lav hastighet.",
-            "createdOn": "2026-12-13T20:19:06.0488583+00:00",
-            "updatedOn": "2026-12-13T20:19:06.0961849+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26nzcf",
-        "district": "Øst Politidistrikt",
-        "districtId": 202,
-        "category": "Brann",
-        "municipality": "Våler (Øst)",
-        "area": "Svinndal",
-        "createdOn": "2026-12-13T19:31:33.8208516+00:00",
-        "updatedOn": "2026-12-13T19:52:10.4539482+00:00",
-        "lastMessageOn": "2026-12-13T19:52:10.4539482+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26nzcf-0",
-            "text": "Melding om full fyr i en garasje. Spredningsfare til bolighus. Nødetatene rykker ut til stedet.",
-            "createdOn": "2026-12-13T19:31:33.8205635+00:00",
-            "updatedOn": "2026-12-13T19:31:33.9594556+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26nzcf-2",
-            "text": "Nødetatene framme og har startet slukking. Pr nå er det kun flammer fra garasjen. Ingen personer er skadet.",
-            "createdOn": "2026-12-13T19:52:10.4539482+00:00",
-            "updatedOn": "2026-12-13T19:52:10.4539482+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
         "id": "2600b0",
         "district": "Møre og Romsdal Politidistrikt",
         "districtId": 208,
@@ -295,67 +217,154 @@
         ]
       },
       {
-        "id": "26ff0r",
+        "id": "26tk90",
         "district": "Sør-Øst Politidistrikt",
         "districtId": 204,
-        "category": "Ulykke",
-        "municipality": "Tønsberg",
-        "area": "Andebuveien",
-        "createdOn": "2026-12-13T18:00:47.2015653+00:00",
-        "updatedOn": "2026-12-13T18:36:40.1951828+00:00",
-        "lastMessageOn": "2026-12-13T18:36:40.1951828+00:00",
-        "isActive": true,
+        "category": "Trafikk",
+        "municipality": "Larvik",
+        "area": "E18 Hedrum",
+        "createdOn": "2026-12-13T20:34:04.5141479+00:00",
+        "updatedOn": "2026-12-13T21:42:43.5924505+00:00",
+        "lastMessageOn": "2026-12-13T21:39:21.6694241+00:00",
+        "isActive": false,
         "messages": [
           {
-            "id": "26ff0r-0",
-            "text": "Nødetatene rykker ut til trafikkulykke mellom to personbiler på Andebuveien, like ved Hesbykrysset. Oppdateres.",
-            "createdOn": "2026-12-13T18:00:47.2013116+00:00",
-            "updatedOn": "2026-12-13T18:00:47.3562123+00:00",
+            "id": "26tk90-0",
+            "text": "Politiet blir nedringt av publikum om en personbil som kjører i feil retning på E18 i området Larvik / Sandefjord. Bilen skal kjøre mot Oslo i sørgående løp. Politiet har stengt sydgående løp ved Sandefjord. Samtlige påkjøringer til E18 er stengt av vegtrafikksentralen i området. Oppdateres.",
+            "createdOn": "2026-12-13T20:34:04.5139496+00:00",
+            "updatedOn": "2026-12-13T20:35:14.8016874+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Edited"
+          },
+          {
+            "id": "26tk90-1",
+            "text": "E18 er nå åpnet for trafikk igjen. Politiet har ikke lokalisert riktig bil, men den er ikke lenger på E18. Politiet søker etter bilen med flere patruljer.",
+            "createdOn": "2026-12-13T20:41:10.222337+00:00",
+            "updatedOn": "2026-12-13T20:41:10.222337+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
           },
           {
-            "id": "26ff0r-1",
-            "text": "Det skal være 3 personer involvert og påkjørsel bakfra.",
-            "createdOn": "2026-12-13T18:04:48.7424484+00:00",
-            "updatedOn": "2026-12-13T18:04:48.7424484+00:00",
+            "id": "26tk90-2",
+            "text": "I forbindelse med at bilen krysset fra E18 sørgående og over til nordgående retning oppstod det et trafikkuhell hvor en annen personbil måtte vike unna og kolliderte i autovernet.",
+            "createdOn": "2026-12-13T21:29:03.0495256+00:00",
+            "updatedOn": "2026-12-13T21:29:03.0495256+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
           },
           {
-            "id": "26ff0r-2",
-            "text": "Nødetatene er på stedet. Begge bilene står ute på jordet, men veien er midlertidig stengt grunnet arbeidet på stedet. Det er store materielle skader på kjøretøyene.",
-            "createdOn": "2026-12-13T18:11:02.5846498+00:00",
-            "updatedOn": "2026-12-13T18:11:02.5846498+00:00",
+            "id": "26tk90-3",
+            "text": "Politiet har kontroll på bil og fører.",
+            "createdOn": "2026-12-13T21:29:28.1070523+00:00",
+            "updatedOn": "2026-12-13T21:29:28.1070523+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
           },
           {
-            "id": "26ff0r-4",
-            "text": "En kvinne og en mann i 80 årene er kjørt sykehus med ambulanse. En mann i 20 årene er kjørt legevakt.",
-            "createdOn": "2026-12-13T18:27:40.3138238+00:00",
-            "updatedOn": "2026-12-13T18:27:40.3138238+00:00",
+            "id": "26tk90-4",
+            "text": "Fører av bilen er en kvinne i 70 årene. Politiet har tatt beslag i førerkortet hennes og oppretter sak.",
+            "createdOn": "2026-12-13T21:39:21.6694241+00:00",
+            "updatedOn": "2026-12-13T21:39:21.6694241+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26nzcf",
+        "district": "Øst Politidistrikt",
+        "districtId": 202,
+        "category": "Brann",
+        "municipality": "Våler (Øst)",
+        "area": "Svinndal",
+        "createdOn": "2026-12-13T19:31:33.8208516+00:00",
+        "updatedOn": "2026-12-13T21:04:56.8609132+00:00",
+        "lastMessageOn": "2026-12-13T21:04:55.616584+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26nzcf-0",
+            "text": "Melding om full fyr i en garasje. Spredningsfare til bolighus. Nødetatene rykker ut til stedet.",
+            "createdOn": "2026-12-13T19:31:33.8205635+00:00",
+            "updatedOn": "2026-12-13T19:31:33.9594556+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
           },
           {
-            "id": "26ff0r-5",
-            "text": "Foranledningen til påkjørselen var at fremste kjøretøy bråbremset, og kjørte på et rådyr som krysset veien. Dyret har løpt fra stedet, og viltnemda er på vei for å søke.",
-            "createdOn": "2026-12-13T18:33:31.1970555+00:00",
-            "updatedOn": "2026-12-13T18:33:31.1970555+00:00",
+            "id": "26nzcf-2",
+            "text": "Nødetatene framme og har startet slukking. Pr nå er det kun flammer fra garasjen. Ingen personer er skadet.",
+            "createdOn": "2026-12-13T19:52:10.4539482+00:00",
+            "updatedOn": "2026-12-13T19:52:10.4539482+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
           },
           {
-            "id": "26ff0r-6",
-            "text": "Bilberger jobber med berging av bilene, og politiet dirigerer trafikken forbi i ett felt.",
-            "createdOn": "2026-12-13T18:36:40.1951828+00:00",
-            "updatedOn": "2026-12-13T18:36:40.1951828+00:00",
+            "id": "26nzcf-3",
+            "text": "Sak blir opprettet. Brannvesenet blir igjen på stedet for etterslukking.",
+            "createdOn": "2026-12-13T21:04:55.616584+00:00",
+            "updatedOn": "2026-12-13T21:04:55.616584+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26kr86",
+        "district": "Øst Politidistrikt",
+        "districtId": 202,
+        "category": "Trafikk",
+        "municipality": "Lillestrøm",
+        "area": "Sentrum",
+        "createdOn": "2026-12-13T20:59:01.1675893+00:00",
+        "updatedOn": "2026-12-13T21:03:53.4152908+00:00",
+        "lastMessageOn": "2026-12-13T20:59:01.1673033+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26kr86-0",
+            "text": "Politiet stanset bil i Lillestrøm sentrum, fører er 15 år. Også mistanke om at han er ruspåvirket. Sak opprettet.",
+            "createdOn": "2026-12-13T20:59:01.1673033+00:00",
+            "updatedOn": "2026-12-13T20:59:01.2178367+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "262b9t",
+        "district": "Vest Politidistrikt",
+        "districtId": 207,
+        "category": "Trafikk",
+        "municipality": "Øygarden",
+        "area": "Søre Fjellavegen",
+        "createdOn": "2026-12-13T20:19:06.0490723+00:00",
+        "updatedOn": "2026-12-13T20:52:44.8419624+00:00",
+        "lastMessageOn": "2026-12-13T20:52:18.7175139+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "262b9t-0",
+            "text": "Kl 2055: Brannv og politi rykker ut etter en bil har kjørt av veien litt sør for Gardstjørna. Bilen ligger på taket, fører er ute av bilen. Brannv er på stedet. Bilfører fremstår fysisk uskadd. Ulykken skal ha skjedd i lav hastighet.",
+            "createdOn": "2026-12-13T20:19:06.0488583+00:00",
+            "updatedOn": "2026-12-13T20:19:06.0961849+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "262b9t-1",
+            "text": "Bilen har sklidd, truffet autovernet og havnet ned i skråning. Bilfører har selv rekv bilberger. Bilen er ikke til hinder for annen trafikk. Politiet oppretter ikke sak.",
+            "createdOn": "2026-12-13T20:52:18.7175139+00:00",
+            "updatedOn": "2026-12-13T20:52:18.7175139+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -493,6 +502,74 @@
             "text": "Ein person følges opp vidare av lokalt helsevesen. Sak vert oppretta.",
             "createdOn": "2026-12-13T19:29:38.9116794+00:00",
             "updatedOn": "2026-12-13T19:29:38.9116794+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26ff0r",
+        "district": "Sør-Øst Politidistrikt",
+        "districtId": 204,
+        "category": "Ulykke",
+        "municipality": "Tønsberg",
+        "area": "Andebuveien",
+        "createdOn": "2026-12-13T18:00:47.2015653+00:00",
+        "updatedOn": "2026-12-13T21:42:30.1028582+00:00",
+        "lastMessageOn": "2026-12-13T18:36:40.1951828+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26ff0r-0",
+            "text": "Nødetatene rykker ut til trafikkulykke mellom to personbiler på Andebuveien, like ved Hesbykrysset. Oppdateres.",
+            "createdOn": "2026-12-13T18:00:47.2013116+00:00",
+            "updatedOn": "2026-12-13T18:00:47.3562123+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26ff0r-1",
+            "text": "Det skal være 3 personer involvert og påkjørsel bakfra.",
+            "createdOn": "2026-12-13T18:04:48.7424484+00:00",
+            "updatedOn": "2026-12-13T18:04:48.7424484+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26ff0r-2",
+            "text": "Nødetatene er på stedet. Begge bilene står ute på jordet, men veien er midlertidig stengt grunnet arbeidet på stedet. Det er store materielle skader på kjøretøyene.",
+            "createdOn": "2026-12-13T18:11:02.5846498+00:00",
+            "updatedOn": "2026-12-13T18:11:02.5846498+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26ff0r-4",
+            "text": "En kvinne og en mann i 80 årene er kjørt sykehus med ambulanse. En mann i 20 årene er kjørt legevakt.",
+            "createdOn": "2026-12-13T18:27:40.3138238+00:00",
+            "updatedOn": "2026-12-13T18:27:40.3138238+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26ff0r-5",
+            "text": "Foranledningen til påkjørselen var at fremste kjøretøy bråbremset, og kjørte på et rådyr som krysset veien. Dyret har løpt fra stedet, og viltnemda er på vei for å søke.",
+            "createdOn": "2026-12-13T18:33:31.1970555+00:00",
+            "updatedOn": "2026-12-13T18:33:31.1970555+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26ff0r-6",
+            "text": "Bilberger jobber med berging av bilene, og politiet dirigerer trafikken forbi i ett felt.",
+            "createdOn": "2026-12-13T18:36:40.1951828+00:00",
+            "updatedOn": "2026-12-13T18:36:40.1951828+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -3132,34 +3209,36 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "265c7l",
-        "district": "Sør-Øst Politidistrikt",
-        "districtId": 204,
-        "category": "Ro og orden",
-        "municipality": "Porsgrunn",
-        "area": "Storgata",
-        "createdOn": "2026-12-13T02:58:55.7210044+00:00",
-        "updatedOn": "2026-12-13T02:59:14.314167+00:00",
-        "lastMessageOn": "2026-12-13T02:58:55.7207613+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "265c7l-0",
-            "text": "02:13 Mann 20 årene bortvist fra sentrum. Full og til sjenansen for andre gjester. Han ble kastet ut av utestedet og politiet bortviste han.",
-            "createdOn": "2026-12-13T02:58:55.7207613+00:00",
-            "updatedOn": "2026-12-13T02:58:55.813232+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
+    {
+      "title": "BT: Flesland stengt",
+      "link": "https://www.vg.no/nyheter/i/Vx1lzV/bergen-lufthavn-stengt?utm_medium=rss",
+      "pubDate": "Sun, 13 Dec 2026 21:47:45 GMT"
+    },
+    {
+      "title": "Kornvig på plass i Bodø - nærmer seg Glimt-overgang",
+      "link": "https://www.vg.no/sport/i/AR3zPx/emil-kornvig-paa-plass-i-bodoe-naermer-seg-glimt-overgang?utm_medium=rss",
+      "pubDate": "Sun, 13 Dec 2026 21:41:05 GMT"
+    },
+    {
+      "title": "Norsk profil tok sin første verdenscupseier: – Jeg er tom for ord",
+      "link": "https://www.vg.no/sport/i/7P5n69/norsk-profil-tok-sin-foerste-verdenscupseier-jeg-er-tom-for-ord?utm_medium=rss",
+      "pubDate": "Sun, 13 Dec 2026 21:30:17 GMT"
+    },
+    {
+      "title": "Espen Barth Eide er invitert til Israel",
+      "link": "https://www.vg.no/nyheter/i/WmO4nQ/espen-barth-eide-invitert-til-israel?utm_medium=rss",
+      "pubDate": "Sun, 13 Dec 2026 21:25:28 GMT"
+    },
+    {
+      "title": "Manchester United tapte bunnkampen – kun målforskjell skiller dem fra sisteplass",
+      "link": "https://www.vg.no/sport/i/KLpBvG/premier-league-crystal-palace-slo-manchester-united?utm_medium=rss",
+      "pubDate": "Sun, 13 Dec 2026 20:53:24 GMT"
+    },
     {
       "title": "Politiet ber om hjelp til å finne drapssiktet mann",
       "link": "https://www.vg.no/nyheter/i/0v4jKJ/politiet-ber-om-hjelp-til-aa-finne-drapssiktet-mann?utm_medium=rss",
@@ -3234,31 +3313,6 @@
       "title": "Norsk dartbragd: Cor Dekker videre i VM etter snuoperasjon",
       "link": "https://www.vg.no/sport/i/Ebp0Pl/norsk-dartbragd-cor-dekker-videre-i-vm-etter-snuoperasjon?utm_medium=rss",
       "pubDate": "Sun, 13 Dec 2026 16:36:37 GMT"
-    },
-    {
-      "title": "Lindvik tatt av vinden i Tyskland",
-      "link": "https://www.vg.no/sport/i/pMA081/lindvik-tatt-av-vinden-i-tyskland?utm_medium=rss",
-      "pubDate": "Sun, 13 Dec 2026 16:24:44 GMT"
-    },
-    {
-      "title": "Vonn operert for hudkreft: – 2027 må begynne så fort som mulig",
-      "link": "https://www.vg.no/sport/i/3B9L0q/lindsey-vonn-har-faatt-operert-oeyelokket-etter-kreft?utm_medium=rss",
-      "pubDate": "Sun, 13 Dec 2026 16:07:34 GMT"
-    },
-    {
-      "title": "«Dette er helt menings­løst»",
-      "link": "https://www.vg.no/helse/i/53Vmdm/utskrivningsklare-pasienter-koster-kommunene-naermere-en-halv-milliard?utm_medium=rss",
-      "pubDate": "Sun, 13 Dec 2026 16:00:02 GMT"
-    },
-    {
-      "title": "Slår tilbake mot Ødegaard-kritikerne: – Bør ha to års karantene",
-      "link": "https://www.vg.no/sport/i/qOAKXL/oedegaard-avgjorde-for-arsenal?utm_medium=rss",
-      "pubDate": "Sun, 13 Dec 2026 15:53:07 GMT"
-    },
-    {
-      "title": "Langt skadeavbrekk for Rosenborg-keeperen: – Nedslående beskjed",
-      "link": "https://www.vg.no/sport/i/j3BVj9/langt-skadeavbrekk-for-rosenborg-keeperen-nedslaaende-beskjed?utm_medium=rss",
-      "pubDate": "Sun, 13 Dec 2026 15:36:30 GMT"
     }
   ],
   "guardian": [
@@ -3278,13 +3332,13 @@
       "pubDate": "Thu, 10 Dec 2026 12:00:27 GMT"
     },
     {
-      "title": "Top retailers sold real ostrich feathers labelled as fake, investigation finds",
-      "link": "https://www.theguardian.com/environment/2026/dec/10/top-retailers-sold-real-ostrich-feathers-labelled-as-fake-investigation-finds",
+      "title": "UAE ‘tried to bully’ UN investigator over link to arms smuggled into Sudan",
+      "link": "https://www.theguardian.com/global-development/2026/dec/10/united-arab-emirates-uae-lana-nusseibeh-bully-united-nations-arms-smuggled-sudan",
       "pubDate": "Thu, 10 Dec 2026 06:00:20 GMT"
     },
     {
-      "title": "UAE ‘tried to bully’ UN investigator over link to arms smuggled into Sudan",
-      "link": "https://www.theguardian.com/global-development/2026/dec/10/united-arab-emirates-uae-lana-nusseibeh-bully-united-nations-arms-smuggled-sudan",
+      "title": "Top retailers sold real ostrich feathers labelled as fake, investigation finds",
+      "link": "https://www.theguardian.com/environment/2026/dec/10/top-retailers-sold-real-ostrich-feathers-labelled-as-fake-investigation-finds",
       "pubDate": "Thu, 10 Dec 2026 06:00:20 GMT"
     },
     {
@@ -3338,9 +3392,9 @@
       "pubDate": "Thu, 10 Dec 2026 01:56:53 GMT"
     },
     {
-      "title": "Bondi anniversary latest updates: Governor general says lifesavers showed ‘what courage looks like’ as hundreds gather on beach to commemorate attack",
+      "title": "Bondi anniversary latest updates: governor general says lifesavers showed ‘what courage looks like’ as hundreds gather on beach to commemorate attack",
       "link": "https://www.theguardian.com/australia-news/live/2026/dec/14/bondi-beach-terror-attack-one-year-anniversary-ntwnfb",
-      "pubDate": "Sun, 13 Dec 2026 20:30:51 GMT"
+      "pubDate": "Sun, 13 Dec 2026 21:27:25 GMT"
     },
     {
       "title": "Two dead and three in hospital after Sydney dance music festival Epik, where pill-testing was available",
@@ -3366,15 +3420,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-13T20:41:14.821375+00:00"
+      "updated": "2026-12-13T21:49:16.558678+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-13T20:41:15.736165+00:00"
+      "updated": "2026-12-13T21:49:16.976609+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-13T20:41:15.784937+00:00"
+      "updated": "2026-12-13T21:49:17.081179+00:00"
     }
   }
 }
