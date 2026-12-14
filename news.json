@@ -2,40 +2,132 @@
   "police": {
     "messageThreads": [
       {
-        "id": "26lzfn",
-        "district": "Vest Politidistrikt",
-        "districtId": 207,
-        "category": "Ro og orden",
-        "municipality": "Bergen",
-        "area": "Flesland",
-        "createdOn": "2026-12-14T16:15:58.2551227+00:00",
-        "updatedOn": "2026-12-14T20:25:48.106121+00:00",
-        "lastMessageOn": "2026-12-14T20:25:48.106121+00:00",
+        "id": "26pt5g",
+        "district": "Øst Politidistrikt",
+        "districtId": 202,
+        "category": "Savnet",
+        "municipality": "Moss",
+        "area": "Rygge",
+        "createdOn": "2026-12-14T21:25:08.133654+00:00",
+        "updatedOn": "2026-12-14T21:39:29.5817175+00:00",
+        "lastMessageOn": "2026-12-14T21:39:29.5817175+00:00",
         "isActive": true,
         "messages": [
           {
-            "id": "26lzfn-0",
-            "text": "Kl 1607 meldt om høylydt og hissig gjest på et hotell ved Flesland Flyplass. \nPolitiet er på stedet og i kontakt med vedkommende.",
-            "createdOn": "2026-12-14T16:15:58.2549258+00:00",
-            "updatedOn": "2026-12-14T16:15:58.3031536+00:00",
+            "id": "26pt5g-0",
+            "text": "Politiet leter etter en dement dame på 82 år som er savnet fra sin omsorgsbolig i område Fuglevik i Rygge. Hun er ikledd boblejakke og briller, er ca 172 cm høy og har slank kroppsbygning.",
+            "createdOn": "2026-12-14T21:25:08.1334419+00:00",
+            "updatedOn": "2026-12-14T21:25:08.2249382+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
           },
           {
-            "id": "26lzfn-1",
-            "text": "Vedkommende er bortvist fra hotellet i 24 timer. \nIngen anmeldelse fra politiet.",
-            "createdOn": "2026-12-14T16:45:40.0733149+00:00",
-            "updatedOn": "2026-12-14T16:45:40.0733149+00:00",
+            "id": "26pt5g-1",
+            "text": "Damen er funnet i god behold.",
+            "createdOn": "2026-12-14T21:39:29.5817175+00:00",
+            "updatedOn": "2026-12-14T21:39:29.5817175+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26l68k",
+        "district": "Trøndelag Politidistrikt",
+        "districtId": 209,
+        "category": "Voldshendelse",
+        "municipality": "Trondheim",
+        "area": "Torvet",
+        "createdOn": "2026-12-14T21:13:58.1851188+00:00",
+        "updatedOn": "2026-12-14T21:13:58.1851188+00:00",
+        "lastMessageOn": "2026-12-14T21:13:58.1849022+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26l68k-0",
+            "text": "Politi og helse er på stedet på Torvet i Trondheim etter melding om en slagsmål mellom flere ungdommer. To personer er skadet og få tilsyn av helse. I meldingen til politiet ble det nevnt at noen hadde en kniv. Ingen er alvorlig skadd.",
+            "createdOn": "2026-12-14T21:13:58.1849022+00:00",
+            "updatedOn": "2026-12-14T21:13:58.2313763+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26lh6p",
+        "district": "Vest Politidistrikt",
+        "districtId": 207,
+        "category": "Trafikk",
+        "municipality": "Alver",
+        "area": "Modalsvegen",
+        "createdOn": "2026-12-14T21:06:56.2897042+00:00",
+        "updatedOn": "2026-12-14T21:06:56.2897042+00:00",
+        "lastMessageOn": "2026-12-14T21:06:56.2895081+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26lh6p-0",
+            "text": "Kl 2149 meldt via AMK om trafikkulykke - bil som har havnet på taket i en elv.\n2 personer i bilen, begge er kommet ut av bilen. \nUkjent skadegrad, men opplyst at de er våken/bevisst.\nNødetatene er på vei til stedet.",
+            "createdOn": "2026-12-14T21:06:56.2895081+00:00",
+            "updatedOn": "2026-12-14T21:06:56.338777+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "267d61",
+        "district": "Trøndelag Politidistrikt",
+        "districtId": 209,
+        "category": "Trafikk",
+        "municipality": "Orkland",
+        "area": "Løkken Verk",
+        "createdOn": "2026-12-14T21:06:11.7755153+00:00",
+        "updatedOn": "2026-12-14T21:06:11.7755153+00:00",
+        "lastMessageOn": "2026-12-14T21:06:11.7753069+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "267d61-0",
+            "text": "Vegtrafikksentralen melder om flere biler som har kjørt ut på FV6498 ved Løkken verk. Til og med strøbilen har kjørt ut på stedet. Flere strøbiler er sendt.",
+            "createdOn": "2026-12-14T21:06:11.7753069+00:00",
+            "updatedOn": "2026-12-14T21:06:11.8298505+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26j57w",
+        "district": "Trøndelag Politidistrikt",
+        "districtId": 209,
+        "category": "Trafikk",
+        "municipality": "Inderøy",
+        "area": "Tømtåsvegen",
+        "createdOn": "2026-12-14T20:15:51.8990809+00:00",
+        "updatedOn": "2026-12-14T20:40:57.6464412+00:00",
+        "lastMessageOn": "2026-12-14T20:40:57.6464412+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26j57w-0",
+            "text": "Politi og ambulanse rykker ut til en elgpåkjørsel på Inderøy. Frontruten er knust og to personer for oppfølging av helse.",
+            "createdOn": "2026-12-14T20:15:51.8987761+00:00",
+            "updatedOn": "2026-12-14T20:15:51.9473388+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
           },
           {
-            "id": "26lzfn-2",
-            "text": "Kl 1858 fikk politiet om at samme person hadde tatt inn på et annet hotell i nærheten. Vedkommende hadde der begått skadeverk på hotellrommet og fremsto ruset og hissig.\n\nPolitiet dro til stedet og fikk kontroll på vedkommende.\nHen er nå innsatt i drukkenskapsarrest.\n\nHotellet anmelder selv skadeverket.",
-            "createdOn": "2026-12-14T20:25:48.106121+00:00",
-            "updatedOn": "2026-12-14T20:25:48.106121+00:00",
+            "id": "26j57w-2",
+            "text": "Politiet ferdig på stedet. Fører blir tilsett av helse. Fremstår ikke som alvorlig. Viltnemda og bilberger er på stedet. Opprettes ikke sak fra politiet.",
+            "createdOn": "2026-12-14T20:40:57.6464412+00:00",
+            "updatedOn": "2026-12-14T20:40:57.6464412+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -59,29 +151,6 @@
             "text": "Vegtrafikksentralen melder om flere vogntog som står fast på strekningen. Dette skaper en del trafikale utfordringer. Entreprenør er er varsler og vil kjøre ut med strøbil.",
             "createdOn": "2026-12-14T20:20:26.5182394+00:00",
             "updatedOn": "2026-12-14T20:20:26.5657088+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26j57w",
-        "district": "Trøndelag Politidistrikt",
-        "districtId": 209,
-        "category": "Trafikk",
-        "municipality": "Inderøy",
-        "area": "Tømtåsvegen",
-        "createdOn": "2026-12-14T20:15:51.8990809+00:00",
-        "updatedOn": "2026-12-14T20:15:51.8990809+00:00",
-        "lastMessageOn": "2026-12-14T20:15:51.8987761+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26j57w-0",
-            "text": "Politi og ambulanse rykker ut til en elgpåkjørsel på Inderøy. Frontruten er knust og to personer for oppfølging av helse.",
-            "createdOn": "2026-12-14T20:15:51.8987761+00:00",
-            "updatedOn": "2026-12-14T20:15:51.9473388+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -114,98 +183,6 @@
             "text": "En transformatorkiosk skal være påkjørt. Full fyr i bilen.",
             "createdOn": "2026-12-14T20:08:50.5016279+00:00",
             "updatedOn": "2026-12-14T20:08:50.5016279+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "261s8g",
-        "district": "Møre og Romsdal Politidistrikt",
-        "districtId": 208,
-        "category": "Ro og orden",
-        "municipality": "Molde",
-        "area": "Trafikkterminalen",
-        "createdOn": "2026-12-14T20:04:25.2351622+00:00",
-        "updatedOn": "2026-12-14T20:04:25.2351622+00:00",
-        "lastMessageOn": "2026-12-14T20:04:25.2349704+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "261s8g-0",
-            "text": "Politiet rykket ut etter melding om at en oppblåsbar nisse på 2,5 meter slo forbipasserende.  Oppdraget løst ved at nissen fikk en liten \"justering\" av patruljen.",
-            "createdOn": "2026-12-14T20:04:25.2349704+00:00",
-            "updatedOn": "2026-12-14T20:04:25.2853425+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26qp8w",
-        "district": "Innlandet Politidistrikt",
-        "districtId": 203,
-        "category": "Ulykke",
-        "municipality": "Hamar",
-        "area": "Høyvangvegen",
-        "createdOn": "2026-12-14T20:01:21.8911657+00:00",
-        "updatedOn": "2026-12-14T20:01:21.8911657+00:00",
-        "lastMessageOn": "2026-12-14T20:01:21.8909649+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26qp8w-0",
-            "text": "Nødetatene rykket ut til en automatisk melding om trafikkulykke på Midtvangvegen. Viste seg å være et mindre sammenstøt mellom to biler. Ingen personskade.",
-            "createdOn": "2026-12-14T20:01:21.8909649+00:00",
-            "updatedOn": "2026-12-14T20:01:21.9378811+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26bk98",
-        "district": "Sør-Øst Politidistrikt",
-        "districtId": 204,
-        "category": "Voldshendelse",
-        "municipality": "Larvik",
-        "area": "",
-        "createdOn": "2026-12-14T19:42:46.9290748+00:00",
-        "updatedOn": "2026-12-14T19:42:46.9290748+00:00",
-        "lastMessageOn": "2026-12-14T19:42:46.9288681+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26bk98-0",
-            "text": "Flere politipatruljer og ambulanse har rykket ut til en privat adresse etter melding om knivstikking. Gjerningspersonen identitet er kjent for politiet. Det er også en kjent relasjon mellom den skadde og mistenkte, ikke familiær. Den skadde behandles av ambulansepersonell  og skal ikke være alvorlig fysisk skadet. Patruljene har iverksatt etterforskning på stedet. Politiet har ikke kontroll mistenkte.",
-            "createdOn": "2026-12-14T19:42:46.9288681+00:00",
-            "updatedOn": "2026-12-14T19:42:46.9782836+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26g9nt",
-        "district": "Vest Politidistrikt",
-        "districtId": 207,
-        "category": "Trafikk",
-        "municipality": "Askøy",
-        "area": "Juvik",
-        "createdOn": "2026-12-14T19:28:18.8353231+00:00",
-        "updatedOn": "2026-12-14T19:28:18.8353231+00:00",
-        "lastMessageOn": "2026-12-14T19:28:18.835119+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26g9nt-0",
-            "text": "Kl 1941 meldt om mulig ruset fører som kjørte fra Juvikflaten. \nVi er i kontakt med eier av bil og gjør videre undersøkelser.",
-            "createdOn": "2026-12-14T19:28:18.835119+00:00",
-            "updatedOn": "2026-12-14T19:28:18.882125+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -247,38 +224,6 @@
             "text": "Fører er en kvinne i 40-åra.",
             "createdOn": "2026-12-14T19:04:13.603334+00:00",
             "updatedOn": "2026-12-14T19:04:13.603334+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "265bn8",
-        "district": "Vest Politidistrikt",
-        "districtId": 207,
-        "category": "Trafikk",
-        "municipality": "Bergen",
-        "area": "Furuveien",
-        "createdOn": "2026-12-14T18:07:18.8030158+00:00",
-        "updatedOn": "2026-12-14T18:35:44.6584299+00:00",
-        "lastMessageOn": "2026-12-14T18:35:44.6584299+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "265bn8-0",
-            "text": "Kl 1855 meldt om trafikkulykke - singel bil som har sklidd i et hus og opp på en kant.\nFører av bil er ute av kjøretøyet. \nPolitiet er på vei til stedet.",
-            "createdOn": "2026-12-14T18:07:18.8028033+00:00",
-            "updatedOn": "2026-12-14T18:07:18.8531069+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "265bn8-1",
-            "text": "Nødetatene er på stedet. Fremstår som om bilen har begynt å trille, ikke sklidd på glatt føre. Ikke mistanke om rus. \nIkke meldt om alvorlig personskade, fører har vondt i en fot.\nVi gjør undersøkelser på stedet.",
-            "createdOn": "2026-12-14T18:35:44.6584299+00:00",
-            "updatedOn": "2026-12-14T18:35:44.6584299+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -409,52 +354,6 @@
         ]
       },
       {
-        "id": "26hmgw",
-        "district": "Møre og Romsdal Politidistrikt",
-        "districtId": 208,
-        "category": "Ro og orden",
-        "municipality": "Sula",
-        "area": "Langevåg",
-        "createdOn": "2026-12-14T15:57:24.8841405+00:00",
-        "updatedOn": "2026-12-14T15:57:24.8841405+00:00",
-        "lastMessageOn": "2026-12-14T15:57:24.8839315+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26hmgw-0",
-            "text": "Politiet rykket ut til en ordensforstyrrelse på et privat sted.",
-            "createdOn": "2026-12-14T15:57:24.8839315+00:00",
-            "updatedOn": "2026-12-14T15:57:24.9301778+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26msk1",
-        "district": "Møre og Romsdal Politidistrikt",
-        "districtId": 208,
-        "category": "Trafikk",
-        "municipality": "Ålesund",
-        "area": "Spjelkavik",
-        "createdOn": "2026-12-14T14:56:10.5760202+00:00",
-        "updatedOn": "2026-12-14T14:56:24.1083905+00:00",
-        "lastMessageOn": "2026-12-14T14:56:10.5752333+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26msk1-0",
-            "text": "Politi og ambulanse rykker ut etter melding om påkjørsel av en person i fotgjengerfelt.  Påvirker ikke annen trafikk pr nå.",
-            "createdOn": "2026-12-14T14:56:10.5752333+00:00",
-            "updatedOn": "2026-12-14T14:56:10.6272566+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
         "id": "260rn1",
         "district": "Sør-Vest Politidistrikt",
         "districtId": 206,
@@ -489,6 +388,120 @@
             "text": "Det er store trafikale problemer i begge retninger.",
             "createdOn": "2026-12-14T13:16:14.3906331+00:00",
             "updatedOn": "2026-12-14T13:16:14.3906331+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "265bn8",
+        "district": "Vest Politidistrikt",
+        "districtId": 207,
+        "category": "Trafikk",
+        "municipality": "Bergen",
+        "area": "Furuveien",
+        "createdOn": "2026-12-14T18:07:18.8030158+00:00",
+        "updatedOn": "2026-12-14T20:33:25.2838822+00:00",
+        "lastMessageOn": "2026-12-14T20:33:22.2375961+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "265bn8-0",
+            "text": "Kl 1855 meldt om trafikkulykke - singel bil som har sklidd i et hus og opp på en kant.\nFører av bil er ute av kjøretøyet. \nPolitiet er på vei til stedet.",
+            "createdOn": "2026-12-14T18:07:18.8028033+00:00",
+            "updatedOn": "2026-12-14T18:07:18.8531069+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "265bn8-1",
+            "text": "Nødetatene er på stedet. Fremstår som om bilen har begynt å trille, ikke sklidd på glatt føre. Ikke mistanke om rus. \nIkke meldt om alvorlig personskade, fører har vondt i en fot.\nVi gjør undersøkelser på stedet.",
+            "createdOn": "2026-12-14T18:35:44.6584299+00:00",
+            "updatedOn": "2026-12-14T18:35:44.6584299+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "265bn8-2",
+            "text": "Bilen er fjernet. Mindre skader på kjøretøy og bygg.\nVi avslutter på stedet og oppretter sak.",
+            "createdOn": "2026-12-14T20:33:22.2375961+00:00",
+            "updatedOn": "2026-12-14T20:33:22.2375961+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26g9nt",
+        "district": "Vest Politidistrikt",
+        "districtId": 207,
+        "category": "Trafikk",
+        "municipality": "Askøy",
+        "area": "Juvik",
+        "createdOn": "2026-12-14T19:28:18.8353231+00:00",
+        "updatedOn": "2026-12-14T20:31:27.9549285+00:00",
+        "lastMessageOn": "2026-12-14T20:31:26.9291104+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26g9nt-0",
+            "text": "Kl 1941 meldt om mulig ruset fører som kjørte fra Juvikflaten. \nVi er i kontakt med eier av bil og gjør videre undersøkelser.",
+            "createdOn": "2026-12-14T19:28:18.835119+00:00",
+            "updatedOn": "2026-12-14T19:28:18.882125+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26g9nt-2",
+            "text": "Vi avslutter, ingen sak fra politiet.",
+            "createdOn": "2026-12-14T20:31:26.9291104+00:00",
+            "updatedOn": "2026-12-14T20:31:26.9291104+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26lzfn",
+        "district": "Vest Politidistrikt",
+        "districtId": 207,
+        "category": "Ro og orden",
+        "municipality": "Bergen",
+        "area": "Flesland",
+        "createdOn": "2026-12-14T16:15:58.2551227+00:00",
+        "updatedOn": "2026-12-14T20:31:33.1626618+00:00",
+        "lastMessageOn": "2026-12-14T20:25:48.106121+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26lzfn-0",
+            "text": "Kl 1607 meldt om høylydt og hissig gjest på et hotell ved Flesland Flyplass. \nPolitiet er på stedet og i kontakt med vedkommende.",
+            "createdOn": "2026-12-14T16:15:58.2549258+00:00",
+            "updatedOn": "2026-12-14T16:15:58.3031536+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26lzfn-1",
+            "text": "Vedkommende er bortvist fra hotellet i 24 timer. \nIngen anmeldelse fra politiet.",
+            "createdOn": "2026-12-14T16:45:40.0733149+00:00",
+            "updatedOn": "2026-12-14T16:45:40.0733149+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26lzfn-2",
+            "text": "Kl 1858 fikk politiet om at samme person hadde tatt inn på et annet hotell i nærheten. Vedkommende hadde der begått skadeverk på hotellrommet og fremsto ruset og hissig.\n\nPolitiet dro til stedet og fikk kontroll på vedkommende.\nHen er nå innsatt i drukkenskapsarrest.\n\nHotellet anmelder selv skadeverket.",
+            "createdOn": "2026-12-14T20:25:48.106121+00:00",
+            "updatedOn": "2026-12-14T20:25:48.106121+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -567,6 +580,75 @@
             "text": "Kl 2030, melding om bil i autovernet på E18, vestgående retning vest for Longumkrysset. Kun materielle skader på bil. Bilberger rekvirert. Politiet avslutter på stedet. Ingen politisak.",
             "createdOn": "2026-12-14T20:08:09.0510135+00:00",
             "updatedOn": "2026-12-14T20:08:09.1000391+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "261s8g",
+        "district": "Møre og Romsdal Politidistrikt",
+        "districtId": 208,
+        "category": "Ro og orden",
+        "municipality": "Molde",
+        "area": "Trafikkterminalen",
+        "createdOn": "2026-12-14T20:04:25.2351622+00:00",
+        "updatedOn": "2026-12-14T20:28:36.9415893+00:00",
+        "lastMessageOn": "2026-12-14T20:04:25.2349704+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "261s8g-0",
+            "text": "Politiet rykket ut etter melding om at en oppblåsbar nisse på 2,5 meter slo forbipasserende.  Oppdraget løst ved at nissen fikk en liten \"justering\" av patruljen.",
+            "createdOn": "2026-12-14T20:04:25.2349704+00:00",
+            "updatedOn": "2026-12-14T20:04:25.2853425+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26qp8w",
+        "district": "Innlandet Politidistrikt",
+        "districtId": 203,
+        "category": "Ulykke",
+        "municipality": "Hamar",
+        "area": "Høyvangvegen",
+        "createdOn": "2026-12-14T20:01:21.8911657+00:00",
+        "updatedOn": "2026-12-14T21:15:07.392268+00:00",
+        "lastMessageOn": "2026-12-14T20:01:21.8909649+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26qp8w-0",
+            "text": "Nødetatene rykket ut til en automatisk melding om trafikkulykke på Midtvangvegen. Viste seg å være et mindre sammenstøt mellom to biler. Ingen personskade.",
+            "createdOn": "2026-12-14T20:01:21.8909649+00:00",
+            "updatedOn": "2026-12-14T20:01:21.9378811+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26bk98",
+        "district": "Sør-Øst Politidistrikt",
+        "districtId": 204,
+        "category": "Voldshendelse",
+        "municipality": "Larvik",
+        "area": "",
+        "createdOn": "2026-12-14T19:42:46.9290748+00:00",
+        "updatedOn": "2026-12-14T21:40:59.52037+00:00",
+        "lastMessageOn": "2026-12-14T19:42:46.9288681+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26bk98-0",
+            "text": "Flere politipatruljer og ambulanse har rykket ut til en privat adresse etter melding om knivstikking. Gjerningspersonen identitet er kjent for politiet. Det er også en kjent relasjon mellom den skadde og mistenkte, ikke familiær. Den skadde behandles av ambulansepersonell  og skal ikke være alvorlig fysisk skadet. Patruljene har iverksatt etterforskning på stedet. Politiet har ikke kontroll mistenkte.",
+            "createdOn": "2026-12-14T19:42:46.9288681+00:00",
+            "updatedOn": "2026-12-14T19:42:46.9782836+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -1267,6 +1349,29 @@
         ]
       },
       {
+        "id": "26hmgw",
+        "district": "Møre og Romsdal Politidistrikt",
+        "districtId": 208,
+        "category": "Ro og orden",
+        "municipality": "Sula",
+        "area": "Langevåg",
+        "createdOn": "2026-12-14T15:57:24.8841405+00:00",
+        "updatedOn": "2026-12-14T20:35:18.2000142+00:00",
+        "lastMessageOn": "2026-12-14T15:57:24.8839315+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26hmgw-0",
+            "text": "Politiet rykket ut til en ordensforstyrrelse på et privat sted.",
+            "createdOn": "2026-12-14T15:57:24.8839315+00:00",
+            "updatedOn": "2026-12-14T15:57:24.9301778+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "26sdhn",
         "district": "Oslo Politidistrikt",
         "districtId": 201,
@@ -1456,6 +1561,29 @@
             "text": "Veien er nå ryddet og åpnet. Vi oppretter sak.\nFører av ene bilen får sitt førerkort beslaglagt.",
             "createdOn": "2026-12-14T15:13:51.4106466+00:00",
             "updatedOn": "2026-12-14T15:13:51.4106466+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26msk1",
+        "district": "Møre og Romsdal Politidistrikt",
+        "districtId": 208,
+        "category": "Trafikk",
+        "municipality": "Ålesund",
+        "area": "Spjelkavik",
+        "createdOn": "2026-12-14T14:56:10.5760202+00:00",
+        "updatedOn": "2026-12-14T20:35:48.3019214+00:00",
+        "lastMessageOn": "2026-12-14T14:56:10.5752333+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26msk1-0",
+            "text": "Politi og ambulanse rykker ut etter melding om påkjørsel av en person i fotgjengerfelt.  Påvirker ikke annen trafikk pr nå.",
+            "createdOn": "2026-12-14T14:56:10.5752333+00:00",
+            "updatedOn": "2026-12-14T14:56:10.6272566+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -3162,121 +3290,26 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "26w5fw",
-        "district": "Nordland Politidistrikt",
-        "districtId": 210,
-        "category": "Voldshendelse",
-        "municipality": "Bodø",
-        "area": "Sentrum",
-        "createdOn": "2026-12-14T00:45:21.3167731+00:00",
-        "updatedOn": "2026-12-14T01:06:51.5132581+00:00",
-        "lastMessageOn": "2026-12-14T01:04:36.1730307+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26w5fw-0",
-            "text": "Politiet rykker ut til et utested etter en person har blitt slått til i ansiktet. Oppdateres.",
-            "createdOn": "2026-12-14T00:45:21.3164583+00:00",
-            "updatedOn": "2026-12-14T00:45:21.3686749+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26w5fw-1",
-            "text": "Politiet på stedet og i kontakt med partene. Mistenkte erkjenner å ha utøvd vold på fornærmede og anmeldes for kroppskrenkelse. Mistenkte har i tillegg fått pålegg om bortvisning fra sentrum. Fornærmede blir sjekket på legevakta og politiet har avsluttet på stedet.",
-            "createdOn": "2026-12-14T01:04:36.1730307+00:00",
-            "updatedOn": "2026-12-14T01:04:36.1730307+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "266240",
-        "district": "Vest Politidistrikt",
-        "districtId": 207,
-        "category": "Trafikk",
-        "municipality": "Askøy",
-        "area": "Klampavikvegen",
-        "createdOn": "2026-12-14T01:01:58.5374025+00:00",
-        "updatedOn": "2026-12-14T03:21:49.325302+00:00",
-        "lastMessageOn": "2026-12-14T01:01:58.5371934+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "266240-0",
-            "text": "Vi er på stedet etter et mindre trafikkuhell. Drosje kjørt av veien. En passasjer i bilen, ingen personskader. Bilen er ikke kjørbar.",
-            "createdOn": "2026-12-14T01:01:58.5371934+00:00",
-            "updatedOn": "2026-12-14T01:01:58.5852468+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26b876",
-        "district": "Nordland Politidistrikt",
-        "districtId": 210,
-        "category": "Ro og orden",
-        "municipality": "Bodø",
-        "area": "Sentrum",
-        "createdOn": "2026-12-13T22:50:25.6651758+00:00",
-        "updatedOn": "2026-12-14T01:06:49.1585279+00:00",
-        "lastMessageOn": "2026-12-14T00:08:24.0961978+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26b876-0",
-            "text": "Politiet rykket ut etter melding om utagerende mann ved et utested. Mannen fremsatte trusler overfor vakter på stedet. Politiet har bortvist mannen frem til i morgen kl. 0800. Så fremst mannen forholder seg til politiets pålegg blir det ingen ytterligere tiltak fra politiet.",
-            "createdOn": "2026-12-13T22:50:25.6649697+00:00",
-            "updatedOn": "2026-12-13T22:50:25.713685+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26b876-1",
-            "text": "Mannen kom tilbake til utestedet og politiet rykket ut på nytt. Denne gangen ble konsekvensen at han ble anmeldt for brudd på pålegget han fikk. Mannen ble videre fulgt til et hotell hvor han hadde rom og fikk godt forklart konsekvensene ved å bryte pålegget på nytt.",
-            "createdOn": "2026-12-14T00:08:24.0961978+00:00",
-            "updatedOn": "2026-12-14T00:08:24.0961978+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26sp6m",
-        "district": "Troms Politidistrikt",
-        "districtId": 211,
-        "category": "Ro og orden",
-        "municipality": "Tromsø",
-        "area": "Tromsø Sentrum",
-        "createdOn": "2026-12-13T23:54:04.8911624+00:00",
-        "updatedOn": "2026-12-14T00:02:10.9526169+00:00",
-        "lastMessageOn": "2026-12-13T23:54:04.8909539+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26sp6m-0",
-            "text": "En mann i 40 årene innbringes og settes i drukkenskapsarrest etter å ha utgjort et ordensproblem ved et av byens utesteder. Han anmeldes for ordensforstyrrelse. Sak opprettes.",
-            "createdOn": "2026-12-13T23:54:04.8909539+00:00",
-            "updatedOn": "2026-12-14T00:02:06.6863231+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Edited"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
+    {
+      "title": "Kondomeriet utsatt for datainnbrudd: Kundeopplysninger på avveie",
+      "link": "https://www.vg.no/nyheter/i/KLpyly/kondomeriet-utsatt-for-datainnbrudd-kundeopplysninger-paa-avveie?utm_medium=rss",
+      "pubDate": "Mon, 14 Dec 2026 21:26:31 GMT"
+    },
+    {
+      "title": "Gladnyhet for Tuva Billing (34)",
+      "link": "https://www.vg.no/rampelys/i/kM3Rmj/gladnyhet-for-tuva-billing-34?utm_medium=rss",
+      "pubDate": "Mon, 14 Dec 2026 20:53:07 GMT"
+    },
+    {
+      "title": "Mister EM-semifinalen: – Dansk katastrofe",
+      "link": "https://www.vg.no/sport/i/WmqO6K/enorm-dansk-skuffelse-mister-em-semifinalen-i-haandball?utm_medium=rss",
+      "pubDate": "Mon, 14 Dec 2026 20:32:16 GMT"
+    },
     {
       "title": "Dronning Silvias juleønske: – At krigen snart tar slutt",
       "link": "https://www.vg.no/rampelys/i/Oy3Qpk/dronning-silvia-fred-i-ukraina-er-mitt-stoerste-juleoenske?utm_medium=rss",
@@ -3353,7 +3386,7 @@
       "pubDate": "Mon, 14 Dec 2026 12:46:19 GMT"
     },
     {
-      "title": "Den finske faren sultestreiker i protest: – Vet ikke hva som har skjedd med barna våre",
+      "title": "Forsvarerne: Foreldre kan sendes til Finland",
       "link": "https://www.vg.no/nyheter/i/GPQlWB/den-finske-faren-sultestreiker-i-protest-vet-ikke-hva-som-har-skjedd-med-barna-vaare?utm_medium=rss",
       "pubDate": "Mon, 14 Dec 2026 12:17:12 GMT"
     },
@@ -3361,21 +3394,6 @@
       "title": "Hør Fotballpodden her! Spår heftig overgangsmarked og Ødegaard-debatt",
       "link": "https://www.vg.no/sport/i/WmqLn2/hoer-fotballpodden-her-spaar-heftig-overgangsmarked-og-martin-oedegaard-debatt?utm_medium=rss",
       "pubDate": "Mon, 14 Dec 2026 11:56:17 GMT"
-    },
-    {
-      "title": "Drapet i Sveio: Siktede fanget på overvåknings­kamera",
-      "link": "https://www.vg.no/nyheter/i/dJmd9o/sveio-drapet-politiet-fant-liket-i-en-soeppeldunk-i-garasjen?utm_medium=rss",
-      "pubDate": "Mon, 14 Dec 2026 11:40:04 GMT"
-    },
-    {
-      "title": "Ellen Aabol er gravid",
-      "link": "https://www.vg.no/rampelys/i/lMz1d9/ellen-aabol-er-gravid?utm_medium=rss",
-      "pubDate": "Mon, 14 Dec 2026 11:31:31 GMT"
-    },
-    {
-      "title": "Kongen får bygge ny bod på Skaugum",
-      "link": "https://www.vg.no/rampelys/i/QrxlvA/kongen-faar-bygge-ny-bod-paa-skaugum?utm_medium=rss",
-      "pubDate": "Mon, 14 Dec 2026 11:25:51 GMT"
     }
   ],
   "guardian": [
@@ -3405,6 +3423,11 @@
       "pubDate": "Thu, 10 Dec 2026 17:42:51 GMT"
     },
     {
+      "title": "Revered Indigenous leader Raoni Metuktire dies in Brazil",
+      "link": "https://www.theguardian.com/world/2026/dec/14/indigenous-leader-raoni-metuktire-dies-brazil",
+      "pubDate": "Mon, 14 Dec 2026 20:12:46 GMT"
+    },
+    {
       "title": "Gunmen kill at least 13 people in guerrilla-controlled region of Colombia",
       "link": "https://www.theguardian.com/world/2026/dec/14/colombia-gunmen-attack-padilla",
       "pubDate": "Mon, 14 Dec 2026 14:34:54 GMT"
@@ -3423,11 +3446,6 @@
       "title": "Colombian president says 20 Farc dissidents killed in airstrike on camp",
       "link": "https://www.theguardian.com/world/2026/dec/11/colombia-20-farc-dissidents-killed-airstrike-camp",
       "pubDate": "Fri, 11 Dec 2026 06:23:16 GMT"
-    },
-    {
-      "title": "Buyer of Diana’s ‘revenge dress’ that sold at auction for $5.8m revealed",
-      "link": "https://www.theguardian.com/uk-news/2026/dec/10/diana-revenge-dress-buyer-revealed",
-      "pubDate": "Thu, 10 Dec 2026 20:13:00 GMT"
     },
     {
       "title": "Japan sentences remote ringleader of tokuryū crime gang to death",
@@ -3455,6 +3473,11 @@
       "pubDate": "Fri, 11 Dec 2026 09:37:53 GMT"
     },
     {
+      "title": "‘It needs to end now’: Albanese joins chorus of G20 leaders demanding Putin stop Ukraine war",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/15/it-needs-to-end-now-albanese-joins-chorus-of-g20-leaders-demanding-putin-stop-ukraine-war",
+      "pubDate": "Mon, 14 Dec 2026 21:23:43 GMT"
+    },
+    {
       "title": "Australians turn to independent grocers as cyber-attack on Woolworths continues to bite",
       "link": "https://www.theguardian.com/business/2026/dec/14/australians-turn-to-independent-grocers-as-cyber-attack-on-woolworths-continues-to-bite",
       "pubDate": "Mon, 14 Dec 2026 14:12:53 GMT"
@@ -3473,25 +3496,20 @@
       "title": "Australian temperature records being smashed and extreme heat days now ‘relatively common’, report finds",
       "link": "https://www.theguardian.com/environment/2026/dec/15/australian-temperature-records-being-smashed-and-extreme-heat-days-now-relatively-common-report-finds",
       "pubDate": "Mon, 14 Dec 2026 14:00:53 GMT"
-    },
-    {
-      "title": "AI giants urged to deliver cyber-attacks ‘solution’ as world leaders arrive for G20",
-      "link": "https://www.theguardian.com/us-news/2026/dec/13/ai-leaders-g20-meeting-miami-cyberattacks",
-      "pubDate": "Mon, 14 Dec 2026 12:00:22 GMT"
     }
   ],
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-14T20:28:11.468257+00:00"
+      "updated": "2026-12-14T21:41:01.509498+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-14T20:28:11.845078+00:00"
+      "updated": "2026-12-14T21:41:02.277421+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-14T20:28:11.889261+00:00"
+      "updated": "2026-12-14T21:41:02.345449+00:00"
     }
   }
 }
