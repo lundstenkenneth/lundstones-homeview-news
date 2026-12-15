@@ -2,6 +2,29 @@
   "police": {
     "messageThreads": [
       {
+        "id": "264z29",
+        "district": "Sør-Vest Politidistrikt",
+        "districtId": 206,
+        "category": "Ro og orden",
+        "municipality": "Haugesund",
+        "area": "Sentrum",
+        "createdOn": "2026-12-15T22:56:27.9647375+00:00",
+        "updatedOn": "2026-12-15T22:56:27.9647375+00:00",
+        "lastMessageOn": "2026-12-15T22:56:27.9645392+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "264z29-0",
+            "text": "Mann i 20 årene er anmeldt for ordensforstyrrelse etter en hendelse hvor han slo til en mann i 50 årene med en krykke. Foranledning var en krangel med ukjent motiv på åpen gate. Begge parter avhørt på stedet. Gjerningsmannen erkjente straffeskyld og ble bortvist fra sentrum til kl. 0800.",
+            "createdOn": "2026-12-15T22:56:27.9645392+00:00",
+            "updatedOn": "2026-12-15T22:56:28.056595+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "26tv2q",
         "district": "Vest Politidistrikt",
         "districtId": 207,
@@ -32,143 +55,15 @@
         "municipality": "Lillestrøm",
         "area": "Skjetten",
         "createdOn": "2026-12-15T21:24:55.7691355+00:00",
-        "updatedOn": "2026-12-15T21:24:55.7691355+00:00",
+        "updatedOn": "2026-12-15T22:58:00.5096751+00:00",
         "lastMessageOn": "2026-12-15T21:24:55.768884+00:00",
-        "isActive": true,
+        "isActive": false,
         "messages": [
           {
             "id": "262n2j-0",
             "text": "Bil som unndro seg kontroll av politipatrulje. Ble stanset ved bruk av spikermatte i krysset Nordbyveien/Nordens vei. \nKontroll på bilfører som kjørte uten gyldig førerkort, og det er mistanke om kjøring i ruset tilstand. Ingen personskade, eller materielle skader på 3. person. Politiet oppretter sak.",
             "createdOn": "2026-12-15T21:24:55.768884+00:00",
             "updatedOn": "2026-12-15T21:24:55.8224564+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26n643",
-        "district": "Nordland Politidistrikt",
-        "districtId": 210,
-        "category": "Ulykke",
-        "municipality": "Bodø",
-        "area": "Fv 17 V Osmyra",
-        "createdOn": "2026-12-15T19:49:50.7892879+00:00",
-        "updatedOn": "2026-12-15T19:49:50.7892879+00:00",
-        "lastMessageOn": "2026-12-15T19:49:50.7741391+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26n643-0",
-            "text": "Singelulykke. En personbil har kjørt i autovernet - ikke meldt om personskade. Ingen andre er involvert. En person i bilen. Kun materielle skader. Nødetatene er på stedet. Forventes redusert fremkommelighet på stedet. Bilberger er varslet.",
-            "createdOn": "2026-12-15T19:49:50.7741391+00:00",
-            "updatedOn": "2026-12-15T19:49:50.8369399+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26rd69",
-        "district": "Nordland Politidistrikt",
-        "districtId": 210,
-        "category": "Ulykke",
-        "municipality": "Vågan",
-        "area": "E10/Buksnespollen",
-        "createdOn": "2026-12-15T17:09:38.2908004+00:00",
-        "updatedOn": "2026-12-15T18:07:57.0573728+00:00",
-        "lastMessageOn": "2026-12-15T18:07:57.0573728+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26rd69-0",
-            "text": "En leiebil med 3 asiatere har kjørt ut i grøfta og veltet på siden. Ingen andre involvert. Ikke meldt om personskader pr nå - og alle er ute av leiebilen. Personene sier seg forslått, men ellers ok. Det kan forventes redusert fremkommelighet på stedet. Nødetatene begynner å ankomme nå.",
-            "createdOn": "2026-12-15T17:09:38.2906021+00:00",
-            "updatedOn": "2026-12-15T17:09:38.3405917+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26rd69-1",
-            "text": "Bilberger er på tur.",
-            "createdOn": "2026-12-15T18:07:57.0573728+00:00",
-            "updatedOn": "2026-12-15T18:07:57.0573728+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26ls8q",
-        "district": "Nordland Politidistrikt",
-        "districtId": 210,
-        "category": "Ulykke",
-        "municipality": "Fauske",
-        "area": "Storgata",
-        "createdOn": "2026-12-15T16:36:06.2927153+00:00",
-        "updatedOn": "2026-12-15T16:53:08.3381528+00:00",
-        "lastMessageOn": "2026-12-15T16:53:08.3381528+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26ls8q-0",
-            "text": "Kollisjon mellom buss og personbil. Det er ikke meldt om personskader. Trafikken står. Nødetatene begynner å ankomme.",
-            "createdOn": "2026-12-15T16:36:06.2925191+00:00",
-            "updatedOn": "2026-12-15T16:36:06.3398665+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26ls8q-1",
-            "text": "En person blir sjekket av Helse - det har vært en front mot front-kollisjon.",
-            "createdOn": "2026-12-15T16:38:21.8939576+00:00",
-            "updatedOn": "2026-12-15T16:38:21.8939576+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26ls8q-2",
-            "text": "Bussen har sklidd over i motsatt kjørefelt og truffet personbilen. Bilberger er på tur til stedet. Det kan forventes redusert fremkommelighet imens bergingen foregår.",
-            "createdOn": "2026-12-15T16:53:08.3381528+00:00",
-            "updatedOn": "2026-12-15T16:53:08.3381528+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26dqgq",
-        "district": "Nordland Politidistrikt",
-        "districtId": 210,
-        "category": "Trafikk",
-        "municipality": "Vefsn",
-        "area": "E6/Langjord",
-        "createdOn": "2026-12-15T14:41:07.7321216+00:00",
-        "updatedOn": "2026-12-15T15:25:44.756818+00:00",
-        "lastMessageOn": "2026-12-15T15:25:44.756818+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26dqgq-0",
-            "text": "3 Kjøretøy har vært involvert i en trafikkulykke på E6, ikke personskader - dette medfører stengt veg. Bilberger er kommet på stedet.",
-            "createdOn": "2026-12-15T14:41:07.7319286+00:00",
-            "updatedOn": "2026-12-15T14:41:07.7837246+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26dqgq-1",
-            "text": "E6 åpen for ferdsel igjen.",
-            "createdOn": "2026-12-15T15:25:44.756818+00:00",
-            "updatedOn": "2026-12-15T15:25:44.756818+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -422,6 +317,29 @@
         ]
       },
       {
+        "id": "26n643",
+        "district": "Nordland Politidistrikt",
+        "districtId": 210,
+        "category": "Ulykke",
+        "municipality": "Bodø",
+        "area": "Fv 17 V Osmyra",
+        "createdOn": "2026-12-15T19:49:50.7892879+00:00",
+        "updatedOn": "2026-12-15T22:37:01.0703703+00:00",
+        "lastMessageOn": "2026-12-15T19:49:50.7741391+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26n643-0",
+            "text": "Singelulykke. En personbil har kjørt i autovernet - ikke meldt om personskade. Ingen andre er involvert. En person i bilen. Kun materielle skader. Nødetatene er på stedet. Forventes redusert fremkommelighet på stedet. Bilberger er varslet.",
+            "createdOn": "2026-12-15T19:49:50.7741391+00:00",
+            "updatedOn": "2026-12-15T19:49:50.8369399+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "267p83",
         "district": "Trøndelag Politidistrikt",
         "districtId": 209,
@@ -559,6 +477,38 @@
         ]
       },
       {
+        "id": "26rd69",
+        "district": "Nordland Politidistrikt",
+        "districtId": 210,
+        "category": "Ulykke",
+        "municipality": "Vågan",
+        "area": "E10/Buksnespollen",
+        "createdOn": "2026-12-15T17:09:38.2908004+00:00",
+        "updatedOn": "2026-12-15T22:36:53.4936961+00:00",
+        "lastMessageOn": "2026-12-15T18:07:57.0573728+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26rd69-0",
+            "text": "En leiebil med 3 asiatere har kjørt ut i grøfta og veltet på siden. Ingen andre involvert. Ikke meldt om personskader pr nå - og alle er ute av leiebilen. Personene sier seg forslått, men ellers ok. Det kan forventes redusert fremkommelighet på stedet. Nødetatene begynner å ankomme nå.",
+            "createdOn": "2026-12-15T17:09:38.2906021+00:00",
+            "updatedOn": "2026-12-15T17:09:38.3405917+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26rd69-1",
+            "text": "Bilberger er på tur.",
+            "createdOn": "2026-12-15T18:07:57.0573728+00:00",
+            "updatedOn": "2026-12-15T18:07:57.0573728+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "2697xw",
         "district": "Øst Politidistrikt",
         "districtId": 202,
@@ -671,6 +621,47 @@
             "text": "Kl 1727, patrulje kontrollerer bil. Bilfører, mann i 40 åra, anmeldes for kjøring uten gyldig førerkort og bruk av uregistrert bil.",
             "createdOn": "2026-12-15T17:05:05.42714+00:00",
             "updatedOn": "2026-12-15T17:05:05.4750707+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26ls8q",
+        "district": "Nordland Politidistrikt",
+        "districtId": 210,
+        "category": "Ulykke",
+        "municipality": "Fauske",
+        "area": "Storgata",
+        "createdOn": "2026-12-15T16:36:06.2927153+00:00",
+        "updatedOn": "2026-12-15T22:36:49.6191377+00:00",
+        "lastMessageOn": "2026-12-15T16:53:08.3381528+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26ls8q-0",
+            "text": "Kollisjon mellom buss og personbil. Det er ikke meldt om personskader. Trafikken står. Nødetatene begynner å ankomme.",
+            "createdOn": "2026-12-15T16:36:06.2925191+00:00",
+            "updatedOn": "2026-12-15T16:36:06.3398665+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26ls8q-1",
+            "text": "En person blir sjekket av Helse - det har vært en front mot front-kollisjon.",
+            "createdOn": "2026-12-15T16:38:21.8939576+00:00",
+            "updatedOn": "2026-12-15T16:38:21.8939576+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26ls8q-2",
+            "text": "Bussen har sklidd over i motsatt kjørefelt og truffet personbilen. Bilberger er på tur til stedet. Det kan forventes redusert fremkommelighet imens bergingen foregår.",
+            "createdOn": "2026-12-15T16:53:08.3381528+00:00",
+            "updatedOn": "2026-12-15T16:53:08.3381528+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -1046,6 +1037,38 @@
             "text": "Politiet har stanset en ATV som dro en sofa etter seg. Det satt tre personer i sofaen. Fører av ATV får førerkortet beslaglagt.",
             "createdOn": "2026-12-15T15:26:53.7799527+00:00",
             "updatedOn": "2026-12-15T15:26:53.8298377+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26dqgq",
+        "district": "Nordland Politidistrikt",
+        "districtId": 210,
+        "category": "Trafikk",
+        "municipality": "Vefsn",
+        "area": "E6/Langjord",
+        "createdOn": "2026-12-15T14:41:07.7321216+00:00",
+        "updatedOn": "2026-12-15T22:36:39.5190352+00:00",
+        "lastMessageOn": "2026-12-15T15:25:44.756818+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26dqgq-0",
+            "text": "3 Kjøretøy har vært involvert i en trafikkulykke på E6, ikke personskader - dette medfører stengt veg. Bilberger er kommet på stedet.",
+            "createdOn": "2026-12-15T14:41:07.7319286+00:00",
+            "updatedOn": "2026-12-15T14:41:07.7837246+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26dqgq-1",
+            "text": "E6 åpen for ferdsel igjen.",
+            "createdOn": "2026-12-15T15:25:44.756818+00:00",
+            "updatedOn": "2026-12-15T15:25:44.756818+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -3123,34 +3146,21 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "26q71w",
-        "district": "Vest Politidistrikt",
-        "districtId": 207,
-        "category": "Ro og orden",
-        "municipality": "Bergen",
-        "area": "Torgallmenningen",
-        "createdOn": "2026-12-15T03:50:51.9661911+00:00",
-        "updatedOn": "2026-12-15T05:05:02.9717098+00:00",
-        "lastMessageOn": "2026-12-15T03:50:51.9659812+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26q71w-0",
-            "text": "kl 0300: beruset og kranglevoren mann i 30-årene innbrakt til arrest. Bl.a. vært i diskusjon med flere drosjesjåfører. Forsøkt bortvist av politipatruljen, men etterkom ikke dette.",
-            "createdOn": "2026-12-15T03:50:51.9659812+00:00",
-            "updatedOn": "2026-12-15T03:50:52.0141104+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
+    {
+      "title": "Trump om G20: – Vanvittig suksess",
+      "link": "https://www.vg.no/nyheter/i/vkOeGB/trump-om-g20-toppmoetet-vanvittig-suksess?utm_medium=rss",
+      "pubDate": "Tue, 15 Dec 2026 22:00:15 GMT"
+    },
+    {
+      "title": "Manchester City enkelt videre uten Haaland",
+      "link": "https://www.vg.no/sport/i/6Pk9ae/manchester-city-enkelt-videre-uten-haaland?utm_medium=rss",
+      "pubDate": "Tue, 15 Dec 2026 21:52:05 GMT"
+    },
     {
       "title": "Fotballspiller feilaktig dømt for doping: – Utrolig trist",
       "link": "https://www.vg.no/sport/i/kM3a59/norsk-fotballspiller-uskyldig-doemt-for-doping-utrolig-trist?utm_medium=rss",
@@ -3240,16 +3250,6 @@
       "title": "Tok med datteren på løperen",
       "link": "https://www.vg.no/rampelys/i/GPQ3jl/tok-med-datteren-paa-loeperen?utm_medium=rss",
       "pubDate": "Tue, 15 Dec 2026 12:40:40 GMT"
-    },
-    {
-      "title": "Skoleangrep i Sverige etterforskes som terrorhandling",
-      "link": "https://www.vg.no/nyheter/i/pMpWGj/skoleangrep-i-sverige-etterforskes-som-terrorhandling?utm_medium=rss",
-      "pubDate": "Tue, 15 Dec 2026 12:15:18 GMT"
-    },
-    {
-      "title": "Kongen og prinsen må droppe julebesøk",
-      "link": "https://www.vg.no/rampelys/i/R1yrGA/kongen-dropper-julebesoek?utm_medium=rss",
-      "pubDate": "Tue, 15 Dec 2026 12:14:18 GMT"
     }
   ],
   "guardian": [
@@ -3329,6 +3329,16 @@
       "pubDate": "Fri, 11 Dec 2026 09:37:53 GMT"
     },
     {
+      "title": "Lisa’s children played in the dirt near a proposed NSW mine. She’s ‘blown away’ with relief the project has been rejected",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/15/comminity-relief-nsw-mine-bowdens-silver-project-near-mudgee-rejected-health-effects",
+      "pubDate": "Tue, 15 Dec 2026 22:06:06 GMT"
+    },
+    {
+      "title": "Australia’s most complained about commercials revealed",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/16/australias-most-complained-about-commercials-revealed",
+      "pubDate": "Tue, 15 Dec 2026 21:44:15 GMT"
+    },
+    {
       "title": "Sydney father buried with baby and five other strangers, in mistake cemetery says will be difficult to fix",
       "link": "https://www.theguardian.com/australia-news/2026/dec/16/sydney-father-buried-in-unmarked-communal-grave-with-six-strangers",
       "pubDate": "Tue, 15 Dec 2026 14:00:05 GMT"
@@ -3342,30 +3352,20 @@
       "title": "Perth and Brisbane house prices plummet beyond Australia-wide decline as downturn accelerates, data shows",
       "link": "https://www.theguardian.com/australia-news/2026/dec/16/perth-and-brisbane-house-prices-plummet-beyond-australia-wide-decline-as-downturn-accelerates-data-shows",
       "pubDate": "Tue, 15 Dec 2026 13:01:08 GMT"
-    },
-    {
-      "title": "‘Wild west’: Australian health authorities issue warning after hospitalisations following IV ‘wellness’ infusions",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/15/australian-health-authorities-safety-warning-hospitalisations-iv-wellness-infusions",
-      "pubDate": "Tue, 15 Dec 2026 09:45:43 GMT"
-    },
-    {
-      "title": "Victorian Greens vow to be ‘people’s opposition’ as they celebrate eclipsing Labor at home of union movement",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/15/victorian-greens-vow-to-be-peoples-opposition-as-they-celebrate-eclipsing-labor-at-home-of-labour-movement",
-      "pubDate": "Tue, 15 Dec 2026 09:21:28 GMT"
     }
   ],
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-15T21:55:10.171795+00:00"
+      "updated": "2026-12-15T23:20:57.580853+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-15T21:55:10.611647+00:00"
+      "updated": "2026-12-15T23:20:58.459193+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-15T21:55:10.646368+00:00"
+      "updated": "2026-12-15T23:20:58.483984+00:00"
     }
   }
 }
