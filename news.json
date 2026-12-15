@@ -2,6 +2,29 @@
   "police": {
     "messageThreads": [
       {
+        "id": "268v2g",
+        "district": "Sør-Vest Politidistrikt",
+        "districtId": 206,
+        "category": "Ro og orden",
+        "municipality": "Sandnes",
+        "area": "",
+        "createdOn": "2026-12-15T01:12:14.4037575+00:00",
+        "updatedOn": "2026-12-15T01:12:14.4037575+00:00",
+        "lastMessageOn": "2026-12-15T01:12:14.4035572+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "268v2g-0",
+            "text": "Politiet rykket ut til en institusjon etter innkommet melding om en mann som forsøkte å komme seg inn i bygget ved å åpne flere dører, kommet i krangel med beboere og utløst en brannalarm. Mannen i slutten av 30 årene ble innbrakt til arrest pga rus. Politiet oppretter sak på ordensforstyrrelser.",
+            "createdOn": "2026-12-15T01:12:14.4035572+00:00",
+            "updatedOn": "2026-12-15T01:12:14.4506825+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "26pt5g",
         "district": "Øst Politidistrikt",
         "districtId": 202,
@@ -159,6 +182,79 @@
             "text": "Fått melding om en trailer som har kjørt seg fast og står litt på tvers. Sperrer hele veibanen.",
             "createdOn": "2026-12-14T17:23:55.9334869+00:00",
             "updatedOn": "2026-12-14T17:23:55.980008+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26km38",
+        "district": "Nordland Politidistrikt",
+        "districtId": 210,
+        "category": "Ulykke",
+        "municipality": "Brønnøy",
+        "area": "",
+        "createdOn": "2026-12-15T00:27:35.392075+00:00",
+        "updatedOn": "2026-12-15T01:30:34.1729078+00:00",
+        "lastMessageOn": "2026-12-15T01:22:25.3066449+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26km38-0",
+            "text": "Nødetatene rykker ut til Fv17 ved Mosheim etter melding om trafikkulykke. Skal være enslig kjøretøy med en person. Ulykken fremstår ikke som alvorlig, Er i dialog med sjåfør som fremstår som uskadet. Oppdateres.",
+            "createdOn": "2026-12-15T00:27:35.391881+00:00",
+            "updatedOn": "2026-12-15T00:27:35.4373476+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26km38-1",
+            "text": "Nødetatene framme på stedet. Fører blir med til legevakten for sjekk. Kjøretøyet er helt ute av vegbanen. Politiet melder om utfordrende kjøreforhold på stedet.",
+            "createdOn": "2026-12-15T00:52:17.0872339+00:00",
+            "updatedOn": "2026-12-15T00:52:17.0872339+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26km38-2",
+            "text": "Sjåfør har bestilt bilberging og politiet har avsluttet på stedet.",
+            "createdOn": "2026-12-15T01:22:25.3066449+00:00",
+            "updatedOn": "2026-12-15T01:22:25.3066449+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26xq2w",
+        "district": "Nordland Politidistrikt",
+        "districtId": 210,
+        "category": "Trafikk",
+        "municipality": "Hemnes",
+        "area": "Korgfjelltunnelen",
+        "createdOn": "2026-12-15T00:44:11.2945378+00:00",
+        "updatedOn": "2026-12-15T01:05:43.4067804+00:00",
+        "lastMessageOn": "2026-12-15T00:53:22.4920748+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26xq2w-0",
+            "text": "Politiet har rykket ut til Korgfjelltunnelen etter flere meldinger om en syklist i vegbanen. Patruljen er i kontakt med syklisten og undersøker omstendighetene. Oppdateres.",
+            "createdOn": "2026-12-15T00:44:11.2943305+00:00",
+            "updatedOn": "2026-12-15T00:44:11.3457597+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26xq2w-1",
+            "text": "Politiet hjelper syklisten ut av tunnelen og etter eget ønske ville vedkommende sykle videre for egen maskin.",
+            "createdOn": "2026-12-15T00:53:22.4920748+00:00",
+            "updatedOn": "2026-12-15T00:53:22.4920748+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -3311,89 +3407,26 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "26g02f",
-        "district": "Agder Politidistrikt",
-        "districtId": 205,
-        "category": "Trafikk",
-        "municipality": "Lyngdal",
-        "area": "",
-        "createdOn": "2026-12-14T03:44:06.3775947+00:00",
-        "updatedOn": "2026-12-14T05:47:03.597512+00:00",
-        "lastMessageOn": "2026-12-14T03:56:31.5211573+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26g02f-0",
-            "text": "Melding om trafikkuhell på Dalevegen. Enslig bil kjørt ut i sving og ligger på siden. Fremstår som det ikke er personskade. Bilen ligger delvis i veibanen. Patrulje er på vei til stedet.",
-            "createdOn": "2026-12-14T03:44:06.3774026+00:00",
-            "updatedOn": "2026-12-14T03:44:06.4231623+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26g02f-2",
-            "text": "Patrulje har avbrutt. Fører er uskadet. Bilberging er på vei til stedet.",
-            "createdOn": "2026-12-14T03:56:31.5211573+00:00",
-            "updatedOn": "2026-12-14T03:56:31.5211573+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26rt27",
-        "district": "Vest Politidistrikt",
-        "districtId": 207,
-        "category": "Ro og orden",
-        "municipality": "Bergen",
-        "area": "Bergen Lufthavn",
-        "createdOn": "2026-12-14T03:27:33.0133247+00:00",
-        "updatedOn": "2026-12-14T06:21:03.1638065+00:00",
-        "lastMessageOn": "2026-12-14T03:27:33.0131177+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26rt27-0",
-            "text": "Beruset kvinne i 40-årene innbrakt til arrest. Nektet ombordstigning på fly grunnet beruselse og var til sjenanse inne på lufthavnen.",
-            "createdOn": "2026-12-14T03:27:33.0131177+00:00",
-            "updatedOn": "2026-12-14T03:27:33.060534+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26cq3m",
-        "district": "Agder Politidistrikt",
-        "districtId": 205,
-        "category": "Trafikk",
-        "municipality": "Grimstad",
-        "area": "Sentrum",
-        "createdOn": "2026-12-14T02:05:07.1467289+00:00",
-        "updatedOn": "2026-12-14T03:28:21.1972603+00:00",
-        "lastMessageOn": "2026-12-14T02:05:07.1465333+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26cq3m-0",
-            "text": "Kl 0246, politipatrulje møtte en bil som kom sidelengs/sladdet gjennom en sving. Fører, mann i 20 åra, blir anmeldt og det er besluttet beslag av førerkort.",
-            "createdOn": "2026-12-14T02:05:07.1465333+00:00",
-            "updatedOn": "2026-12-14T02:05:07.1944027+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
+    {
+      "title": "Warren Buffetts testamente: Gir millioner til ansatte",
+      "link": "https://www.vg.no/nyheter/i/xJ43EB/warren-buffett-etterlater-millioner-til-ansatte?utm_medium=rss",
+      "pubDate": "Tue, 15 Dec 2026 01:37:00 GMT"
+    },
+    {
+      "title": "Namibia vil utvinne olje: Skal få råd av Norge",
+      "link": "https://www.vg.no/nyheter/i/g37XGk/norge-skal-gi-raad-om-olje-til-namibia?utm_medium=rss",
+      "pubDate": "Tue, 15 Dec 2026 01:00:47 GMT"
+    },
+    {
+      "title": "«The Odyssey»: Måtte kaste ekte valp utfor klippe",
+      "link": "https://www.vg.no/rampelys/i/Ebwpxl/john-leguizamo-maatte-kaste-ekte-valper-utfor-en-klippe-i-the-odyssey?utm_medium=rss",
+      "pubDate": "Tue, 15 Dec 2026 00:52:21 GMT"
+    },
     {
       "title": "17-åring skal stilles for retten som voksen etter T-banedrap i New York",
       "link": "https://www.vg.no/nyheter/i/r8Wg4l/17-aaring-skal-stilles-for-retten-som-voksen-etter-t-banedrap-i-new-york?utm_medium=rss",
@@ -3478,21 +3511,6 @@
       "title": "Støre ut mot Putin: – Krigen må stoppe",
       "link": "https://www.vg.no/nyheter/i/kM3W1A/stoere-paa-g20-toppmoete-i-miami-ukraina-krigen-maa-stoppe?utm_medium=rss",
       "pubDate": "Mon, 14 Dec 2026 15:34:02 GMT"
-    },
-    {
-      "title": "Seertallene falt for «Skal vi danse»",
-      "link": "https://www.vg.no/rampelys/i/Lo1AG1/seertallene-falt-for-skal-vi-danse?utm_medium=rss",
-      "pubDate": "Mon, 14 Dec 2026 15:27:06 GMT"
-    },
-    {
-      "title": "Kristine Grændsen tar med kjæresten hjem til jul",
-      "link": "https://www.vg.no/rampelys/i/lMz12o/kristine-graendsen-tar-med-kjaeresten-hjem-til-jul?utm_medium=rss",
-      "pubDate": "Mon, 14 Dec 2026 14:39:49 GMT"
-    },
-    {
-      "title": "Flesland-dramaet: Fikk beskjed om å holde en klut foran munnen",
-      "link": "https://www.vg.no/nyheter/i/nLwgkd/wideroee-flyet-uten-oksygenmasker-klutene-skulle-hjelpe?utm_medium=rss",
-      "pubDate": "Mon, 14 Dec 2026 14:39:09 GMT"
     }
   ],
   "guardian": [
@@ -3572,43 +3590,43 @@
       "pubDate": "Fri, 11 Dec 2026 09:37:53 GMT"
     },
     {
-      "title": "Hacking of Woolworths and other businesses in Australia – your cyber-attack questions answered",
+      "title": "Hacking of Woolworths and other businesses in Australia – your cyber-attack questions answered live",
       "link": "https://www.theguardian.com/community/live/2026/dec/15/cyber-attack-australia-woolworths-hack-aus-post-bank-data-breach-ai-your-questions-answered",
-      "pubDate": "Mon, 14 Dec 2026 22:52:44 GMT"
+      "pubDate": "Tue, 15 Dec 2026 01:50:11 GMT"
+    },
+    {
+      "title": "Luke Bateman postpones book tour after backlash over ticket prices: ‘The buck starts and stops with me’",
+      "link": "https://www.theguardian.com/books/2026/dec/15/luke-bateman-postpones-son-of-ember-book-tour-ticket-price-backlash",
+      "pubDate": "Tue, 15 Dec 2026 01:15:09 GMT"
+    },
+    {
+      "title": "Chicken producer Ingham’s warns cyber-attack supply chain disruptions will cost up to $20m",
+      "link": "https://www.theguardian.com/business/2026/dec/15/inghams-chicken-australia-woolworths-cyber-attack-supply-chain-costs",
+      "pubDate": "Tue, 15 Dec 2026 00:58:30 GMT"
+    },
+    {
+      "title": "Lisa’s children played in the dirt near a proposed NSW mine. She’s ‘blown away’ with relief the project has been rejected",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/15/comminity-relief-nsw-mine-bowdens-silver-project-near-mudgee-rejected-health-effects",
+      "pubDate": "Tue, 15 Dec 2026 00:39:41 GMT"
     },
     {
       "title": "‘It needs to end now’: Albanese joins chorus of G20 leaders demanding Putin stop Ukraine war",
       "link": "https://www.theguardian.com/australia-news/2026/dec/15/it-needs-to-end-now-albanese-joins-chorus-of-g20-leaders-demanding-putin-stop-ukraine-war",
       "pubDate": "Mon, 14 Dec 2026 21:23:43 GMT"
-    },
-    {
-      "title": "Australians turn to independent grocers as cyber-attack on Woolworths continues to bite",
-      "link": "https://www.theguardian.com/business/2026/dec/14/australians-turn-to-independent-grocers-as-cyber-attack-on-woolworths-continues-to-bite",
-      "pubDate": "Mon, 14 Dec 2026 14:12:53 GMT"
-    },
-    {
-      "title": "Russian crypto operators fight extradition from Australia over alleged North Korean-sponsored cybercrime",
-      "link": "https://www.theguardian.com/technology/2026/dec/15/russia-crypto-extradition-australia-north-korea-cybercrime",
-      "pubDate": "Mon, 14 Dec 2026 14:00:56 GMT"
-    },
-    {
-      "title": "Fifteen Australian sea lions to be given H5 bird flu vaccine in trial on Kangaroo Island",
-      "link": "https://www.theguardian.com/environment/2026/dec/15/fifteen-australian-sea-lions-to-be-given-h5-bird-flu-vaccine-in-trial-on-kangaroo-island",
-      "pubDate": "Mon, 14 Dec 2026 14:00:54 GMT"
     }
   ],
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-15T00:13:22.493745+00:00"
+      "updated": "2026-12-15T02:05:19.774857+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-15T00:13:23.057316+00:00"
+      "updated": "2026-12-15T02:05:20.058196+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-15T00:13:23.100979+00:00"
+      "updated": "2026-12-15T02:05:20.077971+00:00"
     }
   }
 }
