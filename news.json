@@ -2,49 +2,22 @@
   "police": {
     "messageThreads": [
       {
-        "id": "26b3q8",
-        "district": "Sør-Vest Politidistrikt",
-        "districtId": 206,
-        "category": "Brann",
-        "municipality": "Eigersund",
-        "area": "",
-        "createdOn": "2026-12-15T19:57:48.633763+00:00",
-        "updatedOn": "2026-12-15T20:38:15.7281834+00:00",
-        "lastMessageOn": "2026-12-15T20:38:15.7281834+00:00",
+        "id": "26tv2q",
+        "district": "Vest Politidistrikt",
+        "districtId": 207,
+        "category": "Trafikk",
+        "municipality": "Osterøy",
+        "area": "Mjelddalen",
+        "createdOn": "2026-12-15T21:37:03.4769252+00:00",
+        "updatedOn": "2026-12-15T21:37:03.4769252+00:00",
+        "lastMessageOn": "2026-12-15T21:37:03.4767246+00:00",
         "isActive": true,
         "messages": [
           {
-            "id": "26b3q8-0",
-            "text": "Politiet rykker ut til Gamle Sokndalsveien etter melding om brann i en enebolig. Det er meldt om røyk fra boligen, det skal ikke være personer inne i boligen.",
-            "createdOn": "2026-12-15T19:57:48.6335765+00:00",
-            "updatedOn": "2026-12-15T19:57:48.6832219+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26b3q8-1",
-            "text": "Brann og politiet er fremme på stedet. Er mye røyk i boligen, det er sendt røykdykkere inn for å forsøke å lokalisere brannen.",
-            "createdOn": "2026-12-15T20:05:55.3408526+00:00",
-            "updatedOn": "2026-12-15T20:05:55.3408526+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26b3q8-2",
-            "text": "Brann har kontroll, ikke fare for spredning.",
-            "createdOn": "2026-12-15T20:11:58.1202747+00:00",
-            "updatedOn": "2026-12-15T20:11:58.1202747+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26b3q8-3",
-            "text": "Brannen er slukket. Det kan se ut som om brannen har startet på en bord i boligen. Uvisst hva som har antent. Eier av boligen er varslet og kommer til stedet for å snakke med politiet. Politiet oppretter sak.",
-            "createdOn": "2026-12-15T20:38:15.7281834+00:00",
-            "updatedOn": "2026-12-15T20:38:15.7281834+00:00",
+            "id": "26tv2q-0",
+            "text": "Kl 2226 meldt om trafikkulykke på Osterøyvegen ved Mjelddalen.\nSkal være snakk om enslig bil som har kjørt i fjellveggen.\nIkke meldt om alvorlig personskade. Personene er ute av bilen, våken og bevisst.\nBrannvesen er fremme, politiet er på vei.",
+            "createdOn": "2026-12-15T21:37:03.4767246+00:00",
+            "updatedOn": "2026-12-15T21:37:03.5247556+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -52,31 +25,22 @@
         ]
       },
       {
-        "id": "26cf39",
-        "district": "Trøndelag Politidistrikt",
-        "districtId": 209,
-        "category": "Brann",
-        "municipality": "Heim",
-        "area": "Kyrksæterøra",
-        "createdOn": "2026-12-15T20:00:44.9970357+00:00",
-        "updatedOn": "2026-12-15T20:03:05.2115389+00:00",
-        "lastMessageOn": "2026-12-15T20:03:05.2115389+00:00",
+        "id": "262n2j",
+        "district": "Øst Politidistrikt",
+        "districtId": 202,
+        "category": "Trafikk",
+        "municipality": "Lillestrøm",
+        "area": "Skjetten",
+        "createdOn": "2026-12-15T21:24:55.7691355+00:00",
+        "updatedOn": "2026-12-15T21:24:55.7691355+00:00",
+        "lastMessageOn": "2026-12-15T21:24:55.768884+00:00",
         "isActive": true,
         "messages": [
           {
-            "id": "26cf39-0",
-            "text": "Nødetatene rykker ut til en enebolig på Kyrksæterøra etter melding om røykutvikling.",
-            "createdOn": "2026-12-15T20:00:44.9968322+00:00",
-            "updatedOn": "2026-12-15T20:00:45.0512529+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26cf39-1",
-            "text": "Informasjon om at dette er tørrkoking. Kun brannvesen som rykker ut.",
-            "createdOn": "2026-12-15T20:03:05.2115389+00:00",
-            "updatedOn": "2026-12-15T20:03:05.2115389+00:00",
+            "id": "262n2j-0",
+            "text": "Bil som unndro seg kontroll av politipatrulje. Ble stanset ved bruk av spikermatte i krysset Nordbyveien/Nordens vei. \nKontroll på bilfører som kjørte uten gyldig førerkort, og det er mistanke om kjøring i ruset tilstand. Ingen personskade, eller materielle skader på 3. person. Politiet oppretter sak.",
+            "createdOn": "2026-12-15T21:24:55.768884+00:00",
+            "updatedOn": "2026-12-15T21:24:55.8224564+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -100,38 +64,6 @@
             "text": "Singelulykke. En personbil har kjørt i autovernet - ikke meldt om personskade. Ingen andre er involvert. En person i bilen. Kun materielle skader. Nødetatene er på stedet. Forventes redusert fremkommelighet på stedet. Bilberger er varslet.",
             "createdOn": "2026-12-15T19:49:50.7741391+00:00",
             "updatedOn": "2026-12-15T19:49:50.8369399+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26834j",
-        "district": "Trøndelag Politidistrikt",
-        "districtId": 209,
-        "category": "Brann",
-        "municipality": "Trondheim",
-        "area": "Lade",
-        "createdOn": "2026-12-15T19:38:18.4783364+00:00",
-        "updatedOn": "2026-12-15T19:41:02.7230722+00:00",
-        "lastMessageOn": "2026-12-15T19:41:02.7230722+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26834j-0",
-            "text": "Nødetatene rykker ut til et branntilløp i en leilighet på Lade. Brannen skal være slukket.",
-            "createdOn": "2026-12-15T19:38:18.4780748+00:00",
-            "updatedOn": "2026-12-15T19:38:18.5277603+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26834j-2",
-            "text": "En person skal ha fått i seg røyk.",
-            "createdOn": "2026-12-15T19:41:02.7230722+00:00",
-            "updatedOn": "2026-12-15T19:41:02.7230722+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -276,6 +208,56 @@
         ]
       },
       {
+        "id": "26b3q8",
+        "district": "Sør-Vest Politidistrikt",
+        "districtId": 206,
+        "category": "Brann",
+        "municipality": "Eigersund",
+        "area": "",
+        "createdOn": "2026-12-15T19:57:48.633763+00:00",
+        "updatedOn": "2026-12-15T21:19:15.5823677+00:00",
+        "lastMessageOn": "2026-12-15T20:38:15.7281834+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26b3q8-0",
+            "text": "Politiet rykker ut til Gamle Sokndalsveien etter melding om brann i en enebolig. Det er meldt om røyk fra boligen, det skal ikke være personer inne i boligen.",
+            "createdOn": "2026-12-15T19:57:48.6335765+00:00",
+            "updatedOn": "2026-12-15T19:57:48.6832219+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26b3q8-1",
+            "text": "Brann og politiet er fremme på stedet. Er mye røyk i boligen, det er sendt røykdykkere inn for å forsøke å lokalisere brannen.",
+            "createdOn": "2026-12-15T20:05:55.3408526+00:00",
+            "updatedOn": "2026-12-15T20:05:55.3408526+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26b3q8-2",
+            "text": "Brann har kontroll, ikke fare for spredning.",
+            "createdOn": "2026-12-15T20:11:58.1202747+00:00",
+            "updatedOn": "2026-12-15T20:11:58.1202747+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26b3q8-3",
+            "text": "Brannen er slukket. Det kan se ut som om brannen har startet på en bord i boligen. Uvisst hva som har antent. Eier av boligen er varslet og kommer til stedet for å snakke med politiet. Politiet oppretter sak.",
+            "createdOn": "2026-12-15T20:38:15.7281834+00:00",
+            "updatedOn": "2026-12-15T20:38:15.7281834+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "26kx59",
         "district": "Agder Politidistrikt",
         "districtId": 205,
@@ -351,6 +333,38 @@
             "text": "Jernbanegaten - patrulje stanset bil hvor fører kjørte uten gyldig følerkort og i ruset tilstand. Under ransaking ble det også funnet noe narkotika. Politiet oppretter sak.",
             "createdOn": "2026-12-15T20:05:16.9154054+00:00",
             "updatedOn": "2026-12-15T20:05:16.965748+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26cf39",
+        "district": "Trøndelag Politidistrikt",
+        "districtId": 209,
+        "category": "Brann",
+        "municipality": "Heim",
+        "area": "Kyrksæterøra",
+        "createdOn": "2026-12-15T20:00:44.9970357+00:00",
+        "updatedOn": "2026-12-15T21:02:11.8432968+00:00",
+        "lastMessageOn": "2026-12-15T20:03:05.2115389+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26cf39-0",
+            "text": "Nødetatene rykker ut til en enebolig på Kyrksæterøra etter melding om røykutvikling.",
+            "createdOn": "2026-12-15T20:00:44.9968322+00:00",
+            "updatedOn": "2026-12-15T20:00:45.0512529+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26cf39-1",
+            "text": "Informasjon om at dette er tørrkoking. Kun brannvesen som rykker ut.",
+            "createdOn": "2026-12-15T20:03:05.2115389+00:00",
+            "updatedOn": "2026-12-15T20:03:05.2115389+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -442,6 +456,38 @@
             "text": "Politiet er ferdig på stedet. Det blir dirigering frem til bilen blir berget.",
             "createdOn": "2026-12-15T19:47:38.6293314+00:00",
             "updatedOn": "2026-12-15T19:47:38.6293314+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26834j",
+        "district": "Trøndelag Politidistrikt",
+        "districtId": 209,
+        "category": "Brann",
+        "municipality": "Trondheim",
+        "area": "Lade",
+        "createdOn": "2026-12-15T19:38:18.4783364+00:00",
+        "updatedOn": "2026-12-15T21:02:07.4199232+00:00",
+        "lastMessageOn": "2026-12-15T19:41:02.7230722+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26834j-0",
+            "text": "Nødetatene rykker ut til et branntilløp i en leilighet på Lade. Brannen skal være slukket.",
+            "createdOn": "2026-12-15T19:38:18.4780748+00:00",
+            "updatedOn": "2026-12-15T19:38:18.5277603+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26834j-2",
+            "text": "En person skal ha fått i seg røyk.",
+            "createdOn": "2026-12-15T19:41:02.7230722+00:00",
+            "updatedOn": "2026-12-15T19:41:02.7230722+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -3100,57 +3146,16 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "26b418",
-        "district": "Trøndelag Politidistrikt",
-        "districtId": 209,
-        "category": "Trafikk",
-        "municipality": "Orkland",
-        "area": "Fannrem",
-        "createdOn": "2026-12-15T03:45:14.268562+00:00",
-        "updatedOn": "2026-12-15T03:46:00.3766874+00:00",
-        "lastMessageOn": "2026-12-15T03:45:14.2683698+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26b418-0",
-            "text": "Kl.02.39: Vi har mottatt melding om bil utenfor vegbanen på Fannrem. Ingen personer ved eller bilen i følge melder. Patrulje rykket ut og fikk observasjon på bilen i det den ble fraktet vekk fra stedet av bilberger. Patrulje har gjort undersøkelser på stedet og oppretter sak på forholdet. Vi har kommet i kontakt med bileier som skal være uskadd.",
-            "createdOn": "2026-12-15T03:45:14.2683698+00:00",
-            "updatedOn": "2026-12-15T03:45:14.4716036+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26mz22",
-        "district": "Trøndelag Politidistrikt",
-        "districtId": 209,
-        "category": "Innbrudd",
-        "municipality": "Trondheim",
-        "area": "Lade",
-        "createdOn": "2026-12-15T03:16:29.189027+00:00",
-        "updatedOn": "2026-12-15T03:46:28.9882378+00:00",
-        "lastMessageOn": "2026-12-15T03:16:29.1888165+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26mz22-0",
-            "text": "Kl.03.32: vi har mottatt melding om innbruddsalarm fra en bedrift på Lade. Meldingen kom til politiet via vekterselskap. Politiet ankom stedet kl.03.39. Patrulje fant en knust glassdør ved inngangspartiet. Bygget er gjennomsøkt uten funn av personer. Vi har foretatt en åstedsundersøkelse og har sikret spor på stedet, sak opprettes.",
-            "createdOn": "2026-12-15T03:16:29.1888165+00:00",
-            "updatedOn": "2026-12-15T03:46:24.9203055+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Edited"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
+    {
+      "title": "Fotballspiller feilaktig dømt for doping: – Utrolig trist",
+      "link": "https://www.vg.no/sport/i/kM3a59/norsk-fotballspiller-uskyldig-doemt-for-doping-utrolig-trist?utm_medium=rss",
+      "pubDate": "Tue, 15 Dec 2026 21:37:31 GMT"
+    },
     {
       "title": "Advarer Norge før semifinalen: – Klart det kan ryke",
       "link": "https://www.vg.no/sport/i/6Pk9BO/haandball-em-norge-slaar-ungarn-og-er-klar-for-semifinale?utm_medium=rss",
@@ -3245,11 +3250,6 @@
       "title": "Kongen og prinsen må droppe julebesøk",
       "link": "https://www.vg.no/rampelys/i/R1yrGA/kongen-dropper-julebesoek?utm_medium=rss",
       "pubDate": "Tue, 15 Dec 2026 12:14:18 GMT"
-    },
-    {
-      "title": "Norske generatorer skulle gi lys og varme i Ukraina: Ingen er tatt i bruk",
-      "link": "https://www.vg.no/nyheter/i/r8g7Lm/norske-generatorer-skulle-gi-lys-og-varme-i-ukraina-ingen-er-tatt-i-bruk?utm_medium=rss",
-      "pubDate": "Tue, 15 Dec 2026 12:04:47 GMT"
     }
   ],
   "guardian": [
@@ -3289,7 +3289,7 @@
       "pubDate": "Tue, 15 Dec 2026 13:59:12 GMT"
     },
     {
-      "title": "Venezuela announces presidential pardon for over 1,000 political prisoners",
+      "title": "Venezuela announces presidential pardon for more than 1,000 political prisoners",
       "link": "https://www.theguardian.com/world/2026/dec/15/venezuela-political-prisoners-presidential-pardon",
       "pubDate": "Tue, 15 Dec 2026 13:52:00 GMT"
     },
@@ -3357,15 +3357,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-15T20:49:56.095196+00:00"
+      "updated": "2026-12-15T21:55:10.171795+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-15T20:49:56.540128+00:00"
+      "updated": "2026-12-15T21:55:10.611647+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-15T20:49:56.676765+00:00"
+      "updated": "2026-12-15T21:55:10.646368+00:00"
     }
   }
 }
