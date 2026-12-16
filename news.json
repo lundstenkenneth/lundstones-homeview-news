@@ -2,6 +2,29 @@
   "police": {
     "messageThreads": [
       {
+        "id": "26cq5c",
+        "district": "Trøndelag Politidistrikt",
+        "districtId": 209,
+        "category": "Trafikk",
+        "municipality": "Levanger",
+        "area": "Åsenfjord",
+        "createdOn": "2026-12-16T19:20:59.2990952+00:00",
+        "updatedOn": "2026-12-16T19:20:59.2990952+00:00",
+        "lastMessageOn": "2026-12-16T19:20:59.2986358+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26cq5c-0",
+            "text": "Nødetatene rykker ut til en trafikkulykke i Åsenfjord. To kjøretøy involvert, 1 person i hver av bilene. Alle involverte er oppegående. Airbag utløst på det ene kjøretøyet.",
+            "createdOn": "2026-12-16T19:20:59.2986358+00:00",
+            "updatedOn": "2026-12-16T19:20:59.3454966+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "26m5s1",
         "district": "Vest Politidistrikt",
         "districtId": 207,
@@ -9,8 +32,8 @@
         "municipality": "Sogndal",
         "area": "Kaupanger",
         "createdOn": "2026-12-16T18:38:50.7717785+00:00",
-        "updatedOn": "2026-12-16T18:44:33.9072113+00:00",
-        "lastMessageOn": "2026-12-16T18:44:33.9072113+00:00",
+        "updatedOn": "2026-12-16T19:13:55.7343796+00:00",
+        "lastMessageOn": "2026-12-16T19:13:55.7343796+00:00",
         "isActive": true,
         "messages": [
           {
@@ -27,6 +50,15 @@
             "text": "Bilen står delvis i veibanen, i kjørefelt mot Sogndal. Trafikken kan passere.",
             "createdOn": "2026-12-16T18:44:33.9072113+00:00",
             "updatedOn": "2026-12-16T18:44:33.9072113+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26m5s1-2",
+            "text": "Fører tatt med til legevakt for nærmere helsesjekk. Bilen fjernet og veien åpen.",
+            "createdOn": "2026-12-16T19:13:55.7343796+00:00",
+            "updatedOn": "2026-12-16T19:13:55.7343796+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -59,29 +91,6 @@
             "text": "Vi er på stedet og har kommet i kontakt med fører. Fremstår ok. Bilen er ikke kjørbar.",
             "createdOn": "2026-12-16T18:36:36.6710529+00:00",
             "updatedOn": "2026-12-16T18:36:36.6710529+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26nj64",
-        "district": "Oslo Politidistrikt",
-        "districtId": 201,
-        "category": "Brann",
-        "municipality": "Asker",
-        "area": "Hyggen",
-        "createdOn": "2026-12-16T18:33:07.6861817+00:00",
-        "updatedOn": "2026-12-16T18:33:07.6861817+00:00",
-        "lastMessageOn": "2026-12-16T18:33:07.6859658+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26nj64-0",
-            "text": "Nødetatene har rykket ut til Hyggen i forbindelse med melding om branntilløp i en hagestue. To personer har fått i seg noe røyk og blir vurdert av helsevesenet. Brannvesenet jobber fortsatt på stedet.",
-            "createdOn": "2026-12-16T18:33:07.6859658+00:00",
-            "updatedOn": "2026-12-16T18:33:07.7362552+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -255,6 +264,38 @@
             "text": "Brannen er slukket, brannvesenet driver etterslukking.",
             "createdOn": "2026-12-16T08:56:57.9561695+00:00",
             "updatedOn": "2026-12-16T08:56:57.9561695+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26nj64",
+        "district": "Oslo Politidistrikt",
+        "districtId": 201,
+        "category": "Brann",
+        "municipality": "Asker",
+        "area": "Hyggen",
+        "createdOn": "2026-12-16T18:33:07.6861817+00:00",
+        "updatedOn": "2026-12-16T19:13:46.8825257+00:00",
+        "lastMessageOn": "2026-12-16T19:13:41.0036215+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26nj64-0",
+            "text": "Nødetatene har rykket ut til Hyggen i forbindelse med melding om branntilløp i en hagestue. To personer har fått i seg noe røyk og blir vurdert av helsevesenet. Brannvesenet jobber fortsatt på stedet.",
+            "createdOn": "2026-12-16T18:33:07.6859658+00:00",
+            "updatedOn": "2026-12-16T18:33:07.7362552+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26nj64-2",
+            "text": "To personer til legevakten for sjekk grunnet eksponering for røyk. Det opprettes sak på forholdet.",
+            "createdOn": "2026-12-16T19:13:41.0036215+00:00",
+            "updatedOn": "2026-12-16T19:13:41.0036215+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -3339,43 +3380,16 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "26cf39",
-        "district": "Trøndelag Politidistrikt",
-        "districtId": 209,
-        "category": "Brann",
-        "municipality": "Heim",
-        "area": "Kyrksæterøra",
-        "createdOn": "2026-12-15T20:00:44.9970357+00:00",
-        "updatedOn": "2026-12-15T21:02:11.8432968+00:00",
-        "lastMessageOn": "2026-12-15T20:03:05.2115389+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26cf39-0",
-            "text": "Nødetatene rykker ut til en enebolig på Kyrksæterøra etter melding om røykutvikling.",
-            "createdOn": "2026-12-15T20:00:44.9968322+00:00",
-            "updatedOn": "2026-12-15T20:00:45.0512529+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26cf39-1",
-            "text": "Informasjon om at dette er tørrkoking. Kun brannvesen som rykker ut.",
-            "createdOn": "2026-12-15T20:03:05.2115389+00:00",
-            "updatedOn": "2026-12-15T20:03:05.2115389+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
+    {
+      "title": "Eisenkots første uke: Arabere angrepet og FN-personell drept",
+      "link": "https://www.vg.no/nyheter/i/qORygL/eisenkots-foerste-uke-arabere-angrepet-og-fn-personell-drept?utm_medium=rss",
+      "pubDate": "Wed, 16 Dec 2026 19:31:34 GMT"
+    },
     {
       "title": "Julegodtet krymper: Sjekk hvor mye mindre du får",
       "link": "https://www.vg.no/nyheter/i/JnJ0Bm/julegodtet-krymper-disse-julefavorittene-har-blitt-mindre?utm_medium=rss",
@@ -3470,11 +3484,6 @@
       "title": "Frustrerte City-rivaler til BBC: – Meningsløst",
       "link": "https://www.vg.no/sport/i/Vx16Vd/frustrerte-city-rivaler-til-bbc-meningsloest?utm_medium=rss",
       "pubDate": "Wed, 16 Dec 2026 12:56:33 GMT"
-    },
-    {
-      "title": "Norge står bak G20-uttalelse: Unnlot å nevne Ukraina-krigen",
-      "link": "https://www.vg.no/nyheter/i/53npG1/norge-staar-bak-g20-uttalelse-unnlot-aa-nevne-ukraina-krigen?utm_medium=rss",
-      "pubDate": "Wed, 16 Dec 2026 12:08:07 GMT"
     }
   ],
   "guardian": [
@@ -3582,15 +3591,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-16T19:05:11.450717+00:00"
+      "updated": "2026-12-16T19:43:54.557384+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-16T19:05:12.112855+00:00"
+      "updated": "2026-12-16T19:43:55.041863+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-16T19:05:12.207952+00:00"
+      "updated": "2026-12-16T19:43:55.061030+00:00"
     }
   }
 }
