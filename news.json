@@ -2,67 +2,54 @@
   "police": {
     "messageThreads": [
       {
-        "id": "261h94",
-        "district": "Nordland Politidistrikt",
-        "districtId": 210,
-        "category": "Trafikk",
-        "municipality": "Sortland",
-        "area": "Frøskeland",
-        "createdOn": "2026-12-16T15:49:18.7703391+00:00",
-        "updatedOn": "2026-12-16T17:15:12.2141034+00:00",
-        "lastMessageOn": "2026-12-16T17:15:12.2141034+00:00",
+        "id": "26z96r",
+        "district": "Sør-Øst Politidistrikt",
+        "districtId": 204,
+        "category": "Ro og orden",
+        "municipality": "Kongsberg",
+        "area": "Berjasenteret",
+        "createdOn": "2026-12-16T18:09:32.5163145+00:00",
+        "updatedOn": "2026-12-16T18:09:32.5163145+00:00",
+        "lastMessageOn": "2026-12-16T18:09:32.5160958+00:00",
         "isActive": true,
         "messages": [
           {
-            "id": "261h94-0",
-            "text": "Nødetatene rykker ut til Frøskelandsfjellet etter melding om trafikkulykke.\n2 personbiler og kun førere i begge bilene.\nIkke meldt om alvorlige personskader, litt materielle skader på begge kjøretøy.\nMelder til politiet sier det er glatt på stedet.\nDet ene kjøretøyet står utenfor veien og et kjøretøy står på veien.",
-            "createdOn": "2026-12-16T15:49:18.770133+00:00",
-            "updatedOn": "2026-12-16T15:49:18.8262724+00:00",
+            "id": "26z96r-0",
+            "text": "17:35 Melding om overstadig beruset mann som lå og sov på et toalett inne på senteret. Patruljen har vært på stedet og fått han ut. Mannen i 50-åra ble bortvist fra området resten av kvelden.",
+            "createdOn": "2026-12-16T18:09:32.5160958+00:00",
+            "updatedOn": "2026-12-16T18:09:32.5623644+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26k66c",
+        "district": "Troms Politidistrikt",
+        "districtId": 211,
+        "category": "Brann",
+        "municipality": "Salangen",
+        "area": "Sjøvegan Ema",
+        "createdOn": "2026-12-16T17:33:36.4135323+00:00",
+        "updatedOn": "2026-12-16T17:36:31.927681+00:00",
+        "lastMessageOn": "2026-12-16T17:36:31.927681+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26k66c-0",
+            "text": "Nødetatene rykker ut til Sjøvegan på melding om brann ved Sjøvegan asylmottak. Oppdateres så snart vi har ressurser på stedet.",
+            "createdOn": "2026-12-16T17:33:36.4133238+00:00",
+            "updatedOn": "2026-12-16T17:33:36.4570416+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
           },
           {
-            "id": "261h94-2",
-            "text": "Politiet er på stedet. Begge førere framstår som uskadd.\nTrafikken flyter godt forbi stedet.",
-            "createdOn": "2026-12-16T16:07:05.5770983+00:00",
-            "updatedOn": "2026-12-16T16:07:05.5770983+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "261h94-3",
-            "text": "Begge førere er sjekket av helse, oppfordret til å dra på legevakt for videre sjekk.\nMaterielle skader på begge kjøretøy og begge må berges.\nTrafikken dirigeres forbi stedet til berging er gjennomført.\nIngen mistanke om ruspåvirket kjøring.",
-            "createdOn": "2026-12-16T16:29:53.7833451+00:00",
-            "updatedOn": "2026-12-16T16:29:53.7833451+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "261h94-4",
-            "text": "Politiet har avhørt begge førere.\nDen ene føreren har mistet kontrollen over bilen og havnet over i motsatt kjørefelt og forårsaket ulykken.\nFørerkortet til føreren beslaglegges.",
-            "createdOn": "2026-12-16T17:11:40.280333+00:00",
-            "updatedOn": "2026-12-16T17:11:40.280333+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "261h94-5",
-            "text": "Bilberger er på stedet og starter berging av bilene.",
-            "createdOn": "2026-12-16T17:12:49.7421595+00:00",
-            "updatedOn": "2026-12-16T17:12:49.7421595+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "261h94-6",
-            "text": "Fører av kjøretøyet som har forårsaket ulykken ilegges et forenklet forelegg for vikepliktsbrudd. Det er ingen personskader, men noe materielle skader på begge kjøretøy.",
-            "createdOn": "2026-12-16T17:15:12.2141034+00:00",
-            "updatedOn": "2026-12-16T17:15:12.2141034+00:00",
+            "id": "26k66c-1",
+            "text": "Brannmannskaper er fremme på stedet og har slukket brannen. Det har vært brann i et lekeskur/-apparat. Vi har pr. nå ingen opplysninger om hvordan brannen oppstod.",
+            "createdOn": "2026-12-16T17:36:31.927681+00:00",
+            "updatedOn": "2026-12-16T17:36:31.927681+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -109,47 +96,6 @@
             "text": "Vi er på stedet. Bortvist to personer som har laget bråk inne på Mc Donalds. Bl.a. slått til en annen kunde. Vi  følger opp med anmeldelse.",
             "createdOn": "2026-12-16T16:47:24.5071755+00:00",
             "updatedOn": "2026-12-16T16:47:24.5541948+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26dl8r",
-        "district": "Nordland Politidistrikt",
-        "districtId": 210,
-        "category": "Trafikk",
-        "municipality": "Vågan",
-        "area": "E10 Ved Helle Lufthavn",
-        "createdOn": "2026-12-16T16:13:08.2598431+00:00",
-        "updatedOn": "2026-12-16T16:45:43.2514143+00:00",
-        "lastMessageOn": "2026-12-16T16:45:43.2514143+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26dl8r-1",
-            "text": "Nødetatene rykker ut til trafikkulykke mellom to personbiler på E10 ved Helle lufthavn.\nPolitiet er framme på stedet og bekrefter at det er to kjøretøy som er involvert. \nFramstår som et vikepliktsbrudd, undersøker videre.",
-            "createdOn": "2026-12-16T16:20:18.3253327+00:00",
-            "updatedOn": "2026-12-16T16:20:18.3253327+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26dl8r-2",
-            "text": "Ikke meldt om personskader, men det er materielle skader på kjøretøyene.\nBilberger er allerede på stedet.",
-            "createdOn": "2026-12-16T16:21:06.6806272+00:00",
-            "updatedOn": "2026-12-16T16:21:06.6806272+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26dl8r-3",
-            "text": "Ingen mistanke om ruspåvirket kjøring.\nIngen av bilene er kjørbare og må derfor berges.",
-            "createdOn": "2026-12-16T16:45:43.2514143+00:00",
-            "updatedOn": "2026-12-16T16:45:43.2514143+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -387,6 +333,124 @@
             "text": "Brannen er slukket, brannvesenet driver etterslukking.",
             "createdOn": "2026-12-16T08:56:57.9561695+00:00",
             "updatedOn": "2026-12-16T08:56:57.9561695+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "261h94",
+        "district": "Nordland Politidistrikt",
+        "districtId": 210,
+        "category": "Trafikk",
+        "municipality": "Sortland",
+        "area": "Frøskeland",
+        "createdOn": "2026-12-16T15:49:18.7703391+00:00",
+        "updatedOn": "2026-12-16T18:04:46.5102485+00:00",
+        "lastMessageOn": "2026-12-16T18:04:42.6055825+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "261h94-0",
+            "text": "Nødetatene rykker ut til Frøskelandsfjellet etter melding om trafikkulykke.\n2 personbiler og kun førere i begge bilene.\nIkke meldt om alvorlige personskader, litt materielle skader på begge kjøretøy.\nMelder til politiet sier det er glatt på stedet.\nDet ene kjøretøyet står utenfor veien og et kjøretøy står på veien.",
+            "createdOn": "2026-12-16T15:49:18.770133+00:00",
+            "updatedOn": "2026-12-16T15:49:18.8262724+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "261h94-2",
+            "text": "Politiet er på stedet. Begge førere framstår som uskadd.\nTrafikken flyter godt forbi stedet.",
+            "createdOn": "2026-12-16T16:07:05.5770983+00:00",
+            "updatedOn": "2026-12-16T16:07:05.5770983+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "261h94-3",
+            "text": "Begge førere er sjekket av helse, oppfordret til å dra på legevakt for videre sjekk.\nMaterielle skader på begge kjøretøy og begge må berges.\nTrafikken dirigeres forbi stedet til berging er gjennomført.\nIngen mistanke om ruspåvirket kjøring.",
+            "createdOn": "2026-12-16T16:29:53.7833451+00:00",
+            "updatedOn": "2026-12-16T16:29:53.7833451+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "261h94-4",
+            "text": "Politiet har avhørt begge førere.\nDen ene føreren har mistet kontrollen over bilen og havnet over i motsatt kjørefelt og forårsaket ulykken.\nFørerkortet til føreren beslaglegges.",
+            "createdOn": "2026-12-16T17:11:40.280333+00:00",
+            "updatedOn": "2026-12-16T17:11:40.280333+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "261h94-5",
+            "text": "Bilberger er på stedet og starter berging av bilene.",
+            "createdOn": "2026-12-16T17:12:49.7421595+00:00",
+            "updatedOn": "2026-12-16T17:12:49.7421595+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "261h94-7",
+            "text": "Berging gjennomført og begge kjørefelt er åpne.",
+            "createdOn": "2026-12-16T18:04:42.6055825+00:00",
+            "updatedOn": "2026-12-16T18:04:42.6055825+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26dl8r",
+        "district": "Nordland Politidistrikt",
+        "districtId": 210,
+        "category": "Trafikk",
+        "municipality": "Vågan",
+        "area": "E10 Ved Helle Lufthavn",
+        "createdOn": "2026-12-16T16:13:08.2598431+00:00",
+        "updatedOn": "2026-12-16T18:02:57.5230305+00:00",
+        "lastMessageOn": "2026-12-16T18:02:42.7809609+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26dl8r-1",
+            "text": "Nødetatene rykker ut til trafikkulykke mellom to personbiler på E10 ved Helle lufthavn.\nPolitiet er framme på stedet og bekrefter at det er to kjøretøy som er involvert. \nFramstår som et vikepliktsbrudd, undersøker videre.",
+            "createdOn": "2026-12-16T16:20:18.3253327+00:00",
+            "updatedOn": "2026-12-16T16:20:18.3253327+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26dl8r-2",
+            "text": "Ikke meldt om personskader, men det er materielle skader på kjøretøyene.\nBilberger er allerede på stedet.",
+            "createdOn": "2026-12-16T16:21:06.6806272+00:00",
+            "updatedOn": "2026-12-16T16:21:06.6806272+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26dl8r-3",
+            "text": "Ingen mistanke om ruspåvirket kjøring.\nIngen av bilene er kjørbare og må derfor berges.",
+            "createdOn": "2026-12-16T16:45:43.2514143+00:00",
+            "updatedOn": "2026-12-16T16:45:43.2514143+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26dl8r-4",
+            "text": "Fører av kjøretøyet som har forårsaket ulykken ilegges et forenklet forelegg for vikepliktsbrudd. Hun får også et kjøreforbud i Norge. Det er ingen personskader, men noe materielle skader på begge kjøretøy.",
+            "createdOn": "2026-12-16T18:02:42.7809609+00:00",
+            "updatedOn": "2026-12-16T18:02:42.7809609+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -3316,84 +3380,36 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "26834j",
-        "district": "Trøndelag Politidistrikt",
-        "districtId": 209,
-        "category": "Brann",
-        "municipality": "Trondheim",
-        "area": "Lade",
-        "createdOn": "2026-12-15T19:38:18.4783364+00:00",
-        "updatedOn": "2026-12-15T21:02:07.4199232+00:00",
-        "lastMessageOn": "2026-12-15T19:41:02.7230722+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26834j-0",
-            "text": "Nødetatene rykker ut til et branntilløp i en leilighet på Lade. Brannen skal være slukket.",
-            "createdOn": "2026-12-15T19:38:18.4780748+00:00",
-            "updatedOn": "2026-12-15T19:38:18.5277603+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26834j-2",
-            "text": "En person skal ha fått i seg røyk.",
-            "createdOn": "2026-12-15T19:41:02.7230722+00:00",
-            "updatedOn": "2026-12-15T19:41:02.7230722+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26hm5j",
-        "district": "Øst Politidistrikt",
-        "districtId": 202,
-        "category": "Trafikk",
-        "municipality": "Enebakk",
-        "area": "Enebakkveien Ved Bindingsvannet",
-        "createdOn": "2026-12-15T18:24:10.762451+00:00",
-        "updatedOn": "2026-12-15T19:35:22.761611+00:00",
-        "lastMessageOn": "2026-12-15T19:35:22.0133895+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26hm5j-0",
-            "text": "Nødetatene rykker ut etter melding om en bil som har kjørt inn i en fjellvegg. Airbagen er utløst, og bilen står delvis ute i veibanen med nødblink på. Det meldes om svært glatte kjøreforhold på stedet.",
-            "createdOn": "2026-12-15T18:24:10.7622433+00:00",
-            "updatedOn": "2026-12-15T18:24:10.8102907+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26hm5j-1",
-            "text": "Fører er undersøkt av helsepersonell og er uskadd. Bilberger er på stedet.",
-            "createdOn": "2026-12-15T19:03:51.6864714+00:00",
-            "updatedOn": "2026-12-15T19:03:51.6864714+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26hm5j-3",
-            "text": "Nødetatene er ferdige å stedet og veien er åpnet. Det opprettes ikke sak på forholdet.",
-            "createdOn": "2026-12-15T19:35:22.0133895+00:00",
-            "updatedOn": "2026-12-15T19:35:22.0133895+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
+    {
+      "title": "PSG ble interkontinentale mestere i Qatar",
+      "link": "https://www.vg.no/sport/i/wd83mP/psg-ble-interkontinentale-mestere-i-qatar?utm_medium=rss",
+      "pubDate": "Wed, 16 Dec 2026 18:00:23 GMT"
+    },
+    {
+      "title": "Sveio-siktede har vært i avhør",
+      "link": "https://www.vg.no/nyheter/i/oM6KzV/sveio-siktede-har-vaert-i-avhoer?utm_medium=rss",
+      "pubDate": "Wed, 16 Dec 2026 17:56:47 GMT"
+    },
+    {
+      "title": "Taco Bell kommer til Norge",
+      "link": "https://www.vg.no/nyheter/i/R1y5Ea/taco-bell-skal-aapne-i-oslo?utm_medium=rss",
+      "pubDate": "Wed, 16 Dec 2026 17:40:09 GMT"
+    },
+    {
+      "title": "Mistet moren som barn – mandag døde faren",
+      "link": "https://www.vg.no/nyheter/i/7P5pQw/kim-tanaia-49-doede-etter-trafikkulykke?utm_medium=rss",
+      "pubDate": "Wed, 16 Dec 2026 17:39:16 GMT"
+    },
+    {
+      "title": "Kan bli dobbelt så dyr som Haaland",
+      "link": "https://www.vg.no/sport/i/j3zvXq/kan-bli-dobbelt-saa-dyr-som-haaland?utm_medium=rss",
+      "pubDate": "Wed, 16 Dec 2026 17:38:50 GMT"
+    },
     {
       "title": "Slottet om bilde av dronningen: – Alvorlig inngrep i privatlivet",
       "link": "https://www.vg.no/rampelys/i/AR3rnj/kongehuset-fikk-medhold-tv4-felt-for-sykehusbilde?utm_medium=rss",
@@ -3468,31 +3484,6 @@
       "title": "Prins William angriper Premier League-reglene",
       "link": "https://www.vg.no/sport/i/g30wja/prins-william-angriper-premier-league-reglene?utm_medium=rss",
       "pubDate": "Wed, 16 Dec 2026 11:37:29 GMT"
-    },
-    {
-      "title": "Kraftig økning i vold og trusler: – Ikke overrasket",
-      "link": "https://www.vg.no/nyheter/i/g3WBWk/kraftig-oekning-i-vold-og-trusler-ikke-overrasket?utm_medium=rss",
-      "pubDate": "Wed, 16 Dec 2026 11:34:56 GMT"
-    },
-    {
-      "title": "TV4 felt etter bilde av Mette-Marit",
-      "link": "https://www.vg.no/rampelys/i/Lo14d4/tv4-felt-etter-skjult-bilde-av-mette-marit?utm_medium=rss",
-      "pubDate": "Wed, 16 Dec 2026 11:32:42 GMT"
-    },
-    {
-      "title": "Ytterligere to personer pågrepet etter skyting på Ila i Oslo",
-      "link": "https://www.vg.no/nyheter/i/7P5p4w/ytterligere-to-personer-paagrepet-etter-skyting-paa-ila-i-oslo?utm_medium=rss",
-      "pubDate": "Wed, 16 Dec 2026 11:08:24 GMT"
-    },
-    {
-      "title": "Nyhetsbyrå: Fifa avviser krav om uavhengig gransking",
-      "link": "https://www.vg.no/sport/i/9BEpGE/nyhetsbyraa-fifa-avviser-krav-om-uavhengig-gransking?utm_medium=rss",
-      "pubDate": "Wed, 16 Dec 2026 11:05:07 GMT"
-    },
-    {
-      "title": "Humorprisen 2026: Stem på din favoritt",
-      "link": "https://www.vg.no/rampelys/i/xJ3wLR/humorprisen-disse-kan-vinne?utm_medium=rss",
-      "pubDate": "Wed, 16 Dec 2026 11:00:29 GMT"
     }
   ],
   "guardian": [
@@ -3600,15 +3591,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-16T17:22:45.378993+00:00"
+      "updated": "2026-12-16T18:09:46.956859+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-16T17:22:45.878529+00:00"
+      "updated": "2026-12-16T18:09:47.524250+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-16T17:22:45.977024+00:00"
+      "updated": "2026-12-16T18:09:47.571057+00:00"
     }
   }
 }
