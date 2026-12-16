@@ -2,31 +2,31 @@
   "police": {
     "messageThreads": [
       {
-        "id": "26lztr",
+        "id": "26skrb",
         "district": "Sør-Øst Politidistrikt",
         "districtId": 204,
         "category": "Trafikk",
-        "municipality": "Drammen",
-        "area": "E134 Ryggkollen",
-        "createdOn": "2026-12-16T07:07:30.4709839+00:00",
-        "updatedOn": "2026-12-16T07:24:55.7156515+00:00",
-        "lastMessageOn": "2026-12-16T07:24:55.7156515+00:00",
+        "municipality": "Ringerike",
+        "area": "Kantarellveien/Heradsbugdsveien",
+        "createdOn": "2026-12-16T08:15:20.951526+00:00",
+        "updatedOn": "2026-12-16T08:26:43.6809367+00:00",
+        "lastMessageOn": "2026-12-16T08:26:43.6809367+00:00",
         "isActive": true,
         "messages": [
           {
-            "id": "26lztr-0",
-            "text": "Klokken 0803:\n\nNødetatene rykker ut etter melding om trafikkulykke på stedet.\n\nDet skal være en bil som har snurret rundt på stedet og ikke andre involverte kjøretøy.\n\nUavklart skadeomfang.\n\nOppdateres.",
-            "createdOn": "2026-12-16T07:07:30.4704409+00:00",
-            "updatedOn": "2026-12-16T07:07:30.5230989+00:00",
+            "id": "26skrb-0",
+            "text": "Klokken 0908:\n\nNødetatene rykker ut etter melding om utforkjøring på stedet.\n\nDet er ikke meldt om alvorlig personskade.\n\nIngen av nødetatene er fremme enda.\n\nOppdateres.",
+            "createdOn": "2026-12-16T08:15:20.9512377+00:00",
+            "updatedOn": "2026-12-16T08:15:21.0097607+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
           },
           {
-            "id": "26lztr-1",
-            "text": "Klokken 0822:\n\nPolitiet er på stedet og det er meldt om mindre personskade.\n\nVTS er varslet om vanskelige kjøreforhold på stedet og de vil sende ut entrepenør.",
-            "createdOn": "2026-12-16T07:24:55.7156515+00:00",
-            "updatedOn": "2026-12-16T07:24:55.7156515+00:00",
+            "id": "26skrb-1",
+            "text": "Klokken 0925:\n\nPolitipatruljen på stedet har kontroll på fører av bilen og det fremstår som om fører av bilen er påvirket.\n\nNødvendige prøver vil bli sikret.",
+            "createdOn": "2026-12-16T08:26:43.6809367+00:00",
+            "updatedOn": "2026-12-16T08:26:43.6809367+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -34,109 +34,67 @@
         ]
       },
       {
-        "id": "26p7sj",
+        "id": "261bs3",
         "district": "Sør-Vest Politidistrikt",
         "districtId": 206,
-        "category": "Trafikk",
-        "municipality": "Stavanger",
-        "area": "Eiganestunnelen",
-        "createdOn": "2026-12-16T07:17:58.4293002+00:00",
-        "updatedOn": "2026-12-16T07:17:58.4293002+00:00",
-        "lastMessageOn": "2026-12-16T07:17:58.4288274+00:00",
+        "category": "Brann",
+        "municipality": "Gjesdal",
+        "area": "Oltedal",
+        "createdOn": "2026-12-16T07:28:31.2463408+00:00",
+        "updatedOn": "2026-12-16T08:14:23.6208803+00:00",
+        "lastMessageOn": "2026-12-16T08:14:23.6208803+00:00",
         "isActive": true,
         "messages": [
           {
-            "id": "26p7sj-0",
-            "text": "Politiet rykker ut til trafikkulykke, sørgående retning i Eiganestunnelen. Påkjørsel bakfra, ikke meldt om personskader. Oppdateres.",
-            "createdOn": "2026-12-16T07:17:58.4288274+00:00",
-            "updatedOn": "2026-12-16T07:17:58.4786969+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "2694sz",
-        "district": "Øst Politidistrikt",
-        "districtId": 202,
-        "category": "Ulykke",
-        "municipality": "Nes",
-        "area": "E16",
-        "createdOn": "2026-12-16T07:12:01.013478+00:00",
-        "updatedOn": "2026-12-16T07:12:01.013478+00:00",
-        "lastMessageOn": "2026-12-16T07:12:01.0129797+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "2694sz-0",
-            "text": "Melding om trafikkulykke på E16. To biler involvert, fremstår ikke som at det er noen alvorlige personskader. Nødetatene på vei.",
-            "createdOn": "2026-12-16T07:12:01.0129797+00:00",
-            "updatedOn": "2026-12-16T07:12:01.0633787+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "260sb4",
-        "district": "Innlandet Politidistrikt",
-        "districtId": 203,
-        "category": "Trafikk",
-        "municipality": "Alvdal",
-        "area": "Fv29 Folldalsvegen",
-        "createdOn": "2026-12-16T07:08:02.0258725+00:00",
-        "updatedOn": "2026-12-16T07:08:02.0258725+00:00",
-        "lastMessageOn": "2026-12-16T07:08:02.025312+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "260sb4-0",
-            "text": "Melding om enslig ATV som har kjørt av vegen. En person på ATV, skal være oppegående. Nødetater på vei.",
-            "createdOn": "2026-12-16T07:08:02.025312+00:00",
-            "updatedOn": "2026-12-16T07:08:02.0783053+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26jmvz",
-        "district": "Sør-Øst Politidistrikt",
-        "districtId": 204,
-        "category": "Trafikk",
-        "municipality": "Jevnaker",
-        "area": "Jevnaker Østsiden",
-        "createdOn": "2026-12-16T06:19:23.4927607+00:00",
-        "updatedOn": "2026-12-16T07:00:44.0346795+00:00",
-        "lastMessageOn": "2026-12-16T07:00:44.0346795+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26jmvz-0",
-            "text": "Klokken 0716:\n\nNødetatene har mottatt flere telefoner om biler som sklir i hverandre ved Jevnaker Kirke.\n\nDet er flere biler som sklir på stedet, og to biler ligger i grøfta. Det er ikke meldt om personskade.\n\nDet meldes om biler som sklir ned bakken i motgående kjørefelt da det meldes om meget glatte veier.\n\nPolitiet er på vei, og entrepenør er varslet.",
-            "createdOn": "2026-12-16T06:19:23.4877565+00:00",
-            "updatedOn": "2026-12-16T06:19:23.5458276+00:00",
+            "id": "261bs3-0",
+            "text": "Nødetatene rykker ut etter melding om brann i enebolig. Mye røyk fra boligen. Oppdateres.",
+            "createdOn": "2026-12-16T07:28:31.2460691+00:00",
+            "updatedOn": "2026-12-16T07:28:31.3481496+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
           },
           {
-            "id": "26jmvz-1",
-            "text": "Klokken 0752:\n\nPolitiets patrulje på stedet melder om stålis på stedet og at det dreier seg om ti biler som er involvert i diverse sammenstøt.\n\nVeien er helt stengt inntil videre.",
-            "createdOn": "2026-12-16T06:55:58.5688873+00:00",
-            "updatedOn": "2026-12-16T06:55:58.5688873+00:00",
+            "id": "261bs3-3",
+            "text": "Brann og politi fremme på stedet. Brannvesenet i innsats og søk, mye røyk på stedet.",
+            "createdOn": "2026-12-16T07:50:42.6754744+00:00",
+            "updatedOn": "2026-12-16T07:50:42.6754744+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
           },
           {
-            "id": "26jmvz-2",
-            "text": "Klokken 0758:\n\nDet er estimert at det vil ta over 30 minutter før strøbil er på stedet.",
-            "createdOn": "2026-12-16T07:00:44.0346795+00:00",
-            "updatedOn": "2026-12-16T07:00:44.0346795+00:00",
+            "id": "261bs3-5",
+            "text": "En person er hentet ut av brannmannskaper og er overtatt av helse. Luftambulanse er på stedet. Ikke informasjon om at det skal være flere personer i bygget.",
+            "createdOn": "2026-12-16T08:00:41.1992136+00:00",
+            "updatedOn": "2026-12-16T08:00:41.1992136+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "261bs3-6",
+            "text": "Evakuering vurderes fortløpende. Mye røyk fra boligen, evakuering vurderes fortløpende og informasjon oppdateres. Beboere og andre berørte i området bes ta hensyn, trekke unna røyk og holde vinduer lukket, eventuelt stenge ventilasjonssystemer.",
+            "createdOn": "2026-12-16T08:03:04.4914024+00:00",
+            "updatedOn": "2026-12-16T08:03:04.4914024+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "261bs3-7",
+            "text": "Bygdaveien holdes stengt inntil videre.",
+            "createdOn": "2026-12-16T08:08:32.5565397+00:00",
+            "updatedOn": "2026-12-16T08:08:32.5565397+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "261bs3-9",
+            "text": "Det er startet evakuering av Oltedal skole på grunn av røykutvikling retning skolen. Elever vil bli evakuert til idrettshallen i Oltedal. Brannvesenet arbeider fortsatt med brannslukking.",
+            "createdOn": "2026-12-16T08:14:23.6208803+00:00",
+            "updatedOn": "2026-12-16T08:14:23.6208803+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -144,22 +102,31 @@
         ]
       },
       {
-        "id": "26wqtj",
-        "district": "Innlandet Politidistrikt",
-        "districtId": 203,
+        "id": "26xxqq",
+        "district": "Trøndelag Politidistrikt",
+        "districtId": 209,
         "category": "Trafikk",
-        "municipality": "Kongsvinger",
-        "area": "Rv.2 Roverud",
-        "createdOn": "2026-12-16T06:27:08.9452416+00:00",
-        "updatedOn": "2026-12-16T06:27:08.9452416+00:00",
-        "lastMessageOn": "2026-12-16T06:27:08.9448537+00:00",
+        "municipality": "Frøya",
+        "area": "",
+        "createdOn": "2026-12-16T05:49:43.3436419+00:00",
+        "updatedOn": "2026-12-16T07:40:01.5992371+00:00",
+        "lastMessageOn": "2026-12-16T07:40:01.5992371+00:00",
         "isActive": true,
         "messages": [
           {
-            "id": "26wqtj-0",
-            "text": "Melding om trafikkulykke langs Rv.2 ved avkjøring Roverud. To biler og to personer involvert. Ikke meldt om alvorlig personskade. Oppdateres.",
-            "createdOn": "2026-12-16T06:27:08.9448537+00:00",
-            "updatedOn": "2026-12-16T06:27:09.0016644+00:00",
+            "id": "26xxqq-0",
+            "text": "Nødetatene rykker ut etter melding om at en bil har kjørt i autovernet på Utfrøyveien ved Gurvikdalen på Frøya. Små skader på bil. 2 personer involvert, begge ut av bil. Fremstår som uskadd.",
+            "createdOn": "2026-12-16T05:49:43.3433509+00:00",
+            "updatedOn": "2026-12-16T05:49:43.4022644+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26xxqq-2",
+            "text": "Begge personer sjekket av ambulanse på stedet. Fører, en mann i 40-årene blir kjørt til legekontor for en sjekk. Passasjer, en kvinne i tenårene uskadd. Fører hadde ikke gyldig førerkort og anmeldes for det. Bilen er hentet av bilberger. Ferdig på stedet.",
+            "createdOn": "2026-12-16T07:40:01.5992371+00:00",
+            "updatedOn": "2026-12-16T07:40:01.5992371+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -197,9 +164,9 @@
         "municipality": "Ålesund",
         "area": "Moa",
         "createdOn": "2026-12-16T06:02:10.7506486+00:00",
-        "updatedOn": "2026-12-16T06:05:03.917639+00:00",
-        "lastMessageOn": "2026-12-16T06:05:03.917639+00:00",
-        "isActive": true,
+        "updatedOn": "2026-12-16T08:26:36.6237994+00:00",
+        "lastMessageOn": "2026-12-16T08:26:27.2789411+00:00",
+        "isActive": false,
         "messages": [
           {
             "id": "26q3wz-0",
@@ -218,6 +185,115 @@
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
+          },
+          {
+            "id": "26q3wz-2",
+            "text": "Mann i 20 årene siktet for kjøring i beruset tilstand. Førerkort beslaglagt.",
+            "createdOn": "2026-12-16T08:26:27.2789411+00:00",
+            "updatedOn": "2026-12-16T08:26:27.2789411+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26lztr",
+        "district": "Sør-Øst Politidistrikt",
+        "districtId": 204,
+        "category": "Trafikk",
+        "municipality": "Drammen",
+        "area": "E134 Ryggkollen",
+        "createdOn": "2026-12-16T07:07:30.4709839+00:00",
+        "updatedOn": "2026-12-16T08:21:07.5138728+00:00",
+        "lastMessageOn": "2026-12-16T08:18:59.9709432+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26lztr-0",
+            "text": "Klokken 0803:\n\nNødetatene rykker ut etter melding om trafikkulykke på stedet.\n\nDet skal være en bil som har snurret rundt på stedet og ikke andre involverte kjøretøy.\n\nUavklart skadeomfang.\n\nOppdateres.",
+            "createdOn": "2026-12-16T07:07:30.4704409+00:00",
+            "updatedOn": "2026-12-16T07:07:30.5230989+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26lztr-1",
+            "text": "Klokken 0822:\n\nPolitiet er på stedet og det er meldt om mindre personskade.\n\nVTS er varslet om vanskelige kjøreforhold på stedet og de vil sende ut entrepenør.",
+            "createdOn": "2026-12-16T07:24:55.7156515+00:00",
+            "updatedOn": "2026-12-16T07:24:55.7156515+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26lztr-2",
+            "text": "Klokken 0842:\n\nPolitiet er ferdig på stedet, fører av involvert kjøretøy er kjørt legevakt.\n\nPolitiet oppretter sak.",
+            "createdOn": "2026-12-16T08:18:59.9709432+00:00",
+            "updatedOn": "2026-12-16T08:18:59.9709432+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26p7sj",
+        "district": "Sør-Vest Politidistrikt",
+        "districtId": 206,
+        "category": "Trafikk",
+        "municipality": "Stavanger",
+        "area": "Eiganestunnelen",
+        "createdOn": "2026-12-16T07:17:58.4293002+00:00",
+        "updatedOn": "2026-12-16T08:18:25.6692744+00:00",
+        "lastMessageOn": "2026-12-16T08:18:21.9103446+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26p7sj-0",
+            "text": "Politiet rykker ut til trafikkulykke, sørgående retning i Eiganestunnelen. Påkjørsel bakfra, ikke meldt om personskader. Oppdateres.",
+            "createdOn": "2026-12-16T07:17:58.4288274+00:00",
+            "updatedOn": "2026-12-16T07:17:58.4786969+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26p7sj-2",
+            "text": "Politiet er på stedet. To kjøretøy involvert, ikke kjørbare, bilberging rekvireres.",
+            "createdOn": "2026-12-16T07:27:17.8657818+00:00",
+            "updatedOn": "2026-12-16T07:27:17.8657818+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26p7sj-3",
+            "text": "Patrulje er i kontakt med førere av begge kjøretøy, ingen personskader.",
+            "createdOn": "2026-12-16T07:35:07.2210503+00:00",
+            "updatedOn": "2026-12-16T07:35:07.2210503+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26p7sj-4",
+            "text": "Tunnel er åpnet igjen og en bil er hentet av bilberger. Den andre bilen kunne kjøres bort.",
+            "createdOn": "2026-12-16T08:17:57.1596479+00:00",
+            "updatedOn": "2026-12-16T08:17:57.1596479+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26p7sj-5",
+            "text": "Sak opprettes og politiet har avsluttet på stedet.",
+            "createdOn": "2026-12-16T08:18:21.9103446+00:00",
+            "updatedOn": "2026-12-16T08:18:21.9103446+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
           }
         ]
       },
@@ -229,9 +305,9 @@
         "municipality": "Holmestrand",
         "area": "Hofveien",
         "createdOn": "2026-12-16T05:58:19.2184713+00:00",
-        "updatedOn": "2026-12-16T06:02:03.5092892+00:00",
-        "lastMessageOn": "2026-12-16T06:02:03.5092892+00:00",
-        "isActive": true,
+        "updatedOn": "2026-12-16T08:20:50.9806674+00:00",
+        "lastMessageOn": "2026-12-16T08:17:22.3563955+00:00",
+        "isActive": false,
         "messages": [
           {
             "id": "26cwb2-0",
@@ -250,26 +326,190 @@
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
+          },
+          {
+            "id": "26cwb2-3",
+            "text": "Klokken 0909:\n\nNødetatene er ferdig på stedet.\n\nBrøytebilen er ikke berget da det er andre oppdrag som har prioritet.\n\nDen står ikke til hinder.\n\nPolitiet oppretter sak.",
+            "createdOn": "2026-12-16T08:17:22.3563955+00:00",
+            "updatedOn": "2026-12-16T08:17:22.3563955+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
           }
         ]
       },
       {
-        "id": "26xxqq",
-        "district": "Trøndelag Politidistrikt",
-        "districtId": 209,
+        "id": "26jmvz",
+        "district": "Sør-Øst Politidistrikt",
+        "districtId": 204,
         "category": "Trafikk",
-        "municipality": "Frøya",
-        "area": "",
-        "createdOn": "2026-12-16T05:49:43.3436419+00:00",
-        "updatedOn": "2026-12-16T05:49:43.3436419+00:00",
-        "lastMessageOn": "2026-12-16T05:49:43.3433509+00:00",
-        "isActive": true,
+        "municipality": "Jevnaker",
+        "area": "Jevnaker Østsiden",
+        "createdOn": "2026-12-16T06:19:23.4927607+00:00",
+        "updatedOn": "2026-12-16T08:25:23.8134108+00:00",
+        "lastMessageOn": "2026-12-16T08:08:09.4154927+00:00",
+        "isActive": false,
         "messages": [
           {
-            "id": "26xxqq-0",
-            "text": "Nødetatene rykker ut etter melding om at en bil har kjørt i autovernet på Utfrøyveien ved Gurvikdalen på Frøya. Små skader på bil. 2 personer involvert, begge ut av bil. Fremstår som uskadd.",
-            "createdOn": "2026-12-16T05:49:43.3433509+00:00",
-            "updatedOn": "2026-12-16T05:49:43.4022644+00:00",
+            "id": "26jmvz-0",
+            "text": "Klokken 0716:\n\nNødetatene har mottatt flere telefoner om biler som sklir i hverandre ved Jevnaker Kirke.\n\nDet er flere biler som sklir på stedet, og to biler ligger i grøfta. Det er ikke meldt om personskade.\n\nDet meldes om biler som sklir ned bakken i motgående kjørefelt da det meldes om meget glatte veier.\n\nPolitiet er på vei, og entrepenør er varslet.",
+            "createdOn": "2026-12-16T06:19:23.4877565+00:00",
+            "updatedOn": "2026-12-16T06:19:23.5458276+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26jmvz-1",
+            "text": "Klokken 0752:\n\nPolitiets patrulje på stedet melder om stålis på stedet og at det dreier seg om ti biler som er involvert i diverse sammenstøt.\n\nVeien er helt stengt inntil videre.",
+            "createdOn": "2026-12-16T06:55:58.5688873+00:00",
+            "updatedOn": "2026-12-16T06:55:58.5688873+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26jmvz-2",
+            "text": "Klokken 0758:\n\nDet er estimert at det vil ta over 30 minutter før strøbil er på stedet.",
+            "createdOn": "2026-12-16T07:00:44.0346795+00:00",
+            "updatedOn": "2026-12-16T07:00:44.0346795+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26jmvz-3",
+            "text": "Klokken 0835:\n\nDa er en traktor på stedet med sand og skal begynne å strø veibanen.\n\nVeien er fortsatt stengt.",
+            "createdOn": "2026-12-16T07:34:06.4772869+00:00",
+            "updatedOn": "2026-12-16T07:34:06.4772869+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26jmvz-4",
+            "text": "Klokken 0908:\n\nPolitipatruljen på stedet sier nå at veien er åpen for trafikk.",
+            "createdOn": "2026-12-16T08:08:09.4154927+00:00",
+            "updatedOn": "2026-12-16T08:08:09.4154927+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "260sb4",
+        "district": "Innlandet Politidistrikt",
+        "districtId": 203,
+        "category": "Trafikk",
+        "municipality": "Alvdal",
+        "area": "Fv29 Folldalsvegen",
+        "createdOn": "2026-12-16T07:08:02.0258725+00:00",
+        "updatedOn": "2026-12-16T07:57:42.4541879+00:00",
+        "lastMessageOn": "2026-12-16T07:57:41.8105357+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "260sb4-0",
+            "text": "Melding om enslig ATV som har kjørt av vegen. En person på ATV, skal være oppegående. Nødetater på vei.",
+            "createdOn": "2026-12-16T07:08:02.025312+00:00",
+            "updatedOn": "2026-12-16T07:08:02.0783053+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "260sb4-2",
+            "text": "Fører av ATV kjørt til legen for sjekk, ukjent skadegrad. ATV ligger utenfor vegen og er ikke til hinder for øvrig trafikk.",
+            "createdOn": "2026-12-16T07:44:03.1272322+00:00",
+            "updatedOn": "2026-12-16T07:44:03.1272322+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "260sb4-3",
+            "text": "Patruljen oppretter sak på forholdet.",
+            "createdOn": "2026-12-16T07:57:41.8105357+00:00",
+            "updatedOn": "2026-12-16T07:57:41.8105357+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26dfrr",
+        "district": "Troms Politidistrikt",
+        "districtId": 211,
+        "category": "Trafikk",
+        "municipality": "Tromsø",
+        "area": "",
+        "createdOn": "2026-12-16T07:36:03.4380016+00:00",
+        "updatedOn": "2026-12-16T07:36:06.1805419+00:00",
+        "lastMessageOn": "2026-12-16T07:36:03.4375395+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26dfrr-0",
+            "text": "En patrulje har gjennomført trafikkontroll ved Gyllenborg skole. Det ble utferdiget 3 forenklede forelegg til trafikanter som kjørte i strid med svingforbudet i krysset Kongsbakken/ Skolegata.",
+            "createdOn": "2026-12-16T07:36:03.4375395+00:00",
+            "updatedOn": "2026-12-16T07:36:03.4952093+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26wqtj",
+        "district": "Innlandet Politidistrikt",
+        "districtId": 203,
+        "category": "Trafikk",
+        "municipality": "Kongsvinger",
+        "area": "Rv.2 Roverud",
+        "createdOn": "2026-12-16T06:27:08.9452416+00:00",
+        "updatedOn": "2026-12-16T07:34:28.8549336+00:00",
+        "lastMessageOn": "2026-12-16T07:34:26.716389+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26wqtj-0",
+            "text": "Melding om trafikkulykke langs Rv.2 ved avkjøring Roverud. To biler og to personer involvert. Ikke meldt om alvorlig personskade. Oppdateres.",
+            "createdOn": "2026-12-16T06:27:08.9448537+00:00",
+            "updatedOn": "2026-12-16T06:27:09.0016644+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26wqtj-2",
+            "text": "1 person kjørt til lege for sjekk. Involverte kjøretøy er fjernet og vegen åpen for fri ferdsel. Sak blir opprettet få på forholdet.",
+            "createdOn": "2026-12-16T07:34:26.716389+00:00",
+            "updatedOn": "2026-12-16T07:34:26.716389+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "2694sz",
+        "district": "Øst Politidistrikt",
+        "districtId": 202,
+        "category": "Ulykke",
+        "municipality": "Nes",
+        "area": "E16",
+        "createdOn": "2026-12-16T07:12:01.013478+00:00",
+        "updatedOn": "2026-12-16T08:22:33.7495507+00:00",
+        "lastMessageOn": "2026-12-16T07:12:01.0129797+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "2694sz-0",
+            "text": "Melding om trafikkulykke på E16. To biler involvert, fremstår ikke som at det er noen alvorlige personskader. Nødetatene på vei.",
+            "createdOn": "2026-12-16T07:12:01.0129797+00:00",
+            "updatedOn": "2026-12-16T07:12:01.0633787+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -3041,107 +3281,36 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "26t3sp",
-        "district": "Agder Politidistrikt",
-        "districtId": 205,
-        "category": "Trafikk",
-        "municipality": "Tvedestrand",
-        "area": "Borøyveien",
-        "createdOn": "2026-12-15T09:55:05.0044704+00:00",
-        "updatedOn": "2026-12-15T11:36:22.6274624+00:00",
-        "lastMessageOn": "2026-12-15T11:36:20.4980257+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26t3sp-0",
-            "text": "Melding om buss som har sklidd av veien og ligger i grøften. Skal være sjåfør og en passasjer i bussen. Meldes ikke om personskade. Trafikk kan passere. Melding kommer fra busselskapet. Politiet på vei til stedet.",
-            "createdOn": "2026-12-15T09:55:05.0042683+00:00",
-            "updatedOn": "2026-12-15T09:55:05.1890087+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26t3sp-2",
-            "text": "Politiet på stedet. Meldes om glatt veibane.",
-            "createdOn": "2026-12-15T10:16:36.1192003+00:00",
-            "updatedOn": "2026-12-15T10:16:36.1192003+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26t3sp-3",
-            "text": "Meldes om svært glatte forhold på stedet. Buss skal ha sklidd ned bakke i lav hastighet og havnet i grøften. To personer i bussen men ingen er skadet. Bilberger er varslet og entreprenør på vei for å strø. Politiet fortsatt på stedet.",
-            "createdOn": "2026-12-15T10:58:15.3004901+00:00",
-            "updatedOn": "2026-12-15T10:58:15.3004901+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26t3sp-4",
-            "text": "Politiet ferdige og entreprenør har strødd på stedet. Bussen står fortsatt i påvente av bilberger. Oppretter ikke sak.",
-            "createdOn": "2026-12-15T11:36:20.4980257+00:00",
-            "updatedOn": "2026-12-15T11:36:20.4980257+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "2601q2",
-        "district": "Finnmark Politidistrikt",
-        "districtId": 212,
-        "category": "Trafikk",
-        "municipality": "Porsanger",
-        "area": "E69 Skarvbergtunnelen",
-        "createdOn": "2026-12-15T11:16:54.9654821+00:00",
-        "updatedOn": "2026-12-15T11:16:57.4972232+00:00",
-        "lastMessageOn": "2026-12-15T11:16:54.9650935+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "2601q2-0",
-            "text": "Utrykningspolitiet har gjennomført trafikkontroll i Skarvbergtunnelen, skiltet 80-sone. Det ble utstedt 4 forenklede forelegg, høyeste hastighet 109 km/t.",
-            "createdOn": "2026-12-15T11:16:54.9650935+00:00",
-            "updatedOn": "2026-12-15T11:16:55.0111653+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "269vqx",
-        "district": "Sør-Øst Politidistrikt",
-        "districtId": 204,
-        "category": "Tyveri",
-        "municipality": "Vinje",
-        "area": "Kyrkjemogen",
-        "createdOn": "2026-12-15T11:00:44.9004965+00:00",
-        "updatedOn": "2026-12-15T11:09:36.2035499+00:00",
-        "lastMessageOn": "2026-12-15T11:00:44.9002984+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "269vqx-0",
-            "text": "10:55 Melding om hensatt bil i en privat innkjørsel. Ved nærmere undersøkelser viste det seg at bilen er stjålet. Politiet er på stedet for åstedsundersøkelse. Bileier er varslet og bergingsbil er på vei.",
-            "createdOn": "2026-12-15T11:00:44.9002984+00:00",
-            "updatedOn": "2026-12-15T11:00:44.9536613+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
+    {
+      "title": "Boligbrann i Gjesdal: Skole evakueres",
+      "link": "https://www.vg.no/nyheter/i/Xo6jQo/boligbrann-i-gjesdal-skole-evakueres?utm_medium=rss",
+      "pubDate": "Wed, 16 Dec 2026 08:15:33 GMT"
+    },
+    {
+      "title": "Forfatter tiltalt for voldtekt: Skal ha ropt «stopp»",
+      "link": "https://www.vg.no/nyheter/i/6PkkwO/forfatter-tiltalt-for-voldtekt-i-dag-starter-saken-i-oslo-tingrett?utm_medium=rss",
+      "pubDate": "Wed, 16 Dec 2026 08:10:09 GMT"
+    },
+    {
+      "title": "Fem døde etter å ha spist flodhestkjøtt med miltbrann i Kenya",
+      "link": "https://www.vg.no/nyheter/i/8PBqkG/fem-doede-etter-aa-ha-spist-flodhestkjoett-med-miltbrann-i-kenya?utm_medium=rss",
+      "pubDate": "Wed, 16 Dec 2026 07:56:06 GMT"
+    },
+    {
+      "title": "Kim Kardashian snur etter søsterens milliardavtale",
+      "link": "https://www.vg.no/rampelys/i/0v4VO2/kim-kardashian-snur-etter-soesterens-milliardavtale?utm_medium=rss",
+      "pubDate": "Wed, 16 Dec 2026 07:27:19 GMT"
+    },
+    {
+      "title": "TV 2: Reservekeeperen får mer i VM-bonus enn kaptein Ødegaard",
+      "link": "https://www.vg.no/sport/i/wd8gk1/tv-2-reservekeeperen-faar-mer-i-vm-bonus-enn-kaptein-oedegaard?utm_medium=rss",
+      "pubDate": "Wed, 16 Dec 2026 07:18:52 GMT"
+    },
     {
       "title": "Jostein Gaarder gir 20 millioner kroner til Greenpeace",
       "link": "https://www.vg.no/nyheter/i/xJ4mVj/jostein-gaarder-gir-20-millioner-kroner-til-greenpeace?utm_medium=rss",
@@ -3216,31 +3385,6 @@
       "title": "Knausgård med nok en gjev nominasjon",
       "link": "https://www.vg.no/rampelys/i/JnEQ66/knausgaard-nominert-til-prestisjetung-amerikansk-litteraturpris?utm_medium=rss",
       "pubDate": "Tue, 15 Dec 2026 19:58:21 GMT"
-    },
-    {
-      "title": "Gudstjeneste-krangel: - Tull og tøys",
-      "link": "https://www.vg.no/nyheter/i/OyQRXl/joel-ysteboe-nessa-nordtun-oppfoerer-seg-som-prinsesse-vil-ikke?utm_medium=rss",
-      "pubDate": "Tue, 15 Dec 2026 19:16:43 GMT"
-    },
-    {
-      "title": "«Fjord» er kortlistet til Oscar",
-      "link": "https://www.vg.no/rampelys/i/lMzVa7/fjord-er-kortlistet-til-oscar?utm_medium=rss",
-      "pubDate": "Tue, 15 Dec 2026 19:10:52 GMT"
-    },
-    {
-      "title": "Paul Rudd til VG: – Håper jeg slipper å si farvel",
-      "link": "https://www.vg.no/rampelys/i/8P6yL1/paul-rudd-57-haaper-jeg-slipper-aa-si-farvel?utm_medium=rss",
-      "pubDate": "Tue, 15 Dec 2026 18:15:29 GMT"
-    },
-    {
-      "title": "Lette etter avdøde: - Fryktelig glad den døren var låst",
-      "link": "https://www.vg.no/nyheter/i/QrxxkQ/tidslinje-hva-skjedde-i-drapssaken-mot-frp-politiker-leif-tore-haukaas?utm_medium=rss",
-      "pubDate": "Tue, 15 Dec 2026 18:14:26 GMT"
-    },
-    {
-      "title": "Støre om Trumps fest: – Ekstravagant og påkostet",
-      "link": "https://www.vg.no/nyheter/i/aGW7M4/stoere-om-trumps-mar-a-lago-fest-ekstravagant-og-paakostet?utm_medium=rss",
-      "pubDate": "Tue, 15 Dec 2026 17:33:42 GMT"
     }
   ],
   "guardian": [
@@ -3322,7 +3466,7 @@
     {
       "title": "Woolworths says online shopping won’t return until 2027 after cyber-attacks",
       "link": "https://www.theguardian.com/business/2026/dec/16/woolworths-says-online-shopping-wont-return-until-2027-after-cyber-attacks",
-      "pubDate": "Wed, 16 Dec 2026 06:41:19 GMT"
+      "pubDate": "Wed, 16 Dec 2026 07:54:15 GMT"
     },
     {
       "title": "Australia cyber-attacks: what we know so far about the wave of data breaches",
@@ -3348,15 +3492,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-16T07:27:10.823471+00:00"
+      "updated": "2026-12-16T08:29:00.015701+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-16T07:27:11.588675+00:00"
+      "updated": "2026-12-16T08:29:00.749777+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-16T07:27:11.797633+00:00"
+      "updated": "2026-12-16T08:29:00.979798+00:00"
     }
   }
 }
