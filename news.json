@@ -9,8 +9,8 @@
         "municipality": "Trondheim",
         "area": "",
         "createdOn": "2026-12-16T01:59:19.2894474+00:00",
-        "updatedOn": "2026-12-16T01:59:19.2894474+00:00",
-        "lastMessageOn": "2026-12-16T01:59:19.2716155+00:00",
+        "updatedOn": "2026-12-16T02:44:28.6157792+00:00",
+        "lastMessageOn": "2026-12-16T02:44:28.6157792+00:00",
         "isActive": true,
         "messages": [
           {
@@ -18,6 +18,15 @@
             "text": "Politi og ambulanse er på vei til Midtbyen hvor en person skal være utsatt for vold.",
             "createdOn": "2026-12-16T01:59:19.2716155+00:00",
             "updatedOn": "2026-12-16T01:59:19.4109855+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26pnjp-1",
+            "text": "VI har jobbet på stedet en stund, men har ikke mottatt informasjon som belyser hendelsen.  Det er uvisst om personen er utsatt for vold eller har hatt et uhell.  \nAmbulansen tok med seg vedkommende til legevakt.",
+            "createdOn": "2026-12-16T02:44:28.6157792+00:00",
+            "updatedOn": "2026-12-16T02:44:28.6157792+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -3071,6 +3080,16 @@
   },
   "vg": [
     {
+      "title": "The New York Times: Nvidia-sjefen innrømmet flere utenomekteskapelige forhold",
+      "link": "https://www.vg.no/nyheter/i/M51n30/the-new-york-times-nvidia-sjefen-innroemmet-flere-utenomekteskapelige-forhold?utm_medium=rss",
+      "pubDate": "Wed, 16 Dec 2026 03:02:48 GMT"
+    },
+    {
+      "title": "Zendaya avslører «pågående kamp» med Tom Holland",
+      "link": "https://www.vg.no/rampelys/i/Xo666E/zendaya-avsloerer-paagaaende-kamp-med-tom-holland?utm_medium=rss",
+      "pubDate": "Wed, 16 Dec 2026 02:58:22 GMT"
+    },
+    {
       "title": "Baby døde etter angrep fra vaskebjørn",
       "link": "https://www.vg.no/nyheter/i/Vx1zlV/baby-doede-etter-angrep-fra-vaskebjoern?utm_medium=rss",
       "pubDate": "Wed, 16 Dec 2026 01:35:32 GMT"
@@ -3159,16 +3178,6 @@
       "title": "Nabo og venn rystet etter drapet i Sveio: – Det er så grotesk",
       "link": "https://www.vg.no/nyheter/i/Vx1qL4/venn-rystet-etter-drapet-paa-frp-politiker-leif-tore-haukaas-62-i-sveio-det-er-saa-groteskt?utm_medium=rss",
       "pubDate": "Tue, 15 Dec 2026 16:09:50 GMT"
-    },
-    {
-      "title": "Leif Tore Haukås (62) ble drept i Sveio",
-      "link": "https://www.vg.no/nyheter/i/6Pk6LL/leif-tore-haukaas-62-ble-drept-i-sveio?utm_medium=rss",
-      "pubDate": "Tue, 15 Dec 2026 15:05:46 GMT"
-    },
-    {
-      "title": "Russland og Ukraina har startet fangeutveksling",
-      "link": "https://www.vg.no/nyheter/i/pMpWjE/russland-og-ukraina-har-startet-stor-fangeutveksling?utm_medium=rss",
-      "pubDate": "Tue, 15 Dec 2026 13:50:22 GMT"
     }
   ],
   "guardian": [
@@ -3276,15 +3285,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-16T02:28:54.021770+00:00"
+      "updated": "2026-12-16T03:17:58.840745+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-16T02:28:54.756647+00:00"
+      "updated": "2026-12-16T03:17:59.533731+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-16T02:28:54.807412+00:00"
+      "updated": "2026-12-16T03:17:59.722000+00:00"
     }
   }
 }
