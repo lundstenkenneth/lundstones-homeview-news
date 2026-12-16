@@ -2,54 +2,31 @@
   "police": {
     "messageThreads": [
       {
-        "id": "26z96r",
-        "district": "Sør-Øst Politidistrikt",
-        "districtId": 204,
-        "category": "Ro og orden",
-        "municipality": "Kongsberg",
-        "area": "Berjasenteret",
-        "createdOn": "2026-12-16T18:09:32.5163145+00:00",
-        "updatedOn": "2026-12-16T18:09:32.5163145+00:00",
-        "lastMessageOn": "2026-12-16T18:09:32.5160958+00:00",
+        "id": "26m5s1",
+        "district": "Vest Politidistrikt",
+        "districtId": 207,
+        "category": "Trafikk",
+        "municipality": "Sogndal",
+        "area": "Kaupanger",
+        "createdOn": "2026-12-16T18:38:50.7717785+00:00",
+        "updatedOn": "2026-12-16T18:44:33.9072113+00:00",
+        "lastMessageOn": "2026-12-16T18:44:33.9072113+00:00",
         "isActive": true,
         "messages": [
           {
-            "id": "26z96r-0",
-            "text": "17:35 Melding om overstadig beruset mann som lå og sov på et toalett inne på senteret. Patruljen har vært på stedet og fått han ut. Mannen i 50-åra ble bortvist fra området resten av kvelden.",
-            "createdOn": "2026-12-16T18:09:32.5160958+00:00",
-            "updatedOn": "2026-12-16T18:09:32.5623644+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26k66c",
-        "district": "Troms Politidistrikt",
-        "districtId": 211,
-        "category": "Brann",
-        "municipality": "Salangen",
-        "area": "Sjøvegan Ema",
-        "createdOn": "2026-12-16T17:33:36.4135323+00:00",
-        "updatedOn": "2026-12-16T17:36:31.927681+00:00",
-        "lastMessageOn": "2026-12-16T17:36:31.927681+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26k66c-0",
-            "text": "Nødetatene rykker ut til Sjøvegan på melding om brann ved Sjøvegan asylmottak. Oppdateres så snart vi har ressurser på stedet.",
-            "createdOn": "2026-12-16T17:33:36.4133238+00:00",
-            "updatedOn": "2026-12-16T17:33:36.4570416+00:00",
+            "id": "26m5s1-0",
+            "text": "Nødetatene rykker ut til trafikkulykke på rv 5 Mannhellervegen. Bil kjørt av veien og kollidert i fjellvegg. Kun fører i bil. Våken - ikke fastklemt.",
+            "createdOn": "2026-12-16T18:38:50.7712968+00:00",
+            "updatedOn": "2026-12-16T18:38:50.8161737+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
           },
           {
-            "id": "26k66c-1",
-            "text": "Brannmannskaper er fremme på stedet og har slukket brannen. Det har vært brann i et lekeskur/-apparat. Vi har pr. nå ingen opplysninger om hvordan brannen oppstod.",
-            "createdOn": "2026-12-16T17:36:31.927681+00:00",
-            "updatedOn": "2026-12-16T17:36:31.927681+00:00",
+            "id": "26m5s1-1",
+            "text": "Bilen står delvis i veibanen, i kjørefelt mot Sogndal. Trafikken kan passere.",
+            "createdOn": "2026-12-16T18:44:33.9072113+00:00",
+            "updatedOn": "2026-12-16T18:44:33.9072113+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -57,68 +34,31 @@
         ]
       },
       {
-        "id": "26637r",
-        "district": "Agder Politidistrikt",
-        "districtId": 205,
-        "category": "Trafikk",
-        "municipality": "Arendal",
-        "area": "",
-        "createdOn": "2026-12-16T17:01:03.8538407+00:00",
-        "updatedOn": "2026-12-16T17:01:03.8538407+00:00",
-        "lastMessageOn": "2026-12-16T17:01:03.8535999+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26637r-0",
-            "text": "Kl 1721, mindre trafikkuhell ved Alti Harebakken. Fører av den ene bilen blir anmeldt for kjøring uten gyldig førerkort og kjøring i påvirket tilstand.",
-            "createdOn": "2026-12-16T17:01:03.8535999+00:00",
-            "updatedOn": "2026-12-16T17:01:03.9000894+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26hx7k",
-        "district": "Vest Politidistrikt",
-        "districtId": 207,
-        "category": "Ro og orden",
-        "municipality": "Bergen",
-        "area": "Åsane Senter",
-        "createdOn": "2026-12-16T16:47:24.5076029+00:00",
-        "updatedOn": "2026-12-16T16:47:24.5076029+00:00",
-        "lastMessageOn": "2026-12-16T16:47:24.5071755+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26hx7k-0",
-            "text": "Vi er på stedet. Bortvist to personer som har laget bråk inne på Mc Donalds. Bl.a. slått til en annen kunde. Vi  følger opp med anmeldelse.",
-            "createdOn": "2026-12-16T16:47:24.5071755+00:00",
-            "updatedOn": "2026-12-16T16:47:24.5541948+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "263t86",
+        "id": "268d6k",
         "district": "Vest Politidistrikt",
         "districtId": 207,
         "category": "Trafikk",
-        "municipality": "Bjørnafjorden",
-        "area": "Storebø",
-        "createdOn": "2026-12-16T16:43:12.505558+00:00",
-        "updatedOn": "2026-12-16T16:43:12.505558+00:00",
-        "lastMessageOn": "2026-12-16T16:43:12.5053076+00:00",
+        "municipality": "Alver",
+        "area": "Radøy",
+        "createdOn": "2026-12-16T18:14:25.4489883+00:00",
+        "updatedOn": "2026-12-16T18:36:36.6710529+00:00",
+        "lastMessageOn": "2026-12-16T18:36:36.6710529+00:00",
         "isActive": true,
         "messages": [
           {
-            "id": "263t86-0",
-            "text": "Politiet fikk ettermeldt et trafikkuhell. Fotgjenger truffet av bil ca klokken 15. Fornærmede tatt med til legevakt av bilfører. Vi har vært i kontakt med de involverte. Vi oppretter sak og har tatt beslag i førerkortet til bilfører, en kvinne i 60-årene.",
-            "createdOn": "2026-12-16T16:43:12.5053076+00:00",
-            "updatedOn": "2026-12-16T16:43:12.6046909+00:00",
+            "id": "268d6k-0",
+            "text": "Vi rykker ut til trafikkulykke på Hellandsvegen. En bil involvert. Pr nå ikke meldt om personskader.",
+            "createdOn": "2026-12-16T18:14:25.4487938+00:00",
+            "updatedOn": "2026-12-16T18:14:25.4935712+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "268d6k-1",
+            "text": "Vi er på stedet og har kommet i kontakt med fører. Fremstår ok. Bilen er ikke kjørbar.",
+            "createdOn": "2026-12-16T18:36:36.6710529+00:00",
+            "updatedOn": "2026-12-16T18:36:36.6710529+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -126,40 +66,22 @@
         ]
       },
       {
-        "id": "26kmgb",
+        "id": "26nj64",
         "district": "Oslo Politidistrikt",
         "districtId": 201,
-        "category": "Andre hendelser",
-        "municipality": "Oslo",
-        "area": "Sentrum",
-        "createdOn": "2026-12-16T13:47:35.7372903+00:00",
-        "updatedOn": "2026-12-16T16:15:17.3818369+00:00",
-        "lastMessageOn": "2026-12-16T16:15:17.3818369+00:00",
+        "category": "Brann",
+        "municipality": "Asker",
+        "area": "Hyggen",
+        "createdOn": "2026-12-16T18:33:07.6861817+00:00",
+        "updatedOn": "2026-12-16T18:33:07.6861817+00:00",
+        "lastMessageOn": "2026-12-16T18:33:07.6859658+00:00",
         "isActive": true,
         "messages": [
           {
-            "id": "26kmgb-0",
-            "text": "Nødetatene er i Rosenkrantz`gate 16 hvor det er hull på en vannledning med varmt vann. Varmt vann og damp har kommet opp av bakken og en person har blitt skadet som følge av dette. Et større område er avsperret.",
-            "createdOn": "2026-12-16T13:47:35.7368668+00:00",
-            "updatedOn": "2026-12-16T13:47:35.786153+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26kmgb-3",
-            "text": "Det er ikke melding om flere skadde. Personen som er skadet er kjørt sykehus med brannskader. Vi har sperret av et større område og vil måtte holde sperringene inntil videre.",
-            "createdOn": "2026-12-16T14:00:10.1261785+00:00",
-            "updatedOn": "2026-12-16T14:00:10.1261785+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26kmgb-9",
-            "text": "Lekkasjen er stanset og det er ikke meldt om flere skadde. Politiet vil være på stedet en stund framover og vil justere sperringene i takt med åstedsundersøkelser og arbeid på stedet.",
-            "createdOn": "2026-12-16T16:15:17.3818369+00:00",
-            "updatedOn": "2026-12-16T16:15:17.3818369+00:00",
+            "id": "26nj64-0",
+            "text": "Nødetatene har rykket ut til Hyggen i forbindelse med melding om branntilløp i en hagestue. To personer har fått i seg noe røyk og blir vurdert av helsevesenet. Brannvesenet jobber fortsatt på stedet.",
+            "createdOn": "2026-12-16T18:33:07.6859658+00:00",
+            "updatedOn": "2026-12-16T18:33:07.7362552+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -340,6 +262,120 @@
         ]
       },
       {
+        "id": "26k66c",
+        "district": "Troms Politidistrikt",
+        "districtId": 211,
+        "category": "Brann",
+        "municipality": "Salangen",
+        "area": "Sjøvegan Ema",
+        "createdOn": "2026-12-16T17:33:36.4135323+00:00",
+        "updatedOn": "2026-12-16T18:55:05.7525119+00:00",
+        "lastMessageOn": "2026-12-16T18:55:01.9147768+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26k66c-0",
+            "text": "Nødetatene rykker ut til Sjøvegan på melding om brann ved Sjøvegan asylmottak. Oppdateres så snart vi har ressurser på stedet.",
+            "createdOn": "2026-12-16T17:33:36.4133238+00:00",
+            "updatedOn": "2026-12-16T17:33:36.4570416+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26k66c-1",
+            "text": "Brannmannskaper er fremme på stedet og har slukket brannen. Det har vært brann i et lekeskur/-apparat. Vi har pr. nå ingen opplysninger om hvordan brannen oppstod.",
+            "createdOn": "2026-12-16T17:36:31.927681+00:00",
+            "updatedOn": "2026-12-16T17:36:31.927681+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26k66c-2",
+            "text": "Det var diverse møbler som brant. Det er grunn til å tro at brannen er påsatt ettersom det ikke var noen elektrisitet tilknyttet skuret. Politiet har ingen mistenkte pr. nå. Det opprettes sak på forholdet.",
+            "createdOn": "2026-12-16T18:55:01.9147768+00:00",
+            "updatedOn": "2026-12-16T18:55:01.9147768+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26kmgb",
+        "district": "Oslo Politidistrikt",
+        "districtId": 201,
+        "category": "Andre hendelser",
+        "municipality": "Oslo",
+        "area": "Sentrum",
+        "createdOn": "2026-12-16T13:47:35.7372903+00:00",
+        "updatedOn": "2026-12-16T18:44:58.5794295+00:00",
+        "lastMessageOn": "2026-12-16T18:44:32.1183012+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26kmgb-0",
+            "text": "Nødetatene er i Rosenkrantz`gate 16 hvor det er hull på en vannledning med varmt vann. Varmt vann og damp har kommet opp av bakken og en person har blitt skadet som følge av dette. Et større område er avsperret.",
+            "createdOn": "2026-12-16T13:47:35.7368668+00:00",
+            "updatedOn": "2026-12-16T13:47:35.786153+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26kmgb-3",
+            "text": "Det er ikke melding om flere skadde. Personen som er skadet er kjørt sykehus med brannskader. Vi har sperret av et større område og vil måtte holde sperringene inntil videre.",
+            "createdOn": "2026-12-16T14:00:10.1261785+00:00",
+            "updatedOn": "2026-12-16T14:00:10.1261785+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26kmgb-9",
+            "text": "Lekkasjen er stanset og det er ikke meldt om flere skadde. Politiet vil være på stedet en stund framover og vil justere sperringene i takt med åstedsundersøkelser og arbeid på stedet.",
+            "createdOn": "2026-12-16T16:15:17.3818369+00:00",
+            "updatedOn": "2026-12-16T16:15:17.3818369+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26kmgb-10",
+            "text": "Da er politiet med kriminalteknikere ferdig på stedet. Saken blir etterforsket videre.",
+            "createdOn": "2026-12-16T18:44:32.1183012+00:00",
+            "updatedOn": "2026-12-16T18:44:32.1183012+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26z96r",
+        "district": "Sør-Øst Politidistrikt",
+        "districtId": 204,
+        "category": "Ro og orden",
+        "municipality": "Kongsberg",
+        "area": "Berjasenteret",
+        "createdOn": "2026-12-16T18:09:32.5163145+00:00",
+        "updatedOn": "2026-12-16T18:36:47.9562438+00:00",
+        "lastMessageOn": "2026-12-16T18:09:32.5160958+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26z96r-0",
+            "text": "17:35 Melding om overstadig beruset mann som lå og sov på et toalett inne på senteret. Patruljen har vært på stedet og fått han ut. Mannen i 50-åra ble bortvist fra området resten av kvelden.",
+            "createdOn": "2026-12-16T18:09:32.5160958+00:00",
+            "updatedOn": "2026-12-16T18:09:32.5623644+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "261h94",
         "district": "Nordland Politidistrikt",
         "districtId": 210,
@@ -501,6 +537,75 @@
             "text": "Leilighet i 3. etg er ubeboelig grunnet sot og brannskader. \nÅrsak: Foreløpig ukjent brannårsak.\nPolitiet oppretter sak.",
             "createdOn": "2026-12-16T17:19:29.1335528+00:00",
             "updatedOn": "2026-12-16T17:19:29.1335528+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26637r",
+        "district": "Agder Politidistrikt",
+        "districtId": 205,
+        "category": "Trafikk",
+        "municipality": "Arendal",
+        "area": "",
+        "createdOn": "2026-12-16T17:01:03.8538407+00:00",
+        "updatedOn": "2026-12-16T18:15:18.6093406+00:00",
+        "lastMessageOn": "2026-12-16T17:01:03.8535999+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26637r-0",
+            "text": "Kl 1721, mindre trafikkuhell ved Alti Harebakken. Fører av den ene bilen blir anmeldt for kjøring uten gyldig førerkort og kjøring i påvirket tilstand.",
+            "createdOn": "2026-12-16T17:01:03.8535999+00:00",
+            "updatedOn": "2026-12-16T17:01:03.9000894+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26hx7k",
+        "district": "Vest Politidistrikt",
+        "districtId": 207,
+        "category": "Ro og orden",
+        "municipality": "Bergen",
+        "area": "Åsane Senter",
+        "createdOn": "2026-12-16T16:47:24.5076029+00:00",
+        "updatedOn": "2026-12-16T18:12:20.8097968+00:00",
+        "lastMessageOn": "2026-12-16T16:47:24.5071755+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26hx7k-0",
+            "text": "Vi er på stedet. Bortvist to personer som har laget bråk inne på Mc Donalds. Bl.a. slått til en annen kunde. Vi  følger opp med anmeldelse.",
+            "createdOn": "2026-12-16T16:47:24.5071755+00:00",
+            "updatedOn": "2026-12-16T16:47:24.5541948+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "263t86",
+        "district": "Vest Politidistrikt",
+        "districtId": 207,
+        "category": "Trafikk",
+        "municipality": "Bjørnafjorden",
+        "area": "Storebø",
+        "createdOn": "2026-12-16T16:43:12.505558+00:00",
+        "updatedOn": "2026-12-16T18:12:23.4442264+00:00",
+        "lastMessageOn": "2026-12-16T16:43:12.5053076+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "263t86-0",
+            "text": "Politiet fikk ettermeldt et trafikkuhell. Fotgjenger truffet av bil ca klokken 15. Fornærmede tatt med til legevakt av bilfører. Vi har vært i kontakt med de involverte. Vi oppretter sak og har tatt beslag i førerkortet til bilfører, en kvinne i 60-årene.",
+            "createdOn": "2026-12-16T16:43:12.5053076+00:00",
+            "updatedOn": "2026-12-16T16:43:12.6046909+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -3266,132 +3371,28 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "266t5q",
-        "district": "Agder Politidistrikt",
-        "districtId": 205,
-        "category": "Brann",
-        "municipality": "Vennesla",
-        "area": "",
-        "createdOn": "2026-12-15T18:58:34.9676655+00:00",
-        "updatedOn": "2026-12-15T20:36:23.4895422+00:00",
-        "lastMessageOn": "2026-12-15T19:53:23.8203337+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "266t5q-0",
-            "text": "Melding om brann/røykutvikling i bolighus på Heptekjerr. Alle personer i huset skal ha kommet seg ut. Nødetater på vei til stedet.",
-            "createdOn": "2026-12-15T18:58:34.9674468+00:00",
-            "updatedOn": "2026-12-15T18:58:35.0176757+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "266t5q-2",
-            "text": "Brannvesenet er fremme. Ingen synlige flammer fra utsiden. Huset vil bli sjekket med røykdykker.",
-            "createdOn": "2026-12-15T19:05:20.6534555+00:00",
-            "updatedOn": "2026-12-15T19:05:20.6534555+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "266t5q-3",
-            "text": "Brannvesenet har kontroll. Ventilerer bolig med vifte. Det har brent i en sofa.",
-            "createdOn": "2026-12-15T19:16:13.4365681+00:00",
-            "updatedOn": "2026-12-15T19:16:13.4365681+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "266t5q-4",
-            "text": "Politiet har avsluttet på stedet og oppretter sak.",
-            "createdOn": "2026-12-15T19:53:23.8203337+00:00",
-            "updatedOn": "2026-12-15T19:53:23.8203337+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26n643",
-        "district": "Nordland Politidistrikt",
-        "districtId": 210,
-        "category": "Ulykke",
-        "municipality": "Bodø",
-        "area": "Fv 17 V Osmyra",
-        "createdOn": "2026-12-15T19:49:50.7892879+00:00",
-        "updatedOn": "2026-12-15T22:37:01.0703703+00:00",
-        "lastMessageOn": "2026-12-15T19:49:50.7741391+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26n643-0",
-            "text": "Singelulykke. En personbil har kjørt i autovernet - ikke meldt om personskade. Ingen andre er involvert. En person i bilen. Kun materielle skader. Nødetatene er på stedet. Forventes redusert fremkommelighet på stedet. Bilberger er varslet.",
-            "createdOn": "2026-12-15T19:49:50.7741391+00:00",
-            "updatedOn": "2026-12-15T19:49:50.8369399+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "267p83",
-        "district": "Trøndelag Politidistrikt",
-        "districtId": 209,
-        "category": "Trafikk",
-        "municipality": "Verdal",
-        "area": "Vuku",
-        "createdOn": "2026-12-15T16:30:53.6056745+00:00",
-        "updatedOn": "2026-12-15T19:59:16.6317246+00:00",
-        "lastMessageOn": "2026-12-15T19:47:38.6293314+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "267p83-0",
-            "text": "Politiet rykker ut til Jamtlandsvegen etter melding om en lastebil som har kjørt i grøfta. Det virker ikke som om noen er skadet. Det kan være redusert fremkommelighet på stedet.",
-            "createdOn": "2026-12-15T16:30:53.60548+00:00",
-            "updatedOn": "2026-12-15T16:30:53.6549423+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "267p83-1",
-            "text": "Det er snakk om et vogntog med tung last. Ingen personer er skadet. Det er behov for trafikkdirigering på stedet.",
-            "createdOn": "2026-12-15T17:27:52.341195+00:00",
-            "updatedOn": "2026-12-15T17:27:52.341195+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "267p83-2",
-            "text": "Politiet er ferdig på stedet. Det blir dirigering frem til bilen blir berget.",
-            "createdOn": "2026-12-15T19:47:38.6293314+00:00",
-            "updatedOn": "2026-12-15T19:47:38.6293314+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
     {
+      "title": "Julegodtet krymper: Sjekk hvor mye mindre du får",
+      "link": "https://www.vg.no/nyheter/i/JnJ0Bm/julegodtet-krymper-disse-julefavorittene-har-blitt-mindre?utm_medium=rss",
+      "pubDate": "Wed, 16 Dec 2026 18:59:24 GMT"
+    },
+    {
+      "title": "Møter Frankrike i semifinalen: – Det norske monsteret",
+      "link": "https://www.vg.no/sport/i/Ebwlnj/frankrike-mot-norge-i-em-semifinalen?utm_medium=rss",
+      "pubDate": "Wed, 16 Dec 2026 18:32:46 GMT"
+    },
+    {
       "title": "PSG ble interkontinentale mestere i Qatar",
       "link": "https://www.vg.no/sport/i/wd83mP/psg-ble-interkontinentale-mestere-i-qatar?utm_medium=rss",
       "pubDate": "Wed, 16 Dec 2026 18:00:23 GMT"
     },
     {
-      "title": "Sveio-siktede har vært i avhør",
+      "title": "Sveio-siktede har forklart at han utførte drapet",
       "link": "https://www.vg.no/nyheter/i/oM6KzV/sveio-siktede-har-vaert-i-avhoer?utm_medium=rss",
       "pubDate": "Wed, 16 Dec 2026 17:56:47 GMT"
     },
@@ -3474,16 +3475,6 @@
       "title": "Norge står bak G20-uttalelse: Unnlot å nevne Ukraina-krigen",
       "link": "https://www.vg.no/nyheter/i/53npG1/norge-staar-bak-g20-uttalelse-unnlot-aa-nevne-ukraina-krigen?utm_medium=rss",
       "pubDate": "Wed, 16 Dec 2026 12:08:07 GMT"
-    },
-    {
-      "title": "Skattekortet: Advarer mot svindelforsøk",
-      "link": "https://www.vg.no/nyheter/i/kM30Lv/skattekortet-advarer-mot-svindelforsoek?utm_medium=rss",
-      "pubDate": "Wed, 16 Dec 2026 11:52:38 GMT"
-    },
-    {
-      "title": "Prins William angriper Premier League-reglene",
-      "link": "https://www.vg.no/sport/i/g30wja/prins-william-angriper-premier-league-reglene?utm_medium=rss",
-      "pubDate": "Wed, 16 Dec 2026 11:37:29 GMT"
     }
   ],
   "guardian": [
@@ -3591,15 +3582,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-16T18:09:46.956859+00:00"
+      "updated": "2026-12-16T19:05:11.450717+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-16T18:09:47.524250+00:00"
+      "updated": "2026-12-16T19:05:12.112855+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-16T18:09:47.571057+00:00"
+      "updated": "2026-12-16T19:05:12.207952+00:00"
     }
   }
 }
