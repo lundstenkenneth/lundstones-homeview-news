@@ -2,31 +2,22 @@
   "police": {
     "messageThreads": [
       {
-        "id": "26g0bg",
-        "district": "Sør-Øst Politidistrikt",
-        "districtId": 204,
-        "category": "Trafikk",
-        "municipality": "Modum",
-        "area": "Vikersundgata",
-        "createdOn": "2026-12-16T00:14:01.1462753+00:00",
-        "updatedOn": "2026-12-16T01:31:57.6934189+00:00",
-        "lastMessageOn": "2026-12-16T01:31:57.6934189+00:00",
+        "id": "26pnjp",
+        "district": "Trøndelag Politidistrikt",
+        "districtId": 209,
+        "category": "Voldshendelse",
+        "municipality": "Trondheim",
+        "area": "",
+        "createdOn": "2026-12-16T01:59:19.2894474+00:00",
+        "updatedOn": "2026-12-16T01:59:19.2894474+00:00",
+        "lastMessageOn": "2026-12-16T01:59:19.2716155+00:00",
         "isActive": true,
         "messages": [
           {
-            "id": "26g0bg-0",
-            "text": "Patruljen stanset en bil hvor fører fremstår ruset. Det ble også funnet narkotika på bilfører. Mistenkte blir fremstilt for nødvendige prøver.",
-            "createdOn": "2026-12-16T00:14:01.1460649+00:00",
-            "updatedOn": "2026-12-16T00:14:01.2446502+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26g0bg-2",
-            "text": "Det er besluttet førerkortbeslag - patruljen oppretter sak.",
-            "createdOn": "2026-12-16T01:31:57.6934189+00:00",
-            "updatedOn": "2026-12-16T01:31:57.6934189+00:00",
+            "id": "26pnjp-0",
+            "text": "Politi og ambulanse er på vei til Midtbyen hvor en person skal være utsatt for vold.",
+            "createdOn": "2026-12-16T01:59:19.2716155+00:00",
+            "updatedOn": "2026-12-16T01:59:19.4109855+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -96,6 +87,61 @@
             "text": "Kl 2226 meldt om trafikkulykke på Osterøyvegen ved Mjelddalen.\nSkal være snakk om enslig bil som har kjørt i fjellveggen.\nIkke meldt om alvorlig personskade. Personene er ute av bilen, våken og bevisst.\nBrannvesen er fremme, politiet er på vei.",
             "createdOn": "2026-12-15T21:37:03.4767246+00:00",
             "updatedOn": "2026-12-15T21:37:03.5247556+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "269k0z",
+        "district": "Troms Politidistrikt",
+        "districtId": 211,
+        "category": "Ro og orden",
+        "municipality": "Harstad",
+        "area": "Sentrum",
+        "createdOn": "2026-12-16T01:46:58.0233811+00:00",
+        "updatedOn": "2026-12-16T01:47:00.9067225+00:00",
+        "lastMessageOn": "2026-12-16T01:46:58.0053576+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "269k0z-0",
+            "text": "Politiet har vært på en privat adresse etter klage om høy musikk. Eier har fått beskjed om å dempe musikken. Ingen videre oppfølgning.",
+            "createdOn": "2026-12-16T01:46:58.0053576+00:00",
+            "updatedOn": "2026-12-16T01:46:58.1425956+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26g0bg",
+        "district": "Sør-Øst Politidistrikt",
+        "districtId": 204,
+        "category": "Trafikk",
+        "municipality": "Modum",
+        "area": "Vikersundgata",
+        "createdOn": "2026-12-16T00:14:01.1462753+00:00",
+        "updatedOn": "2026-12-16T01:46:22.7252947+00:00",
+        "lastMessageOn": "2026-12-16T01:31:57.6934189+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26g0bg-0",
+            "text": "Patruljen stanset en bil hvor fører fremstår ruset. Det ble også funnet narkotika på bilfører. Mistenkte blir fremstilt for nødvendige prøver.",
+            "createdOn": "2026-12-16T00:14:01.1460649+00:00",
+            "updatedOn": "2026-12-16T00:14:01.2446502+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26g0bg-2",
+            "text": "Det er besluttet førerkortbeslag - patruljen oppretter sak.",
+            "createdOn": "2026-12-16T01:31:57.6934189+00:00",
+            "updatedOn": "2026-12-16T01:31:57.6934189+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -3019,61 +3065,6 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "26jrw7",
-        "district": "Sør-Øst Politidistrikt",
-        "districtId": 204,
-        "category": "Andre hendelser",
-        "municipality": "Tønsberg",
-        "area": "Tønsberg",
-        "createdOn": "2026-12-15T05:45:59.0069432+00:00",
-        "updatedOn": "2026-12-15T07:12:17.0443513+00:00",
-        "lastMessageOn": "2026-12-15T07:05:47.6725172+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26jrw7-0",
-            "text": "Det er informasjon fra Tønsberg kommune om vannlekkasje. Det er pr. nå ukjent fra hvor. Dette vil trolig påvirke innbyggere i kommunen. Dersom det oppdages steder hvor vann presses opp fra bakken, kan kommunen varsles.",
-            "createdOn": "2026-12-15T05:45:59.0067348+00:00",
-            "updatedOn": "2026-12-15T05:45:59.0561395+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26jrw7-1",
-            "text": "Vannlekkasjen er lokalisert til Tønsberg jernbanestasjon. Kommunen er i gang med utbedring.",
-            "createdOn": "2026-12-15T07:05:47.6725172+00:00",
-            "updatedOn": "2026-12-15T07:05:47.6725172+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26l1pl",
-        "district": "Trøndelag Politidistrikt",
-        "districtId": 209,
-        "category": "Trafikk",
-        "municipality": "Levanger",
-        "area": "E6 Åsen",
-        "createdOn": "2026-12-15T06:49:37.4309167+00:00",
-        "updatedOn": "2026-12-15T13:57:56.5798833+00:00",
-        "lastMessageOn": "2026-12-15T06:49:37.4307037+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26l1pl-0",
-            "text": "Bil som har fått sleng og vært i autovernet. Ingen personskade. Bilfører har selv ringt bilferger. Trafikken flyter fint forbi stedet. MEN, kjør forsiktig.",
-            "createdOn": "2026-12-15T06:49:37.4307037+00:00",
-            "updatedOn": "2026-12-15T06:49:37.4915208+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
@@ -3232,6 +3223,11 @@
       "pubDate": "Mon, 14 Dec 2026 14:34:54 GMT"
     },
     {
+      "title": "Food, toilet paper and cash: New Zealanders advised to stockpile essentials amid wave of cyber-attacks",
+      "link": "https://www.theguardian.com/world/2026/dec/16/new-zealanders-advised-to-stockpile-essentials-amid-wave-of-cyber-attacks",
+      "pubDate": "Wed, 16 Dec 2026 01:50:29 GMT"
+    },
+    {
       "title": "Japan sentences remote ringleader of tokuryū crime gang to death",
       "link": "https://www.theguardian.com/world/2026/dec/14/japan-ringleader-of-tokuryu-gang-yuki-watanabe-sentenced-to-death",
       "pubDate": "Mon, 14 Dec 2026 13:45:09 GMT"
@@ -3252,9 +3248,9 @@
       "pubDate": "Fri, 11 Dec 2026 10:32:12 GMT"
     },
     {
-      "title": "Tropical cyclone in Indian Ocean makes meteorological history",
-      "link": "https://www.theguardian.com/environment/2026/dec/11/tropical-cyclone-bertrand-meteorological-history",
-      "pubDate": "Fri, 11 Dec 2026 09:37:53 GMT"
+      "title": "Kunmanara (Betty) Muffler, renowned Indigenous artist, healer and activist, dies aged 82",
+      "link": "https://www.theguardian.com/artanddesign/2026/dec/16/kunmanara-betty-muffler-renowned-indigenous-artist-healer-and-activist-dies-aged-82",
+      "pubDate": "Wed, 16 Dec 2026 01:36:31 GMT"
     },
     {
       "title": "Lisa’s children played in the dirt near a proposed NSW mine. She’s ‘blown away’ with relief the project has been rejected",
@@ -3275,25 +3271,20 @@
       "title": "Guardian Essential poll: Australians end 2026 pessimistic, with more than half worried about AI and affording basics",
       "link": "https://www.theguardian.com/australia-news/2026/dec/16/guardian-essential-poll-australians-end-2026-pessimistic",
       "pubDate": "Tue, 15 Dec 2026 14:00:03 GMT"
-    },
-    {
-      "title": "Perth and Brisbane house prices plummet beyond Australia-wide decline as downturn accelerates, data shows",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/16/perth-and-brisbane-house-prices-plummet-beyond-australia-wide-decline-as-downturn-accelerates-data-shows",
-      "pubDate": "Tue, 15 Dec 2026 13:01:08 GMT"
     }
   ],
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-16T01:43:46.752101+00:00"
+      "updated": "2026-12-16T02:28:54.021770+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-16T01:43:47.081639+00:00"
+      "updated": "2026-12-16T02:28:54.756647+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-16T01:43:47.134182+00:00"
+      "updated": "2026-12-16T02:28:54.807412+00:00"
     }
   }
 }
