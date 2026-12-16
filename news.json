@@ -2,6 +2,70 @@
   "police": {
     "messageThreads": [
       {
+        "id": "26p1kg",
+        "district": "Sør-Vest Politidistrikt",
+        "districtId": 206,
+        "category": "Trafikk",
+        "municipality": "Sandnes",
+        "area": "",
+        "createdOn": "2026-12-16T22:19:48.5786762+00:00",
+        "updatedOn": "2026-12-16T22:19:48.5786762+00:00",
+        "lastMessageOn": "2026-12-16T22:19:48.5784774+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26p1kg-0",
+            "text": "Kl 2125 ble en bil stoppet for kontroll av en UP-patrulje. Patruljen mistenker sjåføren for å ha kjørt bilen i påvirket tilstand. Sjåføren, en mann i 30-årene, har avgitt blodprøve på legevakten og politiet oppretter sak.",
+            "createdOn": "2026-12-16T22:19:48.5784774+00:00",
+            "updatedOn": "2026-12-16T22:19:48.6291929+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26bw2c",
+        "district": "Sør-Vest Politidistrikt",
+        "districtId": 206,
+        "category": "Brann",
+        "municipality": "Sandnes",
+        "area": "",
+        "createdOn": "2026-12-16T21:44:13.4044092+00:00",
+        "updatedOn": "2026-12-16T21:50:38.422249+00:00",
+        "lastMessageOn": "2026-12-16T21:50:38.422249+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26bw2c-0",
+            "text": "Melding om brann i bygning i Søredalen.\nNødetatene er på vei til stedet.",
+            "createdOn": "2026-12-16T21:44:13.404206+00:00",
+            "updatedOn": "2026-12-16T21:44:13.4488852+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26bw2c-2",
+            "text": "Alle personer som var i bygningen skal ha kommet seg ut.",
+            "createdOn": "2026-12-16T21:45:20.7560715+00:00",
+            "updatedOn": "2026-12-16T21:45:20.7560715+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26bw2c-3",
+            "text": "Bygningen er en enebolig. Det er ikke spredningsfare til andre bygninger.",
+            "createdOn": "2026-12-16T21:50:38.422249+00:00",
+            "updatedOn": "2026-12-16T21:50:38.422249+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "26r2c7",
         "district": "Finnmark Politidistrikt",
         "districtId": 212,
@@ -292,29 +356,6 @@
             "text": "Det ene kjøretøyet har formentlig kommet over i motgående kjørefelt, og truffet møtende bil i siden. Politiet har tatt avhør i saken, og vil opprette sak. Bilene er ikke til hinder for øvrig trafikk. Bileiere sørger for bilberging selv.",
             "createdOn": "2026-12-16T20:59:29.7005721+00:00",
             "updatedOn": "2026-12-16T20:59:29.7005721+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26jb3v",
-        "district": "Finnmark Politidistrikt",
-        "districtId": 212,
-        "category": "Trafikk",
-        "municipality": "Alta",
-        "area": "",
-        "createdOn": "2026-12-16T20:39:12.0601336+00:00",
-        "updatedOn": "2026-12-16T20:39:30.5424925+00:00",
-        "lastMessageOn": "2026-12-16T20:39:12.0599209+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26jb3v-0",
-            "text": "Politiet har utført undersøkelser rundt en beslaglagt UTV.  Kjøretøyet har vært i bruk i strid med flere lovbestemmelser.  Undersøkelse viser maksimal hastighet målt til 118 km/t.  Kjøretøyet er typegodkjent for hastighet 40 km/t.",
-            "createdOn": "2026-12-16T20:39:12.0599209+00:00",
-            "updatedOn": "2026-12-16T20:39:12.1081883+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -3348,34 +3389,31 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "26lc0q",
-        "district": "Troms Politidistrikt",
-        "districtId": 211,
-        "category": "Trafikk",
-        "municipality": "Balsfjord",
-        "area": "Heia",
-        "createdOn": "2026-12-15T23:59:08.3537259+00:00",
-        "updatedOn": "2026-12-15T23:59:18.412307+00:00",
-        "lastMessageOn": "2026-12-15T23:59:08.3535112+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26lc0q-0",
-            "text": "UP har stoppet en bil med tilhenger på Heia kl. 2128. Bilfører blir anmeldt for kjøring uten gyldig førerkort og mistenkte for ruspåvirket kjøring. Bilfører er fremstilt på legevakt for sporsikring.",
-            "createdOn": "2026-12-15T23:59:08.3535112+00:00",
-            "updatedOn": "2026-12-15T23:59:08.3995813+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
+    {
+      "title": "Vannmagasinene tømmes, uvanlig lave nivåer",
+      "link": "https://www.vg.no/nyheter/i/3B6pOX/vannmagasinene-toemmes-uvanlig-lave-nivaaer?utm_medium=rss",
+      "pubDate": "Wed, 16 Dec 2026 22:14:05 GMT"
+    },
+    {
+      "title": "Nordmenn involvert i ulykke i Sør-Afrika",
+      "link": "https://www.vg.no/nyheter/i/dJm7Q1/bilulykke-i-soer-afrika-to-nordmenn-skadet-etter-kollisjon?utm_medium=rss",
+      "pubDate": "Wed, 16 Dec 2026 22:11:44 GMT"
+    },
+    {
+      "title": "Liverpool-juvel hylles etter kunstscoring: – For en spiller",
+      "link": "https://www.vg.no/sport/i/ezPz84/ungguttene-sendte-liverpool-til-semifinale-etter-droemmemaal?utm_medium=rss",
+      "pubDate": "Wed, 16 Dec 2026 21:54:55 GMT"
+    },
+    {
+      "title": "Maanum herjet for Arsenal – videre i Champions League",
+      "link": "https://www.vg.no/sport/i/EbwbW5/frida-maanum-herjet-for-arsenal-i-champions-league-scoring-og-to-maalgivende-i-storseier?utm_medium=rss",
+      "pubDate": "Wed, 16 Dec 2026 21:53:16 GMT"
+    },
     {
       "title": "Nyhetsbyrå: Infantino fikk spørsmål om Balogun-saken på styremøte",
       "link": "https://www.vg.no/sport/i/3B6BjA/nyhetsbyraa-infantino-fikk-spoersmaal-om-balogun-saken-paa-styremoete?utm_medium=rss",
@@ -3455,26 +3493,6 @@
       "title": "Arild Hermstad er kreftfri",
       "link": "https://www.vg.no/nyheter/i/AR3bxr/arild-hermstad-frisk-fra-kreft?utm_medium=rss",
       "pubDate": "Wed, 16 Dec 2026 16:03:38 GMT"
-    },
-    {
-      "title": "Demo: RSF-topp i Sudan er norsk statsborger",
-      "link": "https://www.vg.no/nyheter/i/dJm7kO/rsf-topp-i-sudan-er-norsk-statsborge-ifoelge-demo?utm_medium=rss",
-      "pubDate": "Wed, 16 Dec 2026 15:42:30 GMT"
-    },
-    {
-      "title": "Bianca Ingrosso vil forlate Sverige",
-      "link": "https://www.vg.no/rampelys/i/yz7Ekx/bianca-ingrosso-vil-forlate-sverige?utm_medium=rss",
-      "pubDate": "Wed, 16 Dec 2026 15:29:37 GMT"
-    },
-    {
-      "title": "Ap-politiker anklages for «brunbeising» etter Facebook-innlegg",
-      "link": "https://www.vg.no/nyheter/i/4EzBxo/innvandrings-debatt-anklages-for-brunbeising?utm_medium=rss",
-      "pubDate": "Wed, 16 Dec 2026 15:00:40 GMT"
-    },
-    {
-      "title": "Reitan ble historisk – vant prestisjetung pris",
-      "link": "https://www.vg.no/sport/i/Vx1glp/reitan-ble-historisk-vant-prestisjetung-pris?utm_medium=rss",
-      "pubDate": "Wed, 16 Dec 2026 13:55:52 GMT"
     }
   ],
   "guardian": [
@@ -3554,6 +3572,11 @@
       "pubDate": "Fri, 11 Dec 2026 10:32:12 GMT"
     },
     {
+      "title": "Australian cyber-attacks: Labor tells Australians to ‘shop normally’ and says it is not urging UK-style stockpile of food and esssentials",
+      "link": "https://www.theguardian.com/business/live/2026/dec/17/australian-cyber-attacks-woolworths-online-shopping-ntwnfb",
+      "pubDate": "Wed, 16 Dec 2026 22:04:16 GMT"
+    },
+    {
       "title": "Elevated metal levels found in blood tests of residents near NSW goldmine, sparking calls for investigation",
       "link": "https://www.theguardian.com/australia-news/2026/dec/17/elevated-metal-levels-found-in-blood-tests-of-residents-near-nsw-goldmine-sparking-calls-for-investigation",
       "pubDate": "Wed, 16 Dec 2026 14:00:41 GMT"
@@ -3572,25 +3595,20 @@
       "title": "‘Thrust into the dark ages’: the chaos behind the scenes at one Woolworths supermarket after double cyber-attack",
       "link": "https://www.theguardian.com/business/2026/dec/16/thrust-into-the-dark-ages-the-chaos-behind-the-scenes-at-one-woolworths-supermarket-after-double-cyber-attack",
       "pubDate": "Wed, 16 Dec 2026 06:46:05 GMT"
-    },
-    {
-      "title": "Australia cyber-attacks: what we know so far about the wave of data breaches",
-      "link": "https://www.theguardian.com/technology/2026/dec/16/cyber-attacks-in-australia-data-breach-woolworths-hack-who-what-has-been-how-many-companies-hacked-list-today-latest-news-update",
-      "pubDate": "Wed, 16 Dec 2026 06:22:27 GMT"
     }
   ],
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-16T21:43:03.221528+00:00"
+      "updated": "2026-12-16T22:22:19.770100+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-16T21:43:03.704918+00:00"
+      "updated": "2026-12-16T22:22:20.315759+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-16T21:43:03.751191+00:00"
+      "updated": "2026-12-16T22:22:20.409639+00:00"
     }
   }
 }
