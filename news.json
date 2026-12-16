@@ -9,8 +9,8 @@
         "municipality": "Modum",
         "area": "Vikersundgata",
         "createdOn": "2026-12-16T00:14:01.1462753+00:00",
-        "updatedOn": "2026-12-16T00:14:01.1462753+00:00",
-        "lastMessageOn": "2026-12-16T00:14:01.1460649+00:00",
+        "updatedOn": "2026-12-16T01:31:57.6934189+00:00",
+        "lastMessageOn": "2026-12-16T01:31:57.6934189+00:00",
         "isActive": true,
         "messages": [
           {
@@ -18,6 +18,15 @@
             "text": "Patruljen stanset en bil hvor fører fremstår ruset. Det ble også funnet narkotika på bilfører. Mistenkte blir fremstilt for nødvendige prøver.",
             "createdOn": "2026-12-16T00:14:01.1460649+00:00",
             "updatedOn": "2026-12-16T00:14:01.2446502+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26g0bg-2",
+            "text": "Det er besluttet førerkortbeslag - patruljen oppretter sak.",
+            "createdOn": "2026-12-16T01:31:57.6934189+00:00",
+            "updatedOn": "2026-12-16T01:31:57.6934189+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -3071,6 +3080,16 @@
   },
   "vg": [
     {
+      "title": "Baby døde etter angrep fra vaskebjørn",
+      "link": "https://www.vg.no/nyheter/i/Vx1zlV/baby-doede-etter-angrep-fra-vaskebjoern?utm_medium=rss",
+      "pubDate": "Wed, 16 Dec 2026 01:35:32 GMT"
+    },
+    {
+      "title": "Oppbevarte venninnens lik i fryseren i nesten tre år",
+      "link": "https://www.vg.no/nyheter/i/KLpnvE/drepte-vennen-og-la-liket-ligge-i-fryseboks-i-tre-aar?utm_medium=rss",
+      "pubDate": "Wed, 16 Dec 2026 00:44:42 GMT"
+    },
+    {
       "title": "Zelenskyj villig til å gå av for å få slutt på krigen",
       "link": "https://www.vg.no/nyheter/i/ezPJ9l/zelenskyj-villig-til-aa-gaa-av-for-aa-faa-slutt-paa-krigen?utm_medium=rss",
       "pubDate": "Tue, 15 Dec 2026 23:36:01 GMT"
@@ -3159,16 +3178,6 @@
       "title": "Russland og Ukraina har startet fangeutveksling",
       "link": "https://www.vg.no/nyheter/i/pMpWjE/russland-og-ukraina-har-startet-stor-fangeutveksling?utm_medium=rss",
       "pubDate": "Tue, 15 Dec 2026 13:50:22 GMT"
-    },
-    {
-      "title": "Drapet i Sveio: Skal ha sagt at han drepte i selvforsvar",
-      "link": "https://www.vg.no/nyheter/i/bkzGm3/drapet-i-sveio-mannen-i-40-aarene-skal-ha-sagt-til-politiet-at-han-drepte-i-selvforsvar?utm_medium=rss",
-      "pubDate": "Tue, 15 Dec 2026 13:43:38 GMT"
-    },
-    {
-      "title": "Ankesaken til Manchester City: – Har ikke opplevd maken",
-      "link": "https://www.vg.no/sport/i/QrxxKx/ankesaken-mot-manchester-city-har-ikke-opplevd-maken?utm_medium=rss",
-      "pubDate": "Tue, 15 Dec 2026 13:30:12 GMT"
     }
   ],
   "guardian": [
@@ -3276,15 +3285,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-16T00:31:21.977721+00:00"
+      "updated": "2026-12-16T01:43:46.752101+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-16T00:31:22.792746+00:00"
+      "updated": "2026-12-16T01:43:47.081639+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-16T00:31:22.806712+00:00"
+      "updated": "2026-12-16T01:43:47.134182+00:00"
     }
   }
 }
