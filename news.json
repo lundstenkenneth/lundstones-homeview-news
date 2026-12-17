@@ -2,45 +2,22 @@
   "police": {
     "messageThreads": [
       {
-        "id": "266ps6",
-        "district": "Troms Politidistrikt",
-        "districtId": 211,
+        "id": "26776t",
+        "district": "Sør-Vest Politidistrikt",
+        "districtId": 206,
         "category": "Trafikk",
-        "municipality": "Tromsø",
-        "area": "Tønsvik",
-        "createdOn": "2026-12-16T23:32:14.8906123+00:00",
-        "updatedOn": "2026-12-16T23:32:14.8906123+00:00",
-        "lastMessageOn": "2026-12-16T23:32:14.8904174+00:00",
+        "municipality": "Klepp",
+        "area": "",
+        "createdOn": "2026-12-17T00:55:20.2298151+00:00",
+        "updatedOn": "2026-12-17T00:55:20.2298151+00:00",
+        "lastMessageOn": "2026-12-17T00:55:20.229619+00:00",
         "isActive": true,
         "messages": [
           {
-            "id": "266ps6-0",
-            "text": "UP har hatt fartskontroll i 50-sone i Tønsvik og Movik. Resultatet ble fire førerkortbeslag.",
-            "createdOn": "2026-12-16T23:32:14.8904174+00:00",
-            "updatedOn": "2026-12-16T23:32:14.977033+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26573c",
-        "district": "Vest Politidistrikt",
-        "districtId": 207,
-        "category": "Ro og orden",
-        "municipality": "Bergen",
-        "area": "Nyborg",
-        "createdOn": "2026-12-16T20:27:53.4513591+00:00",
-        "updatedOn": "2026-12-16T20:27:53.4513591+00:00",
-        "lastMessageOn": "2026-12-16T20:27:53.4511551+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26573c-0",
-            "text": "Vi er på stedet etter melding om beruset mann inne i dagligvarebutikk. Bl.a. kastet på varer. Mannen i 60-årene allerede vært i kontakt med politiet tidligere i kveld. Ble ved det tilfellet bortvist fra Åsane senter etter å ha vært beruset og til sjenanse der inne. Vi tar med oss mannen inn til arresten.",
-            "createdOn": "2026-12-16T20:27:53.4511551+00:00",
-            "updatedOn": "2026-12-16T20:27:53.5030626+00:00",
+            "id": "26776t-0",
+            "text": "Kl 2345 ble en bil stoppet for kontroll i Sveinsvollvegen av en patrulje fra UP etter at den ble målt til 104 km/t i 60 sone. Sjåføren, en mann i slutten av tenårene, har fått beslaglagt førerkortet sitt. \nPolitiet oppretter sak.",
+            "createdOn": "2026-12-17T00:55:20.229619+00:00",
+            "updatedOn": "2026-12-17T00:55:20.2917862+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -134,6 +111,75 @@
         ]
       },
       {
+        "id": "26rdzp",
+        "district": "Troms Politidistrikt",
+        "districtId": 211,
+        "category": "Ro og orden",
+        "municipality": "Tromsø",
+        "area": "Sentrum",
+        "createdOn": "2026-12-17T01:09:56.18366+00:00",
+        "updatedOn": "2026-12-17T01:10:28.414151+00:00",
+        "lastMessageOn": "2026-12-17T01:09:56.183463+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26rdzp-0",
+            "text": "Politiet tilkalt etter en beruset uønsket gjest på et utested nektet å forlate. Vedkommende klarte ikke å gjøre rede for seg til patruljen og mannen havnet i arrest etter mislykkede forsøk på andre løsninger.",
+            "createdOn": "2026-12-17T01:09:56.183463+00:00",
+            "updatedOn": "2026-12-17T01:09:56.2327616+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26c9zc",
+        "district": "Sør-Øst Politidistrikt",
+        "districtId": 204,
+        "category": "Trafikk",
+        "municipality": "Ål",
+        "area": "Strandafjorden",
+        "createdOn": "2026-12-17T00:58:53.4628323+00:00",
+        "updatedOn": "2026-12-17T00:59:25.96304+00:00",
+        "lastMessageOn": "2026-12-17T00:58:53.4626308+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26c9zc-0",
+            "text": "kl 00:26 - RV7 - UP kontrollerte en personbil ført av en mann i 20 årene. Mannen mistenkes for kjøring i ruspåvirket tilstand. Han ble fremstilt for prøvetaking, fikk førerkortet midlertidig beslaglagt og blir anmeldt for forholdet.",
+            "createdOn": "2026-12-17T00:58:53.4626308+00:00",
+            "updatedOn": "2026-12-17T00:58:53.5139201+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26n25n",
+        "district": "Sør-Øst Politidistrikt",
+        "districtId": 204,
+        "category": "Trafikk",
+        "municipality": "Tønsberg",
+        "area": "Barkåker",
+        "createdOn": "2026-12-17T00:24:30.6607128+00:00",
+        "updatedOn": "2026-12-17T00:25:47.2826734+00:00",
+        "lastMessageOn": "2026-12-17T00:24:30.6605052+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26n25n-0",
+            "text": "kl 23:21 - En UP patrulje meldte om en bil som ikke stanset for kontroll. Bilen var målt til å ha kjørt i 122 km/t. Fartsgrense på sted for måling var 110 km/t. Bilen vinglet og varierte i hastighet. Kjøretøyet tok av mot et boligområde på Barkåker. Politiet lokaliserte bilen ved en privatbolig. Bilfører, mann i 30 årene hadde ikke gyldig førerkort  ble anmeldt for forholdene.",
+            "createdOn": "2026-12-17T00:24:30.6605052+00:00",
+            "updatedOn": "2026-12-17T00:24:30.7241076+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "268kkg",
         "district": "Møre og Romsdal Politidistrikt",
         "districtId": 208,
@@ -196,6 +242,29 @@
             "text": "Utrykkingspolitiet med fartskontroll i 80-sona. 2 reaksjonar, eit forenkla forelegg, og ein mann i slutten av tenåra frå Vestland vert meld og fekk førarkortet beslaglagd for å ha køyrd 135 km/t.",
             "createdOn": "2026-12-16T23:33:54.1350308+00:00",
             "updatedOn": "2026-12-16T23:33:54.1842664+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "266ps6",
+        "district": "Troms Politidistrikt",
+        "districtId": 211,
+        "category": "Trafikk",
+        "municipality": "Tromsø",
+        "area": "Tønsvik",
+        "createdOn": "2026-12-16T23:32:14.8906123+00:00",
+        "updatedOn": "2026-12-17T01:10:20.7321416+00:00",
+        "lastMessageOn": "2026-12-16T23:32:14.8904174+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "266ps6-0",
+            "text": "UP har hatt fartskontroll i 50-sone i Tønsvik og Movik. Resultatet ble fire førerkortbeslag.",
+            "createdOn": "2026-12-16T23:32:14.8904174+00:00",
+            "updatedOn": "2026-12-16T23:32:14.977033+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -604,6 +673,29 @@
             "text": "Det ene kjøretøyet har formentlig kommet over i motgående kjørefelt, og truffet møtende bil i siden. Politiet har tatt avhør i saken, og vil opprette sak. Bilene er ikke til hinder for øvrig trafikk. Bileiere sørger for bilberging selv.",
             "createdOn": "2026-12-16T20:59:29.7005721+00:00",
             "updatedOn": "2026-12-16T20:59:29.7005721+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26573c",
+        "district": "Vest Politidistrikt",
+        "districtId": 207,
+        "category": "Ro og orden",
+        "municipality": "Bergen",
+        "area": "Nyborg",
+        "createdOn": "2026-12-16T20:27:53.4513591+00:00",
+        "updatedOn": "2026-12-17T00:40:28.7279028+00:00",
+        "lastMessageOn": "2026-12-16T20:27:53.4511551+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26573c-0",
+            "text": "Vi er på stedet etter melding om beruset mann inne i dagligvarebutikk. Bl.a. kastet på varer. Mannen i 60-årene allerede vært i kontakt med politiet tidligere i kveld. Ble ved det tilfellet bortvist fra Åsane senter etter å ha vært beruset og til sjenanse der inne. Vi tar med oss mannen inn til arresten.",
+            "createdOn": "2026-12-16T20:27:53.4511551+00:00",
+            "updatedOn": "2026-12-16T20:27:53.5030626+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -3180,121 +3272,26 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "26f9w3",
-        "district": "Øst Politidistrikt",
-        "districtId": 202,
-        "category": "Ulykke",
-        "municipality": "Ullensaker",
-        "area": "",
-        "createdOn": "2026-12-16T06:08:55.5513139+00:00",
-        "updatedOn": "2026-12-16T07:09:34.012773+00:00",
-        "lastMessageOn": "2026-12-16T06:08:55.5509379+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26f9w3-0",
-            "text": "Vi har fått melding om en bil som har truffet autovernet på E6 litt syd for Kløfta i sydgående løp. Fremstår ikke alvorlig pr. nå.",
-            "createdOn": "2026-12-16T06:08:55.5509379+00:00",
-            "updatedOn": "2026-12-16T06:08:55.5967035+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26ntx3",
-        "district": "Øst Politidistrikt",
-        "districtId": 202,
-        "category": "Ulykke",
-        "municipality": "Ullensaker",
-        "area": "",
-        "createdOn": "2026-12-16T05:47:47.0097596+00:00",
-        "updatedOn": "2026-12-16T06:30:04.950635+00:00",
-        "lastMessageOn": "2026-12-16T06:03:51.1910982+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26ntx3-0",
-            "text": "Nødetatene rykker ut etter melding om en trafikkulykke på E6 nordgående rett før Mogreina. Ukjent omfang.",
-            "createdOn": "2026-12-16T05:47:47.0092357+00:00",
-            "updatedOn": "2026-12-16T05:47:47.0552369+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26ntx3-2",
-            "text": "En bil har havnet i autovernet. De som var i bilen ivaretas av helsepersonell.",
-            "createdOn": "2026-12-16T06:03:51.1910982+00:00",
-            "updatedOn": "2026-12-16T06:03:51.1910982+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "268pxj",
-        "district": "Øst Politidistrikt",
-        "districtId": 202,
-        "category": "Ulykke",
-        "municipality": "Eidsvoll",
-        "area": "",
-        "createdOn": "2026-12-16T05:40:22.6693886+00:00",
-        "updatedOn": "2026-12-16T06:12:32.9852763+00:00",
-        "lastMessageOn": "2026-12-16T05:40:22.6689208+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "268pxj-0",
-            "text": "Nødetatene rykker ut etter melding om en bil som har snurret på E6 og truffet autovernet. Bilen har kommet seg inn på rasteplassen, så det skal ikke være snakk om trafikale problemer.",
-            "createdOn": "2026-12-16T05:40:22.6689208+00:00",
-            "updatedOn": "2026-12-16T05:40:22.866022+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26khzb",
-        "district": "Agder Politidistrikt",
-        "districtId": 205,
-        "category": "Trafikk",
-        "municipality": "Arendal",
-        "area": "E18 Nedenes",
-        "createdOn": "2026-12-16T05:22:29.1584001+00:00",
-        "updatedOn": "2026-12-16T06:10:16.1326894+00:00",
-        "lastMessageOn": "2026-12-16T05:33:50.1106548+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26khzb-0",
-            "text": "Melding om trafikkulykke på E18, vestgående retning, ved avkjøring 76 til Nedenes. To kjøretøy er involvert. Det er ikke personskade men kjøretøyene sperrer ett kjørefelt.  Politiet er på vei til stedet og VTS er varslet.",
-            "createdOn": "2026-12-16T05:22:29.1581112+00:00",
-            "updatedOn": "2026-12-16T05:22:29.2079379+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26khzb-1",
-            "text": "Bilen er fjernet fra veien. Politiet bistår partene med skademelding.",
-            "createdOn": "2026-12-16T05:33:50.1106548+00:00",
-            "updatedOn": "2026-12-16T05:33:50.1106548+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
+    {
+      "title": "Politiet etterlyste julenissen etter blinkskuddet",
+      "link": "https://www.vg.no/nyheter/i/Oy3yQE/politiet-etterlyste-julenissen-naa-har-hun-meldt-seg?utm_medium=rss",
+      "pubDate": "Thu, 17 Dec 2026 01:18:19 GMT"
+    },
+    {
+      "title": "Nei, men er det ikke ...?",
+      "link": "https://www.vg.no/nyheter/i/yz7EJE/nvidia-sjef-jensen-huang-det-oppstaar-lookalike-konkurranser?utm_medium=rss",
+      "pubDate": "Thu, 17 Dec 2026 01:08:32 GMT"
+    },
+    {
+      "title": "Sex Pistols-gitarist hastet til sykehus",
+      "link": "https://www.vg.no/rampelys/i/9BEkXq/sex-pistols-gitarist-hastet-til-sykehus?utm_medium=rss",
+      "pubDate": "Thu, 17 Dec 2026 00:40:17 GMT"
+    },
     {
       "title": "Vannmagasinene tømmes, uvanlig lave nivåer",
       "link": "https://www.vg.no/nyheter/i/3B6pOX/vannmagasinene-toemmes-uvanlig-lave-nivaaer?utm_medium=rss",
@@ -3379,21 +3376,6 @@
       "title": "Kan bli dobbelt så dyr som Haaland",
       "link": "https://www.vg.no/sport/i/j3zvXq/kan-bli-dobbelt-saa-dyr-som-haaland?utm_medium=rss",
       "pubDate": "Wed, 16 Dec 2026 17:38:50 GMT"
-    },
-    {
-      "title": "Slottet om bilde av dronningen: – Alvorlig inngrep i privatlivet",
-      "link": "https://www.vg.no/rampelys/i/AR3rnj/kongehuset-fikk-medhold-tv4-felt-for-sykehusbilde?utm_medium=rss",
-      "pubDate": "Wed, 16 Dec 2026 16:52:50 GMT"
-    },
-    {
-      "title": "Skipresidenten om makspris: - Definitivt med på ideen",
-      "link": "https://www.vg.no/sport/i/AR3r23/skipresident-roger-finjord-aapner-for-makspris-i-barneidretten-vil-diskutere-barnehagemodell?utm_medium=rss",
-      "pubDate": "Wed, 16 Dec 2026 16:11:47 GMT"
-    },
-    {
-      "title": "Arild Hermstad er kreftfri",
-      "link": "https://www.vg.no/nyheter/i/AR3bxr/arild-hermstad-frisk-fra-kreft?utm_medium=rss",
-      "pubDate": "Wed, 16 Dec 2026 16:03:38 GMT"
     }
   ],
   "guardian": [
@@ -3475,41 +3457,41 @@
     {
       "title": "Australia cyber-attack live updates: Labor tells Australians to ‘shop normally’ as Woolworths CEO hopes online shopping back ‘well before Easter’",
       "link": "https://www.theguardian.com/business/live/2026/dec/17/australian-cyber-attacks-woolworths-online-shopping-ntwnfb",
-      "pubDate": "Wed, 16 Dec 2026 23:43:47 GMT"
+      "pubDate": "Thu, 17 Dec 2026 01:18:47 GMT"
     },
     {
-      "title": "Great Barrier Reef faces severe coral bleaching amid fifth global heat stress event",
-      "link": "https://www.theguardian.com/environment/2026/dec/17/great-barrier-reef-faces-severe-coral-bleaching-amid-fifth-global-heat-stress-event",
-      "pubDate": "Wed, 16 Dec 2026 23:09:10 GMT"
+      "title": "Former US marines pilot Daniel Duggan extradited from Australia to US",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/17/daniel-duggan-extradited-australia-us-former-marines-pilot-ntwnfb",
+      "pubDate": "Thu, 17 Dec 2026 01:11:31 GMT"
     },
     {
-      "title": "Final Victorian election results show Coalition to rely on One Nation, Greens or Labor to pass legislation",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/17/victorian-election-results-final-upper-house-coalition-one-nation-greens-labor-ntwnfb",
-      "pubDate": "Wed, 16 Dec 2026 22:50:11 GMT"
+      "title": "Sam Wood pleads guilty to strangling and assaulting wife Snezana",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/17/sam-wood-pleads-guilty-to-strangling-and-assaulting-his-wife-ntwnfb",
+      "pubDate": "Thu, 17 Dec 2026 01:11:01 GMT"
     },
     {
-      "title": "Elevated metal levels found in blood tests of residents near NSW goldmine, sparking calls for investigation",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/17/elevated-metal-levels-found-in-blood-tests-of-residents-near-nsw-goldmine-sparking-calls-for-investigation",
-      "pubDate": "Wed, 16 Dec 2026 14:00:41 GMT"
+      "title": "Australia cyber-attacks: what we know so far about the wave of data breaches",
+      "link": "https://www.theguardian.com/technology/2026/dec/16/cyber-attacks-in-australia-data-breach-woolworths-hack-who-what-has-been-how-many-companies-hacked-list-today-latest-news-update",
+      "pubDate": "Thu, 17 Dec 2026 00:48:04 GMT"
     },
     {
-      "title": "Cost of giving: games and console prices rise by 20% in past year, ABS finds",
-      "link": "https://www.theguardian.com/business/2026/dec/17/game-console-prices-rise-20-percent-abs-australia",
-      "pubDate": "Wed, 16 Dec 2026 14:00:40 GMT"
+      "title": "Australia’s unemployment rate drops to 4.8%, reversing recent run of job losses",
+      "link": "https://www.theguardian.com/business/2026/dec/17/australia-unemployment-rate-figures-december-economy-jobs-interest-rates-cost-of-living",
+      "pubDate": "Thu, 17 Dec 2026 00:36:27 GMT"
     }
   ],
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-17T00:19:52.759651+00:00"
+      "updated": "2026-12-17T01:27:33.353996+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-17T00:19:53.346055+00:00"
+      "updated": "2026-12-17T01:27:33.800051+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-17T00:19:53.445630+00:00"
+      "updated": "2026-12-17T01:27:33.872336+00:00"
     }
   }
 }
