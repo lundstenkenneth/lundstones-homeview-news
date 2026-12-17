@@ -9,8 +9,8 @@
         "municipality": "Sørreisa",
         "area": "",
         "createdOn": "2026-12-17T11:13:29.4375412+00:00",
-        "updatedOn": "2026-12-17T11:13:29.4375412+00:00",
-        "lastMessageOn": "2026-12-17T11:13:29.4373133+00:00",
+        "updatedOn": "2026-12-17T11:48:46.0846212+00:00",
+        "lastMessageOn": "2026-12-17T11:48:46.0846212+00:00",
         "isActive": true,
         "messages": [
           {
@@ -18,6 +18,24 @@
             "text": "En bil har kjørt av veien på FV86 ved Gottersjorda. Bilen har gått rundt og skal ligge på taket. Fører er ute av bilen og oppegående. Nødetatene er på vei til stedet.",
             "createdOn": "2026-12-17T11:13:29.4373133+00:00",
             "updatedOn": "2026-12-17T11:13:29.4894528+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26z0jv-1",
+            "text": "Fører får tilsyn av lege på nærmeste legekontor. Hun var alene i bilen. FV86 er stengt på stedet.",
+            "createdOn": "2026-12-17T11:29:06.1629841+00:00",
+            "updatedOn": "2026-12-17T11:29:06.1629841+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26z0jv-2",
+            "text": "Bilen ligger helt utenfor veien og blir berget på et senere tidspunkt. Trafikken går som normalt på stedet. Årsaken til utforkjøringen er pr nå ukjent. Det meldes om glatte kjøreforhold på stedet.",
+            "createdOn": "2026-12-17T11:48:46.0846212+00:00",
+            "updatedOn": "2026-12-17T11:48:46.0846212+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -80,38 +98,6 @@
         ]
       },
       {
-        "id": "263jk9",
-        "district": "Troms Politidistrikt",
-        "districtId": 211,
-        "category": "Brann",
-        "municipality": "Nordreisa",
-        "area": "Rotsund",
-        "createdOn": "2026-12-17T10:51:35.1971794+00:00",
-        "updatedOn": "2026-12-17T10:54:24.0798197+00:00",
-        "lastMessageOn": "2026-12-17T10:54:24.0798197+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "263jk9-0",
-            "text": "Brann i en lastebilhenger. Brannvesenet er fremme på stedet og har iverksatt slukking. Vegen er foreløpig stengt på stedet. Ikke meldt om personskader.",
-            "createdOn": "2026-12-17T10:51:35.1969818+00:00",
-            "updatedOn": "2026-12-17T10:51:35.2457483+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "263jk9-1",
-            "text": "Det var åpne flammer i hjulbuene på tilhengeren. Brannvesenet har kontroll på stedet. Tilhengeren er koblet fra trekkvogna. Vi jobber med å få flyttet unna kjøretøyene slik at E6 kan åpnes igjen.",
-            "createdOn": "2026-12-17T10:54:24.0798197+00:00",
-            "updatedOn": "2026-12-17T10:54:24.0798197+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
         "id": "26hmkl",
         "district": "Møre og Romsdal Politidistrikt",
         "districtId": 208,
@@ -128,38 +114,6 @@
             "text": "Politi og ambulanse rykker ut til Vestnes etter melding om trafikkuhell.  Det er melding om en personbil med to personer involvert.  Fremstår ikke til å være alvorlig.  Oppdateres.",
             "createdOn": "2026-12-17T10:52:22.3370181+00:00",
             "updatedOn": "2026-12-17T10:52:22.3874588+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26sdkd",
-        "district": "Agder Politidistrikt",
-        "districtId": 205,
-        "category": "Trafikk",
-        "municipality": "Kristiansand",
-        "area": "Vesterveien",
-        "createdOn": "2026-12-17T10:25:30.7888642+00:00",
-        "updatedOn": "2026-12-17T10:40:53.3848119+00:00",
-        "lastMessageOn": "2026-12-17T10:40:53.3848119+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26sdkd-0",
-            "text": "Nødetatene rykker ut til melding om trafikkulykke på Vesterveien. En lastebil og en personbil skal være involvert. Noe trafikale problemer på stedet. Ikke meldt om alvorlig personskade.",
-            "createdOn": "2026-12-17T10:25:30.7864905+00:00",
-            "updatedOn": "2026-12-17T10:25:30.8412197+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26sdkd-1",
-            "text": "Ingen personskade i ulykken. Fremstår også som mindre materielle skader.",
-            "createdOn": "2026-12-17T10:40:53.3848119+00:00",
-            "updatedOn": "2026-12-17T10:40:53.3848119+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -348,6 +302,120 @@
             "text": "En mann i 20-årene anmeldes for mistanke om å ha kjørt bil i narkotikapåvirket tilstand.",
             "createdOn": "2026-12-17T03:56:29.6430719+00:00",
             "updatedOn": "2026-12-17T03:56:29.6951471+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "263jk9",
+        "district": "Troms Politidistrikt",
+        "districtId": 211,
+        "category": "Brann",
+        "municipality": "Nordreisa",
+        "area": "Rotsund",
+        "createdOn": "2026-12-17T10:51:35.1971794+00:00",
+        "updatedOn": "2026-12-17T11:40:42.2522548+00:00",
+        "lastMessageOn": "2026-12-17T11:40:25.885246+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "263jk9-0",
+            "text": "Brann i en lastebilhenger. Brannvesenet er fremme på stedet og har iverksatt slukking. Vegen er foreløpig stengt på stedet. Ikke meldt om personskader.",
+            "createdOn": "2026-12-17T10:51:35.1969818+00:00",
+            "updatedOn": "2026-12-17T10:51:35.2457483+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "263jk9-1",
+            "text": "Det var åpne flammer i hjulbuene på tilhengeren. Brannvesenet har kontroll på stedet. Tilhengeren er koblet fra trekkvogna. Vi jobber med å få flyttet unna kjøretøyene slik at E6 kan åpnes igjen.",
+            "createdOn": "2026-12-17T10:54:24.0798197+00:00",
+            "updatedOn": "2026-12-17T10:54:24.0798197+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "263jk9-2",
+            "text": "Årsaken til brannen er varmgang i bremsene på tilhengeren. Vi dirigerer trafikken på stedet i påvente av bilberging.",
+            "createdOn": "2026-12-17T11:23:27.539121+00:00",
+            "updatedOn": "2026-12-17T11:23:27.539121+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "263jk9-3",
+            "text": "Tilhengeren står på en busslomme og blir berget på et senere tidspunkt. Trafikken går som normalt på stedet. Nødetatene er ferdige og forlater.",
+            "createdOn": "2026-12-17T11:40:25.885246+00:00",
+            "updatedOn": "2026-12-17T11:40:25.885246+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "2693hl",
+        "district": "Finnmark Politidistrikt",
+        "districtId": 212,
+        "category": "Trafikk",
+        "municipality": "Porsanger",
+        "area": "",
+        "createdOn": "2026-12-17T11:39:03.2241025+00:00",
+        "updatedOn": "2026-12-17T11:39:06.6491984+00:00",
+        "lastMessageOn": "2026-12-17T11:39:03.2238991+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "2693hl-0",
+            "text": "kl. 1025: UP har gjennomført fartskontroll i Lakselv sentrum. Skiltet 60 km/t sone. 1 FF for fart skrevet ut. 70 km/t.",
+            "createdOn": "2026-12-17T11:39:03.2238991+00:00",
+            "updatedOn": "2026-12-17T11:39:03.2731975+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26sdkd",
+        "district": "Agder Politidistrikt",
+        "districtId": 205,
+        "category": "Trafikk",
+        "municipality": "Kristiansand",
+        "area": "Vesterveien",
+        "createdOn": "2026-12-17T10:25:30.7888642+00:00",
+        "updatedOn": "2026-12-17T11:26:53.7026541+00:00",
+        "lastMessageOn": "2026-12-17T11:26:49.431702+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26sdkd-0",
+            "text": "Nødetatene rykker ut til melding om trafikkulykke på Vesterveien. En lastebil og en personbil skal være involvert. Noe trafikale problemer på stedet. Ikke meldt om alvorlig personskade.",
+            "createdOn": "2026-12-17T10:25:30.7864905+00:00",
+            "updatedOn": "2026-12-17T10:25:30.8412197+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26sdkd-1",
+            "text": "Ingen personskade i ulykken. Fremstår også som mindre materielle skader.",
+            "createdOn": "2026-12-17T10:40:53.3848119+00:00",
+            "updatedOn": "2026-12-17T10:40:53.3848119+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26sdkd-2",
+            "text": "Politiet er ferdig på stedet. Opprettes sak på forholdet.",
+            "createdOn": "2026-12-17T11:26:49.431702+00:00",
+            "updatedOn": "2026-12-17T11:26:49.431702+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -3060,34 +3128,21 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "26c4db",
-        "district": "Sør-Øst Politidistrikt",
-        "districtId": 204,
-        "category": "Trafikk",
-        "municipality": "Larvik",
-        "area": "Sørlandske Hovedvei",
-        "createdOn": "2026-12-16T14:14:15.8766688+00:00",
-        "updatedOn": "2026-12-16T14:30:48.7455235+00:00",
-        "lastMessageOn": "2026-12-16T14:14:15.8762296+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26c4db-0",
-            "text": "13:40 UP har hatt fartskontroll i 60-sonen ved Amundrød. Resultat: fire forenklede forelegg. Høyeste målte hastighet: 82 km/t.",
-            "createdOn": "2026-12-16T14:14:15.8762296+00:00",
-            "updatedOn": "2026-12-16T14:14:16.0315524+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
+    {
+      "title": "Pusset opp utleiebolig for fem millioner",
+      "link": "https://www.vg.no/nyheter/i/M51oqJ/moske-i-drammen-pusset-opp-utleiebolig-for-fem-millioner-kroner-forklarte-myndighetene-at-utgifter-var-til-moske?utm_medium=rss",
+      "pubDate": "Thu, 17 Dec 2026 11:44:17 GMT"
+    },
+    {
+      "title": "Trosser NFF-råd: Fortsetter å spille på «doping-granulat»",
+      "link": "https://www.vg.no/sport/i/Oy3pLA/trosser-nff-raad-fortsetter-aa-spille-paa-doping-granulat?utm_medium=rss",
+      "pubDate": "Thu, 17 Dec 2026 11:09:53 GMT"
+    },
     {
       "title": "Erik Follestad tar pause fra «Spårtsklubben»",
       "link": "https://www.vg.no/rampelys/i/oM6ka7/erik-follestad-tar-pause-fra-spaartsklubben?utm_medium=rss",
@@ -3139,7 +3194,7 @@
       "pubDate": "Thu, 17 Dec 2026 09:27:24 GMT"
     },
     {
-      "title": "Fornærmedes mor: – Oppfordret henne til å gjøre det slutt",
+      "title": "Fornærmedes mor: – Hun gråt og gråt",
       "link": "https://www.vg.no/nyheter/i/GPQPm6/fornaermedes-mor-oppfordret-henne-til-aa-gjoere-det-slutt?utm_medium=rss",
       "pubDate": "Thu, 17 Dec 2026 09:21:40 GMT"
     },
@@ -3177,16 +3232,6 @@
       "title": "Norsk tenåring etterforsket for grov voldtekt av jente over nettet – del av voldelig nettsamfunn",
       "link": "https://www.vg.no/nyheter/i/EbwbOa/tenaaring-fra-innlandet-etterforsket-for-grov-voldtekt-i-usa?utm_medium=rss",
       "pubDate": "Thu, 17 Dec 2026 08:06:19 GMT"
-    },
-    {
-      "title": "Ekspert om Trumps Epstein-veto: – Folk kjøper det ikke",
-      "link": "https://www.vg.no/nyheter/i/wd8dQd/ekspert-om-trumps-epstein-veto-folk-kjoeper-det-ikke?utm_medium=rss",
-      "pubDate": "Thu, 17 Dec 2026 07:17:52 GMT"
-    },
-    {
-      "title": "Fjernvarmen tilbake i Oslo etter ledningsbrudd",
-      "link": "https://www.vg.no/nyheter/i/aGWGEO/fjernvarmen-tilbake-i-oslo-etter-ledningsbrudd?utm_medium=rss",
-      "pubDate": "Thu, 17 Dec 2026 07:05:53 GMT"
     }
   ],
   "guardian": [
@@ -3294,15 +3339,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-17T11:15:15.331140+00:00"
+      "updated": "2026-12-17T11:57:55.991467+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-17T11:15:15.887188+00:00"
+      "updated": "2026-12-17T11:57:56.568843+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-17T11:15:16.087626+00:00"
+      "updated": "2026-12-17T11:57:56.622892+00:00"
     }
   }
 }
