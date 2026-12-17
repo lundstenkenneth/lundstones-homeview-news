@@ -2,31 +2,45 @@
   "police": {
     "messageThreads": [
       {
-        "id": "261b36",
-        "district": "Vest Politidistrikt",
-        "districtId": 207,
+        "id": "26ww16",
+        "district": "Nordland Politidistrikt",
+        "districtId": 210,
         "category": "Trafikk",
-        "municipality": "Alver",
-        "area": "Seim",
-        "createdOn": "2026-12-17T17:16:34.2689526+00:00",
-        "updatedOn": "2026-12-17T17:36:35.0454412+00:00",
-        "lastMessageOn": "2026-12-17T17:36:35.0454412+00:00",
+        "municipality": "Rana",
+        "area": "E6/Finneidfjord",
+        "createdOn": "2026-12-17T18:11:53.6732579+00:00",
+        "updatedOn": "2026-12-17T18:11:53.6732579+00:00",
+        "lastMessageOn": "2026-12-17T18:11:53.6730544+00:00",
         "isActive": true,
         "messages": [
           {
-            "id": "261b36-0",
-            "text": "Kl 1801 ble det meldt om mye røykutvikling fra en traktor i Espelandstunnelen på FV57 Lindåsvegen. Det skyldes tekniske problemer med traktoren og ingen brann, det er er eksos som har fylt tunnelen. Den er nå stengt og den må luftes ut før den kan åpnes.",
-            "createdOn": "2026-12-17T17:16:34.2687207+00:00",
-            "updatedOn": "2026-12-17T17:16:34.3183498+00:00",
+            "id": "26ww16-0",
+            "text": "UP har gjennomført  trafikkontroll med laser i 80 sone. Resultat, 4 FF, høyeste hastighet 99 km/t.",
+            "createdOn": "2026-12-17T18:11:53.6730544+00:00",
+            "updatedOn": "2026-12-17T18:11:53.7231526+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
-          },
+          }
+        ]
+      },
+      {
+        "id": "26hs2m",
+        "district": "Agder Politidistrikt",
+        "districtId": 205,
+        "category": "Trafikk",
+        "municipality": "Kvinesdal",
+        "area": "Vatlandstunnelen",
+        "createdOn": "2026-12-17T18:09:22.7329031+00:00",
+        "updatedOn": "2026-12-17T18:09:22.7329031+00:00",
+        "lastMessageOn": "2026-12-17T18:09:22.7327008+00:00",
+        "isActive": true,
+        "messages": [
           {
-            "id": "261b36-1",
-            "text": "Traktor ute, tunnelen åpnes.",
-            "createdOn": "2026-12-17T17:36:35.0454412+00:00",
-            "updatedOn": "2026-12-17T17:36:35.0454412+00:00",
+            "id": "26hs2m-0",
+            "text": "Melding om to steiner som falt ned fra taket i Vatlandstunnelen. Steinene er 40x70 cm store. Veitrafikksentralen er varslet og de har stengt tunnelen. En bil kjørte over steinene og er ikke kjørbar  Ingen personer ble skadet.",
+            "createdOn": "2026-12-17T18:09:22.7327008+00:00",
+            "updatedOn": "2026-12-17T18:09:22.7782713+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -41,8 +55,8 @@
         "municipality": "Karlsøy",
         "area": "Lanes",
         "createdOn": "2026-12-17T17:21:56.5507008+00:00",
-        "updatedOn": "2026-12-17T17:21:56.5507008+00:00",
-        "lastMessageOn": "2026-12-17T17:21:56.5504881+00:00",
+        "updatedOn": "2026-12-17T17:58:33.6458863+00:00",
+        "lastMessageOn": "2026-12-17T17:58:33.6458863+00:00",
         "isActive": true,
         "messages": [
           {
@@ -50,6 +64,61 @@
             "text": "Nødetatene er på vei til Lanes etter melding om en trafikkulykke på Langsundveien utenfor Hansnes. Det skal være en bil involvert. Bilen har havnet på taket utenfor veien. Fører ute av bilen og oppegående. Oppdateres.",
             "createdOn": "2026-12-17T17:21:56.5504881+00:00",
             "updatedOn": "2026-12-17T17:21:56.5987441+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26dg3t-1",
+            "text": "På stedet er det en bil som har kjørt av veien og havnet på taket inn mot en strømstolpe. Denne sikres av brannvesenet mens man venter på strømselskapet. Det skal ikke være snakk om personskader. Fører, en mann i 50-årene, fremstilles på legevakten da man mistenkte ruspåvirket kjøring.",
+            "createdOn": "2026-12-17T17:58:33.6458863+00:00",
+            "updatedOn": "2026-12-17T17:58:33.6458863+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "264n2p",
+        "district": "Øst Politidistrikt",
+        "districtId": 202,
+        "category": "Ulykke",
+        "municipality": "Ullensaker",
+        "area": "Jessheim",
+        "createdOn": "2026-12-17T17:50:06.971453+00:00",
+        "updatedOn": "2026-12-17T17:50:06.971453+00:00",
+        "lastMessageOn": "2026-12-17T17:50:06.9712566+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "264n2p-0",
+            "text": "Melding om mindre trafikkulykke på Trondheimsveien - Kløfta. Nødetatene på vei til stedet,.",
+            "createdOn": "2026-12-17T17:50:06.9712566+00:00",
+            "updatedOn": "2026-12-17T17:50:07.0154232+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26sk2d",
+        "district": "Øst Politidistrikt",
+        "districtId": 202,
+        "category": "Trafikk",
+        "municipality": "Nordre Follo",
+        "area": "Ski",
+        "createdOn": "2026-12-17T17:47:57.0667941+00:00",
+        "updatedOn": "2026-12-17T17:47:57.0667941+00:00",
+        "lastMessageOn": "2026-12-17T17:47:57.0661003+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26sk2d-0",
+            "text": "Politiet har kontroll på kjøretøy der fører har kjørt på flere parkeringsautomater ved Ski jernbanestasjon.",
+            "createdOn": "2026-12-17T17:47:57.0661003+00:00",
+            "updatedOn": "2026-12-17T17:47:57.116667+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -82,29 +151,6 @@
             "text": "Politiet har pågrepet en person på fjellet.  Settes i arrest og politiet etterforsker saken med betydelig ressurspådrag.",
             "createdOn": "2026-12-17T17:07:48.301989+00:00",
             "updatedOn": "2026-12-17T17:07:48.301989+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26mz4t",
-        "district": "Nordland Politidistrikt",
-        "districtId": 210,
-        "category": "Trafikk",
-        "municipality": "Sortland",
-        "area": "Krysset Stamnesveien/Reinsnesveien",
-        "createdOn": "2026-12-17T16:36:42.3503335+00:00",
-        "updatedOn": "2026-12-17T16:36:42.3503335+00:00",
-        "lastMessageOn": "2026-12-17T16:36:42.3500556+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26mz4t-0",
-            "text": "Kl 1530 fikk politiet flere tips fra publikum om en bil som kjørte uaktsomt og vinglete. Politiet fikk kontroll på bilen og fører var ruspåvirket. Bevissikring gjennomført, førerkort beslaglagt og sak opprettet.",
-            "createdOn": "2026-12-17T16:36:42.3500556+00:00",
-            "updatedOn": "2026-12-17T16:36:42.3997964+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -233,29 +279,6 @@
             "text": "BRV har funnet brannårsaken. Pose med akse som har blitt lagt i garasjeanlegget.",
             "createdOn": "2026-12-17T15:09:44.1241632+00:00",
             "updatedOn": "2026-12-17T15:09:44.1241632+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26zl8j",
-        "district": "Nordland Politidistrikt",
-        "districtId": 210,
-        "category": "Trafikk",
-        "municipality": "Rana",
-        "area": "Selfors",
-        "createdOn": "2026-12-17T14:54:52.6910993+00:00",
-        "updatedOn": "2026-12-17T14:54:52.6910993+00:00",
-        "lastMessageOn": "2026-12-17T14:54:52.6908917+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26zl8j-0",
-            "text": "UP har gjennomført trafikkontroll med laser i 50 sone. Resultat, 7 FF, høyeste hastighet 65 km/t.",
-            "createdOn": "2026-12-17T14:54:52.6908917+00:00",
-            "updatedOn": "2026-12-17T14:54:52.749358+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -529,6 +552,38 @@
         ]
       },
       {
+        "id": "261b36",
+        "district": "Vest Politidistrikt",
+        "districtId": 207,
+        "category": "Trafikk",
+        "municipality": "Alver",
+        "area": "Seim",
+        "createdOn": "2026-12-17T17:16:34.2689526+00:00",
+        "updatedOn": "2026-12-17T17:52:49.016367+00:00",
+        "lastMessageOn": "2026-12-17T17:36:35.0454412+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "261b36-0",
+            "text": "Kl 1801 ble det meldt om mye røykutvikling fra en traktor i Espelandstunnelen på FV57 Lindåsvegen. Det skyldes tekniske problemer med traktoren og ingen brann, det er er eksos som har fylt tunnelen. Den er nå stengt og den må luftes ut før den kan åpnes.",
+            "createdOn": "2026-12-17T17:16:34.2687207+00:00",
+            "updatedOn": "2026-12-17T17:16:34.3183498+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "261b36-1",
+            "text": "Traktor ute, tunnelen åpnes.",
+            "createdOn": "2026-12-17T17:36:35.0454412+00:00",
+            "updatedOn": "2026-12-17T17:36:35.0454412+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "26xr5m",
         "district": "Oslo Politidistrikt",
         "districtId": 201,
@@ -659,6 +714,29 @@
             "text": "Politiet er i kontakt med eier av båten som kom gående til stedet. Ingen personer har vært i vannet, samtlige ressurser avslutter på stedet.",
             "createdOn": "2026-12-17T16:58:36.9191592+00:00",
             "updatedOn": "2026-12-17T16:58:36.9191592+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26mz4t",
+        "district": "Nordland Politidistrikt",
+        "districtId": 210,
+        "category": "Trafikk",
+        "municipality": "Sortland",
+        "area": "Krysset Stamnesveien/Reinsnesveien",
+        "createdOn": "2026-12-17T16:36:42.3503335+00:00",
+        "updatedOn": "2026-12-17T18:11:59.8965025+00:00",
+        "lastMessageOn": "2026-12-17T16:36:42.3500556+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26mz4t-0",
+            "text": "Kl 1530 fikk politiet flere tips fra publikum om en bil som kjørte uaktsomt og vinglete. Politiet fikk kontroll på bilen og fører var ruspåvirket. Bevissikring gjennomført, førerkort beslaglagt og sak opprettet.",
+            "createdOn": "2026-12-17T16:36:42.3500556+00:00",
+            "updatedOn": "2026-12-17T16:36:42.3997964+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -1119,6 +1197,29 @@
             "text": "Bilberger er på stedet.",
             "createdOn": "2026-12-17T14:55:14.028298+00:00",
             "updatedOn": "2026-12-17T14:55:14.028298+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26zl8j",
+        "district": "Nordland Politidistrikt",
+        "districtId": 210,
+        "category": "Trafikk",
+        "municipality": "Rana",
+        "area": "Selfors",
+        "createdOn": "2026-12-17T14:54:52.6910993+00:00",
+        "updatedOn": "2026-12-17T18:06:16.5803827+00:00",
+        "lastMessageOn": "2026-12-17T14:54:52.6908917+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26zl8j-0",
+            "text": "UP har gjennomført trafikkontroll med laser i 50 sone. Resultat, 7 FF, høyeste hastighet 65 km/t.",
+            "createdOn": "2026-12-17T14:54:52.6908917+00:00",
+            "updatedOn": "2026-12-17T14:54:52.749358+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -3081,98 +3182,6 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "263c0x",
-        "district": "Sør-Øst Politidistrikt",
-        "districtId": 204,
-        "category": "Ro og orden",
-        "municipality": "Drammen",
-        "area": "Bragernes",
-        "createdOn": "2026-12-16T23:19:00.6991743+00:00",
-        "updatedOn": "2026-12-16T23:22:46.2637623+00:00",
-        "lastMessageOn": "2026-12-16T23:19:00.6989674+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "263c0x-0",
-            "text": "kl 23:56 - Vektere ved et utested kontaktet en politipatrulje da de hadde en kranglete beruset gjest som var til sjenanse. Involvert mann i 30 årene ble bortvist fra sentrum av politipatruljen.",
-            "createdOn": "2026-12-16T23:19:00.6989674+00:00",
-            "updatedOn": "2026-12-16T23:19:00.7508177+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26s80c",
-        "district": "Innlandet Politidistrikt",
-        "districtId": 203,
-        "category": "Trafikk",
-        "municipality": "Lunner",
-        "area": "Rv.4, Volla.",
-        "createdOn": "2026-12-16T22:37:10.8383186+00:00",
-        "updatedOn": "2026-12-16T23:42:57.4907376+00:00",
-        "lastMessageOn": "2026-12-16T22:37:10.8380821+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26s80c-0",
-            "text": "Kl. 2257: Trafikkulykke. En personbil har kommet ut i feil kjøreretning på motorveg. Truffet en brøytebil. Fører, en dame i 20-årene, fremstår uskadd, men tas med av helse for nærmere sjekk. Forholdet anmeldes og førerkortet er beslaglagt.",
-            "createdOn": "2026-12-16T22:37:10.8380821+00:00",
-            "updatedOn": "2026-12-16T22:37:10.9083089+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26d41s",
-        "district": "Sør-Vest Politidistrikt",
-        "districtId": 206,
-        "category": "Trafikk",
-        "municipality": "Stord",
-        "area": "",
-        "createdOn": "2026-12-16T22:33:06.3393258+00:00",
-        "updatedOn": "2026-12-16T22:33:19.7000144+00:00",
-        "lastMessageOn": "2026-12-16T22:33:06.3391296+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26d41s-0",
-            "text": "Trafikkontroll gjennomført av UP på E39 ved Grov.\nEtter gjennomført kontroll er seks sjåfører ilagt forenklet forelegg for høy fart. I tillegg har en sjåfør fått førerkortet sitt beslaglagt på grunn av for mange prikker.\nHøyeste hastighet 110 km/t i 80 sone.",
-            "createdOn": "2026-12-16T22:33:06.3391296+00:00",
-            "updatedOn": "2026-12-16T22:33:06.3866216+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "261114",
-        "district": "Sør-Vest Politidistrikt",
-        "districtId": 206,
-        "category": "Trafikk",
-        "municipality": "Vindafjord",
-        "area": "Sør For Ølensvåg",
-        "createdOn": "2026-12-16T22:30:06.7497997+00:00",
-        "updatedOn": "2026-12-16T22:30:14.8432649+00:00",
-        "lastMessageOn": "2026-12-16T22:30:06.7495855+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "261114-0",
-            "text": "Like før kl 2300 ble en bil målt til 83 km/t i 60 sone, på E134 - Haukelivegen, av en UP-patrulje. Sjåføren, en mann i 30 årene, har fått førerkortet beslaglagt på grunn av for mange prikker. \nSak opprettet.",
-            "createdOn": "2026-12-16T22:30:06.7495855+00:00",
-            "updatedOn": "2026-12-16T22:30:06.7943137+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
@@ -3306,14 +3315,14 @@
       "pubDate": "Mon, 14 Dec 2026 13:33:39 GMT"
     },
     {
+      "title": "Maduro’s lawyer urges US judge to grant ousted Venezuelan president immunity",
+      "link": "https://www.theguardian.com/world/2026/dec/17/nicolas-maduro-venezuela-immunity-court",
+      "pubDate": "Thu, 17 Dec 2026 17:52:54 GMT"
+    },
+    {
       "title": "Mark Carney fined C$100 for failing to disclose friendship with Telesat CEO",
       "link": "https://www.theguardian.com/world/2026/dec/17/mark-carney-100-dollars-fine-telesat-friendship",
       "pubDate": "Thu, 17 Dec 2026 16:38:44 GMT"
-    },
-    {
-      "title": "Venezuela’s Nicolás Maduro returns to US court to press immunity claim",
-      "link": "https://www.theguardian.com/world/2026/dec/17/nicolas-maduro-venezuela-immunity-court",
-      "pubDate": "Thu, 17 Dec 2026 13:24:54 GMT"
     },
     {
       "title": "‘Demonic activity is alive and well’: the exorcists of the Caribbean",
@@ -3384,15 +3393,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-17T17:38:11.271315+00:00"
+      "updated": "2026-12-17T18:20:18.727187+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-17T17:38:11.769530+00:00"
+      "updated": "2026-12-17T18:20:19.310282+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-17T17:38:11.795209+00:00"
+      "updated": "2026-12-17T18:20:19.337396+00:00"
     }
   }
 }
