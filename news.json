@@ -2,6 +2,93 @@
   "police": {
     "messageThreads": [
       {
+        "id": "260bht",
+        "district": "Sør-Vest Politidistrikt",
+        "districtId": 206,
+        "category": "Brann",
+        "municipality": "Stavanger",
+        "area": "Storhaug",
+        "createdOn": "2026-12-17T12:03:06.5608638+00:00",
+        "updatedOn": "2026-12-17T12:22:49.2208656+00:00",
+        "lastMessageOn": "2026-12-17T12:22:49.2208656+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "260bht-0",
+            "text": "Nødetatene rykker ut til brann i garasje på Storhaug. Høy spredningsfare. Oppdateres.",
+            "createdOn": "2026-12-17T12:03:06.5605855+00:00",
+            "updatedOn": "2026-12-17T12:03:06.6116033+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "260bht-1",
+            "text": "Politiet er på stedet med flere ressurser. Det er kontroll på brannen. Alle i bygget er evakuert og uskadd. Trafikken ved Figgjogata er foreløpig stengt.",
+            "createdOn": "2026-12-17T12:09:40.8602575+00:00",
+            "updatedOn": "2026-12-17T12:09:40.8602575+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "260bht-2",
+            "text": "Det har brent i en sparkesykkel inni garasjen. Ingen spredning til nærliggende bygg. Ingen har fått i seg røyk. Det foregår politiarbeid på stedet.",
+            "createdOn": "2026-12-17T12:22:49.2208656+00:00",
+            "updatedOn": "2026-12-17T12:22:49.2208656+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26rkgc",
+        "district": "Finnmark Politidistrikt",
+        "districtId": 212,
+        "category": "Voldshendelse",
+        "municipality": "Kautokeino",
+        "area": "",
+        "createdOn": "2026-12-17T12:14:22.7771138+00:00",
+        "updatedOn": "2026-12-17T12:14:22.7771138+00:00",
+        "lastMessageOn": "2026-12-17T12:14:22.7768977+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26rkgc-0",
+            "text": "kl. 1101: melding om knivstikking i området Skoavnnjevàrri, Sørvest av Kautokeino. Det er en reindriftutøver som har stukket en annen reindriftutøver med kniv i forbindelse med reindrifta. Fornærmede skal ikke være skadd da kniven er gått gjennom klærne og ikke gjennom huden. Politiet rykker ut fra Alta og Kautokeino med ressurser i saken. Det skal være en gjerningsperson som er i drift på skuter i området.",
+            "createdOn": "2026-12-17T12:14:22.7768977+00:00",
+            "updatedOn": "2026-12-17T12:14:22.8325813+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26cfgd",
+        "district": "Innlandet Politidistrikt",
+        "districtId": 203,
+        "category": "Trafikk",
+        "municipality": "Nord-Odal",
+        "area": "Sand",
+        "createdOn": "2026-12-17T12:10:02.1423447+00:00",
+        "updatedOn": "2026-12-17T12:10:02.1423447+00:00",
+        "lastMessageOn": "2026-12-17T12:10:02.1415913+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26cfgd-0",
+            "text": "En bilfører uten gyldig førerkort stanset etter fartsovertredelse. Sjåfør mistenktes også for ruspåvirket kjøring.  Sjåfør fremstilt for bevissikring og er anmeldt for forholdene.",
+            "createdOn": "2026-12-17T12:10:02.1415913+00:00",
+            "updatedOn": "2026-12-17T12:10:02.1922563+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "26z0jv",
         "district": "Troms Politidistrikt",
         "districtId": 211,
@@ -68,52 +155,6 @@
             "text": "nødetatene er på stedet. Det kommer røyk ut fra adressen. Brann går i gang med undersøkelser i saken. Politiet er i kontakt med eier av boligen. Det skal ikke være personell i boligen.",
             "createdOn": "2026-12-17T11:09:35.747477+00:00",
             "updatedOn": "2026-12-17T11:09:35.747477+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "266vjs",
-        "district": "Sør-Vest Politidistrikt",
-        "districtId": 206,
-        "category": "Trafikk",
-        "municipality": "Vindafjord",
-        "area": "Sandeid",
-        "createdOn": "2026-12-17T11:06:03.9568024+00:00",
-        "updatedOn": "2026-12-17T11:06:03.9568024+00:00",
-        "lastMessageOn": "2026-12-17T11:06:03.9565947+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "266vjs-0",
-            "text": "Nødetatene rykker ut til trafikkulykke med enslig kjøretøy. Ingen trafikale problemer. Oppdateres.",
-            "createdOn": "2026-12-17T11:06:03.9565947+00:00",
-            "updatedOn": "2026-12-17T11:06:04.1769497+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26hmkl",
-        "district": "Møre og Romsdal Politidistrikt",
-        "districtId": 208,
-        "category": "Trafikk",
-        "municipality": "Vestnes",
-        "area": "",
-        "createdOn": "2026-12-17T10:52:22.3378711+00:00",
-        "updatedOn": "2026-12-17T10:52:22.3378711+00:00",
-        "lastMessageOn": "2026-12-17T10:52:22.3370181+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26hmkl-0",
-            "text": "Politi og ambulanse rykker ut til Vestnes etter melding om trafikkuhell.  Det er melding om en personbil med to personer involvert.  Fremstår ikke til å være alvorlig.  Oppdateres.",
-            "createdOn": "2026-12-17T10:52:22.3370181+00:00",
-            "updatedOn": "2026-12-17T10:52:22.3874588+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -309,6 +350,157 @@
         ]
       },
       {
+        "id": "26grf5",
+        "district": "Vest Politidistrikt",
+        "districtId": 207,
+        "category": "Trafikk",
+        "municipality": "Bergen",
+        "area": "Vadmyrveien     Bergen Vest",
+        "createdOn": "2026-12-17T12:51:15.1518114+00:00",
+        "updatedOn": "2026-12-17T12:51:41.1908768+00:00",
+        "lastMessageOn": "2026-12-17T12:51:15.1515481+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26grf5-0",
+            "text": "Kl. 1215-1345:  Utrykningspolitiet gjennomført fartskontroll i 30-sonen.   11 forenklede forelegg. Høyeste fart av disse målt til 49 km/t.  +  1  beslag av førerkort etter måling i 57 km/t.",
+            "createdOn": "2026-12-17T12:51:15.1515481+00:00",
+            "updatedOn": "2026-12-17T12:51:15.2434445+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "262ngl",
+        "district": "Vest Politidistrikt",
+        "districtId": 207,
+        "category": "Trafikk",
+        "municipality": "Bergen",
+        "area": "Kjøkkelvikvegen    Bergen Vest",
+        "createdOn": "2026-12-17T12:40:10.9854494+00:00",
+        "updatedOn": "2026-12-17T12:40:27.3902088+00:00",
+        "lastMessageOn": "2026-12-17T12:40:10.9851931+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "262ngl-0",
+            "text": "Kl. 1220-1330: Utrykningspolitiet gjennomført fartskontroll på fv. 5208, Kjøkkelvikveien - 40-sone.    5 forenklede forelegg. Høyeste av disse målt til 60 km/t.   +  1 beslag av førerkort etter måling i 71 km/t.",
+            "createdOn": "2026-12-17T12:40:10.9851931+00:00",
+            "updatedOn": "2026-12-17T12:40:11.0539489+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "266vjs",
+        "district": "Sør-Vest Politidistrikt",
+        "districtId": 206,
+        "category": "Trafikk",
+        "municipality": "Vindafjord",
+        "area": "Sandeid",
+        "createdOn": "2026-12-17T11:06:03.9568024+00:00",
+        "updatedOn": "2026-12-17T12:24:12.4900375+00:00",
+        "lastMessageOn": "2026-12-17T12:24:08.9795705+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "266vjs-0",
+            "text": "Nødetatene rykker ut til trafikkulykke med enslig kjøretøy. Ingen trafikale problemer. Oppdateres.",
+            "createdOn": "2026-12-17T11:06:03.9565947+00:00",
+            "updatedOn": "2026-12-17T11:06:04.1769497+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "266vjs-1",
+            "text": "Politiet er på stedet og melder om at et enslig kjøretøy har truffet en gjenstand. Fører er tilsett av helse og er fraktet til legevakten. Bilberger er på vei.",
+            "createdOn": "2026-12-17T12:08:09.5622865+00:00",
+            "updatedOn": "2026-12-17T12:08:09.5622865+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "266vjs-2",
+            "text": "Politiet oppretter sak på forholdet.",
+            "createdOn": "2026-12-17T12:24:08.9795705+00:00",
+            "updatedOn": "2026-12-17T12:24:08.9795705+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26n7h5",
+        "district": "Sør-Øst Politidistrikt",
+        "districtId": 204,
+        "category": "Redning",
+        "municipality": "Drammen",
+        "area": "Kiwi Øvre Storgate",
+        "createdOn": "2026-12-17T11:59:44.2206965+00:00",
+        "updatedOn": "2026-12-17T12:01:46.6614414+00:00",
+        "lastMessageOn": "2026-12-17T12:01:09.1311436+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26n7h5-0",
+            "text": "Klokken 1250:\n\nPolitiet leter etter en eldre herremann i området.\n\nBeskrivelse:\n\nNorsk mann\n\n72 år\n\nKort hår\n\nLitt skjegg\n\nGrønn og brun jakke\n\nOlabukse\n\nVed observasjon ta kontakt med politiet på 02800.",
+            "createdOn": "2026-12-17T11:59:44.220401+00:00",
+            "updatedOn": "2026-12-17T11:59:44.3053953+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26n7h5-1",
+            "text": "Klokken 1300:\n\nPolitiet har kontroll på savnede.",
+            "createdOn": "2026-12-17T12:01:09.1311436+00:00",
+            "updatedOn": "2026-12-17T12:01:09.1311436+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26hmkl",
+        "district": "Møre og Romsdal Politidistrikt",
+        "districtId": 208,
+        "category": "Trafikk",
+        "municipality": "Vestnes",
+        "area": "",
+        "createdOn": "2026-12-17T10:52:22.3378711+00:00",
+        "updatedOn": "2026-12-17T12:01:09.3891296+00:00",
+        "lastMessageOn": "2026-12-17T12:00:34.2091782+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26hmkl-0",
+            "text": "Politi og ambulanse rykker ut til Vestnes etter melding om trafikkuhell.  Det er melding om en personbil med to personer involvert.  Fremstår ikke til å være alvorlig.  Oppdateres.",
+            "createdOn": "2026-12-17T10:52:22.3370181+00:00",
+            "updatedOn": "2026-12-17T10:52:22.3874588+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26hmkl-1",
+            "text": "Politiet er på stedet.  Det er ikke meldt om personskader.  Det er skader på en lyktestolpe.   Entreprenør er på stedet for å utbedre skadene på lyktestolpen. Bergingsbil har også tatt med seg bilen.  Det blir opprettet sak på forholdet.  Ingen mistanke om ruspåvirket kjøring.",
+            "createdOn": "2026-12-17T12:00:34.2091782+00:00",
+            "updatedOn": "2026-12-17T12:00:34.2091782+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "263jk9",
         "district": "Troms Politidistrikt",
         "districtId": 211,
@@ -430,7 +622,7 @@
         "municipality": "Moss",
         "area": "E6, Årvoll",
         "createdOn": "2026-12-17T10:04:30.2624352+00:00",
-        "updatedOn": "2026-12-17T11:08:14.003276+00:00",
+        "updatedOn": "2026-12-17T12:04:59.801723+00:00",
         "lastMessageOn": "2026-12-17T11:08:10.5520273+00:00",
         "isActive": false,
         "messages": [
@@ -2972,167 +3164,36 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "267b4b",
-        "district": "Innlandet Politidistrikt",
-        "districtId": 203,
-        "category": "Trafikk",
-        "municipality": "Åsnes",
-        "area": "Flisa",
-        "createdOn": "2026-12-16T14:47:34.6286817+00:00",
-        "updatedOn": "2026-12-16T14:51:23.3928466+00:00",
-        "lastMessageOn": "2026-12-16T14:47:34.6284714+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "267b4b-0",
-            "text": "Kl 1430, mann i 30 årene, mistenkt for bilkjøring i ruspåvirket tilstand, uten å inneha gyldig førerkort. Blodprøve sikret, sak opprettet.",
-            "createdOn": "2026-12-16T14:47:34.6284714+00:00",
-            "updatedOn": "2026-12-16T14:47:34.7185093+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26tkcr",
-        "district": "Nordland Politidistrikt",
-        "districtId": 210,
-        "category": "Trafikk",
-        "municipality": "Sortland",
-        "area": "Frøskeland",
-        "createdOn": "2026-12-16T14:30:55.4676135+00:00",
-        "updatedOn": "2026-12-16T14:42:28.3018671+00:00",
-        "lastMessageOn": "2026-12-16T14:41:52.56241+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26tkcr-0",
-            "text": "Kl 1434: Politiet har rykket ut til Frøskeland etter melding om trafikkulykke mellom personbil og betongbil.\nDet ble ikke meldt om alvorlige personskader og at alle var kommet seg ut av bilene.\nDet skal ha vært 3 personer i taxien og 1 person i betongbilen.\nKl 1453: politiet er på stedet og hendelsen har skjedd like ved betongfabrikken.\nAlle personer framstår som uskadd, men en person klager på smerter i nakke/hals.\nAmbulansen er på stedet og tilser de involverte.\n3 personer tas med til legevakt for videre sjekk.",
-            "createdOn": "2026-12-16T14:30:55.4671804+00:00",
-            "updatedOn": "2026-12-16T14:30:55.5319673+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26tkcr-1",
-            "text": "Det er personbilen som har kommet fra Myre og ikke vært oppmerksom på at betongbilen har bremset og kollidert med denne. \nDet er besluttet beslag i førerkort til fører av personbilen.\nNoen materielle skader på personbilen og fører fikser md berging selv.\nIngen mistanke om ruspåvirket kjøring.\n\nSak opprettes.",
-            "createdOn": "2026-12-16T14:41:52.56241+00:00",
-            "updatedOn": "2026-12-16T14:41:52.56241+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "264ncb",
-        "district": "Troms Politidistrikt",
-        "districtId": 211,
-        "category": "Trafikk",
-        "municipality": "Tromsø",
-        "area": "Jekta",
-        "createdOn": "2026-12-16T14:34:07.0321337+00:00",
-        "updatedOn": "2026-12-16T14:34:09.1522333+00:00",
-        "lastMessageOn": "2026-12-16T14:34:07.0319322+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "264ncb-0",
-            "text": "Utrykningspolitiet stanset en mann i 80 årene etter tips om at vedkommende var ute og kjørte bil uten å inneha gyldig førerkort. Sak opprettes.",
-            "createdOn": "2026-12-16T14:34:07.0319322+00:00",
-            "updatedOn": "2026-12-16T14:34:07.0766891+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "268vfk",
-        "district": "Sør-Øst Politidistrikt",
-        "districtId": 204,
-        "category": "Trafikk",
-        "municipality": "Gol",
-        "area": "Hemsedalsvegen",
-        "createdOn": "2026-12-16T14:06:50.5527247+00:00",
-        "updatedOn": "2026-12-16T14:30:41.3060649+00:00",
-        "lastMessageOn": "2026-12-16T14:30:36.6738172+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "268vfk-0",
-            "text": "14:20 Nødetatene er på stedet etter melding om utforkjøring. En bil med to personer involvert. Trolig ingen personskade. Bilfører er en kvinne i 80-åra og passasjer er en mann i 90-åra. Begge blir tilsett av ambulansepersonell. Trafikken blir dirigert forbi ulykkesstedet i ett kjørefelt. Bilberger er varslet og på vei.",
-            "createdOn": "2026-12-16T14:06:50.5525233+00:00",
-            "updatedOn": "2026-12-16T14:06:50.597279+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "268vfk-2",
-            "text": "Politiet er ferdige på stedet. Sak opprettes.",
-            "createdOn": "2026-12-16T14:30:36.6738172+00:00",
-            "updatedOn": "2026-12-16T14:30:36.6738172+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "262cdk",
-        "district": "Sør-Øst Politidistrikt",
-        "districtId": 204,
-        "category": "Trafikk",
-        "municipality": "Tønsberg",
-        "area": "Stoltenbergs Gate",
-        "createdOn": "2026-12-16T14:19:08.0726511+00:00",
-        "updatedOn": "2026-12-16T14:30:52.3636829+00:00",
-        "lastMessageOn": "2026-12-16T14:19:08.0724426+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "262cdk-0",
-            "text": "14:55 UP har hatt adferdskontroll på stedet. Resultat: syv forenklede forelegg for ulovlig bruk av håndholdt mobiltelefon.",
-            "createdOn": "2026-12-16T14:19:08.0724426+00:00",
-            "updatedOn": "2026-12-16T14:19:08.1311558+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26q7dl",
-        "district": "Sør-Øst Politidistrikt",
-        "districtId": 204,
-        "category": "Trafikk",
-        "municipality": "Tønsberg",
-        "area": "Træleborgveien",
-        "createdOn": "2026-12-16T14:17:41.0727465+00:00",
-        "updatedOn": "2026-12-16T14:30:50.7645987+00:00",
-        "lastMessageOn": "2026-12-16T14:17:41.0725402+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26q7dl-0",
-            "text": "13:30 UP-patrulje stanset mannlig bilist i 30-åra for kontroll. Han hadde ikke gyldig førerkort og det er mistanke om ruskjøring. Fremstilt for blodprøve og sak opprettes.",
-            "createdOn": "2026-12-16T14:17:41.0725402+00:00",
-            "updatedOn": "2026-12-16T14:17:41.1236033+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
+    {
+      "title": "Mattilsynet: Fryste tyttebær kan være årsak til norovirusutbrudd",
+      "link": "https://www.vg.no/nyheter/i/Br3yMw/bama-trukker-tilbake-fryste-tyttebaer-mistenker-norovirusutbrudd?utm_medium=rss",
+      "pubDate": "Thu, 17 Dec 2026 12:41:00 GMT"
+    },
+    {
+      "title": "FHI tror influensatoppen kan være nådd",
+      "link": "https://www.vg.no/nyheter/i/pMpnQo/fhi-tror-influensatoppen-kan-vaere-naadd?utm_medium=rss",
+      "pubDate": "Thu, 17 Dec 2026 12:27:02 GMT"
+    },
+    {
+      "title": "Napoli-stjernen beklager etter håndgemeng: – Uprofesjonelt",
+      "link": "https://www.vg.no/sport/i/JnE62J/mctominay-beklager-oppfoerselen-i-napoli-fiorentina?utm_medium=rss",
+      "pubDate": "Thu, 17 Dec 2026 12:20:10 GMT"
+    },
+    {
+      "title": "Spesialenheten henlegger fire saker etter påstander om at politiet ikke grep inn overfor Høiby",
+      "link": "https://www.vg.no/nyheter/i/qORvR0/spesialenheten-har-vurdert-paastander-om-manglende-inngripen-mot-marius-borg-hoeiby?utm_medium=rss",
+      "pubDate": "Thu, 17 Dec 2026 12:19:28 GMT"
+    },
+    {
+      "title": "Reindriftsutøver stakk kollega med kniv i Kautokeino – rømte på snøscooter",
+      "link": "https://www.vg.no/nyheter/i/lMzM8k/knivstikking-i-finnmark?utm_medium=rss",
+      "pubDate": "Thu, 17 Dec 2026 12:18:13 GMT"
+    },
     {
       "title": "Pusset opp utleiebolig for fem millioner",
       "link": "https://www.vg.no/nyheter/i/M51oqJ/moske-i-drammen-pusset-opp-utleiebolig-for-fem-millioner-kroner-forklarte-myndighetene-at-utgifter-var-til-moske?utm_medium=rss",
@@ -3207,31 +3268,6 @@
       "title": "Etter rekordstor fangeutveksling: Venter 700 nye fanger hjem før nyttår",
       "link": "https://www.vg.no/nyheter/i/ezPaPK/ukraina-venter-700-nye-fanger-hjem-foer-nyttaar?utm_medium=rss",
       "pubDate": "Thu, 17 Dec 2026 09:00:27 GMT"
-    },
-    {
-      "title": "Alene i julen: - Blir enda vanskeligere 24. desember",
-      "link": "https://www.vg.no/nyheter/i/1vBxKX/jul-for-ensomme-her-kan-du-feire-jul?utm_medium=rss",
-      "pubDate": "Thu, 17 Dec 2026 08:54:34 GMT"
-    },
-    {
-      "title": "Rentemøte - blir det renteøkning før jul?",
-      "link": "https://www.vg.no/nyheter/i/9BEBwE/rentemoete-blir-det-renteoekning-foer-jul?utm_medium=rss",
-      "pubDate": "Thu, 17 Dec 2026 08:25:44 GMT"
-    },
-    {
-      "title": "AFP: Tidligere PL-stjerne dopingdømt",
-      "link": "https://www.vg.no/sport/i/Lo1ovP/jorginho-utestengt-i-fire-maaneder-for-doping?utm_medium=rss",
-      "pubDate": "Thu, 17 Dec 2026 08:15:08 GMT"
-    },
-    {
-      "title": "Røykutvikling i militærfly på Evenes: Passasjerer evakuert",
-      "link": "https://www.vg.no/nyheter/i/8PBPrA/roeykutvikling-i-militaerfly-paa-evenes-passasjerer-evakueres?utm_medium=rss",
-      "pubDate": "Thu, 17 Dec 2026 08:12:09 GMT"
-    },
-    {
-      "title": "Norsk tenåring etterforsket for grov voldtekt av jente over nettet – del av voldelig nettsamfunn",
-      "link": "https://www.vg.no/nyheter/i/EbwbOa/tenaaring-fra-innlandet-etterforsket-for-grov-voldtekt-i-usa?utm_medium=rss",
-      "pubDate": "Thu, 17 Dec 2026 08:06:19 GMT"
     }
   ],
   "guardian": [
@@ -3339,15 +3375,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-17T11:57:55.991467+00:00"
+      "updated": "2026-12-17T12:52:46.259680+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-17T11:57:56.568843+00:00"
+      "updated": "2026-12-17T12:52:46.950375+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-17T11:57:56.622892+00:00"
+      "updated": "2026-12-17T12:52:47.035871+00:00"
     }
   }
 }
