@@ -2,22 +2,40 @@
   "police": {
     "messageThreads": [
       {
-        "id": "26ww16",
+        "id": "26g4dv",
         "district": "Nordland Politidistrikt",
         "districtId": 210,
-        "category": "Trafikk",
+        "category": "Brann",
         "municipality": "Rana",
-        "area": "E6/Finneidfjord",
-        "createdOn": "2026-12-17T18:11:53.6732579+00:00",
-        "updatedOn": "2026-12-17T18:11:53.6732579+00:00",
-        "lastMessageOn": "2026-12-17T18:11:53.6730544+00:00",
+        "area": "Grubhei",
+        "createdOn": "2026-12-17T18:39:09.3845174+00:00",
+        "updatedOn": "2026-12-17T19:04:52.7116583+00:00",
+        "lastMessageOn": "2026-12-17T19:04:52.7116583+00:00",
         "isActive": true,
         "messages": [
           {
-            "id": "26ww16-0",
-            "text": "UP har gjennomført  trafikkontroll med laser i 80 sone. Resultat, 4 FF, høyeste hastighet 99 km/t.",
-            "createdOn": "2026-12-17T18:11:53.6730544+00:00",
-            "updatedOn": "2026-12-17T18:11:53.7231526+00:00",
+            "id": "26g4dv-0",
+            "text": "Melding om brann i kjøretøy. Nødetater på vei til stedet.",
+            "createdOn": "2026-12-17T18:39:09.3842691+00:00",
+            "updatedOn": "2026-12-17T18:39:09.7116081+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26g4dv-2",
+            "text": "Nødetater er fremme på stedet. Kjøretøyet er overtent. Det er en bergingsbil som brenner og det er fare for spredning til andre biler som er parkert på samme område. Bilene står på et område med flere verksteder. Per nå er det ikke meldt om personskade og ingen er evakuert.",
+            "createdOn": "2026-12-17T18:48:47.3691747+00:00",
+            "updatedOn": "2026-12-17T18:48:47.3691747+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26g4dv-3",
+            "text": "Brannmannskaper jobber fortsatt med å slukke brannen. Det er per nå ikke fare for spredning til andre biler i området.",
+            "createdOn": "2026-12-17T19:04:52.7116583+00:00",
+            "updatedOn": "2026-12-17T19:04:52.7116583+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -25,22 +43,40 @@
         ]
       },
       {
-        "id": "26hs2m",
-        "district": "Agder Politidistrikt",
-        "districtId": 205,
-        "category": "Trafikk",
-        "municipality": "Kvinesdal",
-        "area": "Vatlandstunnelen",
-        "createdOn": "2026-12-17T18:09:22.7329031+00:00",
-        "updatedOn": "2026-12-17T18:09:22.7329031+00:00",
-        "lastMessageOn": "2026-12-17T18:09:22.7327008+00:00",
+        "id": "26z500",
+        "district": "Øst Politidistrikt",
+        "districtId": 202,
+        "category": "Brann",
+        "municipality": "Lillestrøm",
+        "area": "Lørenskog",
+        "createdOn": "2026-12-17T18:48:06.1773268+00:00",
+        "updatedOn": "2026-12-17T18:58:57.4510149+00:00",
+        "lastMessageOn": "2026-12-17T18:58:57.4510149+00:00",
         "isActive": true,
         "messages": [
           {
-            "id": "26hs2m-0",
-            "text": "Melding om to steiner som falt ned fra taket i Vatlandstunnelen. Steinene er 40x70 cm store. Veitrafikksentralen er varslet og de har stengt tunnelen. En bil kjørte over steinene og er ikke kjørbar  Ingen personer ble skadet.",
-            "createdOn": "2026-12-17T18:09:22.7327008+00:00",
-            "updatedOn": "2026-12-17T18:09:22.7782713+00:00",
+            "id": "26z500-0",
+            "text": "Melding om brann i kjøretøy, skal brenne i motorrom. Spredningsfare til nærliggende hus/garasje.",
+            "createdOn": "2026-12-17T18:48:06.1771006+00:00",
+            "updatedOn": "2026-12-17T18:48:06.2783504+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26z500-2",
+            "text": "Brannvesenet på stedet. Brenner kraftig i kjøretøyet.",
+            "createdOn": "2026-12-17T18:50:21.5641651+00:00",
+            "updatedOn": "2026-12-17T18:50:21.5641651+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26z500-3",
+            "text": "Brannen er slukket.",
+            "createdOn": "2026-12-17T18:58:57.4510149+00:00",
+            "updatedOn": "2026-12-17T18:58:57.4510149+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -80,52 +116,6 @@
         ]
       },
       {
-        "id": "264n2p",
-        "district": "Øst Politidistrikt",
-        "districtId": 202,
-        "category": "Ulykke",
-        "municipality": "Ullensaker",
-        "area": "Jessheim",
-        "createdOn": "2026-12-17T17:50:06.971453+00:00",
-        "updatedOn": "2026-12-17T17:50:06.971453+00:00",
-        "lastMessageOn": "2026-12-17T17:50:06.9712566+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "264n2p-0",
-            "text": "Melding om mindre trafikkulykke på Trondheimsveien - Kløfta. Nødetatene på vei til stedet,.",
-            "createdOn": "2026-12-17T17:50:06.9712566+00:00",
-            "updatedOn": "2026-12-17T17:50:07.0154232+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26sk2d",
-        "district": "Øst Politidistrikt",
-        "districtId": 202,
-        "category": "Trafikk",
-        "municipality": "Nordre Follo",
-        "area": "Ski",
-        "createdOn": "2026-12-17T17:47:57.0667941+00:00",
-        "updatedOn": "2026-12-17T17:47:57.0667941+00:00",
-        "lastMessageOn": "2026-12-17T17:47:57.0661003+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26sk2d-0",
-            "text": "Politiet har kontroll på kjøretøy der fører har kjørt på flere parkeringsautomater ved Ski jernbanestasjon.",
-            "createdOn": "2026-12-17T17:47:57.0661003+00:00",
-            "updatedOn": "2026-12-17T17:47:57.116667+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
         "id": "26rkgc",
         "district": "Finnmark Politidistrikt",
         "districtId": 212,
@@ -151,29 +141,6 @@
             "text": "Politiet har pågrepet en person på fjellet.  Settes i arrest og politiet etterforsker saken med betydelig ressurspådrag.",
             "createdOn": "2026-12-17T17:07:48.301989+00:00",
             "updatedOn": "2026-12-17T17:07:48.301989+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26266l",
-        "district": "Trøndelag Politidistrikt",
-        "districtId": 209,
-        "category": "Trafikk",
-        "municipality": "Malvik",
-        "area": "Storsand",
-        "createdOn": "2026-12-17T15:37:17.0339643+00:00",
-        "updatedOn": "2026-12-17T15:37:17.0339643+00:00",
-        "lastMessageOn": "2026-12-17T15:37:17.0337242+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26266l-0",
-            "text": "Politiet er i området Storsand etter melding om at en bil hadde kjørt ut og knekt en lyktestolpe på stedet. Ikke meldt om personskade.",
-            "createdOn": "2026-12-17T15:37:17.0337242+00:00",
-            "updatedOn": "2026-12-17T15:37:17.1314505+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -545,6 +512,125 @@
             "text": "En mann i 20-årene anmeldes for mistanke om å ha kjørt bil i narkotikapåvirket tilstand.",
             "createdOn": "2026-12-17T03:56:29.6430719+00:00",
             "updatedOn": "2026-12-17T03:56:29.6951471+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26hs2m",
+        "district": "Agder Politidistrikt",
+        "districtId": 205,
+        "category": "Trafikk",
+        "municipality": "Kvinesdal",
+        "area": "Vatlandstunnelen",
+        "createdOn": "2026-12-17T18:09:22.7329031+00:00",
+        "updatedOn": "2026-12-17T18:50:25.3743201+00:00",
+        "lastMessageOn": "2026-12-17T18:50:20.1725424+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26hs2m-0",
+            "text": "Melding om to steiner som falt ned fra taket i Vatlandstunnelen. Steinene er 40x70 cm store. Veitrafikksentralen er varslet og de har stengt tunnelen. En bil kjørte over steinene og er ikke kjørbar  Ingen personer ble skadet.",
+            "createdOn": "2026-12-17T18:09:22.7327008+00:00",
+            "updatedOn": "2026-12-17T18:09:22.7782713+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26hs2m-1",
+            "text": "Entreprenør er på stedet for å fjerne steiner og vurdere forholdene i tunnelen. Tunnelen er fortsatt stengt. Politiet har ikke rykket ut til hendelsen.",
+            "createdOn": "2026-12-17T18:50:20.1725424+00:00",
+            "updatedOn": "2026-12-17T18:50:20.1725424+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "264n2p",
+        "district": "Øst Politidistrikt",
+        "districtId": 202,
+        "category": "Ulykke",
+        "municipality": "Ullensaker",
+        "area": "Jessheim",
+        "createdOn": "2026-12-17T17:50:06.971453+00:00",
+        "updatedOn": "2026-12-17T19:00:54.3287839+00:00",
+        "lastMessageOn": "2026-12-17T18:49:28.9052396+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "264n2p-0",
+            "text": "Melding om mindre trafikkulykke på Trondheimsveien - Kløfta. Nødetatene på vei til stedet,.",
+            "createdOn": "2026-12-17T17:50:06.9712566+00:00",
+            "updatedOn": "2026-12-17T17:50:07.0154232+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "264n2p-3",
+            "text": "Begynt å åpne for trafikk forbi ulykkesstedet. Det har vært svært glatt på stedet, strøbil er på vei.",
+            "createdOn": "2026-12-17T18:34:13.2114825+00:00",
+            "updatedOn": "2026-12-17T18:34:13.2114825+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "264n2p-5",
+            "text": "Bilene er berget og veien er åpnet for trafikk.",
+            "createdOn": "2026-12-17T18:49:28.9052396+00:00",
+            "updatedOn": "2026-12-17T18:49:28.9052396+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26ww16",
+        "district": "Nordland Politidistrikt",
+        "districtId": 210,
+        "category": "Trafikk",
+        "municipality": "Rana",
+        "area": "E6/Finneidfjord",
+        "createdOn": "2026-12-17T18:11:53.6732579+00:00",
+        "updatedOn": "2026-12-17T18:36:16.9149188+00:00",
+        "lastMessageOn": "2026-12-17T18:11:53.6730544+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26ww16-0",
+            "text": "UP har gjennomført  trafikkontroll med laser i 80 sone. Resultat, 4 FF, høyeste hastighet 99 km/t.",
+            "createdOn": "2026-12-17T18:11:53.6730544+00:00",
+            "updatedOn": "2026-12-17T18:11:53.7231526+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26sk2d",
+        "district": "Øst Politidistrikt",
+        "districtId": 202,
+        "category": "Trafikk",
+        "municipality": "Nordre Follo",
+        "area": "Ski",
+        "createdOn": "2026-12-17T17:47:57.0667941+00:00",
+        "updatedOn": "2026-12-17T18:31:14.9037275+00:00",
+        "lastMessageOn": "2026-12-17T17:47:57.0661003+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26sk2d-0",
+            "text": "Politiet har kontroll på kjøretøy der fører har kjørt på flere parkeringsautomater ved Ski jernbanestasjon.",
+            "createdOn": "2026-12-17T17:47:57.0661003+00:00",
+            "updatedOn": "2026-12-17T17:47:57.116667+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -1029,6 +1115,29 @@
             "text": "Bilen er fjernet og trafikken går nå som normalt.",
             "createdOn": "2026-12-17T15:39:35.7994141+00:00",
             "updatedOn": "2026-12-17T15:39:35.7994141+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26266l",
+        "district": "Trøndelag Politidistrikt",
+        "districtId": 209,
+        "category": "Trafikk",
+        "municipality": "Malvik",
+        "area": "Storsand",
+        "createdOn": "2026-12-17T15:37:17.0339643+00:00",
+        "updatedOn": "2026-12-17T18:29:06.894997+00:00",
+        "lastMessageOn": "2026-12-17T15:37:17.0337242+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26266l-0",
+            "text": "Politiet er i området Storsand etter melding om at en bil hadde kjørt ut og knekt en lyktestolpe på stedet. Ikke meldt om personskade.",
+            "createdOn": "2026-12-17T15:37:17.0337242+00:00",
+            "updatedOn": "2026-12-17T15:37:17.1314505+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -3127,66 +3236,31 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "26hg0k",
-        "district": "Sør-Øst Politidistrikt",
-        "districtId": 204,
-        "category": "Trafikk",
-        "municipality": "Sandefjord",
-        "area": "Kamfjord",
-        "createdOn": "2026-12-16T23:27:31.7131644+00:00",
-        "updatedOn": "2026-12-16T23:28:34.0895477+00:00",
-        "lastMessageOn": "2026-12-16T23:27:31.7129462+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26hg0k-0",
-            "text": "kl 23:07 - Publikum meldte om en kollisjonsskadet bil med en ustø bilfører som parkerte ved p-plassen til en dagligvarebutikk.  Politiet fikk kontroll på bilfører, en mann i 70 rene. Han hadde ikke gyldig førerkort. Han ble anmeldt for forholdet.",
-            "createdOn": "2026-12-16T23:27:31.7129462+00:00",
-            "updatedOn": "2026-12-16T23:27:31.7824084+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "262z4k",
-        "district": "Sør-Øst Politidistrikt",
-        "districtId": 204,
-        "category": "Brann",
-        "municipality": "Notodden",
-        "area": "Storgata",
-        "createdOn": "2026-12-16T19:58:56.0747985+00:00",
-        "updatedOn": "2026-12-16T23:22:43.5563726+00:00",
-        "lastMessageOn": "2026-12-16T23:22:33.3289483+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "262z4k-0",
-            "text": "20:45 Nødetatene er på stedet etter melding om branntilløp i en panteautomat. Brannen er slukket og det drives utlufting på stedet. Ikke meldt om personskade.",
-            "createdOn": "2026-12-16T19:58:56.0745882+00:00",
-            "updatedOn": "2026-12-16T19:58:56.1255093+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "262z4k-2",
-            "text": "20:56 - Nødetater har vært på stedet. Brannvesenet har foretatt utlufting. Butikk betjening slokket med vannslanger og bøtter med vann. Politiet oppretter sak. Fire mindreårige gutter ble kontrollert på stedet.  Ukjent årsak pr nå.",
-            "createdOn": "2026-12-16T23:22:33.3289483+00:00",
-            "updatedOn": "2026-12-16T23:22:33.3289483+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
+    {
+      "title": "Vil kutte tross nødhjelp: – Brann­slukking med vannpistol",
+      "link": "https://www.vg.no/nyheter/i/2vd76a/budsjettforlik-sykehusdirektoer-holder-fast-ved-kuttplaner?utm_medium=rss",
+      "pubDate": "Thu, 17 Dec 2026 19:02:25 GMT"
+    },
+    {
+      "title": "Kong Harald reagerte på politiets registrering",
+      "link": "https://www.vg.no/nyheter/i/QrxjrJ/kong-harald-reagerte-paa-politiets-registrering?utm_medium=rss",
+      "pubDate": "Thu, 17 Dec 2026 18:52:58 GMT"
+    },
+    {
+      "title": "Kongsvinger svarte på HamKams sjokkstart – 1-1 i første kvalikkamp",
+      "link": "https://www.vg.no/sport/i/qORkk1/eliteseriekvalifisering-kongsvinger-hamkam-11?utm_medium=rss",
+      "pubDate": "Thu, 17 Dec 2026 18:52:20 GMT"
+    },
+    {
+      "title": "Doechii svarer: Skylder på plateselskapet",
+      "link": "https://www.vg.no/rampelys/i/3B6m1X/doechii-svarer-paa-millionsoeksmaal-skylder-paa-capitol?utm_medium=rss",
+      "pubDate": "Thu, 17 Dec 2026 18:48:14 GMT"
+    },
     {
       "title": "Nora Mørk tviler på nytt OL: – Jeg vet hva det krever",
       "link": "https://www.vg.no/sport/i/z0r45w/nora-moerk-tviler-paa-nytt-ol-jeg-vet-hva-det-krever?utm_medium=rss",
@@ -3266,26 +3340,6 @@
       "title": "Mattilsynet: Fryste tyttebær kan være årsak til norovirusutbrudd",
       "link": "https://www.vg.no/nyheter/i/Br3yMw/bama-trukker-tilbake-fryste-tyttebaer-mistenker-norovirusutbrudd?utm_medium=rss",
       "pubDate": "Thu, 17 Dec 2026 12:41:00 GMT"
-    },
-    {
-      "title": "FHI tror influensatoppen kan være nådd",
-      "link": "https://www.vg.no/nyheter/i/pMpnQo/fhi-tror-influensatoppen-kan-vaere-naadd?utm_medium=rss",
-      "pubDate": "Thu, 17 Dec 2026 12:27:02 GMT"
-    },
-    {
-      "title": "Napoli-stjernen beklager etter håndgemeng: – Uprofesjonelt",
-      "link": "https://www.vg.no/sport/i/JnE62J/mctominay-beklager-oppfoerselen-i-napoli-fiorentina?utm_medium=rss",
-      "pubDate": "Thu, 17 Dec 2026 12:20:10 GMT"
-    },
-    {
-      "title": "Spesialenheten henlegger fire saker etter påstander om at politiet ikke grep inn overfor Høiby",
-      "link": "https://www.vg.no/nyheter/i/qORvR0/spesialenheten-har-vurdert-paastander-om-manglende-inngripen-mot-marius-borg-hoeiby?utm_medium=rss",
-      "pubDate": "Thu, 17 Dec 2026 12:19:28 GMT"
-    },
-    {
-      "title": "Reindriftsutøver stakk kollega med kniv i Kautokeino – rømte på snøscooter",
-      "link": "https://www.vg.no/nyheter/i/lMzM8k/knivstikking-i-finnmark?utm_medium=rss",
-      "pubDate": "Thu, 17 Dec 2026 12:18:13 GMT"
     }
   ],
   "guardian": [
@@ -3393,15 +3447,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-17T18:20:18.727187+00:00"
+      "updated": "2026-12-17T19:11:59.761230+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-17T18:20:19.310282+00:00"
+      "updated": "2026-12-17T19:12:00.278755+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-17T18:20:19.337396+00:00"
+      "updated": "2026-12-17T19:12:00.436773+00:00"
     }
   }
 }
