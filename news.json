@@ -2,22 +2,31 @@
   "police": {
     "messageThreads": [
       {
-        "id": "26776t",
+        "id": "26glx5",
         "district": "Sør-Vest Politidistrikt",
         "districtId": 206,
-        "category": "Trafikk",
-        "municipality": "Klepp",
-        "area": "",
-        "createdOn": "2026-12-17T00:55:20.2298151+00:00",
-        "updatedOn": "2026-12-17T00:55:20.2298151+00:00",
-        "lastMessageOn": "2026-12-17T00:55:20.229619+00:00",
+        "category": "Brann",
+        "municipality": "Bokn",
+        "area": "Austre Bokn",
+        "createdOn": "2026-12-17T01:45:39.0946274+00:00",
+        "updatedOn": "2026-12-17T02:10:21.2153695+00:00",
+        "lastMessageOn": "2026-12-17T02:10:21.2153695+00:00",
         "isActive": true,
         "messages": [
           {
-            "id": "26776t-0",
-            "text": "Kl 2345 ble en bil stoppet for kontroll i Sveinsvollvegen av en patrulje fra UP etter at den ble målt til 104 km/t i 60 sone. Sjåføren, en mann i slutten av tenårene, har fått beslaglagt førerkortet sitt. \nPolitiet oppretter sak.",
-            "createdOn": "2026-12-17T00:55:20.229619+00:00",
-            "updatedOn": "2026-12-17T00:55:20.2917862+00:00",
+            "id": "26glx5-0",
+            "text": "Kl 0239 - melding om brann i kjøretøy på E39. \nBrann og politi er på vei til stedet.",
+            "createdOn": "2026-12-17T01:45:39.0944248+00:00",
+            "updatedOn": "2026-12-17T01:45:39.1438046+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26glx5-1",
+            "text": "Brann i kjøretøy er slukket.\nTrafikken flyter greit forbi.",
+            "createdOn": "2026-12-17T02:10:21.2153695+00:00",
+            "updatedOn": "2026-12-17T02:10:21.2153695+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -111,6 +120,29 @@
         ]
       },
       {
+        "id": "262hzk",
+        "district": "Vest Politidistrikt",
+        "districtId": 207,
+        "category": "Andre hendelser",
+        "municipality": "Bergen",
+        "area": "Årstad",
+        "createdOn": "2026-12-17T01:37:41.7411783+00:00",
+        "updatedOn": "2026-12-17T01:37:46.4782463+00:00",
+        "lastMessageOn": "2026-12-17T01:37:41.7409841+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "262hzk-0",
+            "text": "Kl 0140 ble en mann pågrepet etter å ha oppsøkt bopelen til en kvinne han er ilagt besøksforbud mot. Mannen kom seg ikke inn til kvinnen, men han oppholdt seg utenfor huset hennes. Kvinnen varslet politiet, mannen dro fra stedet. Mannen ble kort tid senere pågrepet utenfor sin egen bopel. Han er nå innsatt i varetekt. Sak opprettet.",
+            "createdOn": "2026-12-17T01:37:41.7409841+00:00",
+            "updatedOn": "2026-12-17T01:37:41.8964095+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "26rdzp",
         "district": "Troms Politidistrikt",
         "districtId": 211,
@@ -150,6 +182,29 @@
             "text": "kl 00:26 - RV7 - UP kontrollerte en personbil ført av en mann i 20 årene. Mannen mistenkes for kjøring i ruspåvirket tilstand. Han ble fremstilt for prøvetaking, fikk førerkortet midlertidig beslaglagt og blir anmeldt for forholdet.",
             "createdOn": "2026-12-17T00:58:53.4626308+00:00",
             "updatedOn": "2026-12-17T00:58:53.5139201+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26776t",
+        "district": "Sør-Vest Politidistrikt",
+        "districtId": 206,
+        "category": "Trafikk",
+        "municipality": "Klepp",
+        "area": "",
+        "createdOn": "2026-12-17T00:55:20.2298151+00:00",
+        "updatedOn": "2026-12-17T01:43:49.6161288+00:00",
+        "lastMessageOn": "2026-12-17T00:55:20.229619+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26776t-0",
+            "text": "Kl 2345 ble en bil stoppet for kontroll i Sveinsvollvegen av en patrulje fra UP etter at den ble målt til 104 km/t i 60 sone. Sjåføren, en mann i slutten av tenårene, har fått beslaglagt førerkortet sitt. \nPolitiet oppretter sak.",
+            "createdOn": "2026-12-17T00:55:20.229619+00:00",
+            "updatedOn": "2026-12-17T00:55:20.2917862+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -3217,66 +3272,16 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "26zlzz",
-        "district": "Sør-Øst Politidistrikt",
-        "districtId": 204,
-        "category": "Trafikk",
-        "municipality": "Lier",
-        "area": "E18 Påkjøringsrampe Nordgående (brakerøya)",
-        "createdOn": "2026-12-16T05:38:35.7535799+00:00",
-        "updatedOn": "2026-12-16T06:20:46.0724379+00:00",
-        "lastMessageOn": "2026-12-16T06:20:43.9307136+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26zlzz-0",
-            "text": "Melding om et trafikkuhell ved påkjøringsrampe E18, nordgående ved Brakerøya. En bil og en person involvert. Mindre materielle skader, ingen personskade. Det er stillestående kø på stedet. Berger er bestilt. Patruljen er på stedet.",
-            "createdOn": "2026-12-16T05:38:35.7460655+00:00",
-            "updatedOn": "2026-12-16T05:38:35.8203191+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26zlzz-1",
-            "text": "Klokken 0720:\n\nBilen er hentet av bilberger og veien er åpen for normal trafikk. Noe forsinkelser må påregnes.",
-            "createdOn": "2026-12-16T06:20:43.9307136+00:00",
-            "updatedOn": "2026-12-16T06:20:43.9307136+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26tdvr",
-        "district": "Innlandet Politidistrikt",
-        "districtId": 203,
-        "category": "Trafikk",
-        "municipality": "Innlandet politidistrikt",
-        "area": "",
-        "createdOn": "2026-12-16T06:12:44.6328586+00:00",
-        "updatedOn": "2026-12-16T11:21:14.366787+00:00",
-        "lastMessageOn": "2026-12-16T06:12:44.6323277+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26tdvr-0",
-            "text": "Underkjølt regn fører til svært glatte veger og vanskelige kjøreforhold i store deler av distriktet nå i morgentimene. Kjør forsiktig og tilpass farten etter forholdene.",
-            "createdOn": "2026-12-16T06:12:44.6323277+00:00",
-            "updatedOn": "2026-12-16T06:12:44.7759961+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
+    {
+      "title": "Google må betale milliardbot og la foreldre slå av AI",
+      "link": "https://www.vg.no/nyheter/i/aGWGv2/google-maa-betale-milliardbot-og-la-foreldre-slaa-av-ai?utm_medium=rss",
+      "pubDate": "Thu, 17 Dec 2026 02:12:38 GMT"
+    },
     {
       "title": "Politiet etterlyste julenissen etter blinkskuddet",
       "link": "https://www.vg.no/nyheter/i/Oy3yQE/politiet-etterlyste-julenissen-naa-har-hun-meldt-seg?utm_medium=rss",
@@ -3371,11 +3376,6 @@
       "title": "Mistet moren som barn – mandag døde faren",
       "link": "https://www.vg.no/nyheter/i/7P5pQw/kim-tanaia-49-doede-etter-trafikkulykke?utm_medium=rss",
       "pubDate": "Wed, 16 Dec 2026 17:39:16 GMT"
-    },
-    {
-      "title": "Kan bli dobbelt så dyr som Haaland",
-      "link": "https://www.vg.no/sport/i/j3zvXq/kan-bli-dobbelt-saa-dyr-som-haaland?utm_medium=rss",
-      "pubDate": "Wed, 16 Dec 2026 17:38:50 GMT"
     }
   ],
   "guardian": [
@@ -3455,14 +3455,19 @@
       "pubDate": "Fri, 11 Dec 2026 10:32:12 GMT"
     },
     {
-      "title": "Australia cyber-attack live updates: Labor tells Australians to ‘shop normally’ as Woolworths CEO hopes online shopping back ‘well before Easter’",
-      "link": "https://www.theguardian.com/business/live/2026/dec/17/australian-cyber-attacks-woolworths-online-shopping-ntwnfb",
-      "pubDate": "Thu, 17 Dec 2026 01:18:47 GMT"
+      "title": "Woolworths loses more than $7bn in market value as CEO Amanda Bardwell hopes online shopping will be back ‘well before Easter’",
+      "link": "https://www.theguardian.com/business/2026/dec/17/woolworths-cyber-attacks-7bn-loss-market-value-ceo-amanda-bardwell-easter-online-services",
+      "pubDate": "Thu, 17 Dec 2026 01:52:18 GMT"
     },
     {
       "title": "Former US marines pilot Daniel Duggan extradited from Australia to US",
       "link": "https://www.theguardian.com/australia-news/2026/dec/17/daniel-duggan-extradited-australia-us-former-marines-pilot-ntwnfb",
-      "pubDate": "Thu, 17 Dec 2026 01:11:31 GMT"
+      "pubDate": "Thu, 17 Dec 2026 01:41:50 GMT"
+    },
+    {
+      "title": "Australia cyber-attack live updates: Woolworths sheds $7bn in share market value; ANZ boss urges customers to bank as normal",
+      "link": "https://www.theguardian.com/business/live/2026/dec/17/australian-cyber-attacks-woolworths-online-shopping-ntwnfb",
+      "pubDate": "Thu, 17 Dec 2026 01:39:48 GMT"
     },
     {
       "title": "Sam Wood pleads guilty to strangling and assaulting wife Snezana",
@@ -3473,25 +3478,20 @@
       "title": "Australia cyber-attacks: what we know so far about the wave of data breaches",
       "link": "https://www.theguardian.com/technology/2026/dec/16/cyber-attacks-in-australia-data-breach-woolworths-hack-who-what-has-been-how-many-companies-hacked-list-today-latest-news-update",
       "pubDate": "Thu, 17 Dec 2026 00:48:04 GMT"
-    },
-    {
-      "title": "Australia’s unemployment rate drops to 4.8%, reversing recent run of job losses",
-      "link": "https://www.theguardian.com/business/2026/dec/17/australia-unemployment-rate-figures-december-economy-jobs-interest-rates-cost-of-living",
-      "pubDate": "Thu, 17 Dec 2026 00:36:27 GMT"
     }
   ],
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-17T01:27:33.353996+00:00"
+      "updated": "2026-12-17T02:18:42.359995+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-17T01:27:33.800051+00:00"
+      "updated": "2026-12-17T02:18:42.929923+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-17T01:27:33.872336+00:00"
+      "updated": "2026-12-17T02:18:42.979169+00:00"
     }
   }
 }
