@@ -2,6 +2,29 @@
   "police": {
     "messageThreads": [
       {
+        "id": "26mjzt",
+        "district": "Vest Politidistrikt",
+        "districtId": 207,
+        "category": "Trafikk",
+        "municipality": "Eidfjord",
+        "area": "Fv 7 - Hardangervidden",
+        "createdOn": "2026-12-17T23:14:29.4301675+00:00",
+        "updatedOn": "2026-12-17T23:14:29.4301675+00:00",
+        "lastMessageOn": "2026-12-17T23:14:29.4299376+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26mjzt-0",
+            "text": "Kl 2345: Singelulykke, vogntog har veltet og ligger utenfor veien. Skal ha skjedd like ved Halne fjellstove, fører skal ikke være skadd. Ikke farlig gods. Nødetatene er på vei.",
+            "createdOn": "2026-12-17T23:14:29.4299376+00:00",
+            "updatedOn": "2026-12-17T23:14:29.4855032+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "26j6z0",
         "district": "Sør-Øst Politidistrikt",
         "districtId": 204,
@@ -18,47 +41,6 @@
             "text": "Kl. 2342 - Politiet rykket ut etter melding om en utagerende person utendørs på offentlig sted. Personen skal ha utøvd vold mot en annen. Patruljen var like i nærheten og fikk etter kort tid kontroll på aktuell person. Patruljen er på stedet og undersøker hendelsesforløp.",
             "createdOn": "2026-12-17T22:49:17.212281+00:00",
             "updatedOn": "2026-12-17T22:49:17.2649579+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "2652d6",
-        "district": "Vest Politidistrikt",
-        "districtId": 207,
-        "category": "Andre hendelser",
-        "municipality": "Bergen",
-        "area": "Ole Bulls Plass",
-        "createdOn": "2026-12-17T21:45:33.2405349+00:00",
-        "updatedOn": "2026-12-17T22:01:03.3810688+00:00",
-        "lastMessageOn": "2026-12-17T22:01:03.3810688+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "2652d6-0",
-            "text": "KL 2236 meldt om mulig lekkasje av gass eller liknede på Wesselstuen. Det er flere som klager på hodepine og ubehag. Politi og brannvesenet er på stedet. Brann er inne med måleapparat. Utover opplevd ubehag så er det ikke meldt om skadde. Det er ukjent hva som eventuelt lekker. Det gjøres undersøkelser på stedet for å avklare.",
-            "createdOn": "2026-12-17T21:45:33.2403353+00:00",
-            "updatedOn": "2026-12-17T21:45:33.2898259+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "2652d6-1",
-            "text": "Samtlige nødetater på stedet. Det er ingen lukt på utsiden. Det er ikke foretatt noen full evakuering av bygget. Så langt ingen utslag på måleapparat til brannvesenet på gass eller liknende.",
-            "createdOn": "2026-12-17T21:49:42.0315628+00:00",
-            "updatedOn": "2026-12-17T21:49:42.0315628+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "2652d6-2",
-            "text": "Det er målt et lavt utslag av CO i en liten del av bygget der det er lavt under taket. Det er vurdert at det ikke er behov for evakuering. Det er så langt 5 ansatte som har klaget på hodepine/kvalme. De får helsetilsyn på stedet.",
-            "createdOn": "2026-12-17T22:01:03.3810688+00:00",
-            "updatedOn": "2026-12-17T22:01:03.3810688+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -155,6 +137,102 @@
             "text": "Politiet har pågrepet en person på fjellet.  Settes i arrest og politiet etterforsker saken med betydelig ressurspådrag.",
             "createdOn": "2026-12-17T17:07:48.301989+00:00",
             "updatedOn": "2026-12-17T17:07:48.301989+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "2652d6",
+        "district": "Vest Politidistrikt",
+        "districtId": 207,
+        "category": "Andre hendelser",
+        "municipality": "Bergen",
+        "area": "Ole Bulls Plass",
+        "createdOn": "2026-12-17T21:45:33.2405349+00:00",
+        "updatedOn": "2026-12-17T23:05:19.5313464+00:00",
+        "lastMessageOn": "2026-12-17T23:05:15.3767349+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "2652d6-0",
+            "text": "KL 2236 meldt om mulig lekkasje av gass eller liknede på Wesselstuen. Det er flere som klager på hodepine og ubehag. Politi og brannvesenet er på stedet. Brann er inne med måleapparat. Utover opplevd ubehag så er det ikke meldt om skadde. Det er ukjent hva som eventuelt lekker. Det gjøres undersøkelser på stedet for å avklare.",
+            "createdOn": "2026-12-17T21:45:33.2403353+00:00",
+            "updatedOn": "2026-12-17T21:45:33.2898259+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "2652d6-1",
+            "text": "Samtlige nødetater på stedet. Det er ingen lukt på utsiden. Det er ikke foretatt noen full evakuering av bygget. Så langt ingen utslag på måleapparat til brannvesenet på gass eller liknende.",
+            "createdOn": "2026-12-17T21:49:42.0315628+00:00",
+            "updatedOn": "2026-12-17T21:49:42.0315628+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "2652d6-2",
+            "text": "Det er målt et lavt utslag av CO i en liten del av bygget der det er lavt under taket. Det er vurdert at det ikke er behov for evakuering. Det er så langt 5 ansatte som har klaget på hodepine/kvalme. De får helsetilsyn på stedet.",
+            "createdOn": "2026-12-17T22:01:03.3810688+00:00",
+            "updatedOn": "2026-12-17T22:01:03.3810688+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "2652d6-3",
+            "text": "Brannv og politiet sin hypotese er at det kan skyldes dårlig ventilasjon i bygget. Ikke avdekket noe lekkasje. Brannv har luftet ut og foretatt nye målinger. Alt virker normalt. Ansatte følger opp ift Arbeidsmiljøloven/vernetjenesten. Brannv blir på stedet litt til. Politiet avslutter, oppretter ikke sak.",
+            "createdOn": "2026-12-17T23:05:15.3767349+00:00",
+            "updatedOn": "2026-12-17T23:05:15.3767349+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "267dz6",
+        "district": "Innlandet Politidistrikt",
+        "districtId": 203,
+        "category": "Trafikk",
+        "municipality": "Kongsvinger",
+        "area": "Holt",
+        "createdOn": "2026-12-17T22:56:01.6780128+00:00",
+        "updatedOn": "2026-12-17T22:56:23.6415614+00:00",
+        "lastMessageOn": "2026-12-17T22:56:01.6778038+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "267dz6-0",
+            "text": "Kl. 2048: Politiet har stanset en bil hvor fører viste seg å være påvirket av narkotika. Fører, en dame i 20-årene, anmeldes for dette og kjøring uten gyldig førerkort.\nPassasjer i bilen, en mann i 20-årene, er pågrepet for besittelse av kniv og skytevåpen, samt en etterlysning for andre straffbare forhold. Han er kjørt til arrest på Hamar.",
+            "createdOn": "2026-12-17T22:56:01.6778038+00:00",
+            "updatedOn": "2026-12-17T22:56:01.7223632+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26671z",
+        "district": "Sør-Øst Politidistrikt",
+        "districtId": 204,
+        "category": "Trafikk",
+        "municipality": "Sandefjord",
+        "area": "Sentrum",
+        "createdOn": "2026-12-17T22:54:49.5054506+00:00",
+        "updatedOn": "2026-12-17T22:55:21.1387539+00:00",
+        "lastMessageOn": "2026-12-17T22:54:49.505252+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26671z-0",
+            "text": "Kl. 2316 - UP har avholdt trafikkontroll med fokus på rus og dokumenter. 125 kontrollerte, alt ok og ingen reaksjoner.",
+            "createdOn": "2026-12-17T22:54:49.505252+00:00",
+            "updatedOn": "2026-12-17T22:54:49.5635592+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -3212,93 +3290,6 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "26glx5",
-        "district": "Sør-Vest Politidistrikt",
-        "districtId": 206,
-        "category": "Brann",
-        "municipality": "Bokn",
-        "area": "Austre Bokn",
-        "createdOn": "2026-12-17T01:45:39.0946274+00:00",
-        "updatedOn": "2026-12-17T05:46:19.6589758+00:00",
-        "lastMessageOn": "2026-12-17T02:55:57.626785+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26glx5-0",
-            "text": "Kl 0239 - melding om brann i kjøretøy på E39. \nBrann og politi er på vei til stedet.",
-            "createdOn": "2026-12-17T01:45:39.0944248+00:00",
-            "updatedOn": "2026-12-17T01:45:39.1438046+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26glx5-1",
-            "text": "Brann i kjøretøy er slukket.\nTrafikken flyter greit forbi.",
-            "createdOn": "2026-12-17T02:10:21.2153695+00:00",
-            "updatedOn": "2026-12-17T02:10:21.2153695+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26glx5-2",
-            "text": "Bilen er hentet av bilberger.\nPolitiet oppretter sak.",
-            "createdOn": "2026-12-17T02:55:57.626785+00:00",
-            "updatedOn": "2026-12-17T02:55:57.626785+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "265txc",
-        "district": "Sør-Vest Politidistrikt",
-        "districtId": 206,
-        "category": "Trafikk",
-        "municipality": "Karmøy",
-        "area": "",
-        "createdOn": "2026-12-17T02:51:28.8803552+00:00",
-        "updatedOn": "2026-12-17T02:52:49.5086473+00:00",
-        "lastMessageOn": "2026-12-17T02:51:28.8801004+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "265txc-0",
-            "text": "Rundt kl 0100 ble en bil stoppet for kontroll i Karmsundgata. Sjåføren hadde i forkant kjørt vinglete og politiet mistenker at sjåføren har kjørt bilen i påvirket tilstand.\nSjåføren, en mann i 40 årene, har avgitt blodprøve på legevakten og politiet oppretter sal.",
-            "createdOn": "2026-12-17T02:51:28.8801004+00:00",
-            "updatedOn": "2026-12-17T02:51:28.9305097+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26tqxs",
-        "district": "Sør-Øst Politidistrikt",
-        "districtId": 204,
-        "category": "Trafikk",
-        "municipality": "Tønsberg",
-        "area": "Eik",
-        "createdOn": "2026-12-17T02:28:24.0680747+00:00",
-        "updatedOn": "2026-12-17T04:10:40.758142+00:00",
-        "lastMessageOn": "2026-12-17T02:28:24.067873+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26tqxs-0",
-            "text": "kl 02:01 - UP kontrollerte en personbil ført av en mann i 30 årene. Mannen mistenkes for kjøring i alkoholpåvirket tilstand. Han ble fremstilt for prøvetaking og anmeldes for forholdet.",
-            "createdOn": "2026-12-17T02:28:24.067873+00:00",
-            "updatedOn": "2026-12-17T02:28:24.168583+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
@@ -3457,6 +3448,11 @@
       "pubDate": "Thu, 17 Dec 2026 05:00:05 GMT"
     },
     {
+      "title": "Former US marines pilot Daniel Duggan accused of ‘profound betrayal’ as he is extradited from Australia",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/17/daniel-duggan-extradited-australia-us-former-marines-pilot-ntwnfb",
+      "pubDate": "Thu, 17 Dec 2026 22:51:33 GMT"
+    },
+    {
       "title": "Philippine senate convicts Sara Duterte in move that ends her 2028 presidential bid",
       "link": "https://www.theguardian.com/world/2026/dec/17/philippines-senate-convicts-sara-duterte-ends-her-2028-presidential-bid",
       "pubDate": "Thu, 17 Dec 2026 15:09:39 GMT"
@@ -3475,11 +3471,6 @@
       "title": "Japan sentences remote ringleader of tokuryū crime gang to death",
       "link": "https://www.theguardian.com/world/2026/dec/14/japan-ringleader-of-tokuryu-gang-yuki-watanabe-sentenced-to-death",
       "pubDate": "Mon, 14 Dec 2026 13:45:09 GMT"
-    },
-    {
-      "title": "China earthquake kills at least 62 as rescuers race to find survivors in sub-zero temperatures",
-      "link": "https://www.theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors-in-sub-zero-temperatures",
-      "pubDate": "Mon, 14 Dec 2026 12:09:25 GMT"
     },
     {
       "title": "The UK and New Zealand are telling people to stockpile essentials. Why isn’t Australia doing the same?",
@@ -3510,15 +3501,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-17T22:52:01.310090+00:00"
+      "updated": "2026-12-17T23:21:26.298004+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-17T22:52:01.810468+00:00"
+      "updated": "2026-12-17T23:21:26.762676+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-17T22:52:01.932305+00:00"
+      "updated": "2026-12-17T23:21:26.828685+00:00"
     }
   }
 }
