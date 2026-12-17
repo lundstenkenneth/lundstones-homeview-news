@@ -2,6 +2,29 @@
   "police": {
     "messageThreads": [
       {
+        "id": "26mxfr",
+        "district": "Innlandet Politidistrikt",
+        "districtId": 203,
+        "category": "Brann",
+        "municipality": "Sør-Fron",
+        "area": "Bjørnstulvegen",
+        "createdOn": "2026-12-17T23:36:35.4799236+00:00",
+        "updatedOn": "2026-12-17T23:36:35.4799236+00:00",
+        "lastMessageOn": "2026-12-17T23:36:35.4796805+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26mxfr-0",
+            "text": "Kl. 0026: Brann i enebolig. Brenner ved pipe og i taket. Beboere er ute av huset. Nødetatene er på veg til stedet.",
+            "createdOn": "2026-12-17T23:36:35.4796805+00:00",
+            "updatedOn": "2026-12-17T23:36:35.5312161+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "26mjzt",
         "district": "Vest Politidistrikt",
         "districtId": 207,
@@ -9,8 +32,8 @@
         "municipality": "Eidfjord",
         "area": "Fv 7 - Hardangervidden",
         "createdOn": "2026-12-17T23:14:29.4301675+00:00",
-        "updatedOn": "2026-12-17T23:14:29.4301675+00:00",
-        "lastMessageOn": "2026-12-17T23:14:29.4299376+00:00",
+        "updatedOn": "2026-12-17T23:31:32.6145375+00:00",
+        "lastMessageOn": "2026-12-17T23:31:32.6145375+00:00",
         "isActive": true,
         "messages": [
           {
@@ -18,6 +41,15 @@
             "text": "Kl 2345: Singelulykke, vogntog har veltet og ligger utenfor veien. Skal ha skjedd like ved Halne fjellstove, fører skal ikke være skadd. Ikke farlig gods. Nødetatene er på vei.",
             "createdOn": "2026-12-17T23:14:29.4299376+00:00",
             "updatedOn": "2026-12-17T23:14:29.4855032+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26mjzt-1",
+            "text": "Brannv er på stedet. Fører fremstår uskadd, ingen lekkasje fra vogntoget.",
+            "createdOn": "2026-12-17T23:31:32.6145375+00:00",
+            "updatedOn": "2026-12-17T23:31:32.6145375+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -137,6 +169,52 @@
             "text": "Politiet har pågrepet en person på fjellet.  Settes i arrest og politiet etterforsker saken med betydelig ressurspådrag.",
             "createdOn": "2026-12-17T17:07:48.301989+00:00",
             "updatedOn": "2026-12-17T17:07:48.301989+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26qtxm",
+        "district": "Oslo Politidistrikt",
+        "districtId": 201,
+        "category": "Trafikk",
+        "municipality": "Oslo",
+        "area": "",
+        "createdOn": "2026-12-17T23:38:33.8832056+00:00",
+        "updatedOn": "2026-12-17T23:47:53.4606507+00:00",
+        "lastMessageOn": "2026-12-17T23:38:33.8830096+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26qtxm-0",
+            "text": "Politiet har stanset en  bil ved Smestadkrysset hvor det mistenkes at fører er ruspåvirket. En mann i 20 årene vil bli anmeldt for forholdet og få sitt førerkort beslaglagt.",
+            "createdOn": "2026-12-17T23:38:33.8830096+00:00",
+            "updatedOn": "2026-12-17T23:38:34.0209934+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26bqx0",
+        "district": "Agder Politidistrikt",
+        "districtId": 205,
+        "category": "Trafikk",
+        "municipality": "Kristiansand",
+        "area": "Rv 9 Dalane",
+        "createdOn": "2026-12-17T23:38:28.780088+00:00",
+        "updatedOn": "2026-12-17T23:38:46.4826021+00:00",
+        "lastMessageOn": "2026-12-17T23:38:28.7796977+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26bqx0-0",
+            "text": "UP har avholdt promillekontroll langs RV 9 ved Dalane. Totalt 80 kontrollerte hvor en fører anmeldes for kjøring i påvirket tilstand samt kjøring uten gyldig førerkort.",
+            "createdOn": "2026-12-17T23:38:28.7796977+00:00",
+            "updatedOn": "2026-12-17T23:38:28.8264909+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -3221,75 +3299,6 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "26bvc6",
-        "district": "Møre og Romsdal Politidistrikt",
-        "districtId": 208,
-        "category": "Ro og orden",
-        "municipality": "Ålesund",
-        "area": "Sentrum",
-        "createdOn": "2026-12-17T04:02:02.2957114+00:00",
-        "updatedOn": "2026-12-17T21:42:36.9473535+00:00",
-        "lastMessageOn": "2026-12-17T04:02:02.295509+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26bvc6-0",
-            "text": "Det er meldt om et slagsmål mellom to menn fra Sunnmøre i 20-årene utenfor et av byens utesteder. Politiet har vært på stedet og snakket med partene samt vitner. Politiet oppretter sak. Den ene av partene ble bortvist dra Ålesund sentrum frem til torsdag klokken 0800.",
-            "createdOn": "2026-12-17T04:02:02.295509+00:00",
-            "updatedOn": "2026-12-17T04:02:02.3422873+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "2673w5",
-        "district": "Møre og Romsdal Politidistrikt",
-        "districtId": 208,
-        "category": "Trafikk",
-        "municipality": "Kristiansund",
-        "area": "Sentrum",
-        "createdOn": "2026-12-17T03:56:29.6432669+00:00",
-        "updatedOn": "2026-12-17T21:42:28.8146454+00:00",
-        "lastMessageOn": "2026-12-17T03:56:29.6430719+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "2673w5-0",
-            "text": "En mann i 20-årene anmeldes for mistanke om å ha kjørt bil i narkotikapåvirket tilstand.",
-            "createdOn": "2026-12-17T03:56:29.6430719+00:00",
-            "updatedOn": "2026-12-17T03:56:29.6951471+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26jxxj",
-        "district": "Sør-Vest Politidistrikt",
-        "districtId": 206,
-        "category": "Trafikk",
-        "municipality": "Sola",
-        "area": "",
-        "createdOn": "2026-12-17T02:58:39.3579338+00:00",
-        "updatedOn": "2026-12-17T02:58:45.4180576+00:00",
-        "lastMessageOn": "2026-12-17T02:58:39.3577308+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26jxxj-0",
-            "text": "Kl 0200  ble en bil stoppet og kontrollert på Sandesletta. Politipatruljen mistenker sjåføren for å ha kjørt bilen i påvirket tilstand. Sjåføren, en mann i 20 årene har avgitt blodprøve på legevakten og politipatruljen oppretter sak.",
-            "createdOn": "2026-12-17T02:58:39.3577308+00:00",
-            "updatedOn": "2026-12-17T02:58:39.4096487+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
@@ -3501,15 +3510,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-17T23:21:26.298004+00:00"
+      "updated": "2026-12-17T23:53:05.801137+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-17T23:21:26.762676+00:00"
+      "updated": "2026-12-17T23:53:06.300729+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-17T23:21:26.828685+00:00"
+      "updated": "2026-12-17T23:53:06.346944+00:00"
     }
   }
 }
