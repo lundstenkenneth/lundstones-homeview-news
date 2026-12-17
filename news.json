@@ -2,40 +2,81 @@
   "police": {
     "messageThreads": [
       {
-        "id": "26rp0s",
-        "district": "Sør-Øst Politidistrikt",
-        "districtId": 204,
-        "category": "Brann",
-        "municipality": "Larvik",
-        "area": "Helgesens Gate",
-        "createdOn": "2026-12-17T20:33:29.6184115+00:00",
-        "updatedOn": "2026-12-17T21:13:37.6666935+00:00",
-        "lastMessageOn": "2026-12-17T21:13:37.6666935+00:00",
+        "id": "2652d6",
+        "district": "Vest Politidistrikt",
+        "districtId": 207,
+        "category": "Andre hendelser",
+        "municipality": "Bergen",
+        "area": "Ole Bulls Plass",
+        "createdOn": "2026-12-17T21:45:33.2405349+00:00",
+        "updatedOn": "2026-12-17T22:01:03.3810688+00:00",
+        "lastMessageOn": "2026-12-17T22:01:03.3810688+00:00",
         "isActive": true,
         "messages": [
           {
-            "id": "26rp0s-0",
-            "text": "21:30 Nødetatene er på vei etter melding om brann i enebolig. To beboere, kontroll på begge. Ikke meldt om personskade.",
-            "createdOn": "2026-12-17T20:33:29.6182172+00:00",
-            "updatedOn": "2026-12-17T20:33:29.7111126+00:00",
+            "id": "2652d6-0",
+            "text": "KL 2236 meldt om mulig lekkasje av gass eller liknede på Wesselstuen. Det er flere som klager på hodepine og ubehag. Politi og brannvesenet er på stedet. Brann er inne med måleapparat. Utover opplevd ubehag så er det ikke meldt om skadde. Det er ukjent hva som eventuelt lekker. Det gjøres undersøkelser på stedet for å avklare.",
+            "createdOn": "2026-12-17T21:45:33.2403353+00:00",
+            "updatedOn": "2026-12-17T21:45:33.2898259+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
           },
           {
-            "id": "26rp0s-2",
-            "text": "Patruljen er fremme. Brannen fremstår udramatisk og brannvesenet har kontroll.",
-            "createdOn": "2026-12-17T20:51:43.4014237+00:00",
-            "updatedOn": "2026-12-17T20:51:43.4014237+00:00",
+            "id": "2652d6-1",
+            "text": "Samtlige nødetater på stedet. Det er ingen lukt på utsiden. Det er ikke foretatt noen full evakuering av bygget. Så langt ingen utslag på måleapparat til brannvesenet på gass eller liknende.",
+            "createdOn": "2026-12-17T21:49:42.0315628+00:00",
+            "updatedOn": "2026-12-17T21:49:42.0315628+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
           },
           {
-            "id": "26rp0s-3",
-            "text": "Det har ved et uhell tatt fyr i en vedkjele. De to beboerne kjøres legevakt for sjekk. Sak opprettes.",
-            "createdOn": "2026-12-17T21:13:37.6666935+00:00",
-            "updatedOn": "2026-12-17T21:13:37.6666935+00:00",
+            "id": "2652d6-2",
+            "text": "Det er målt et lavt utslag av CO i en liten del av bygget der det er lavt under taket. Det er vurdert at det ikke er behov for evakuering. Det er så langt 5 ansatte som har klaget på hodepine/kvalme. De får helsetilsyn på stedet.",
+            "createdOn": "2026-12-17T22:01:03.3810688+00:00",
+            "updatedOn": "2026-12-17T22:01:03.3810688+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26lzjd",
+        "district": "Finnmark Politidistrikt",
+        "districtId": 212,
+        "category": "Brann",
+        "municipality": "Karasjok",
+        "area": "",
+        "createdOn": "2026-12-17T11:08:04.2694418+00:00",
+        "updatedOn": "2026-12-17T21:24:23.0877247+00:00",
+        "lastMessageOn": "2026-12-17T21:24:23.0877247+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26lzjd-0",
+            "text": "kl. 1156: melding om røyk fra en bolig i Karasjok sentrum. Nødetatene rykker ut.",
+            "createdOn": "2026-12-17T11:08:04.2692406+00:00",
+            "updatedOn": "2026-12-17T11:08:04.317144+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26lzjd-1",
+            "text": "nødetatene er på stedet. Det kommer røyk ut fra adressen. Brann går i gang med undersøkelser i saken. Politiet er i kontakt med eier av boligen. Det skal ikke være personell i boligen.",
+            "createdOn": "2026-12-17T11:09:35.747477+00:00",
+            "updatedOn": "2026-12-17T11:09:35.747477+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26lzjd-2",
+            "text": "Brannen i Karasjok viser seg vanskelig å slukke.  Det har vært røyk i området over lang tid og vil nok vare en tid til.  Lukk ventiler og inntak og ikke ferdes i området slik at du utsettes for røyk sot og askenedfall.",
+            "createdOn": "2026-12-17T21:24:23.0877247+00:00",
+            "updatedOn": "2026-12-17T21:24:23.0877247+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -130,77 +171,22 @@
         ]
       },
       {
-        "id": "26lzjd",
-        "district": "Finnmark Politidistrikt",
-        "districtId": 212,
-        "category": "Brann",
-        "municipality": "Karasjok",
-        "area": "",
-        "createdOn": "2026-12-17T11:08:04.2694418+00:00",
-        "updatedOn": "2026-12-17T11:09:35.747477+00:00",
-        "lastMessageOn": "2026-12-17T11:09:35.747477+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26lzjd-0",
-            "text": "kl. 1156: melding om røyk fra en bolig i Karasjok sentrum. Nødetatene rykker ut.",
-            "createdOn": "2026-12-17T11:08:04.2692406+00:00",
-            "updatedOn": "2026-12-17T11:08:04.317144+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26lzjd-1",
-            "text": "nødetatene er på stedet. Det kommer røyk ut fra adressen. Brann går i gang med undersøkelser i saken. Politiet er i kontakt med eier av boligen. Det skal ikke være personell i boligen.",
-            "createdOn": "2026-12-17T11:09:35.747477+00:00",
-            "updatedOn": "2026-12-17T11:09:35.747477+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26bvc6",
-        "district": "Møre og Romsdal Politidistrikt",
-        "districtId": 208,
-        "category": "Ro og orden",
-        "municipality": "Ålesund",
-        "area": "Sentrum",
-        "createdOn": "2026-12-17T04:02:02.2957114+00:00",
-        "updatedOn": "2026-12-17T04:02:02.2957114+00:00",
-        "lastMessageOn": "2026-12-17T04:02:02.295509+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26bvc6-0",
-            "text": "Det er meldt om et slagsmål mellom to menn fra Sunnmøre i 20-årene utenfor et av byens utesteder. Politiet har vært på stedet og snakket med partene samt vitner. Politiet oppretter sak. Den ene av partene ble bortvist dra Ålesund sentrum frem til torsdag klokken 0800.",
-            "createdOn": "2026-12-17T04:02:02.295509+00:00",
-            "updatedOn": "2026-12-17T04:02:02.3422873+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "2673w5",
-        "district": "Møre og Romsdal Politidistrikt",
-        "districtId": 208,
+        "id": "26tt2q",
+        "district": "Øst Politidistrikt",
+        "districtId": 202,
         "category": "Trafikk",
-        "municipality": "Kristiansund",
-        "area": "Sentrum",
-        "createdOn": "2026-12-17T03:56:29.6432669+00:00",
-        "updatedOn": "2026-12-17T03:56:29.6432669+00:00",
-        "lastMessageOn": "2026-12-17T03:56:29.6430719+00:00",
-        "isActive": true,
+        "municipality": "Ås",
+        "area": "E6 - Sydgående",
+        "createdOn": "2026-12-17T21:26:46.4896379+00:00",
+        "updatedOn": "2026-12-17T21:28:44.143299+00:00",
+        "lastMessageOn": "2026-12-17T21:26:46.4894396+00:00",
+        "isActive": false,
         "messages": [
           {
-            "id": "2673w5-0",
-            "text": "En mann i 20-årene anmeldes for mistanke om å ha kjørt bil i narkotikapåvirket tilstand.",
-            "createdOn": "2026-12-17T03:56:29.6430719+00:00",
-            "updatedOn": "2026-12-17T03:56:29.6951471+00:00",
+            "id": "26tt2q-0",
+            "text": "Kjøretøy målt i gjennomsnittsfartsmåler til 133,87 km/t i skiltet 90-sone. Fører fikk sitt førerkort beslaglagt.",
+            "createdOn": "2026-12-17T21:26:46.4894396+00:00",
+            "updatedOn": "2026-12-17T21:26:46.5635908+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -224,6 +210,47 @@
             "text": "Mindre trafikkuhell E16 - Kongsvingerveien. Ingen personskader, partene fyller ut skademeldingsskjema.",
             "createdOn": "2026-12-17T21:20:59.2268105+00:00",
             "updatedOn": "2026-12-17T21:20:59.2857433+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26rp0s",
+        "district": "Sør-Øst Politidistrikt",
+        "districtId": 204,
+        "category": "Brann",
+        "municipality": "Larvik",
+        "area": "Helgesens Gate",
+        "createdOn": "2026-12-17T20:33:29.6184115+00:00",
+        "updatedOn": "2026-12-17T21:41:35.5926944+00:00",
+        "lastMessageOn": "2026-12-17T21:13:37.6666935+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26rp0s-0",
+            "text": "21:30 Nødetatene er på vei etter melding om brann i enebolig. To beboere, kontroll på begge. Ikke meldt om personskade.",
+            "createdOn": "2026-12-17T20:33:29.6182172+00:00",
+            "updatedOn": "2026-12-17T20:33:29.7111126+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26rp0s-2",
+            "text": "Patruljen er fremme. Brannen fremstår udramatisk og brannvesenet har kontroll.",
+            "createdOn": "2026-12-17T20:51:43.4014237+00:00",
+            "updatedOn": "2026-12-17T20:51:43.4014237+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26rp0s-3",
+            "text": "Det har ved et uhell tatt fyr i en vedkjele. De to beboerne kjøres legevakt for sjekk. Sak opprettes.",
+            "createdOn": "2026-12-17T21:13:37.6666935+00:00",
+            "updatedOn": "2026-12-17T21:13:37.6666935+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -3095,6 +3122,52 @@
         ]
       },
       {
+        "id": "26bvc6",
+        "district": "Møre og Romsdal Politidistrikt",
+        "districtId": 208,
+        "category": "Ro og orden",
+        "municipality": "Ålesund",
+        "area": "Sentrum",
+        "createdOn": "2026-12-17T04:02:02.2957114+00:00",
+        "updatedOn": "2026-12-17T21:42:36.9473535+00:00",
+        "lastMessageOn": "2026-12-17T04:02:02.295509+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26bvc6-0",
+            "text": "Det er meldt om et slagsmål mellom to menn fra Sunnmøre i 20-årene utenfor et av byens utesteder. Politiet har vært på stedet og snakket med partene samt vitner. Politiet oppretter sak. Den ene av partene ble bortvist dra Ålesund sentrum frem til torsdag klokken 0800.",
+            "createdOn": "2026-12-17T04:02:02.295509+00:00",
+            "updatedOn": "2026-12-17T04:02:02.3422873+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "2673w5",
+        "district": "Møre og Romsdal Politidistrikt",
+        "districtId": 208,
+        "category": "Trafikk",
+        "municipality": "Kristiansund",
+        "area": "Sentrum",
+        "createdOn": "2026-12-17T03:56:29.6432669+00:00",
+        "updatedOn": "2026-12-17T21:42:28.8146454+00:00",
+        "lastMessageOn": "2026-12-17T03:56:29.6430719+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "2673w5-0",
+            "text": "En mann i 20-årene anmeldes for mistanke om å ha kjørt bil i narkotikapåvirket tilstand.",
+            "createdOn": "2026-12-17T03:56:29.6430719+00:00",
+            "updatedOn": "2026-12-17T03:56:29.6951471+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "26jxxj",
         "district": "Sør-Vest Politidistrikt",
         "districtId": 206,
@@ -3226,57 +3299,26 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "26rdzp",
-        "district": "Troms Politidistrikt",
-        "districtId": 211,
-        "category": "Ro og orden",
-        "municipality": "Tromsø",
-        "area": "Sentrum",
-        "createdOn": "2026-12-17T01:09:56.18366+00:00",
-        "updatedOn": "2026-12-17T01:10:28.414151+00:00",
-        "lastMessageOn": "2026-12-17T01:09:56.183463+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26rdzp-0",
-            "text": "Politiet tilkalt etter en beruset uønsket gjest på et utested nektet å forlate. Vedkommende klarte ikke å gjøre rede for seg til patruljen og mannen havnet i arrest etter mislykkede forsøk på andre løsninger.",
-            "createdOn": "2026-12-17T01:09:56.183463+00:00",
-            "updatedOn": "2026-12-17T01:09:56.2327616+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26c9zc",
-        "district": "Sør-Øst Politidistrikt",
-        "districtId": 204,
-        "category": "Trafikk",
-        "municipality": "Ål",
-        "area": "Strandafjorden",
-        "createdOn": "2026-12-17T00:58:53.4628323+00:00",
-        "updatedOn": "2026-12-17T00:59:25.96304+00:00",
-        "lastMessageOn": "2026-12-17T00:58:53.4626308+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26c9zc-0",
-            "text": "kl 00:26 - RV7 - UP kontrollerte en personbil ført av en mann i 20 årene. Mannen mistenkes for kjøring i ruspåvirket tilstand. Han ble fremstilt for prøvetaking, fikk førerkortet midlertidig beslaglagt og blir anmeldt for forholdet.",
-            "createdOn": "2026-12-17T00:58:53.4626308+00:00",
-            "updatedOn": "2026-12-17T00:58:53.5139201+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
+    {
+      "title": "Brann-nedtur i Belgia– nå venter skjebnekamper",
+      "link": "https://www.vg.no/sport/i/0v4oJ6/brann-tapte-og-maa-ut-i-ekstra-runde-i-europa?utm_medium=rss",
+      "pubDate": "Thu, 17 Dec 2026 21:57:15 GMT"
+    },
+    {
+      "title": "Beslagla syv reinsdyr: Leter etter eieren",
+      "link": "https://www.vg.no/nyheter/i/JnEBw8/syv-reinsdyr-funnet-i-varebil-i-danmark?utm_medium=rss",
+      "pubDate": "Thu, 17 Dec 2026 21:42:18 GMT"
+    },
+    {
+      "title": "Én tiltalt for trusler mot Frps Simen Velle",
+      "link": "https://www.vg.no/nyheter/i/dJmk8o/tiltalt-etter-trusler-mot-simen-velle?utm_medium=rss",
+      "pubDate": "Thu, 17 Dec 2026 21:31:19 GMT"
+    },
     {
       "title": "Pengekrangel i travsporten – stenger travbane fra nyttår",
       "link": "https://www.vg.no/sport/i/Wmqk1g/pengekrangel-i-travsporten-stenger-travbane-fra-nyttaar?utm_medium=rss",
@@ -3361,24 +3403,14 @@
       "title": "Stjernesund om kjærestens skadedrama: – Jeg knakk totalt",
       "link": "https://www.vg.no/sport/i/Wmq79Q/stjernesund-om-kjaerestens-skadedrama-jeg-knakk-totalt?utm_medium=rss",
       "pubDate": "Thu, 17 Dec 2026 16:31:52 GMT"
-    },
-    {
-      "title": "Åpnet opp om dårligere råd: Tar grep i julen",
-      "link": "https://www.vg.no/rampelys/i/yz7vpA/siri-aapnet-om-daarlig-raad-tar-grep-i-julen?utm_medium=rss",
-      "pubDate": "Thu, 17 Dec 2026 16:28:21 GMT"
-    },
-    {
-      "title": "Staten krever svar om moskeens pengebruk",
-      "link": "https://www.vg.no/nyheter/i/6PkopO/staten-krever-svar-om-moskeens-pengebruk?utm_medium=rss",
-      "pubDate": "Thu, 17 Dec 2026 15:58:10 GMT"
-    },
-    {
-      "title": "Rødt støtter jaktforbud",
-      "link": "https://www.vg.no/nyheter/i/6PkBJL/ekornjakten-kan-bli-forbudt?utm_medium=rss",
-      "pubDate": "Thu, 17 Dec 2026 15:22:30 GMT"
     }
   ],
   "guardian": [
+    {
+      "title": "Egypt to train new police force in Gaza after deal with Trump’s Board of Peace",
+      "link": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump",
+      "pubDate": "Thu, 17 Dec 2026 21:58:47 GMT"
+    },
     {
       "title": "Museveni’s son calls for repeal of Uganda’s draconian anti-gay laws",
       "link": "https://www.theguardian.com/global-development/2026/dec/17/musevenis-son-calls-for-repeal-of-ugandas-draconian-anti-gay-laws",
@@ -3398,11 +3430,6 @@
       "title": "Morocco appoints first ambassador to Israel to deepen ties",
       "link": "https://www.theguardian.com/world/2026/dec/14/morocco-appoints-first-israel-ambassador",
       "pubDate": "Mon, 14 Dec 2026 22:54:23 GMT"
-    },
-    {
-      "title": "Goons for hire: gangs using TikTok to advertise services to Kenyan politicians",
-      "link": "https://www.theguardian.com/world/2026/dec/14/violent-political-gangs-in-kenya-use-tiktok-to-advertise-their-services",
-      "pubDate": "Mon, 14 Dec 2026 13:33:39 GMT"
     },
     {
       "title": "ICC seeks arrest of two Venezuelan officials for crimes against humanity",
@@ -3483,15 +3510,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-17T21:23:46.071180+00:00"
+      "updated": "2026-12-17T22:10:33.083472+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-17T21:23:46.659339+00:00"
+      "updated": "2026-12-17T22:10:33.658546+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-17T21:23:46.745446+00:00"
+      "updated": "2026-12-17T22:10:33.716500+00:00"
     }
   }
 }
