@@ -2,22 +2,100 @@
   "police": {
     "messageThreads": [
       {
-        "id": "26xw55",
-        "district": "Troms Politidistrikt",
-        "districtId": 211,
-        "category": "Ro og orden",
-        "municipality": "Tromsø",
-        "area": "Sentrum",
-        "createdOn": "2026-12-17T09:50:14.8730882+00:00",
-        "updatedOn": "2026-12-17T09:50:14.8730882+00:00",
-        "lastMessageOn": "2026-12-17T09:50:14.8728942+00:00",
+        "id": "2616l5",
+        "district": "Agder Politidistrikt",
+        "districtId": 205,
+        "category": "Trafikk",
+        "municipality": "Kristiansand",
+        "area": "Kongens Gate X Festningsgata",
+        "createdOn": "2026-12-17T10:16:41.5722959+00:00",
+        "updatedOn": "2026-12-17T10:27:22.6599639+00:00",
+        "lastMessageOn": "2026-12-17T10:27:22.6599639+00:00",
         "isActive": true,
         "messages": [
           {
-            "id": "26xw55-0",
-            "text": "Melding om slagsmål utenfor en adresse i sentrum. Vi er på vei til stedet med flere patruljer.",
-            "createdOn": "2026-12-17T09:50:14.8728942+00:00",
-            "updatedOn": "2026-12-17T09:50:14.9212116+00:00",
+            "id": "2616l5-0",
+            "text": "Nødetatene rykker ut etter melding om trafikkulykke i krysset Kongens gate/Festningsgata. Melding om at en fotgjenger er påkjørt av en bil på stedet. Ukjent skadeomfang.",
+            "createdOn": "2026-12-17T10:16:41.5720815+00:00",
+            "updatedOn": "2026-12-17T10:16:41.6437058+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "2616l5-1",
+            "text": "Krysset er stengt for trafikk. Person som er påkjørt er ved bevissthet. Ukjent skadeomfang utover dette.",
+            "createdOn": "2026-12-17T10:27:22.6599639+00:00",
+            "updatedOn": "2026-12-17T10:27:22.6599639+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26sdkd",
+        "district": "Agder Politidistrikt",
+        "districtId": 205,
+        "category": "Trafikk",
+        "municipality": "Kristiansand",
+        "area": "Vesterveien",
+        "createdOn": "2026-12-17T10:25:30.7888642+00:00",
+        "updatedOn": "2026-12-17T10:25:30.7888642+00:00",
+        "lastMessageOn": "2026-12-17T10:25:30.7864905+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26sdkd-0",
+            "text": "Nødetatene rykker ut til melding om trafikkulykke på Vesterveien. En lastebil og en personbil skal være involvert. Noe trafikale problemer på stedet. Ikke meldt om alvorlig personskade.",
+            "createdOn": "2026-12-17T10:25:30.7864905+00:00",
+            "updatedOn": "2026-12-17T10:25:30.8412197+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26d9ls",
+        "district": "Trøndelag Politidistrikt",
+        "districtId": 209,
+        "category": "Trafikk",
+        "municipality": "Trondheim",
+        "area": "Ranheim",
+        "createdOn": "2026-12-17T10:24:01.5371283+00:00",
+        "updatedOn": "2026-12-17T10:24:01.5371283+00:00",
+        "lastMessageOn": "2026-12-17T10:24:01.5369252+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26d9ls-0",
+            "text": "Mann i slutten av 40-årene innbrakt for bevissikring mistanke kjøring i påvirket tilstand. Han blir også anmeldt for kjøring uten gyldig førerkort.",
+            "createdOn": "2026-12-17T10:24:01.5369252+00:00",
+            "updatedOn": "2026-12-17T10:24:01.594282+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26p2ll",
+        "district": "Øst Politidistrikt",
+        "districtId": 202,
+        "category": "Ulykke",
+        "municipality": "Moss",
+        "area": "E6, Årvoll",
+        "createdOn": "2026-12-17T10:04:30.2624352+00:00",
+        "updatedOn": "2026-12-17T10:04:30.2624352+00:00",
+        "lastMessageOn": "2026-12-17T10:04:30.2621395+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26p2ll-0",
+            "text": "Bilist har kjørt utfor veien i sydgående på E6 nord for Årvollkrysset. Fremstår ikke som personskade. Vi er på vei til stedet.",
+            "createdOn": "2026-12-17T10:04:30.2621395+00:00",
+            "updatedOn": "2026-12-17T10:04:30.3325579+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -50,38 +128,6 @@
             "text": "Gjerningsperson har brutt opp en inngangsdør og tatt seg inn i  et garasjeanlegg, derfra har han gått videre til en barnehage. Det er Ikke stjålet gjenstander fra barnehagen. Patruljen oppretter sak.",
             "createdOn": "2026-12-17T09:24:11.5879834+00:00",
             "updatedOn": "2026-12-17T09:24:11.5879834+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26jhn6",
-        "district": "Sør-Vest Politidistrikt",
-        "districtId": 206,
-        "category": "Trafikk",
-        "municipality": "Klepp",
-        "area": "Orstadvegen",
-        "createdOn": "2026-12-17T08:11:26.1872132+00:00",
-        "updatedOn": "2026-12-17T08:42:41.6658707+00:00",
-        "lastMessageOn": "2026-12-17T08:42:41.6658707+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26jhn6-0",
-            "text": "Kl. 09:08. Melding om trafikkuhell på fv505, Orstadvegen. Fremstår som ingen personskade, men materielle skader. Trafikken flyter forbi i ett felt. Politiet er på vei til stedet.",
-            "createdOn": "2026-12-17T08:11:26.1869858+00:00",
-            "updatedOn": "2026-12-17T08:11:26.2345727+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26jhn6-1",
-            "text": "Politipatrulje på stedet. Ingen personskade. Løses med skademelding.",
-            "createdOn": "2026-12-17T08:42:41.6658707+00:00",
-            "updatedOn": "2026-12-17T08:42:41.6658707+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -123,29 +169,6 @@
             "text": "Ingen av mannskap eller passasjerer har behov for helsetilsyn.",
             "createdOn": "2026-12-17T08:22:06.5595853+00:00",
             "updatedOn": "2026-12-17T08:22:06.5595853+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26nnq5",
-        "district": "Øst Politidistrikt",
-        "districtId": 202,
-        "category": "Ulykke",
-        "municipality": "Moss",
-        "area": "Høyden",
-        "createdOn": "2026-12-17T06:46:56.1716995+00:00",
-        "updatedOn": "2026-12-17T06:46:56.1716995+00:00",
-        "lastMessageOn": "2026-12-17T06:46:56.1714884+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26nnq5-0",
-            "text": "Nødetater rykker ut til trafikkulykke, tre biler involvert. Ikke meldt om alvorlige personskader.",
-            "createdOn": "2026-12-17T06:46:56.1714884+00:00",
-            "updatedOn": "2026-12-17T06:46:56.2160162+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -245,6 +268,56 @@
         ]
       },
       {
+        "id": "26xw55",
+        "district": "Troms Politidistrikt",
+        "districtId": 211,
+        "category": "Ro og orden",
+        "municipality": "Tromsø",
+        "area": "Sentrum",
+        "createdOn": "2026-12-17T09:50:14.8730882+00:00",
+        "updatedOn": "2026-12-17T10:27:18.3871975+00:00",
+        "lastMessageOn": "2026-12-17T10:27:08.1013762+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26xw55-0",
+            "text": "Melding om slagsmål utenfor en adresse i sentrum. Vi er på vei til stedet med flere patruljer.",
+            "createdOn": "2026-12-17T09:50:14.8728942+00:00",
+            "updatedOn": "2026-12-17T09:50:14.9212116+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26xw55-1",
+            "text": "Vi har kontroll på 2 personer. Ingen som fremstår som skadet. Vi jobber med å få klarhet i hendelsesforløpet.",
+            "createdOn": "2026-12-17T09:56:31.0655296+00:00",
+            "updatedOn": "2026-12-17T09:56:31.0655296+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26xw55-2",
+            "text": "Oppdatering: Kontroll på 4 personer. 2 av disse fremstår som lettere skadet. Ingen av disse har ikke behov for umiddelbar helsehjelp. Gjort funn av en våpenlignende stikkgjenstand på en av de involverte.",
+            "createdOn": "2026-12-17T10:04:32.5874533+00:00",
+            "updatedOn": "2026-12-17T10:04:32.5874533+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26xw55-3",
+            "text": "De involverte ønsker ikke å forklare seg for politiet. Det opprettes sak og de involverte blir bortvist fra stedet.",
+            "createdOn": "2026-12-17T10:27:08.1013762+00:00",
+            "updatedOn": "2026-12-17T10:27:08.1013762+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "26xlnl",
         "district": "Agder Politidistrikt",
         "districtId": 205,
@@ -325,6 +398,38 @@
             "text": "Kl 0820: melding om skadeverk på Haugaland VGS. Flere ruter er knust. Skadeverket har sannsynligvis skjedd i løpet av natten. Politiet oppretter sak på forholdet.",
             "createdOn": "2026-12-17T08:46:13.8957751+00:00",
             "updatedOn": "2026-12-17T08:46:13.9842634+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26jhn6",
+        "district": "Sør-Vest Politidistrikt",
+        "districtId": 206,
+        "category": "Trafikk",
+        "municipality": "Klepp",
+        "area": "Orstadvegen",
+        "createdOn": "2026-12-17T08:11:26.1872132+00:00",
+        "updatedOn": "2026-12-17T10:05:11.1291363+00:00",
+        "lastMessageOn": "2026-12-17T08:42:41.6658707+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26jhn6-0",
+            "text": "Kl. 09:08. Melding om trafikkuhell på fv505, Orstadvegen. Fremstår som ingen personskade, men materielle skader. Trafikken flyter forbi i ett felt. Politiet er på vei til stedet.",
+            "createdOn": "2026-12-17T08:11:26.1869858+00:00",
+            "updatedOn": "2026-12-17T08:11:26.2345727+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26jhn6-1",
+            "text": "Politipatrulje på stedet. Ingen personskade. Løses med skademelding.",
+            "createdOn": "2026-12-17T08:42:41.6658707+00:00",
+            "updatedOn": "2026-12-17T08:42:41.6658707+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -626,6 +731,29 @@
             "text": "Patruljen avslutter. Fører overlevert til helse. Sak opprettes.",
             "createdOn": "2026-12-17T06:47:40.6141661+00:00",
             "updatedOn": "2026-12-17T06:47:40.6141661+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26nnq5",
+        "district": "Øst Politidistrikt",
+        "districtId": 202,
+        "category": "Ulykke",
+        "municipality": "Moss",
+        "area": "Høyden",
+        "createdOn": "2026-12-17T06:46:56.1716995+00:00",
+        "updatedOn": "2026-12-17T10:04:37.0203229+00:00",
+        "lastMessageOn": "2026-12-17T06:46:56.1714884+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26nnq5-0",
+            "text": "Nødetater rykker ut til trafikkulykke, tre biler involvert. Ikke meldt om alvorlige personskader.",
+            "createdOn": "2026-12-17T06:46:56.1714884+00:00",
+            "updatedOn": "2026-12-17T06:46:56.2160162+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -2928,166 +3056,36 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "26ptjk",
-        "district": "Agder Politidistrikt",
-        "districtId": 205,
-        "category": "Trafikk",
-        "municipality": "Arendal",
-        "area": "Fv42 V/ Strømmen",
-        "createdOn": "2026-12-16T12:05:50.8940551+00:00",
-        "updatedOn": "2026-12-16T12:35:46.2893566+00:00",
-        "lastMessageOn": "2026-12-16T12:35:20.7079181+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26ptjk-0",
-            "text": "Melding om trafikkulykke. En bil med en person. Usikkert skadeomfang. Politiet på vei til stedet.",
-            "createdOn": "2026-12-16T12:05:50.8938428+00:00",
-            "updatedOn": "2026-12-16T12:05:50.9411057+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26ptjk-2",
-            "text": "Person oppegående. Trafikk kan passere.",
-            "createdOn": "2026-12-16T12:15:38.0163069+00:00",
-            "updatedOn": "2026-12-16T12:15:38.0163069+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26ptjk-3",
-            "text": "Fører, som er en mann i 70 årene, sjekkes ut av helse. Førerkort beslaglagt. Ikke mistanke rus.",
-            "createdOn": "2026-12-16T12:35:20.7079181+00:00",
-            "updatedOn": "2026-12-16T12:35:20.7079181+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26bqkz",
-        "district": "Vest Politidistrikt",
-        "districtId": 207,
-        "category": "Ro og orden",
-        "municipality": "Bergen",
-        "area": "Lille Øvregaten",
-        "createdOn": "2026-12-16T12:03:12.0957258+00:00",
-        "updatedOn": "2026-12-16T13:11:24.0001336+00:00",
-        "lastMessageOn": "2026-12-16T12:31:23.2416282+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26bqkz-0",
-            "text": "Kl 1247 meldt om en mann som har dyttet til to andre i Lille Øvregaten. Løp deretter fra stedet. Politiet har kontroll på en mann som er mistenkt. Ikke meldt om noen skade på de to som ble dyttet og ukjent foranledning til hendelsen.",
-            "createdOn": "2026-12-16T12:03:12.0954997+00:00",
-            "updatedOn": "2026-12-16T12:03:12.1424225+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26bqkz-1",
-            "text": "Mann i 30-årene ble pågrepet og tatt med til arresten. Blir opprettet sak.",
-            "createdOn": "2026-12-16T12:31:23.2416282+00:00",
-            "updatedOn": "2026-12-16T12:31:23.2416282+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26mhkr",
-        "district": "Vest Politidistrikt",
-        "districtId": 207,
-        "category": "Trafikk",
-        "municipality": "Alver",
-        "area": "Knarvik",
-        "createdOn": "2026-12-16T11:38:28.5344358+00:00",
-        "updatedOn": "2026-12-16T12:31:26.6768484+00:00",
-        "lastMessageOn": "2026-12-16T12:30:06.6868658+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26mhkr-0",
-            "text": "Kl 1234 meldt om trafikkuhell mellom 2 biler. Skjedd i rundkjøringen i Knarvik, rett etter Hagelsundbroen. Trafikken flyter forbi. Ingen personskade, patruljen er på stedet.",
-            "createdOn": "2026-12-16T11:38:28.5340235+00:00",
-            "updatedOn": "2026-12-16T11:38:28.5827829+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26mhkr-1",
-            "text": "Bilene flyttet inn på busslomme, trafikken går som normalt. 4 personer i bilene, alle uskadd. Behov for bergingsbil, de involverte ordner dette selv.",
-            "createdOn": "2026-12-16T11:55:05.7005582+00:00",
-            "updatedOn": "2026-12-16T11:55:05.7005582+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26mhkr-2",
-            "text": "Partene fyller ut skademelding selv.",
-            "createdOn": "2026-12-16T12:30:06.6868658+00:00",
-            "updatedOn": "2026-12-16T12:30:06.6868658+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26j5lz",
-        "district": "Trøndelag Politidistrikt",
-        "districtId": 209,
-        "category": "Trafikk",
-        "municipality": "Orkland",
-        "area": "Svean",
-        "createdOn": "2026-12-16T11:24:16.6883264+00:00",
-        "updatedOn": "2026-12-16T12:28:43.1906563+00:00",
-        "lastMessageOn": "2026-12-16T12:28:40.7846567+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26j5lz-0",
-            "text": "Klokken 11.24 mottok politiet melding om en ATV og en personbil som hadde kollidert. Det er ikke meldt om personskade, og politiet er på stedet og snakker med førerne.",
-            "createdOn": "2026-12-16T11:24:16.6879146+00:00",
-            "updatedOn": "2026-12-16T11:24:16.7391135+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26j5lz-1",
-            "text": "Fører av personbil er i 20-årene og fører av ATV er i tenårene.",
-            "createdOn": "2026-12-16T11:26:05.9214934+00:00",
-            "updatedOn": "2026-12-16T11:26:05.9214934+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26j5lz-2",
-            "text": "Personbilen og ATV har kollidert front mot front. Spor på stedet tyder på at bilfører har vært for langt over i motgående kjørefelt. Politiet oppretter sak og tar beslag i bilførers førerkort. Ingen personskade. Politiet ferdig på stedet.",
-            "createdOn": "2026-12-16T12:28:40.7846567+00:00",
-            "updatedOn": "2026-12-16T12:28:40.7846567+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
+    {
+      "title": "Økern-drapet: To 16-åringer dømt til fengsel i Sverige",
+      "link": "https://www.vg.no/nyheter/i/GPQ0r6/to-16-aar-gamle-gutter-doemt-for-drapet-paa-oekern?utm_medium=rss",
+      "pubDate": "Thu, 17 Dec 2026 10:08:07 GMT"
+    },
+    {
+      "title": "Lover demensomsorg i verdenstoppen",
+      "link": "https://www.vg.no/helse/i/g306x5/demensplan-2035-regjeringens-nye-plan-for-demensomsorg?utm_medium=rss",
+      "pubDate": "Thu, 17 Dec 2026 10:00:00 GMT"
+    },
+    {
+      "title": "Finland sier Russland forsøkte å kapre regjeringsmedlemmers Signal-kontoer",
+      "link": "https://www.vg.no/nyheter/i/oM6kzR/finland-sier-russland-forsoekte-aa-kapre-regjeringsmedlemmers-signal-kontoer?utm_medium=rss",
+      "pubDate": "Thu, 17 Dec 2026 09:58:52 GMT"
+    },
+    {
+      "title": "Støres KI-advarsel: – Kan bety at du ikke får tilgang til pengene dine",
+      "link": "https://www.vg.no/nyheter/i/0v49k2/stoeres-ki-advarsel-kan-bety-at-du-ikke-faar-tilgang-til-pengene-dine?utm_medium=rss",
+      "pubDate": "Thu, 17 Dec 2026 09:53:51 GMT"
+    },
+    {
+      "title": "Støre: Nå kommer lovforslaget om 16-årsgrense for sosiale medier",
+      "link": "https://www.vg.no/nyheter/i/ezPaRR/stoere-naa-kommer-lovforslaget-om-16-aarsgrense-for-sosiale-medier?utm_medium=rss",
+      "pubDate": "Thu, 17 Dec 2026 09:48:10 GMT"
+    },
     {
       "title": "Harry og Meghan var ikke invitert til kongens julelunsj",
       "link": "https://www.vg.no/rampelys/i/Vx1Qqd/harry-og-meghan-ikke-invitert-til-kongens-julelunsj?utm_medium=rss",
@@ -3162,31 +3160,6 @@
       "title": "NHL: Ny Solberg-assist da Anaheim slo Vancouver",
       "link": "https://www.vg.no/sport/i/53n3vK/nhl-stian-solberg-noterte-seg-for-en-assist-da-anaheim-ducks-slo-vancouver-canucks?utm_medium=rss",
       "pubDate": "Thu, 17 Dec 2026 06:25:01 GMT"
-    },
-    {
-      "title": "Torsdag 17. desember: Dette har skjedd i natt",
-      "link": "https://www.vg.no/nyheter/i/3B6BzL/torsdag-17-desember-dette-har-skjedd-i-natt?utm_medium=rss",
-      "pubDate": "Thu, 17 Dec 2026 05:22:15 GMT"
-    },
-    {
-      "title": "Ruud fikk stjernehjelp før sesongstart: – Alltid noe å lære",
-      "link": "https://www.vg.no/sport/i/wd88wd/casper-ruud-gjenforent-med-rafael-nadal-paa-tennisbanen?utm_medium=rss",
-      "pubDate": "Thu, 17 Dec 2026 05:19:46 GMT"
-    },
-    {
-      "title": "Moské i Drammen får statsstøtte: Har kjøpt boliger og tjent millioner på utleie",
-      "link": "https://www.vg.no/nyheter/i/WmOR7j/moske-i-drammen-faar-statsstoette-har-kjoept-boliger-og-tjent-millioner-paa-utleie?utm_medium=rss",
-      "pubDate": "Thu, 17 Dec 2026 05:14:12 GMT"
-    },
-    {
-      "title": "Trump la ned veto mot nytt Epstein-lovforslag",
-      "link": "https://www.vg.no/nyheter/i/KLpLGo/cnn-trump-vurderer-veto-mot-nytt-lovforslag-om-epstein-dokumentene?utm_medium=rss",
-      "pubDate": "Thu, 17 Dec 2026 04:11:03 GMT"
-    },
-    {
-      "title": "Politijakt avslørte Nvidia-kupp til to milliarder kroner",
-      "link": "https://www.vg.no/nyheter/i/4EzELo/politijakt-avsloerte-nvidia-kupp-til-200-millioner-dollar?utm_medium=rss",
-      "pubDate": "Thu, 17 Dec 2026 02:57:48 GMT"
     }
   ],
   "guardian": [
@@ -3294,15 +3267,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-17T09:50:52.276031+00:00"
+      "updated": "2026-12-17T10:29:03.489930+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-17T09:50:52.876358+00:00"
+      "updated": "2026-12-17T10:29:04.374713+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-17T09:50:52.967798+00:00"
+      "updated": "2026-12-17T10:29:04.417617+00:00"
     }
   }
 }
