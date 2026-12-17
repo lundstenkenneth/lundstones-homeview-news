@@ -2,6 +2,29 @@
   "police": {
     "messageThreads": [
       {
+        "id": "26j6z0",
+        "district": "Sør-Øst Politidistrikt",
+        "districtId": 204,
+        "category": "Voldshendelse",
+        "municipality": "Drammen",
+        "area": "Bragernes",
+        "createdOn": "2026-12-17T22:49:17.2125196+00:00",
+        "updatedOn": "2026-12-17T22:49:17.2125196+00:00",
+        "lastMessageOn": "2026-12-17T22:49:17.212281+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26j6z0-0",
+            "text": "Kl. 2342 - Politiet rykket ut etter melding om en utagerende person utendørs på offentlig sted. Personen skal ha utøvd vold mot en annen. Patruljen var like i nærheten og fikk etter kort tid kontroll på aktuell person. Patruljen er på stedet og undersøker hendelsesforløp.",
+            "createdOn": "2026-12-17T22:49:17.212281+00:00",
+            "updatedOn": "2026-12-17T22:49:17.2649579+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "2652d6",
         "district": "Vest Politidistrikt",
         "districtId": 207,
@@ -132,38 +155,6 @@
             "text": "Politiet har pågrepet en person på fjellet.  Settes i arrest og politiet etterforsker saken med betydelig ressurspådrag.",
             "createdOn": "2026-12-17T17:07:48.301989+00:00",
             "updatedOn": "2026-12-17T17:07:48.301989+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26w996",
-        "district": "Innlandet Politidistrikt",
-        "districtId": 203,
-        "category": "Brann",
-        "municipality": "Øystre Slidre",
-        "area": "Rogne - Røssvegen",
-        "createdOn": "2026-12-17T14:49:11.7999283+00:00",
-        "updatedOn": "2026-12-17T15:29:19.2341311+00:00",
-        "lastMessageOn": "2026-12-17T15:29:19.2341311+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26w996-0",
-            "text": "Politi og brannvesen har rykket ut til melding om en bilbrann. Bilen står i fyr, totalt fire personer i bilen da det begynte å brenne, men alle er ute og ingen er kommet til skade. Slokking iverksatt. Røssvegen er sperret for trafikk.",
-            "createdOn": "2026-12-17T14:49:11.7997252+00:00",
-            "updatedOn": "2026-12-17T14:49:12.4373979+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26w996-1",
-            "text": "Brannen er slokket og bilen berges nå, vegen er åpen for trafikk.",
-            "createdOn": "2026-12-17T15:29:19.2341311+00:00",
-            "updatedOn": "2026-12-17T15:29:19.2341311+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -1101,6 +1092,38 @@
             "text": "Politiet er i området Storsand etter melding om at en bil hadde kjørt ut og knekt en lyktestolpe på stedet. Ikke meldt om personskade.",
             "createdOn": "2026-12-17T15:37:17.0337242+00:00",
             "updatedOn": "2026-12-17T15:37:17.1314505+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26w996",
+        "district": "Innlandet Politidistrikt",
+        "districtId": 203,
+        "category": "Brann",
+        "municipality": "Øystre Slidre",
+        "area": "Rogne - Røssvegen",
+        "createdOn": "2026-12-17T14:49:11.7999283+00:00",
+        "updatedOn": "2026-12-17T22:28:18.8015906+00:00",
+        "lastMessageOn": "2026-12-17T15:29:19.2341311+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26w996-0",
+            "text": "Politi og brannvesen har rykket ut til melding om en bilbrann. Bilen står i fyr, totalt fire personer i bilen da det begynte å brenne, men alle er ute og ingen er kommet til skade. Slokking iverksatt. Røssvegen er sperret for trafikk.",
+            "createdOn": "2026-12-17T14:49:11.7997252+00:00",
+            "updatedOn": "2026-12-17T14:49:12.4373979+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26w996-1",
+            "text": "Brannen er slokket og bilen berges nå, vegen er åpen for trafikk.",
+            "createdOn": "2026-12-17T15:29:19.2341311+00:00",
+            "updatedOn": "2026-12-17T15:29:19.2341311+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -3276,34 +3299,21 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "262hzk",
-        "district": "Vest Politidistrikt",
-        "districtId": 207,
-        "category": "Andre hendelser",
-        "municipality": "Bergen",
-        "area": "Årstad",
-        "createdOn": "2026-12-17T01:37:41.7411783+00:00",
-        "updatedOn": "2026-12-17T01:37:46.4782463+00:00",
-        "lastMessageOn": "2026-12-17T01:37:41.7409841+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "262hzk-0",
-            "text": "Kl 0140 ble en mann pågrepet etter å ha oppsøkt bopelen til en kvinne han er ilagt besøksforbud mot. Mannen kom seg ikke inn til kvinnen, men han oppholdt seg utenfor huset hennes. Kvinnen varslet politiet, mannen dro fra stedet. Mannen ble kort tid senere pågrepet utenfor sin egen bopel. Han er nå innsatt i varetekt. Sak opprettet.",
-            "createdOn": "2026-12-17T01:37:41.7409841+00:00",
-            "updatedOn": "2026-12-17T01:37:41.8964095+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
+    {
+      "title": "Haaland og City møter Everton i semifinalen av ligacupen",
+      "link": "https://www.vg.no/sport/i/bkz7x3/ligacupen-erling-braut-haaland-og-manchester-city-moeter-everton-i-semifinale?utm_medium=rss",
+      "pubDate": "Thu, 17 Dec 2026 22:36:44 GMT"
+    },
+    {
+      "title": "98 mot én: Den eneste som støttet Trump",
+      "link": "https://www.vg.no/nyheter/i/53njwm/tommy-tuberville-stemte-mot-aa-overstyre-donald-trumps-veto?utm_medium=rss",
+      "pubDate": "Thu, 17 Dec 2026 22:34:53 GMT"
+    },
     {
       "title": "Brann-nedtur i Belgia– nå venter skjebnekamper",
       "link": "https://www.vg.no/sport/i/0v4oJ6/brann-tapte-og-maa-ut-i-ekstra-runde-i-europa?utm_medium=rss",
@@ -3393,16 +3403,6 @@
       "title": "Epsteins ofre til VG: – Dypt rystet over Trump",
       "link": "https://www.vg.no/nyheter/i/nLwvPo/jeffrey-epsteins-ofre-til-vg-dypt-rystet-over-donald-trump?utm_medium=rss",
       "pubDate": "Thu, 17 Dec 2026 17:05:46 GMT"
-    },
-    {
-      "title": "Tripletex utsatt for hackerangrep: – Svært alvorlig",
-      "link": "https://www.vg.no/nyheter/i/53nLdE/kundedata-paa-avveie-etter-angrep-mot-tripletex?utm_medium=rss",
-      "pubDate": "Thu, 17 Dec 2026 16:38:31 GMT"
-    },
-    {
-      "title": "Stjernesund om kjærestens skadedrama: – Jeg knakk totalt",
-      "link": "https://www.vg.no/sport/i/Wmq79Q/stjernesund-om-kjaerestens-skadedrama-jeg-knakk-totalt?utm_medium=rss",
-      "pubDate": "Thu, 17 Dec 2026 16:31:52 GMT"
     }
   ],
   "guardian": [
@@ -3510,15 +3510,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-17T22:10:33.083472+00:00"
+      "updated": "2026-12-17T22:52:01.310090+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-17T22:10:33.658546+00:00"
+      "updated": "2026-12-17T22:52:01.810468+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-17T22:10:33.716500+00:00"
+      "updated": "2026-12-17T22:52:01.932305+00:00"
     }
   }
 }
