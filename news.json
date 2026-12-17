@@ -2,6 +2,61 @@
   "police": {
     "messageThreads": [
       {
+        "id": "26xw55",
+        "district": "Troms Politidistrikt",
+        "districtId": 211,
+        "category": "Ro og orden",
+        "municipality": "Tromsø",
+        "area": "Sentrum",
+        "createdOn": "2026-12-17T09:50:14.8730882+00:00",
+        "updatedOn": "2026-12-17T09:50:14.8730882+00:00",
+        "lastMessageOn": "2026-12-17T09:50:14.8728942+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26xw55-0",
+            "text": "Melding om slagsmål utenfor en adresse i sentrum. Vi er på vei til stedet med flere patruljer.",
+            "createdOn": "2026-12-17T09:50:14.8728942+00:00",
+            "updatedOn": "2026-12-17T09:50:14.9212116+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26cwqc",
+        "district": "Trøndelag Politidistrikt",
+        "districtId": 209,
+        "category": "Innbrudd",
+        "municipality": "Trondheim",
+        "area": "Rosenborg",
+        "createdOn": "2026-12-17T07:01:34.5418633+00:00",
+        "updatedOn": "2026-12-17T09:24:11.5879834+00:00",
+        "lastMessageOn": "2026-12-17T09:24:11.5879834+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26cwqc-0",
+            "text": "Politiet på stedet i forbindelse med et innbrudd i barnehage. Gjerningsperson har tatt seg inn via et kjellervindu og videre brutt opp en dør.",
+            "createdOn": "2026-12-17T07:01:34.5416556+00:00",
+            "updatedOn": "2026-12-17T07:01:34.5876623+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26cwqc-3",
+            "text": "Gjerningsperson har brutt opp en inngangsdør og tatt seg inn i  et garasjeanlegg, derfra har han gått videre til en barnehage. Det er Ikke stjålet gjenstander fra barnehagen. Patruljen oppretter sak.",
+            "createdOn": "2026-12-17T09:24:11.5879834+00:00",
+            "updatedOn": "2026-12-17T09:24:11.5879834+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "26jhn6",
         "district": "Sør-Vest Politidistrikt",
         "districtId": 206,
@@ -68,93 +123,6 @@
             "text": "Ingen av mannskap eller passasjerer har behov for helsetilsyn.",
             "createdOn": "2026-12-17T08:22:06.5595853+00:00",
             "updatedOn": "2026-12-17T08:22:06.5595853+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26xlnl",
-        "district": "Agder Politidistrikt",
-        "districtId": 205,
-        "category": "Trafikk",
-        "municipality": "Kristiansand",
-        "area": "Småslettene",
-        "createdOn": "2026-12-17T08:18:03.4300471+00:00",
-        "updatedOn": "2026-12-17T08:18:03.4300471+00:00",
-        "lastMessageOn": "2026-12-17T08:18:03.4298362+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26xlnl-0",
-            "text": "Nødetatene rykker ut til Småslettene etter melding om trafikkulykke. 2 lastebiler og en personbil skal være involvert. Alle de involverte skal være ute av kjøretøyene og oppegående. Ikke meldt om alvorlig personskade.",
-            "createdOn": "2026-12-17T08:18:03.4298362+00:00",
-            "updatedOn": "2026-12-17T08:18:03.4815515+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "260sqs",
-        "district": "Sør-Øst Politidistrikt",
-        "districtId": 204,
-        "category": "Trafikk",
-        "municipality": "Skien",
-        "area": "Slemdalsgate/Mælagata",
-        "createdOn": "2026-12-17T06:50:07.6620389+00:00",
-        "updatedOn": "2026-12-17T07:55:30.9250772+00:00",
-        "lastMessageOn": "2026-12-17T07:55:30.9250772+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "260sqs-0",
-            "text": "Klokken 0747:\n\nNødetatene rykker ut etter melding om trafikkulykke mellom tre biler i krysset på stedet.\n\nDet er ikke meldt om alvorlig personskade.\n\nNødetatene er ikke fremme enda.\n\nOppdateres.",
-            "createdOn": "2026-12-17T06:50:07.6616069+00:00",
-            "updatedOn": "2026-12-17T06:50:07.7511242+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "260sqs-1",
-            "text": "Klokken 0810:\n\nDet er noe trafikale utfordringer på stedet, politiet dirigerer trafikken forbi og de involverte får tilsyn av helse.\n\nBilberger er på vei.",
-            "createdOn": "2026-12-17T07:13:22.6442135+00:00",
-            "updatedOn": "2026-12-17T07:13:22.6442135+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "260sqs-2",
-            "text": "Klokken 0855:\n\nEn person er tatt med av ambulanse til sykehus for ytterligere sjekk på grunn av smerter.\n\nDet blir opprettet sak på hendelsen.\n\nBilberger er straks ferdig på stedet.",
-            "createdOn": "2026-12-17T07:55:30.9250772+00:00",
-            "updatedOn": "2026-12-17T07:55:30.9250772+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26cwqc",
-        "district": "Trøndelag Politidistrikt",
-        "districtId": 209,
-        "category": "Innbrudd",
-        "municipality": "Trondheim",
-        "area": "Rosenborg",
-        "createdOn": "2026-12-17T07:01:34.5418633+00:00",
-        "updatedOn": "2026-12-17T07:01:34.5418633+00:00",
-        "lastMessageOn": "2026-12-17T07:01:34.5416556+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26cwqc-0",
-            "text": "Politiet på stedet i forbindelse med et innbrudd i barnehage. Gjerningsperson har tatt seg inn via et kjellervindu og videre brutt opp en dør.",
-            "createdOn": "2026-12-17T07:01:34.5416556+00:00",
-            "updatedOn": "2026-12-17T07:01:34.5876623+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -270,6 +238,70 @@
             "text": "En mann i 20-årene anmeldes for mistanke om å ha kjørt bil i narkotikapåvirket tilstand.",
             "createdOn": "2026-12-17T03:56:29.6430719+00:00",
             "updatedOn": "2026-12-17T03:56:29.6951471+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26xlnl",
+        "district": "Agder Politidistrikt",
+        "districtId": 205,
+        "category": "Trafikk",
+        "municipality": "Kristiansand",
+        "area": "Småslettene",
+        "createdOn": "2026-12-17T08:18:03.4300471+00:00",
+        "updatedOn": "2026-12-17T09:46:22.7327072+00:00",
+        "lastMessageOn": "2026-12-17T09:46:21.2675687+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26xlnl-0",
+            "text": "Nødetatene rykker ut til Småslettene etter melding om trafikkulykke. 2 lastebiler og en personbil skal være involvert. Alle de involverte skal være ute av kjøretøyene og oppegående. Ikke meldt om alvorlig personskade.",
+            "createdOn": "2026-12-17T08:18:03.4298362+00:00",
+            "updatedOn": "2026-12-17T08:18:03.4815515+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26xlnl-1",
+            "text": "En lastebil som har gått i autovernet og personbil som har kjørt i grøfta. Meldes om svært glatte kjøreforhold på stedet. Var også en lastebil nr. 2 som har vært involvert men kjørt fra stedet uten skader. Ingen personskade på de involverte. Samtlige kjøretøy er berget men trafikken dirigeres fortsatt forbi stedet.",
+            "createdOn": "2026-12-17T09:01:33.2084612+00:00",
+            "updatedOn": "2026-12-17T09:01:33.2084612+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26xlnl-2",
+            "text": "Politiet er ferdig på stedet. Opprettes ikke sak. VTS er varslet ift. glatt føre.",
+            "createdOn": "2026-12-17T09:46:21.2675687+00:00",
+            "updatedOn": "2026-12-17T09:46:21.2675687+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26xmdn",
+        "district": "Troms Politidistrikt",
+        "districtId": 211,
+        "category": "Trafikk",
+        "municipality": "Tromsø",
+        "area": "Kvaløysletta",
+        "createdOn": "2026-12-17T09:04:19.931022+00:00",
+        "updatedOn": "2026-12-17T09:04:22.1904797+00:00",
+        "lastMessageOn": "2026-12-17T09:04:19.930829+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26xmdn-0",
+            "text": "Patrulje har gjennomført trafikkontroll i Slettavegen på morgenkvisten. En bilfører ble ilagt forenklet forelegg for kjøring mot enveiskjøring.",
+            "createdOn": "2026-12-17T09:04:19.930829+00:00",
+            "updatedOn": "2026-12-17T09:04:20.0445613+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -416,6 +448,47 @@
             "text": "Politiet er ferdig på stedet. Ingen skade på person. Fører ordner selv med berging. Kun materielle skader på bilen. Opprettes ikke sak.",
             "createdOn": "2026-12-17T08:04:38.5307125+00:00",
             "updatedOn": "2026-12-17T08:04:38.5307125+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "260sqs",
+        "district": "Sør-Øst Politidistrikt",
+        "districtId": 204,
+        "category": "Trafikk",
+        "municipality": "Skien",
+        "area": "Slemdalsgate/Mælagata",
+        "createdOn": "2026-12-17T06:50:07.6620389+00:00",
+        "updatedOn": "2026-12-17T09:32:32.9392672+00:00",
+        "lastMessageOn": "2026-12-17T07:55:30.9250772+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "260sqs-0",
+            "text": "Klokken 0747:\n\nNødetatene rykker ut etter melding om trafikkulykke mellom tre biler i krysset på stedet.\n\nDet er ikke meldt om alvorlig personskade.\n\nNødetatene er ikke fremme enda.\n\nOppdateres.",
+            "createdOn": "2026-12-17T06:50:07.6616069+00:00",
+            "updatedOn": "2026-12-17T06:50:07.7511242+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "260sqs-1",
+            "text": "Klokken 0810:\n\nDet er noe trafikale utfordringer på stedet, politiet dirigerer trafikken forbi og de involverte får tilsyn av helse.\n\nBilberger er på vei.",
+            "createdOn": "2026-12-17T07:13:22.6442135+00:00",
+            "updatedOn": "2026-12-17T07:13:22.6442135+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "260sqs-2",
+            "text": "Klokken 0855:\n\nEn person er tatt med av ambulanse til sykehus for ytterligere sjekk på grunn av smerter.\n\nDet blir opprettet sak på hendelsen.\n\nBilberger er straks ferdig på stedet.",
+            "createdOn": "2026-12-17T07:55:30.9250772+00:00",
+            "updatedOn": "2026-12-17T07:55:30.9250772+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -3010,66 +3083,45 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "26c6g2",
-        "district": "Vest Politidistrikt",
-        "districtId": 207,
-        "category": "Trafikk",
-        "municipality": "Øygarden",
-        "area": "Knappskog",
-        "createdOn": "2026-12-16T12:19:37.070976+00:00",
-        "updatedOn": "2026-12-16T12:31:40.4634723+00:00",
-        "lastMessageOn": "2026-12-16T12:19:37.0707063+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26c6g2-0",
-            "text": "Kl 1259 stanset UP en bil på Knappskog der fører ikke var edru. Fører, mann i 40-årene, blir fremstilt for blodprøve. Sak opprettes.",
-            "createdOn": "2026-12-16T12:19:37.0707063+00:00",
-            "updatedOn": "2026-12-16T12:19:37.1218615+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26mkbw",
-        "district": "Øst Politidistrikt",
-        "districtId": 202,
-        "category": "Ulykke",
-        "municipality": "Nes",
-        "area": "Årnes",
-        "createdOn": "2026-12-16T12:01:43.7400118+00:00",
-        "updatedOn": "2026-12-16T13:06:43.13863+00:00",
-        "lastMessageOn": "2026-12-16T12:01:43.73975+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26mkbw-0",
-            "text": "Melding om kollisjon mellom to biler på Seterstøavegen, fv. 175. Ikke meldt om personskader. Nødetater rykker ut.",
-            "createdOn": "2026-12-16T12:01:43.73975+00:00",
-            "updatedOn": "2026-12-16T12:01:43.792539+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
     {
+      "title": "Harry og Meghan var ikke invitert til kongens julelunsj",
+      "link": "https://www.vg.no/rampelys/i/Vx1Qqd/harry-og-meghan-ikke-invitert-til-kongens-julelunsj?utm_medium=rss",
+      "pubDate": "Thu, 17 Dec 2026 09:38:24 GMT"
+    },
+    {
+      "title": "Fikk kritikk: Nå tar Bayern-legende Kompany i forsvar",
+      "link": "https://www.vg.no/sport/i/bkzXKl/bayern-munchen-kritikk-mot-vincent-kompany-etter-to-tap?utm_medium=rss",
+      "pubDate": "Thu, 17 Dec 2026 09:27:24 GMT"
+    },
+    {
+      "title": "Fornærmedes mor: – Oppfordret henne til å gjøre det slutt",
+      "link": "https://www.vg.no/nyheter/i/GPQPm6/fornaermedes-mor-oppfordret-henne-til-aa-gjoere-det-slutt?utm_medium=rss",
+      "pubDate": "Thu, 17 Dec 2026 09:21:40 GMT"
+    },
+    {
+      "title": "Fortsatt gavekorttrøbbel: – Uheldig",
+      "link": "https://www.vg.no/nyheter/i/ezPMwR/fortsatt-gavekorttroebbel?utm_medium=rss",
+      "pubDate": "Thu, 17 Dec 2026 09:07:16 GMT"
+    },
+    {
+      "title": "Etter rekordstor fangeutveksling: Venter 700 nye fanger hjem før nyttår",
+      "link": "https://www.vg.no/nyheter/i/ezPaPK/ukraina-venter-700-nye-fanger-hjem-foer-nyttaar?utm_medium=rss",
+      "pubDate": "Thu, 17 Dec 2026 09:00:27 GMT"
+    },
+    {
+      "title": "Alene i julen: - Blir enda vanskeligere 24. desember",
+      "link": "https://www.vg.no/nyheter/i/1vBxKX/jul-for-ensomme-her-kan-du-feire-jul?utm_medium=rss",
+      "pubDate": "Thu, 17 Dec 2026 08:54:34 GMT"
+    },
+    {
       "title": "Rentemøte - blir det renteøkning før jul?",
       "link": "https://www.vg.no/nyheter/i/9BEBwE/rentemoete-blir-det-renteoekning-foer-jul?utm_medium=rss",
       "pubDate": "Thu, 17 Dec 2026 08:25:44 GMT"
-    },
-    {
-      "title": "Fantasy Premier League Gameweek 16: Syv kamper, sju lag – disse bør du hente nå",
-      "link": "https://www.vg.no/sport/i/z0r0Rr/fantasy-premier-league-gameweek-16-xx-spillere-som-du-boer-vurdere-aa-kjoepe-naa?utm_medium=rss",
-      "pubDate": "Thu, 17 Dec 2026 08:22:22 GMT"
     },
     {
       "title": "AFP: Tidligere PL-stjerne dopingdømt",
@@ -3135,34 +3187,14 @@
       "title": "Politijakt avslørte Nvidia-kupp til to milliarder kroner",
       "link": "https://www.vg.no/nyheter/i/4EzELo/politijakt-avsloerte-nvidia-kupp-til-200-millioner-dollar?utm_medium=rss",
       "pubDate": "Thu, 17 Dec 2026 02:57:48 GMT"
-    },
-    {
-      "title": "Google må betale milliardbot og la foreldre slå av AI",
-      "link": "https://www.vg.no/nyheter/i/aGWGv2/google-maa-betale-milliardbot-og-la-foreldre-slaa-av-ai?utm_medium=rss",
-      "pubDate": "Thu, 17 Dec 2026 02:12:38 GMT"
-    },
-    {
-      "title": "Politiet etterlyste julenissen etter blinkskuddet",
-      "link": "https://www.vg.no/nyheter/i/Oy3yQE/politiet-etterlyste-julenissen-naa-har-hun-meldt-seg?utm_medium=rss",
-      "pubDate": "Thu, 17 Dec 2026 01:18:19 GMT"
-    },
-    {
-      "title": "Nei, men er det ikke ...?",
-      "link": "https://www.vg.no/nyheter/i/yz7EJE/nvidia-sjef-jensen-huang-det-oppstaar-lookalike-konkurranser?utm_medium=rss",
-      "pubDate": "Thu, 17 Dec 2026 01:08:32 GMT"
-    },
-    {
-      "title": "Sex Pistols-gitarist hastet til sykehus",
-      "link": "https://www.vg.no/rampelys/i/9BEkXq/sex-pistols-gitarist-hastet-til-sykehus?utm_medium=rss",
-      "pubDate": "Thu, 17 Dec 2026 00:40:17 GMT"
-    },
-    {
-      "title": "Vannmagasinene tømmes, uvanlig lave nivåer",
-      "link": "https://www.vg.no/nyheter/i/3B6pOX/vannmagasinene-toemmes-uvanlig-lave-nivaaer?utm_medium=rss",
-      "pubDate": "Wed, 16 Dec 2026 22:14:05 GMT"
     }
   ],
   "guardian": [
+    {
+      "title": "Museveni’s son calls for repeal of Uganda’s draconian anti-gay laws",
+      "link": "https://www.theguardian.com/global-development/2026/dec/17/musevenis-son-calls-for-repeal-of-ugandas-draconian-anti-gay-laws",
+      "pubDate": "Thu, 17 Dec 2026 09:45:09 GMT"
+    },
     {
       "title": "UK diplomats call for release of UN report on UAE’s role in Sudan civil war",
       "link": "https://www.theguardian.com/world/2026/dec/16/uk-diplomats-united-nations-report-uae-sudan-civil-war",
@@ -3182,11 +3214,6 @@
       "title": "Goons for hire: gangs using TikTok to advertise services to Kenyan politicians",
       "link": "https://www.theguardian.com/world/2026/dec/14/violent-political-gangs-in-kenya-use-tiktok-to-advertise-their-services",
       "pubDate": "Mon, 14 Dec 2026 13:33:39 GMT"
-    },
-    {
-      "title": "Somalia’s national airline takes off again 35 years after outbreak of civil war",
-      "link": "https://www.theguardian.com/world/2026/dec/14/somalia-national-airline-takes-off-again-ceremony-mogadishu",
-      "pubDate": "Mon, 14 Dec 2026 09:57:54 GMT"
     },
     {
       "title": "Peruvians living with flood risk begin latest climate litigation against German energy company",
@@ -3214,6 +3241,11 @@
       "pubDate": "Tue, 15 Dec 2026 13:59:12 GMT"
     },
     {
+      "title": "Philippine senate convicts Sara Duterte in move that ends her 2028 presidential bid",
+      "link": "https://www.theguardian.com/world/2026/dec/17/philippines-senate-convicts-sara-duterte-ends-her-2028-presidential-bid",
+      "pubDate": "Thu, 17 Dec 2026 09:29:10 GMT"
+    },
+    {
       "title": "Beijing ‘distorting’ US position on Taiwan after Trump-Xi meeting, Taipei claims",
       "link": "https://www.theguardian.com/world/2026/dec/17/beijing-distorting-us-position-on-taiwan-after-trump-xi-meeting-taipei-claims",
       "pubDate": "Thu, 17 Dec 2026 04:40:14 GMT"
@@ -3232,11 +3264,6 @@
       "title": "China earthquake kills at least 62 as rescuers race to find survivors in sub-zero temperatures",
       "link": "https://www.theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors-in-sub-zero-temperatures",
       "pubDate": "Mon, 14 Dec 2026 12:09:25 GMT"
-    },
-    {
-      "title": "French journalist accused of making up visit to North Korea for new book",
-      "link": "https://www.theguardian.com/world/2026/dec/11/french-journalist-anne-isabelle-tollet-north-korea-book-pyongyang-marathon",
-      "pubDate": "Fri, 11 Dec 2026 13:29:19 GMT"
     },
     {
       "title": "Great Barrier Reef faces severe coral bleaching amid fifth global heat stress event",
@@ -3267,15 +3294,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-17T08:53:41.419243+00:00"
+      "updated": "2026-12-17T09:50:52.276031+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-17T08:53:41.839614+00:00"
+      "updated": "2026-12-17T09:50:52.876358+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-17T08:53:41.896415+00:00"
+      "updated": "2026-12-17T09:50:52.967798+00:00"
     }
   }
 }
