@@ -2,31 +2,132 @@
   "police": {
     "messageThreads": [
       {
-        "id": "2616l5",
-        "district": "Agder Politidistrikt",
-        "districtId": 205,
+        "id": "26z0jv",
+        "district": "Troms Politidistrikt",
+        "districtId": 211,
         "category": "Trafikk",
-        "municipality": "Kristiansand",
-        "area": "Kongens Gate X Festningsgata",
-        "createdOn": "2026-12-17T10:16:41.5722959+00:00",
-        "updatedOn": "2026-12-17T10:27:22.6599639+00:00",
-        "lastMessageOn": "2026-12-17T10:27:22.6599639+00:00",
+        "municipality": "Sørreisa",
+        "area": "",
+        "createdOn": "2026-12-17T11:13:29.4375412+00:00",
+        "updatedOn": "2026-12-17T11:13:29.4375412+00:00",
+        "lastMessageOn": "2026-12-17T11:13:29.4373133+00:00",
         "isActive": true,
         "messages": [
           {
-            "id": "2616l5-0",
-            "text": "Nødetatene rykker ut etter melding om trafikkulykke i krysset Kongens gate/Festningsgata. Melding om at en fotgjenger er påkjørt av en bil på stedet. Ukjent skadeomfang.",
-            "createdOn": "2026-12-17T10:16:41.5720815+00:00",
-            "updatedOn": "2026-12-17T10:16:41.6437058+00:00",
+            "id": "26z0jv-0",
+            "text": "En bil har kjørt av veien på FV86 ved Gottersjorda. Bilen har gått rundt og skal ligge på taket. Fører er ute av bilen og oppegående. Nødetatene er på vei til stedet.",
+            "createdOn": "2026-12-17T11:13:29.4373133+00:00",
+            "updatedOn": "2026-12-17T11:13:29.4894528+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26lzjd",
+        "district": "Finnmark Politidistrikt",
+        "districtId": 212,
+        "category": "Brann",
+        "municipality": "Karasjok",
+        "area": "",
+        "createdOn": "2026-12-17T11:08:04.2694418+00:00",
+        "updatedOn": "2026-12-17T11:09:35.747477+00:00",
+        "lastMessageOn": "2026-12-17T11:09:35.747477+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26lzjd-0",
+            "text": "kl. 1156: melding om røyk fra en bolig i Karasjok sentrum. Nødetatene rykker ut.",
+            "createdOn": "2026-12-17T11:08:04.2692406+00:00",
+            "updatedOn": "2026-12-17T11:08:04.317144+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
           },
           {
-            "id": "2616l5-1",
-            "text": "Krysset er stengt for trafikk. Person som er påkjørt er ved bevissthet. Ukjent skadeomfang utover dette.",
-            "createdOn": "2026-12-17T10:27:22.6599639+00:00",
-            "updatedOn": "2026-12-17T10:27:22.6599639+00:00",
+            "id": "26lzjd-1",
+            "text": "nødetatene er på stedet. Det kommer røyk ut fra adressen. Brann går i gang med undersøkelser i saken. Politiet er i kontakt med eier av boligen. Det skal ikke være personell i boligen.",
+            "createdOn": "2026-12-17T11:09:35.747477+00:00",
+            "updatedOn": "2026-12-17T11:09:35.747477+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "266vjs",
+        "district": "Sør-Vest Politidistrikt",
+        "districtId": 206,
+        "category": "Trafikk",
+        "municipality": "Vindafjord",
+        "area": "Sandeid",
+        "createdOn": "2026-12-17T11:06:03.9568024+00:00",
+        "updatedOn": "2026-12-17T11:06:03.9568024+00:00",
+        "lastMessageOn": "2026-12-17T11:06:03.9565947+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "266vjs-0",
+            "text": "Nødetatene rykker ut til trafikkulykke med enslig kjøretøy. Ingen trafikale problemer. Oppdateres.",
+            "createdOn": "2026-12-17T11:06:03.9565947+00:00",
+            "updatedOn": "2026-12-17T11:06:04.1769497+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "263jk9",
+        "district": "Troms Politidistrikt",
+        "districtId": 211,
+        "category": "Brann",
+        "municipality": "Nordreisa",
+        "area": "Rotsund",
+        "createdOn": "2026-12-17T10:51:35.1971794+00:00",
+        "updatedOn": "2026-12-17T10:54:24.0798197+00:00",
+        "lastMessageOn": "2026-12-17T10:54:24.0798197+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "263jk9-0",
+            "text": "Brann i en lastebilhenger. Brannvesenet er fremme på stedet og har iverksatt slukking. Vegen er foreløpig stengt på stedet. Ikke meldt om personskader.",
+            "createdOn": "2026-12-17T10:51:35.1969818+00:00",
+            "updatedOn": "2026-12-17T10:51:35.2457483+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "263jk9-1",
+            "text": "Det var åpne flammer i hjulbuene på tilhengeren. Brannvesenet har kontroll på stedet. Tilhengeren er koblet fra trekkvogna. Vi jobber med å få flyttet unna kjøretøyene slik at E6 kan åpnes igjen.",
+            "createdOn": "2026-12-17T10:54:24.0798197+00:00",
+            "updatedOn": "2026-12-17T10:54:24.0798197+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26hmkl",
+        "district": "Møre og Romsdal Politidistrikt",
+        "districtId": 208,
+        "category": "Trafikk",
+        "municipality": "Vestnes",
+        "area": "",
+        "createdOn": "2026-12-17T10:52:22.3378711+00:00",
+        "updatedOn": "2026-12-17T10:52:22.3378711+00:00",
+        "lastMessageOn": "2026-12-17T10:52:22.3370181+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26hmkl-0",
+            "text": "Politi og ambulanse rykker ut til Vestnes etter melding om trafikkuhell.  Det er melding om en personbil med to personer involvert.  Fremstår ikke til å være alvorlig.  Oppdateres.",
+            "createdOn": "2026-12-17T10:52:22.3370181+00:00",
+            "updatedOn": "2026-12-17T10:52:22.3874588+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -41,8 +142,8 @@
         "municipality": "Kristiansand",
         "area": "Vesterveien",
         "createdOn": "2026-12-17T10:25:30.7888642+00:00",
-        "updatedOn": "2026-12-17T10:25:30.7888642+00:00",
-        "lastMessageOn": "2026-12-17T10:25:30.7864905+00:00",
+        "updatedOn": "2026-12-17T10:40:53.3848119+00:00",
+        "lastMessageOn": "2026-12-17T10:40:53.3848119+00:00",
         "isActive": true,
         "messages": [
           {
@@ -50,6 +151,15 @@
             "text": "Nødetatene rykker ut til melding om trafikkulykke på Vesterveien. En lastebil og en personbil skal være involvert. Noe trafikale problemer på stedet. Ikke meldt om alvorlig personskade.",
             "createdOn": "2026-12-17T10:25:30.7864905+00:00",
             "updatedOn": "2026-12-17T10:25:30.8412197+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26sdkd-1",
+            "text": "Ingen personskade i ulykken. Fremstår også som mindre materielle skader.",
+            "createdOn": "2026-12-17T10:40:53.3848119+00:00",
+            "updatedOn": "2026-12-17T10:40:53.3848119+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -73,29 +183,6 @@
             "text": "Mann i slutten av 40-årene innbrakt for bevissikring mistanke kjøring i påvirket tilstand. Han blir også anmeldt for kjøring uten gyldig førerkort.",
             "createdOn": "2026-12-17T10:24:01.5369252+00:00",
             "updatedOn": "2026-12-17T10:24:01.594282+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26p2ll",
-        "district": "Øst Politidistrikt",
-        "districtId": 202,
-        "category": "Ulykke",
-        "municipality": "Moss",
-        "area": "E6, Årvoll",
-        "createdOn": "2026-12-17T10:04:30.2624352+00:00",
-        "updatedOn": "2026-12-17T10:04:30.2624352+00:00",
-        "lastMessageOn": "2026-12-17T10:04:30.2621395+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26p2ll-0",
-            "text": "Bilist har kjørt utfor veien i sydgående på E6 nord for Årvollkrysset. Fremstår ikke som personskade. Vi er på vei til stedet.",
-            "createdOn": "2026-12-17T10:04:30.2621395+00:00",
-            "updatedOn": "2026-12-17T10:04:30.3325579+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -268,6 +355,111 @@
         ]
       },
       {
+        "id": "26p2ll",
+        "district": "Øst Politidistrikt",
+        "districtId": 202,
+        "category": "Ulykke",
+        "municipality": "Moss",
+        "area": "E6, Årvoll",
+        "createdOn": "2026-12-17T10:04:30.2624352+00:00",
+        "updatedOn": "2026-12-17T11:08:14.003276+00:00",
+        "lastMessageOn": "2026-12-17T11:08:10.5520273+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26p2ll-0",
+            "text": "Bilist har kjørt utfor veien i sydgående på E6 nord for Årvollkrysset. Fremstår ikke som personskade. Vi er på vei til stedet.",
+            "createdOn": "2026-12-17T10:04:30.2621395+00:00",
+            "updatedOn": "2026-12-17T10:04:30.3325579+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26p2ll-3",
+            "text": "Vegen ryddet.",
+            "createdOn": "2026-12-17T11:08:10.5520273+00:00",
+            "updatedOn": "2026-12-17T11:08:10.5520273+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "2616l5",
+        "district": "Agder Politidistrikt",
+        "districtId": 205,
+        "category": "Trafikk",
+        "municipality": "Kristiansand",
+        "area": "Kongens Gate X Festningsgata",
+        "createdOn": "2026-12-17T10:16:41.5722959+00:00",
+        "updatedOn": "2026-12-17T11:02:28.3523227+00:00",
+        "lastMessageOn": "2026-12-17T11:01:51.4474855+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "2616l5-0",
+            "text": "Nødetatene rykker ut etter melding om trafikkulykke i krysset Kongens gate/Festningsgata. Melding om at en fotgjenger er påkjørt av en bil på stedet. Ukjent skadeomfang.",
+            "createdOn": "2026-12-17T10:16:41.5720815+00:00",
+            "updatedOn": "2026-12-17T10:16:41.6437058+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "2616l5-1",
+            "text": "Krysset er stengt for trafikk. Person som er påkjørt er ved bevissthet. Ukjent skadeomfang utover dette.",
+            "createdOn": "2026-12-17T10:27:22.6599639+00:00",
+            "updatedOn": "2026-12-17T10:27:22.6599639+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "2616l5-3",
+            "text": "Krysset er åpnet for trafikk. Påkjørt person er fraktet til akuttmottaket av ambulansen, var da ved bevissthet. Personen ble påkjørt i et fotgjengerfelt.",
+            "createdOn": "2026-12-17T10:37:31.8967044+00:00",
+            "updatedOn": "2026-12-17T10:37:31.8967044+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "2616l5-4",
+            "text": "Nødetatene er ferdig på stedet. Fører av bil har fått sitt førerkort beslaglagt og det opprettes sak på forholdet. Politiet har ingen videre opplysninger om fornærmede sin helsetilstand.",
+            "createdOn": "2026-12-17T11:01:51.4474855+00:00",
+            "updatedOn": "2026-12-17T11:01:51.4474855+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26vqj5",
+        "district": "Agder Politidistrikt",
+        "districtId": 205,
+        "category": "Trafikk",
+        "municipality": "Kristiansand",
+        "area": "Strai",
+        "createdOn": "2026-12-17T10:52:35.1074312+00:00",
+        "updatedOn": "2026-12-17T11:02:38.5430703+00:00",
+        "lastMessageOn": "2026-12-17T10:52:35.1071733+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26vqj5-0",
+            "text": "Politiet har kontroll på en bil etter melding om vinglete kjøring. Bilen skal formentlig også har vært borti et autovern. Fører mistenkes for ruskjøring og blir fremstilt for utvidet blodprøve.",
+            "createdOn": "2026-12-17T10:52:35.1071733+00:00",
+            "updatedOn": "2026-12-17T10:52:35.1550268+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "26xw55",
         "district": "Troms Politidistrikt",
         "districtId": 211,
@@ -412,7 +604,7 @@
         "municipality": "Klepp",
         "area": "Orstadvegen",
         "createdOn": "2026-12-17T08:11:26.1872132+00:00",
-        "updatedOn": "2026-12-17T10:05:11.1291363+00:00",
+        "updatedOn": "2026-12-17T11:07:20.1272553+00:00",
         "lastMessageOn": "2026-12-17T08:42:41.6658707+00:00",
         "isActive": false,
         "messages": [
@@ -745,7 +937,7 @@
         "municipality": "Moss",
         "area": "Høyden",
         "createdOn": "2026-12-17T06:46:56.1716995+00:00",
-        "updatedOn": "2026-12-17T10:04:37.0203229+00:00",
+        "updatedOn": "2026-12-17T11:07:25.5324342+00:00",
         "lastMessageOn": "2026-12-17T06:46:56.1714884+00:00",
         "isActive": false,
         "messages": [
@@ -2891,178 +3083,28 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "26zrg1",
-        "district": "Trøndelag Politidistrikt",
-        "districtId": 209,
-        "category": "Ro og orden",
-        "municipality": "Trondheim",
-        "area": "Lerkendal",
-        "createdOn": "2026-12-16T14:02:44.3856618+00:00",
-        "updatedOn": "2026-12-16T21:03:11.3448716+00:00",
-        "lastMessageOn": "2026-12-16T14:02:44.3854555+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26zrg1-0",
-            "text": "Politiet rykker ut med flere patruljer til en buss ved Lerkendal. En utaggerende og truende mann på bussen. Politiet er på stedet og har kontroll på vedkommende, ingen fysisk skadd.",
-            "createdOn": "2026-12-16T14:02:44.3854555+00:00",
-            "updatedOn": "2026-12-16T14:02:44.4783655+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26vfh4",
-        "district": "Finnmark Politidistrikt",
-        "districtId": 212,
-        "category": "Trafikk",
-        "municipality": "Hammerfest",
-        "area": "Nedre Rairo",
-        "createdOn": "2026-12-16T13:21:25.8057794+00:00",
-        "updatedOn": "2026-12-16T20:39:18.5686716+00:00",
-        "lastMessageOn": "2026-12-16T13:42:04.0849098+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26vfh4-0",
-            "text": "Nødetatene rykker ut til trafikkulykke i området Nedre Rairo. 3 biler involvert i ulykken.",
-            "createdOn": "2026-12-16T13:21:25.8055764+00:00",
-            "updatedOn": "2026-12-16T13:21:25.8594616+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26vfh4-1",
-            "text": "To biler som har frontkollidert på brua. 1 person sendt til sykehus. Går ikke an å passere for øyeblikket.",
-            "createdOn": "2026-12-16T13:42:04.0849098+00:00",
-            "updatedOn": "2026-12-16T13:42:04.0849098+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "266jgr",
-        "district": "Vest Politidistrikt",
-        "districtId": 207,
-        "category": "Trafikk",
-        "municipality": "Bergen",
-        "area": "Helleveien",
-        "createdOn": "2026-12-16T13:30:14.5030693+00:00",
-        "updatedOn": "2026-12-16T16:35:44.4933423+00:00",
-        "lastMessageOn": "2026-12-16T13:30:14.5028611+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "266jgr-0",
-            "text": "UP har gjennomført trafikkontroll i 30-sonen Helleveien mellom kl 1120 og 1420. Det ble skrevet 35 forenklede forelegg, høyeste hastighet av dem var 54 km/t. Det ble også gjort et førerkortbeslag. Det var en mann i 20-årene som kjørte i 57 km/t.",
-            "createdOn": "2026-12-16T13:30:14.5028611+00:00",
-            "updatedOn": "2026-12-16T13:30:14.5500156+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26hbhk",
-        "district": "Sør-Øst Politidistrikt",
-        "districtId": 204,
-        "category": "Trafikk",
-        "municipality": "Notodden",
-        "area": "Heddalsvegen",
-        "createdOn": "2026-12-16T12:58:46.735578+00:00",
-        "updatedOn": "2026-12-16T12:59:07.0061902+00:00",
-        "lastMessageOn": "2026-12-16T12:58:46.7353648+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26hbhk-0",
-            "text": "Politipatrulje på Notodden stanset en mopedbil med sota ruter.\n\nFører ble anmeldt for dette.",
-            "createdOn": "2026-12-16T12:58:46.7353648+00:00",
-            "updatedOn": "2026-12-16T12:58:46.786701+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "267dl4",
-        "district": "Trøndelag Politidistrikt",
-        "districtId": 209,
-        "category": "Trafikk",
-        "municipality": "Namsos",
-        "area": "Fv769",
-        "createdOn": "2026-12-16T11:35:41.0272224+00:00",
-        "updatedOn": "2026-12-16T12:52:33.3615756+00:00",
-        "lastMessageOn": "2026-12-16T12:52:30.4588219+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "267dl4-0",
-            "text": "På FV769 har en trailer sakset. Det oppleves som svært glatt på stedet, og det er trafikale problemer. Også en personbil som har kjørt i grøfta. Politiet er på stedet og dirigerer trafikk. Ikke meldt om personskade. Bilberger er på vei.",
-            "createdOn": "2026-12-16T11:35:41.0270177+00:00",
-            "updatedOn": "2026-12-16T11:35:41.1295137+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "267dl4-1",
-            "text": "Venter fortsatt på bilberging, og fortsatt en del trafikale problemer på stedet.",
-            "createdOn": "2026-12-16T12:18:17.2148381+00:00",
-            "updatedOn": "2026-12-16T12:18:17.2148381+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "267dl4-2",
-            "text": "Patruljen på stedet melder at alle trafikale problemer er løst. Det drives fortsatt dirigering på stedet til bilberger har hentet bilene. Det har vært 2 strøbiler der, og kjøreforholdene er mye bedre.",
-            "createdOn": "2026-12-16T12:52:30.4588219+00:00",
-            "updatedOn": "2026-12-16T12:52:30.4588219+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26s3hb",
-        "district": "Øst Politidistrikt",
-        "districtId": 202,
-        "category": "Ulykke",
-        "municipality": "Lillestrøm",
-        "area": "Kjeller",
-        "createdOn": "2026-12-16T12:42:18.7672281+00:00",
-        "updatedOn": "2026-12-16T12:54:14.142243+00:00",
-        "lastMessageOn": "2026-12-16T12:42:18.767022+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26s3hb-0",
-            "text": "Trafikkuhell, bilist kjørt inn i lyktestolpe. Ingen personskader. Vi er på stedet og gjør undersøkelser.",
-            "createdOn": "2026-12-16T12:42:18.767022+00:00",
-            "updatedOn": "2026-12-16T12:42:18.8533989+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
     {
-      "title": "Økern-drapet: To 16-åringer dømt til fengsel i Sverige",
+      "title": "Erik Follestad tar pause fra «Spårtsklubben»",
+      "link": "https://www.vg.no/rampelys/i/oM6ka7/erik-follestad-tar-pause-fra-spaartsklubben?utm_medium=rss",
+      "pubDate": "Thu, 17 Dec 2026 11:00:15 GMT"
+    },
+    {
+      "title": "Avslører egen graviditetsklausul: – Det er forferdelig",
+      "link": "https://www.vg.no/sport/i/EbwJn3/tuva-hoeve-om-klausulen-i-kontrakten-forferdelig?utm_medium=rss",
+      "pubDate": "Thu, 17 Dec 2026 10:57:22 GMT"
+    },
+    {
+      "title": "16-åring fengslet etter påstått drapsoppdrag",
+      "link": "https://www.vg.no/nyheter/i/KLp6XM/16-aaring-fengslet-etter-paastaatt-drapsoppdrag?utm_medium=rss",
+      "pubDate": "Thu, 17 Dec 2026 10:31:11 GMT"
+    },
+    {
+      "title": "Økern-drapet: Tenåringer dømt til fengsel i Sverige",
       "link": "https://www.vg.no/nyheter/i/GPQ0r6/to-16-aar-gamle-gutter-doemt-for-drapet-paa-oekern?utm_medium=rss",
       "pubDate": "Thu, 17 Dec 2026 10:08:07 GMT"
     },
@@ -3145,21 +3187,6 @@
       "title": "Fjernvarmen tilbake i Oslo etter ledningsbrudd",
       "link": "https://www.vg.no/nyheter/i/aGWGEO/fjernvarmen-tilbake-i-oslo-etter-ledningsbrudd?utm_medium=rss",
       "pubDate": "Thu, 17 Dec 2026 07:05:53 GMT"
-    },
-    {
-      "title": "Khloé Kardashians selskap må betale 9 millioner dollar",
-      "link": "https://www.vg.no/rampelys/i/qOROwz/khloe-kardashians-selskap-maa-betale-9-millioner-dollar?utm_medium=rss",
-      "pubDate": "Thu, 17 Dec 2026 06:55:12 GMT"
-    },
-    {
-      "title": "Tar grep etter keeperstjernens trøbbel: – Ikke aktuelt å ta den sjansen",
-      "link": "https://www.vg.no/sport/i/M515BE/haandball-em-norges-maalvakt-silje-solberg-oesthassel-skjermes?utm_medium=rss",
-      "pubDate": "Thu, 17 Dec 2026 06:38:57 GMT"
-    },
-    {
-      "title": "NHL: Ny Solberg-assist da Anaheim slo Vancouver",
-      "link": "https://www.vg.no/sport/i/53n3vK/nhl-stian-solberg-noterte-seg-for-en-assist-da-anaheim-ducks-slo-vancouver-canucks?utm_medium=rss",
-      "pubDate": "Thu, 17 Dec 2026 06:25:01 GMT"
     }
   ],
   "guardian": [
@@ -3189,6 +3216,11 @@
       "pubDate": "Mon, 14 Dec 2026 13:33:39 GMT"
     },
     {
+      "title": "‘Demonic activity is alive and well’: the exorcists of the Caribbean",
+      "link": "https://www.theguardian.com/world/2026/dec/17/exorcists-caribbean-christianity-demonic-activity-possession",
+      "pubDate": "Thu, 17 Dec 2026 11:00:40 GMT"
+    },
+    {
       "title": "Peruvians living with flood risk begin latest climate litigation against German energy company",
       "link": "https://www.theguardian.com/world/2026/dec/17/peru-huaraz-flood-risk-glacier-climate-litigation-rwe-german-energy-company",
       "pubDate": "Thu, 17 Dec 2026 05:00:05 GMT"
@@ -3209,14 +3241,9 @@
       "pubDate": "Tue, 15 Dec 2026 17:31:49 GMT"
     },
     {
-      "title": "Nearly 300 killed in security operation against Haitian gangs in Carrefour",
-      "link": "https://www.theguardian.com/world/2026/dec/15/security-operation-against-haitian-gangs-kills-hundreds-carrefour",
-      "pubDate": "Tue, 15 Dec 2026 13:59:12 GMT"
-    },
-    {
       "title": "Philippine senate convicts Sara Duterte in move that ends her 2028 presidential bid",
       "link": "https://www.theguardian.com/world/2026/dec/17/philippines-senate-convicts-sara-duterte-ends-her-2028-presidential-bid",
-      "pubDate": "Thu, 17 Dec 2026 09:29:10 GMT"
+      "pubDate": "Thu, 17 Dec 2026 10:38:15 GMT"
     },
     {
       "title": "Beijing ‘distorting’ US position on Taiwan after Trump-Xi meeting, Taipei claims",
@@ -3267,15 +3294,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-17T10:29:03.489930+00:00"
+      "updated": "2026-12-17T11:15:15.331140+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-17T10:29:04.374713+00:00"
+      "updated": "2026-12-17T11:15:15.887188+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-17T10:29:04.417617+00:00"
+      "updated": "2026-12-17T11:15:16.087626+00:00"
     }
   }
 }
