@@ -2,6 +2,29 @@
   "police": {
     "messageThreads": [
       {
+        "id": "26x0wl",
+        "district": "Sør-Øst Politidistrikt",
+        "districtId": 204,
+        "category": "Andre hendelser",
+        "municipality": "Bamble",
+        "area": "Rafnes",
+        "createdOn": "2026-12-17T03:43:10.9386625+00:00",
+        "updatedOn": "2026-12-17T03:43:10.9386625+00:00",
+        "lastMessageOn": "2026-12-17T03:43:10.938464+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26x0wl-0",
+            "text": "kl 04:29 - Nødeteater er på vei til stedet etter at det er utløst en sensor som detekterer gass. Det jobbes med å undersøke om det er et reelt utslipp og evt omfang av dette. Det er satt en midlertidig sikkerhetssone på 300m som er på innsiden av industriområdet.",
+            "createdOn": "2026-12-17T03:43:10.938464+00:00",
+            "updatedOn": "2026-12-17T03:43:10.9905324+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "26glx5",
         "district": "Sør-Vest Politidistrikt",
         "districtId": 206,
@@ -3222,34 +3245,16 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "2694sz",
-        "district": "Øst Politidistrikt",
-        "districtId": 202,
-        "category": "Ulykke",
-        "municipality": "Nes",
-        "area": "E16",
-        "createdOn": "2026-12-16T07:12:01.013478+00:00",
-        "updatedOn": "2026-12-16T09:17:22.3863871+00:00",
-        "lastMessageOn": "2026-12-16T07:12:01.0129797+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "2694sz-0",
-            "text": "Melding om trafikkulykke på E16. To biler involvert, fremstår ikke som at det er noen alvorlige personskader. Nødetatene på vei.",
-            "createdOn": "2026-12-16T07:12:01.0129797+00:00",
-            "updatedOn": "2026-12-16T07:12:01.0633787+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
+    {
+      "title": "Politijakt avslørte Nvidia-kupp til to milliarder kroner",
+      "link": "https://www.vg.no/nyheter/i/4EzELo/politijakt-avsloerte-nvidia-kupp-til-200-millioner-dollar?utm_medium=rss",
+      "pubDate": "Thu, 17 Dec 2026 02:57:48 GMT"
+    },
     {
       "title": "Google må betale milliardbot og la foreldre slå av AI",
       "link": "https://www.vg.no/nyheter/i/aGWGv2/google-maa-betale-milliardbot-og-la-foreldre-slaa-av-ai?utm_medium=rss",
@@ -3344,11 +3349,6 @@
       "title": "Taco Bell kommer til Norge",
       "link": "https://www.vg.no/nyheter/i/R1y5Ea/taco-bell-skal-aapne-i-oslo?utm_medium=rss",
       "pubDate": "Wed, 16 Dec 2026 17:40:09 GMT"
-    },
-    {
-      "title": "Mistet moren som barn – mandag døde faren",
-      "link": "https://www.vg.no/nyheter/i/7P5pQw/kim-tanaia-49-doede-etter-trafikkulykke?utm_medium=rss",
-      "pubDate": "Wed, 16 Dec 2026 17:39:16 GMT"
     }
   ],
   "guardian": [
@@ -3428,9 +3428,19 @@
       "pubDate": "Fri, 11 Dec 2026 10:32:12 GMT"
     },
     {
-      "title": "Australia cyber-attack live updates: Woolworths sheds $7bn in share market value; ANZ boss urges customers to bank as normal",
+      "title": "Australia cyber-attack live updates: ANZ reveals bank fended off hacking surge as chairman says businesses ‘can never relax’",
       "link": "https://www.theguardian.com/business/live/2026/dec/17/australian-cyber-attacks-woolworths-online-shopping-ntwnfb",
-      "pubDate": "Thu, 17 Dec 2026 02:43:29 GMT"
+      "pubDate": "Thu, 17 Dec 2026 03:23:27 GMT"
+    },
+    {
+      "title": "Woolworths loses more than $7bn in market value as CEO Amanda Bardwell hopes online shopping will be back ‘well before Easter’",
+      "link": "https://www.theguardian.com/business/2026/dec/17/woolworths-cyber-attacks-7bn-loss-market-value-ceo-amanda-bardwell-easter-online-services",
+      "pubDate": "Thu, 17 Dec 2026 03:12:57 GMT"
+    },
+    {
+      "title": "Australia cyber-attacks: what we know so far about the wave of data breaches",
+      "link": "https://www.theguardian.com/technology/2026/dec/16/cyber-attacks-in-australia-data-breach-woolworths-hack-who-what-has-been-how-many-companies-hacked-list-today-latest-news-update",
+      "pubDate": "Thu, 17 Dec 2026 03:07:49 GMT"
     },
     {
       "title": "Former US marines pilot Daniel Duggan extradited from Australia to US",
@@ -3438,33 +3448,23 @@
       "pubDate": "Thu, 17 Dec 2026 02:05:08 GMT"
     },
     {
-      "title": "Woolworths loses more than $7bn in market value as CEO Amanda Bardwell hopes online shopping will be back ‘well before Easter’",
-      "link": "https://www.theguardian.com/business/2026/dec/17/woolworths-cyber-attacks-7bn-loss-market-value-ceo-amanda-bardwell-easter-online-services",
-      "pubDate": "Thu, 17 Dec 2026 01:52:18 GMT"
-    },
-    {
       "title": "Sam Wood pleads guilty to strangling and assaulting wife Snezana",
       "link": "https://www.theguardian.com/australia-news/2026/dec/17/sam-wood-pleads-guilty-to-strangling-and-assaulting-his-wife-ntwnfb",
       "pubDate": "Thu, 17 Dec 2026 01:11:01 GMT"
-    },
-    {
-      "title": "Australia cyber-attacks: what we know so far about the wave of data breaches",
-      "link": "https://www.theguardian.com/technology/2026/dec/16/cyber-attacks-in-australia-data-breach-woolworths-hack-who-what-has-been-how-many-companies-hacked-list-today-latest-news-update",
-      "pubDate": "Thu, 17 Dec 2026 00:48:04 GMT"
     }
   ],
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-17T03:03:48.513606+00:00"
+      "updated": "2026-12-17T03:44:05.631276+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-17T03:03:48.998900+00:00"
+      "updated": "2026-12-17T03:44:06.170867+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-17T03:03:49.018618+00:00"
+      "updated": "2026-12-17T03:44:06.197673+00:00"
     }
   }
 }
