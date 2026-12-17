@@ -2,6 +2,56 @@
   "police": {
     "messageThreads": [
       {
+        "id": "2622pl",
+        "district": "Sør-Vest Politidistrikt",
+        "districtId": 206,
+        "category": "Trafikk",
+        "municipality": "Hå",
+        "area": "Varhaug",
+        "createdOn": "2026-12-17T07:15:31.6335825+00:00",
+        "updatedOn": "2026-12-17T07:57:10.8300258+00:00",
+        "lastMessageOn": "2026-12-17T07:57:10.8300258+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "2622pl-0",
+            "text": "Nødetatene rykker ut til trafikkuhell på Varhaug. Påkjørsel i fotgjengerfelt. Oppdateres.",
+            "createdOn": "2026-12-17T07:15:31.6333284+00:00",
+            "updatedOn": "2026-12-17T07:15:31.6836259+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "2622pl-1",
+            "text": "Brann og helse er på stedet. Ingen trafikale problemer. Påkjørt fotgjenger er et barn og blir ivaretatt av helse.",
+            "createdOn": "2026-12-17T07:21:34.2240981+00:00",
+            "updatedOn": "2026-12-17T07:21:34.2240981+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "2622pl-2",
+            "text": "Politiet er på stedet og er i kontakt med bilfører og fotgjenger. Fotgjenger er oppegående og fremstår lettere skadet.",
+            "createdOn": "2026-12-17T07:35:13.2710712+00:00",
+            "updatedOn": "2026-12-17T07:35:13.2710712+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "2622pl-3",
+            "text": "Politiarbeid på stedet. Fotgjenger er tatt med til SUS for sjekk.",
+            "createdOn": "2026-12-17T07:57:10.8300258+00:00",
+            "updatedOn": "2026-12-17T07:57:10.8300258+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "260sqs",
         "district": "Sør-Øst Politidistrikt",
         "districtId": 204,
@@ -9,8 +59,8 @@
         "municipality": "Skien",
         "area": "Slemdalsgate/Mælagata",
         "createdOn": "2026-12-17T06:50:07.6620389+00:00",
-        "updatedOn": "2026-12-17T06:50:07.6620389+00:00",
-        "lastMessageOn": "2026-12-17T06:50:07.6616069+00:00",
+        "updatedOn": "2026-12-17T07:55:30.9250772+00:00",
+        "lastMessageOn": "2026-12-17T07:55:30.9250772+00:00",
         "isActive": true,
         "messages": [
           {
@@ -18,6 +68,93 @@
             "text": "Klokken 0747:\n\nNødetatene rykker ut etter melding om trafikkulykke mellom tre biler i krysset på stedet.\n\nDet er ikke meldt om alvorlig personskade.\n\nNødetatene er ikke fremme enda.\n\nOppdateres.",
             "createdOn": "2026-12-17T06:50:07.6616069+00:00",
             "updatedOn": "2026-12-17T06:50:07.7511242+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "260sqs-1",
+            "text": "Klokken 0810:\n\nDet er noe trafikale utfordringer på stedet, politiet dirigerer trafikken forbi og de involverte får tilsyn av helse.\n\nBilberger er på vei.",
+            "createdOn": "2026-12-17T07:13:22.6442135+00:00",
+            "updatedOn": "2026-12-17T07:13:22.6442135+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "260sqs-2",
+            "text": "Klokken 0855:\n\nEn person er tatt med av ambulanse til sykehus for ytterligere sjekk på grunn av smerter.\n\nDet blir opprettet sak på hendelsen.\n\nBilberger er straks ferdig på stedet.",
+            "createdOn": "2026-12-17T07:55:30.9250772+00:00",
+            "updatedOn": "2026-12-17T07:55:30.9250772+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26g5p5",
+        "district": "Agder Politidistrikt",
+        "districtId": 205,
+        "category": "Trafikk",
+        "municipality": "Lindesnes",
+        "area": "Songdalsvegen",
+        "createdOn": "2026-12-17T07:15:58.8056977+00:00",
+        "updatedOn": "2026-12-17T07:15:58.8056977+00:00",
+        "lastMessageOn": "2026-12-17T07:15:58.8049156+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26g5p5-0",
+            "text": "Politi og ambulanse er tilstede på Songdalsvegen nord for Marnardal etter melding om trafikkulykke. Enslig bil ut av vei. Fører er i kontakt med politiet, sier seg uskadd. Trafikken skal gå greit forbi ulykkesstedet.",
+            "createdOn": "2026-12-17T07:15:58.8049156+00:00",
+            "updatedOn": "2026-12-17T07:15:58.8554797+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26rqp4",
+        "district": "Troms Politidistrikt",
+        "districtId": 211,
+        "category": "Ro og orden",
+        "municipality": "Tromsø",
+        "area": "",
+        "createdOn": "2026-12-17T07:03:53.6903777+00:00",
+        "updatedOn": "2026-12-17T07:03:53.6903777+00:00",
+        "lastMessageOn": "2026-12-17T07:03:53.6901784+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26rqp4-0",
+            "text": "En ruset og utagerende kvinne i 30-årene utagerte på en institusjon og forlot deretter stedet. Vi har kontroll på kvinnen. Hun utagerte i den forbindelse og sparket til en politibetjent og vil bli anmeldt for dette. Kvinnen fremstilles for lege før evt innsettelse i arrest. Politibetjenten ble ikke skadet.",
+            "createdOn": "2026-12-17T07:03:53.6901784+00:00",
+            "updatedOn": "2026-12-17T07:03:53.7512976+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26cwqc",
+        "district": "Trøndelag Politidistrikt",
+        "districtId": 209,
+        "category": "Innbrudd",
+        "municipality": "Trondheim",
+        "area": "Rosenborg",
+        "createdOn": "2026-12-17T07:01:34.5418633+00:00",
+        "updatedOn": "2026-12-17T07:01:34.5418633+00:00",
+        "lastMessageOn": "2026-12-17T07:01:34.5416556+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26cwqc-0",
+            "text": "Politiet på stedet i forbindelse med et innbrudd i barnehage. Gjerningsperson har tatt seg inn via et kjellervindu og videre brutt opp en dør.",
+            "createdOn": "2026-12-17T07:01:34.5416556+00:00",
+            "updatedOn": "2026-12-17T07:01:34.5876623+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -41,107 +178,6 @@
             "text": "Nødetater rykker ut til trafikkulykke, tre biler involvert. Ikke meldt om alvorlige personskader.",
             "createdOn": "2026-12-17T06:46:56.1714884+00:00",
             "updatedOn": "2026-12-17T06:46:56.2160162+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "268krl",
-        "district": "Øst Politidistrikt",
-        "districtId": 202,
-        "category": "Trafikk",
-        "municipality": "Lillestrøm",
-        "area": "",
-        "createdOn": "2026-12-17T06:41:31.7605194+00:00",
-        "updatedOn": "2026-12-17T06:41:31.7605194+00:00",
-        "lastMessageOn": "2026-12-17T06:41:31.7603179+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "268krl-0",
-            "text": "Melding om trafikkuhell på Rv 22, like vest for Fetveien/Kirkeveien. Ikke meldt om personskader. Trafikale problemer. Politiet er på vei til stedet.",
-            "createdOn": "2026-12-17T06:41:31.7603179+00:00",
-            "updatedOn": "2026-12-17T06:41:31.8108014+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26zgr4",
-        "district": "Øst Politidistrikt",
-        "districtId": 202,
-        "category": "Trafikk",
-        "municipality": "Vestby",
-        "area": "Sonsveien",
-        "createdOn": "2026-12-17T06:39:44.2727702+00:00",
-        "updatedOn": "2026-12-17T06:39:44.2727702+00:00",
-        "lastMessageOn": "2026-12-17T06:39:44.2725684+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26zgr4-0",
-            "text": "Bilist har kjørt inn i autovern på avkjøringen til Son fra E6. Vi er på stedet. Bilist klager på smerter, ambulanse bestilt. Veldig glatt på stedet. Køen står nå ned til E6.",
-            "createdOn": "2026-12-17T06:39:44.2725684+00:00",
-            "updatedOn": "2026-12-17T06:39:44.344605+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26kbrc",
-        "district": "Oslo Politidistrikt",
-        "districtId": 201,
-        "category": "Trafikk",
-        "municipality": "Oslo",
-        "area": "Gaustad",
-        "createdOn": "2026-12-17T06:39:13.2548547+00:00",
-        "updatedOn": "2026-12-17T06:39:34.9670506+00:00",
-        "lastMessageOn": "2026-12-17T06:39:13.2546471+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26kbrc-0",
-            "text": "Nødetatene er på Ring 3 vestgående ved Gaustad etter melding om trafikkuhell mellom to biler. Det er ikke meldt om personskader, men ulykken fører til kø på stedet. Trafikken går forbi i ett felt.",
-            "createdOn": "2026-12-17T06:39:13.2546471+00:00",
-            "updatedOn": "2026-12-17T06:39:13.3477599+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26h1sl",
-        "district": "Vest Politidistrikt",
-        "districtId": 207,
-        "category": "Trafikk",
-        "municipality": "Osterøy",
-        "area": "Fv. 5428   Raknesvegen  Valestrandsfossen",
-        "createdOn": "2026-12-17T06:00:46.512432+00:00",
-        "updatedOn": "2026-12-17T06:23:30.9010576+00:00",
-        "lastMessageOn": "2026-12-17T06:23:30.9010576+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26h1sl-0",
-            "text": "Kl. 0615:  Bil utfor vegen. Singelulykke. Glatt veg. Opplyst å ha skjedd i lav hastighet. Airbag utløst. Kun fører i bilen. Har smerter i en hånd. Bil står utenfor veien. Politiet er på stedet. Ingen utrykning fra øvrige nødetater. Fører har selv bestilt bilberging. Ulykken skjedd på strekningen langs Borgavatnet. ",
-            "createdOn": "2026-12-17T06:00:46.5122249+00:00",
-            "updatedOn": "2026-12-17T06:02:50.3646343+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Edited"
-          },
-          {
-            "id": "26h1sl-1",
-            "text": "Ingen mistanke om påvirkning på bilfører, mann i 60-årene. Bil kjørt inn i et tre. Materielle skader på bilen i front. Bilfører blir tatt med til legevakt av patruljen.",
-            "createdOn": "2026-12-17T06:23:30.9010576+00:00",
-            "updatedOn": "2026-12-17T06:23:30.9010576+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -241,6 +277,70 @@
         ]
       },
       {
+        "id": "26t8ps",
+        "district": "Vest Politidistrikt",
+        "districtId": 207,
+        "category": "Trafikk",
+        "municipality": "Osterøy",
+        "area": "Fv. 567   Osterøyvegen    Lonevåg",
+        "createdOn": "2026-12-17T07:39:46.0642463+00:00",
+        "updatedOn": "2026-12-17T07:40:10.9032678+00:00",
+        "lastMessageOn": "2026-12-17T07:39:46.0640429+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26t8ps-0",
+            "text": "Kl. 0829:   Bil sklidd i en bakke og truffet autovern. Bil hektet seg fast i autovernet. Ingen personskader. Ingen airbag utløst. Et felt sperret. Opplyst å være glatt veg på stedet. Fører har selv bestilt  bergingsbil. Entreprenør på veg frem for å strø. Ingen nødetater rykker ut til stedet. Skal ha skjedd i nærheten av avkjøring til Litland.",
+            "createdOn": "2026-12-17T07:39:46.0640429+00:00",
+            "updatedOn": "2026-12-17T07:39:46.113025+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26kbrc",
+        "district": "Oslo Politidistrikt",
+        "districtId": 201,
+        "category": "Trafikk",
+        "municipality": "Oslo",
+        "area": "Gaustad",
+        "createdOn": "2026-12-17T06:39:13.2548547+00:00",
+        "updatedOn": "2026-12-17T07:15:34.4836022+00:00",
+        "lastMessageOn": "2026-12-17T07:15:31.4075079+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26kbrc-0",
+            "text": "Nødetatene er på Ring 3 vestgående ved Gaustad etter melding om trafikkuhell mellom to biler. Det er ikke meldt om personskader, men ulykken fører til kø på stedet. Trafikken går forbi i ett felt.",
+            "createdOn": "2026-12-17T06:39:13.2546471+00:00",
+            "updatedOn": "2026-12-17T06:39:13.3477599+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26kbrc-1",
+            "text": "Bilene er ute av kjørebanen og begge kjørefelt er åpnet igjen.",
+            "createdOn": "2026-12-17T07:14:16.4613373+00:00",
+            "updatedOn": "2026-12-17T07:14:16.4613373+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26kbrc-2",
+            "text": "Politiet oppretter sak.",
+            "createdOn": "2026-12-17T07:15:31.4075079+00:00",
+            "updatedOn": "2026-12-17T07:15:31.4075079+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "2667ss",
         "district": "Vest Politidistrikt",
         "districtId": 207,
@@ -314,6 +414,52 @@
         ]
       },
       {
+        "id": "268krl",
+        "district": "Øst Politidistrikt",
+        "districtId": 202,
+        "category": "Trafikk",
+        "municipality": "Lillestrøm",
+        "area": "",
+        "createdOn": "2026-12-17T06:41:31.7605194+00:00",
+        "updatedOn": "2026-12-17T07:24:00.1589052+00:00",
+        "lastMessageOn": "2026-12-17T06:41:31.7603179+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "268krl-0",
+            "text": "Melding om trafikkuhell på Rv 22, like vest for Fetveien/Kirkeveien. Ikke meldt om personskader. Trafikale problemer. Politiet er på vei til stedet.",
+            "createdOn": "2026-12-17T06:41:31.7603179+00:00",
+            "updatedOn": "2026-12-17T06:41:31.8108014+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26zgr4",
+        "district": "Øst Politidistrikt",
+        "districtId": 202,
+        "category": "Trafikk",
+        "municipality": "Vestby",
+        "area": "Sonsveien",
+        "createdOn": "2026-12-17T06:39:44.2727702+00:00",
+        "updatedOn": "2026-12-17T07:26:58.2151518+00:00",
+        "lastMessageOn": "2026-12-17T06:39:44.2725684+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26zgr4-0",
+            "text": "Bilist har kjørt inn i autovern på avkjøringen til Son fra E6. Vi er på stedet. Bilist klager på smerter, ambulanse bestilt. Veldig glatt på stedet. Køen står nå ned til E6.",
+            "createdOn": "2026-12-17T06:39:44.2725684+00:00",
+            "updatedOn": "2026-12-17T06:39:44.344605+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "263ztl",
         "district": "Innlandet Politidistrikt",
         "districtId": 203,
@@ -351,6 +497,38 @@
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26h1sl",
+        "district": "Vest Politidistrikt",
+        "districtId": 207,
+        "category": "Trafikk",
+        "municipality": "Osterøy",
+        "area": "Fv. 5428   Raknesvegen  Valestrandsfossen",
+        "createdOn": "2026-12-17T06:00:46.512432+00:00",
+        "updatedOn": "2026-12-17T07:15:09.3067726+00:00",
+        "lastMessageOn": "2026-12-17T06:23:30.9010576+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26h1sl-0",
+            "text": "Kl. 0615:  Bil utfor vegen. Singelulykke. Glatt veg. Opplyst å ha skjedd i lav hastighet. Airbag utløst. Kun fører i bilen. Har smerter i en hånd. Bil står utenfor veien. Politiet er på stedet. Ingen utrykning fra øvrige nødetater. Fører har selv bestilt bilberging. Ulykken skjedd på strekningen langs Borgavatnet. ",
+            "createdOn": "2026-12-17T06:00:46.5122249+00:00",
+            "updatedOn": "2026-12-17T06:02:50.3646343+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Edited"
+          },
+          {
+            "id": "26h1sl-1",
+            "text": "Ingen mistanke om påvirkning på bilfører, mann i 60-årene. Bil kjørt inn i et tre. Materielle skader på bilen i front. Bilfører blir tatt med til legevakt av patruljen. Sak opprettes",
+            "createdOn": "2026-12-17T06:23:30.9010576+00:00",
+            "updatedOn": "2026-12-17T07:15:04.8477028+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Edited"
           }
         ]
       },
@@ -2887,189 +3065,26 @@
             "type": "Edited"
           }
         ]
-      },
-      {
-        "id": "26fwm4",
-        "district": "Sør-Øst Politidistrikt",
-        "districtId": 204,
-        "category": "Ro og orden",
-        "municipality": "Skien",
-        "area": "Landmannstorget",
-        "createdOn": "2026-12-16T10:54:09.877186+00:00",
-        "updatedOn": "2026-12-16T11:17:55.7432916+00:00",
-        "lastMessageOn": "2026-12-16T10:54:09.8767804+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26fwm4-0",
-            "text": "Politiet har tatt kontroll på en kjenning av politiet i Skien sentrum.\n\nVedkommende var ut og gikk, han hylte og skrek til flere forbipasserende og oppførte seg upassende i bybildet.\n\nVedkommende har fått en mulighet til å oppføre seg, om han ikke etterkommer dette vil han bli anmeldt.",
-            "createdOn": "2026-12-16T10:54:09.8767804+00:00",
-            "updatedOn": "2026-12-16T10:54:09.981678+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26qpnz",
-        "district": "Oslo Politidistrikt",
-        "districtId": 201,
-        "category": "Andre hendelser",
-        "municipality": "Oslo",
-        "area": "Ulven",
-        "createdOn": "2026-12-16T09:47:30.4110017+00:00",
-        "updatedOn": "2026-12-16T10:34:55.6850681+00:00",
-        "lastMessageOn": "2026-12-16T10:32:18.6961735+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26qpnz-0",
-            "text": "Politiet har flere ressurser i området Ulven etter melding om at en person skal ha vist frem et våpen. Det er ikke meldt om noen trusselsituasjon. Vi søker etter personen.",
-            "createdOn": "2026-12-16T09:47:30.4107897+00:00",
-            "updatedOn": "2026-12-16T09:47:30.4600403+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26qpnz-2",
-            "text": "Vi har søkt godt i området uten å finne personen. Vi avslutter søket, men vil ha tilstedeværelse i området i noe tid fremover. Politiet oppretter sak.",
-            "createdOn": "2026-12-16T10:32:18.6961735+00:00",
-            "updatedOn": "2026-12-16T10:32:18.6961735+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26ncp4",
-        "district": "Agder Politidistrikt",
-        "districtId": 205,
-        "category": "Trafikk",
-        "municipality": "Tvedestrand",
-        "area": "Fv410 Ved Nyland",
-        "createdOn": "2026-12-16T09:27:40.262037+00:00",
-        "updatedOn": "2026-12-16T10:15:54.6579928+00:00",
-        "lastMessageOn": "2026-12-16T10:15:51.0693384+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26ncp4-0",
-            "text": "Melding om trafikkulykke. To biler med totalt tre personer involvert. Alle er ved bevissthet. Politiet på vei til stedet.",
-            "createdOn": "2026-12-16T09:27:40.2616172+00:00",
-            "updatedOn": "2026-12-16T09:27:40.3136768+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26ncp4-1",
-            "text": "Biler står i veien, men det er mulig for trafikk å passere.",
-            "createdOn": "2026-12-16T09:32:07.8494655+00:00",
-            "updatedOn": "2026-12-16T09:32:07.8494655+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26ncp4-2",
-            "text": "Ingen personskade. Politiet oppretter ikke sak. Politiet blir på stedet i påvente av bil berger.",
-            "createdOn": "2026-12-16T10:15:51.0693384+00:00",
-            "updatedOn": "2026-12-16T10:15:51.0693384+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "2688pj",
-        "district": "Trøndelag Politidistrikt",
-        "districtId": 209,
-        "category": "Trafikk",
-        "municipality": "Indre Fosen",
-        "area": "Rissa",
-        "createdOn": "2026-12-16T09:22:40.9110988+00:00",
-        "updatedOn": "2026-12-16T10:28:03.2699641+00:00",
-        "lastMessageOn": "2026-12-16T10:14:29.3925056+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "2688pj-0",
-            "text": "Klokken 10.18 mottok politiet melding om en bil som hadde kjørt inn i Rema 1000 i Hertug Skules vei i Rissa. Politiet er på vei. Det er ikke meldt om personskade.",
-            "createdOn": "2026-12-16T09:22:40.9108673+00:00",
-            "updatedOn": "2026-12-16T09:22:41.0085448+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "2688pj-1",
-            "text": "Politiet er på stedet. Fører er en dame i 70-årene. Patruljen melder at bilen står godt inne i butikken.",
-            "createdOn": "2026-12-16T09:34:28.3424565+00:00",
-            "updatedOn": "2026-12-16T09:34:28.3424565+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "2688pj-2",
-            "text": "Bilberger på stedet og berger bilen. Ikke noen grunn til å tro at bæring i vegg er skadet. Fører skulle parkere bilen. Har trolig tatt feil av gass og brems og da kjørt rett inn i vinduet på butikken. Politiet oppretter sak og tar beslag i førerkort.",
-            "createdOn": "2026-12-16T10:14:29.3925056+00:00",
-            "updatedOn": "2026-12-16T10:14:29.3925056+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "266qr4",
-        "district": "Sør-Øst Politidistrikt",
-        "districtId": 204,
-        "category": "Trafikk",
-        "municipality": "Sandefjord",
-        "area": "E18 Sørgående /Hesbykrysset",
-        "createdOn": "2026-12-16T08:50:29.8782531+00:00",
-        "updatedOn": "2026-12-16T10:52:05.6015258+00:00",
-        "lastMessageOn": "2026-12-16T10:13:54.9235929+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "266qr4-0",
-            "text": "Klokken 0946:\n\nNødetatene rykker ut etter melding om trafikkulykke på E18 Hesbykrysset i sørgående retning.\n\nDet er to biler og to personer involvert, det er meldt om mindre personskader men det er trafikale utfordringer på stedet.\n\nVTS er varslet.\n\nOppdateres.",
-            "createdOn": "2026-12-16T08:50:29.8778063+00:00",
-            "updatedOn": "2026-12-16T08:50:29.9527774+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "266qr4-1",
-            "text": "Klokken 0952:\n\nDet er meget glatt i påkjøringsfeltet som nå har medført at det er 7 biler involvert i ulykken og påkjøringsfeltet til E18 sørgående retning er helt stengt.\n\nDet er ikke meldt om alvorlig personskade.\n\nPåkjøringsfeltet er helt stengt og trafikken dirigeres vekk fra stedet.",
-            "createdOn": "2026-12-16T08:56:01.5369286+00:00",
-            "updatedOn": "2026-12-16T08:56:01.5369286+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "266qr4-2",
-            "text": "Klokken 1110:\n\nPolitiets innsatsleder melder fra stedet om at det er strødd og saltet på stedet.\n\nPåkjøringsfeltet er åpnet igjen for normal trafikk.\n\nDet blir opprettet sak på forholdet.",
-            "createdOn": "2026-12-16T10:13:54.9235929+00:00",
-            "updatedOn": "2026-12-16T10:13:54.9235929+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
+    {
+      "title": "Ekspert om Trumps Epstein-veto: – Folk kjøper det ikke",
+      "link": "https://www.vg.no/nyheter/i/wd8dQd/ekspert-om-trumps-epstein-veto-folk-kjoeper-det-ikke?utm_medium=rss",
+      "pubDate": "Thu, 17 Dec 2026 07:17:52 GMT"
+    },
+    {
+      "title": "Fjernvarmen tilbake i Oslo etter ledningsbrudd",
+      "link": "https://www.vg.no/nyheter/i/aGWGEO/fjernvarmen-tilbake-i-oslo-etter-ledningsbrudd?utm_medium=rss",
+      "pubDate": "Thu, 17 Dec 2026 07:05:53 GMT"
+    },
+    {
+      "title": "Khloé Kardashians selskap må betale 9 millioner dollar",
+      "link": "https://www.vg.no/rampelys/i/qOROwz/khloe-kardashians-selskap-maa-betale-9-millioner-dollar?utm_medium=rss",
+      "pubDate": "Thu, 17 Dec 2026 06:55:12 GMT"
+    },
     {
       "title": "Tar grep etter keeperstjernens trøbbel: – Ikke aktuelt å ta den sjansen",
       "link": "https://www.vg.no/sport/i/M515BE/haandball-em-norges-maalvakt-silje-solberg-oesthassel-skjermes?utm_medium=rss",
@@ -3079,6 +3094,11 @@
       "title": "NHL: Ny Solberg-assist da Anaheim slo Vancouver",
       "link": "https://www.vg.no/sport/i/53n3vK/nhl-stian-solberg-noterte-seg-for-en-assist-da-anaheim-ducks-slo-vancouver-canucks?utm_medium=rss",
       "pubDate": "Thu, 17 Dec 2026 06:25:01 GMT"
+    },
+    {
+      "title": "Torsdag 17. desember: Dette har skjedd i natt",
+      "link": "https://www.vg.no/nyheter/i/3B6BzL/torsdag-17-desember-dette-har-skjedd-i-natt?utm_medium=rss",
+      "pubDate": "Thu, 17 Dec 2026 05:22:15 GMT"
     },
     {
       "title": "Ruud fikk stjernehjelp før sesongstart: – Alltid noe å lære",
@@ -3149,26 +3169,6 @@
       "title": "Endret seg før drapet: – Han ble en helt annen person",
       "link": "https://www.vg.no/nyheter/i/7P57xo/drapet-i-sveio-mannen-var-aggressiv-og-skrek-til-muslimer-i-moskeen?utm_medium=rss",
       "pubDate": "Wed, 16 Dec 2026 21:36:27 GMT"
-    },
-    {
-      "title": "Finn (7) døde – lastebilsjåfør dømt",
-      "link": "https://www.vg.no/nyheter/i/9BEke9/lastebilsjaafoer-doemt-til-fengsel-etter-at-finn-7-ble-paakjoert-og-drept?utm_medium=rss",
-      "pubDate": "Wed, 16 Dec 2026 21:02:10 GMT"
-    },
-    {
-      "title": "Ekspert etter lekkasjene: – Uhyre sjeldent",
-      "link": "https://www.vg.no/nyheter/i/Lo13zp/ekspert-etter-to-lekkasjer-uhyre-sjeldent?utm_medium=rss",
-      "pubDate": "Wed, 16 Dec 2026 20:30:54 GMT"
-    },
-    {
-      "title": "Leonardo DiCaprio hyller avdøde Raoni",
-      "link": "https://www.vg.no/rampelys/i/Br3MLG/leonardo-dicaprio-hyller-avdoede-raoni?utm_medium=rss",
-      "pubDate": "Wed, 16 Dec 2026 19:47:52 GMT"
-    },
-    {
-      "title": "Eisenkots første uke: Arabere angrepet og FN-personell drept",
-      "link": "https://www.vg.no/nyheter/i/qORygL/eisenkots-foerste-uke-arabere-angrepet-og-fn-personell-drept?utm_medium=rss",
-      "pubDate": "Wed, 16 Dec 2026 19:31:34 GMT"
     }
   ],
   "guardian": [
@@ -3276,15 +3276,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-17T06:57:38.177407+00:00"
+      "updated": "2026-12-17T07:59:39.818291+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-17T06:57:38.789128+00:00"
+      "updated": "2026-12-17T07:59:40.406014+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-17T06:57:38.844202+00:00"
+      "updated": "2026-12-17T07:59:40.444700+00:00"
     }
   }
 }
