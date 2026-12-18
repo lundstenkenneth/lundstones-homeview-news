@@ -34,47 +34,6 @@
         ]
       },
       {
-        "id": "26zrt0",
-        "district": "Sør-Vest Politidistrikt",
-        "districtId": 206,
-        "category": "Brann",
-        "municipality": "Stavanger",
-        "area": "",
-        "createdOn": "2026-12-18T02:20:53.8121821+00:00",
-        "updatedOn": "2026-12-18T02:40:16.4944636+00:00",
-        "lastMessageOn": "2026-12-18T02:40:16.4944636+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26zrt0-0",
-            "text": "Melding om brann i bygning i Badehusgata.\nNødetatene er på vei til stedet.",
-            "createdOn": "2026-12-18T02:20:53.8119806+00:00",
-            "updatedOn": "2026-12-18T02:20:53.8672431+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26zrt0-2",
-            "text": "Brannvesenet har kontroll på brannen.\nBrannen har vært i en leilighet i et leilighetsbygg.\nFlere beboere har evakuert ut fra bygget.",
-            "createdOn": "2026-12-18T02:30:17.3397452+00:00",
-            "updatedOn": "2026-12-18T02:30:17.3397452+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26zrt0-3",
-            "text": "En person er undersøkt av ambulansepersonell for røykskade. Tas med videre til sykehuset for ytterligere undersøkelser.",
-            "createdOn": "2026-12-18T02:40:16.4944636+00:00",
-            "updatedOn": "2026-12-18T02:40:16.4944636+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
         "id": "269vtm",
         "district": "Trøndelag Politidistrikt",
         "districtId": 209,
@@ -173,6 +132,65 @@
             "text": "Brannen i Karasjok viser seg vanskelig å slukke.  Det har vært røyk i området over lang tid og vil nok vare en tid til.  Lukk ventiler og inntak og ikke ferdes i området slik at du utsettes for røyk sot og askenedfall.",
             "createdOn": "2026-12-17T21:24:23.0877247+00:00",
             "updatedOn": "2026-12-17T21:24:23.0877247+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26zrt0",
+        "district": "Sør-Vest Politidistrikt",
+        "districtId": 206,
+        "category": "Brann",
+        "municipality": "Stavanger",
+        "area": "",
+        "createdOn": "2026-12-18T02:20:53.8121821+00:00",
+        "updatedOn": "2026-12-18T03:02:08.8520824+00:00",
+        "lastMessageOn": "2026-12-18T03:01:04.3664619+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26zrt0-0",
+            "text": "Melding om brann i bygning i Badehusgata.\nNødetatene er på vei til stedet.",
+            "createdOn": "2026-12-18T02:20:53.8119806+00:00",
+            "updatedOn": "2026-12-18T02:20:53.8672431+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26zrt0-2",
+            "text": "Brannvesenet har kontroll på brannen.\nBrannen har vært i en leilighet i et leilighetsbygg.\nFlere beboere har evakuert ut fra bygget.",
+            "createdOn": "2026-12-18T02:30:17.3397452+00:00",
+            "updatedOn": "2026-12-18T02:30:17.3397452+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26zrt0-3",
+            "text": "En person er undersøkt av ambulansepersonell for røykskade. Tas med videre til sykehuset for ytterligere undersøkelser.",
+            "createdOn": "2026-12-18T02:40:16.4944636+00:00",
+            "updatedOn": "2026-12-18T02:40:16.4944636+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26zrt0-4",
+            "text": "Alle beboere i bygningen har fått lov å gå tilbake til leilighetene sine.",
+            "createdOn": "2026-12-18T02:59:54.244006+00:00",
+            "updatedOn": "2026-12-18T02:59:54.244006+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26zrt0-5",
+            "text": "Det er foreløpig uvisst hva som har forårsaket brannen. \nPolitiet oppretter sak.",
+            "createdOn": "2026-12-18T03:01:04.3664619+00:00",
+            "updatedOn": "2026-12-18T03:01:04.3664619+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -3491,9 +3509,19 @@
       "pubDate": "Mon, 14 Dec 2026 13:45:09 GMT"
     },
     {
+      "title": "What’s the latest update on the Woolworths cyber-attack? And is Coles going to cope with a Christmas rush?",
+      "link": "https://www.theguardian.com/technology/2026/dec/18/woolworths-cyber-attack-hack-coles-supermarkets-online-shopping-update-latest",
+      "pubDate": "Fri, 18 Dec 2026 03:04:53 GMT"
+    },
+    {
       "title": "‘No reasonable basis’ to suggest intelligence failings led to Bondi beach terror attack, royal commission finds",
       "link": "https://www.theguardian.com/australia-news/2026/dec/18/royal-commission-report-bondi-antisemitism-ntwnfb",
-      "pubDate": "Fri, 18 Dec 2026 02:21:28 GMT"
+      "pubDate": "Fri, 18 Dec 2026 03:03:05 GMT"
+    },
+    {
+      "title": "Gabrielle Williams elected Victorian Labor leader as party of just nine MPs seeks to rebuild",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/18/gabrielle-williams-elected-victorian-labor-leader-natalie-suleyman-deputy",
+      "pubDate": "Fri, 18 Dec 2026 03:02:25 GMT"
     },
     {
       "title": "Coles urges Christmas grocery shopping be done by Monday amid fears over already stretched supply lines",
@@ -3504,30 +3532,20 @@
       "title": "The UK and New Zealand are telling people to stockpile essentials. Why isn’t Australia doing the same?",
       "link": "https://www.theguardian.com/technology/2026/dec/18/cyberattack-stockpile-labor-australia-uk-new-zealand",
       "pubDate": "Thu, 17 Dec 2026 14:00:42 GMT"
-    },
-    {
-      "title": "A disabled 13-year-old has been locked in a Brisbane house for 18 months. Queensland authorities have fought to keep him there",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/18/disabled-13-year-old-locked-in-brisbane-house-18-months-queensland-ntwnfb",
-      "pubDate": "Thu, 17 Dec 2026 14:00:41 GMT"
-    },
-    {
-      "title": "One Nation candidate donated $400,000 to his own Victorian election campaign but failed to win a seat",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/18/one-nation-allan-doensen-donation-victorian-election-campaign-ntwnfb",
-      "pubDate": "Thu, 17 Dec 2026 14:00:40 GMT"
     }
   ],
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-18T02:48:51.435046+00:00"
+      "updated": "2026-12-18T03:29:36.192069+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-18T02:48:51.924825+00:00"
+      "updated": "2026-12-18T03:29:36.799993+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-18T02:48:51.978818+00:00"
+      "updated": "2026-12-18T03:29:36.869206+00:00"
     }
   }
 }
