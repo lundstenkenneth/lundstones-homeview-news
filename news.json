@@ -2,29 +2,6 @@
   "police": {
     "messageThreads": [
       {
-        "id": "267p66",
-        "district": "Trøndelag Politidistrikt",
-        "districtId": 209,
-        "category": "Trafikk",
-        "municipality": "Tydal",
-        "area": "Berggardsmyrvegen",
-        "createdOn": "2026-12-18T06:48:04.2061251+00:00",
-        "updatedOn": "2026-12-18T06:48:04.2061251+00:00",
-        "lastMessageOn": "2026-12-18T06:48:04.2059249+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "267p66-0",
-            "text": "Kl.06.55: Vi rykker ut til Berggardsmyrvegen i Tydal etter melding om trafikkuhell. En bil har kjørt av vegen og havnet på taket. Totalt var det fem personer i kjøretøyet, alle har kommet seg ut av kjøretøyet.",
-            "createdOn": "2026-12-18T06:48:04.2059249+00:00",
-            "updatedOn": "2026-12-18T06:48:04.2938827+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
         "id": "26xwqm",
         "district": "Sør-Øst Politidistrikt",
         "districtId": 204,
@@ -41,52 +18,6 @@
             "text": "Klokken 0715:\n\nPoliti og helse rykker ut etter melding om arbeidsulykke i pukkverket tilhørende NCC i Lågendalen.\n\nDet skal dreie seg om en fallulykke og det er snakk om mindre personskade, pasienten er våken og bevist.\n\nOppdateres.",
             "createdOn": "2026-12-18T06:40:28.5172367+00:00",
             "updatedOn": "2026-12-18T06:40:28.5686249+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26jsq0",
-        "district": "Sør-Øst Politidistrikt",
-        "districtId": 204,
-        "category": "Trafikk",
-        "municipality": "Larvik",
-        "area": "Liverødveien",
-        "createdOn": "2026-12-18T06:32:48.4876459+00:00",
-        "updatedOn": "2026-12-18T06:32:48.4876459+00:00",
-        "lastMessageOn": "2026-12-18T06:32:48.4874457+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26jsq0-0",
-            "text": "klokken 0726:\n\nNødetatene rykker ut etter melding om at en buss har sklidd av veien. \n\nDet skal kun være sjåfør i bussen og han skal være uskadd men bussen står sånn til at fører av bussen ikke kommer seg ut.\n\nNødetatene er ikke fremme.\n\nOppdateres.",
-            "createdOn": "2026-12-18T06:32:48.4874457+00:00",
-            "updatedOn": "2026-12-18T06:32:48.6066661+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26tkrv",
-        "district": "Øst Politidistrikt",
-        "districtId": 202,
-        "category": "Ro og orden",
-        "municipality": "Fredrikstad",
-        "area": "",
-        "createdOn": "2026-12-18T05:08:18.9078946+00:00",
-        "updatedOn": "2026-12-18T05:08:18.9078946+00:00",
-        "lastMessageOn": "2026-12-18T05:08:18.9076885+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26tkrv-0",
-            "text": "Patrulje måtte rykke ut til melding om ruset person som utagerte i en privatbolig.  Er fremme og har kontroll. Mannen utagerte mot patruljen. På adressen befant deg seg også en kvinne som var svært rusa. Mulig overdose og tilsees av ambulanse.",
-            "createdOn": "2026-12-18T05:08:18.9076885+00:00",
-            "updatedOn": "2026-12-18T05:08:18.9579435+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -119,38 +50,6 @@
             "text": "Brannen er bekreftet slukket, og brannvesenet har startet utlufting.",
             "createdOn": "2026-12-18T05:04:40.3268224+00:00",
             "updatedOn": "2026-12-18T05:04:40.3268224+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26ns64",
-        "district": "Nordland Politidistrikt",
-        "districtId": 210,
-        "category": "Trafikk",
-        "municipality": "Rana",
-        "area": "E12 Tverråneset",
-        "createdOn": "2026-12-18T02:29:26.1471143+00:00",
-        "updatedOn": "2026-12-18T02:44:03.3588682+00:00",
-        "lastMessageOn": "2026-12-18T02:44:03.3588682+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26ns64-0",
-            "text": "Nødetatene rykker ut til melding om trafikkulykke ved Tverråneset. En bil har havnet på taket og ligger helt utenfor veien. Tre personer var i bilen og samtlige er oppegående. Ambulanse er ankommet stedet og sjekker ut de involverte.",
-            "createdOn": "2026-12-18T02:29:26.1469082+00:00",
-            "updatedOn": "2026-12-18T02:29:26.2246584+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26ns64-1",
-            "text": "Ambulanse tar med seg alle tre involverte til helsesjekk. Patruljen blir igjen på stedet og gjør videre undersøkelser.",
-            "createdOn": "2026-12-18T02:44:03.3588682+00:00",
-            "updatedOn": "2026-12-18T02:44:03.3588682+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -199,6 +98,93 @@
         ]
       },
       {
+        "id": "267p66",
+        "district": "Trøndelag Politidistrikt",
+        "districtId": 209,
+        "category": "Trafikk",
+        "municipality": "Tydal",
+        "area": "Berggardsmyrvegen",
+        "createdOn": "2026-12-18T06:48:04.2061251+00:00",
+        "updatedOn": "2026-12-18T07:49:10.8461922+00:00",
+        "lastMessageOn": "2026-12-18T07:49:07.5007149+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "267p66-0",
+            "text": "Kl.06.55: Vi rykker ut til Berggardsmyrvegen i Tydal etter melding om trafikkuhell. En bil har kjørt av vegen og havnet på taket. Totalt var det fem personer i kjøretøyet, alle har kommet seg ut av kjøretøyet.",
+            "createdOn": "2026-12-18T06:48:04.2059249+00:00",
+            "updatedOn": "2026-12-18T06:48:04.2938827+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "267p66-2",
+            "text": "Patrulje har gjort undersøkelser, noe glatt på stedet. Bilen skal ha mistet veggrepet og fått et hjul utenfor vegbanen. Dyp grøft like ved vegbanen førte trolig til at bilen havnet på taket. Ingen har kommet til skade som følge av hendelsen. Nødetater forlater stedet.",
+            "createdOn": "2026-12-18T07:49:07.5007149+00:00",
+            "updatedOn": "2026-12-18T07:49:07.5007149+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26m2pv",
+        "district": "Troms Politidistrikt",
+        "districtId": 211,
+        "category": "Trafikk",
+        "municipality": "Tromsø",
+        "area": "Tomasjordnes",
+        "createdOn": "2026-12-18T07:11:31.689561+00:00",
+        "updatedOn": "2026-12-18T07:11:35.4363738+00:00",
+        "lastMessageOn": "2026-12-18T07:11:31.6893491+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26m2pv-0",
+            "text": "Utrykningspolitiet har gjennomført trafikkontroll. 100 førere ble kontrollert og alle fikk kjøre videre uten noen form for reaksjoner.",
+            "createdOn": "2026-12-18T07:11:31.6893491+00:00",
+            "updatedOn": "2026-12-18T07:11:31.7399081+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26jsq0",
+        "district": "Sør-Øst Politidistrikt",
+        "districtId": 204,
+        "category": "Trafikk",
+        "municipality": "Larvik",
+        "area": "Liverødveien",
+        "createdOn": "2026-12-18T06:32:48.4876459+00:00",
+        "updatedOn": "2026-12-18T07:19:58.9417924+00:00",
+        "lastMessageOn": "2026-12-18T07:10:22.5543168+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26jsq0-0",
+            "text": "klokken 0726:\n\nNødetatene rykker ut etter melding om at en buss har sklidd av veien. \n\nDet skal kun være sjåfør i bussen og han skal være uskadd men bussen står sånn til at fører av bussen ikke kommer seg ut.\n\nNødetatene er ikke fremme.\n\nOppdateres.",
+            "createdOn": "2026-12-18T06:32:48.4874457+00:00",
+            "updatedOn": "2026-12-18T06:32:48.6066661+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26jsq0-1",
+            "text": "Klokken 0750:\n\nPatruljene på stedet melder at bussjåføren er ute av bussen og fremstår uskadd.\n\nAvventer bilberger.",
+            "createdOn": "2026-12-18T07:10:22.5543168+00:00",
+            "updatedOn": "2026-12-18T07:10:22.5543168+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "265pqf",
         "district": "Oslo Politidistrikt",
         "districtId": 201,
@@ -233,6 +219,29 @@
             "text": "Politiet er ferdig på stedet. Det jobbes fortsatt med bergning på stedet.",
             "createdOn": "2026-12-18T06:56:06.2602432+00:00",
             "updatedOn": "2026-12-18T06:56:06.2602432+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26tkrv",
+        "district": "Øst Politidistrikt",
+        "districtId": 202,
+        "category": "Ro og orden",
+        "municipality": "Fredrikstad",
+        "area": "",
+        "createdOn": "2026-12-18T05:08:18.9078946+00:00",
+        "updatedOn": "2026-12-18T07:32:58.291033+00:00",
+        "lastMessageOn": "2026-12-18T05:08:18.9076885+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26tkrv-0",
+            "text": "Patrulje måtte rykke ut til melding om ruset person som utagerte i en privatbolig.  Er fremme og har kontroll. Mannen utagerte mot patruljen. På adressen befant deg seg også en kvinne som var svært rusa. Mulig overdose og tilsees av ambulanse.",
+            "createdOn": "2026-12-18T05:08:18.9076885+00:00",
+            "updatedOn": "2026-12-18T05:08:18.9579435+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -370,6 +379,38 @@
             "text": "Det er foreløpig uvisst hva som har forårsaket brannen. \nPolitiet oppretter sak.",
             "createdOn": "2026-12-18T03:01:04.3664619+00:00",
             "updatedOn": "2026-12-18T03:01:04.3664619+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26ns64",
+        "district": "Nordland Politidistrikt",
+        "districtId": 210,
+        "category": "Trafikk",
+        "municipality": "Rana",
+        "area": "E12 Tverråneset",
+        "createdOn": "2026-12-18T02:29:26.1471143+00:00",
+        "updatedOn": "2026-12-18T07:57:12.3458114+00:00",
+        "lastMessageOn": "2026-12-18T02:44:03.3588682+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26ns64-0",
+            "text": "Nødetatene rykker ut til melding om trafikkulykke ved Tverråneset. En bil har havnet på taket og ligger helt utenfor veien. Tre personer var i bilen og samtlige er oppegående. Ambulanse er ankommet stedet og sjekker ut de involverte.",
+            "createdOn": "2026-12-18T02:29:26.1469082+00:00",
+            "updatedOn": "2026-12-18T02:29:26.2246584+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26ns64-1",
+            "text": "Ambulanse tar med seg alle tre involverte til helsesjekk. Patruljen blir igjen på stedet og gjør videre undersøkelser.",
+            "createdOn": "2026-12-18T02:44:03.3588682+00:00",
+            "updatedOn": "2026-12-18T02:44:03.3588682+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -3204,70 +3245,36 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "2622pl",
-        "district": "Sør-Vest Politidistrikt",
-        "districtId": 206,
-        "category": "Trafikk",
-        "municipality": "Hå",
-        "area": "Varhaug",
-        "createdOn": "2026-12-17T07:15:31.6335825+00:00",
-        "updatedOn": "2026-12-17T08:41:46.0686782+00:00",
-        "lastMessageOn": "2026-12-17T08:41:38.8861975+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "2622pl-0",
-            "text": "Nødetatene rykker ut til trafikkuhell på Varhaug. Påkjørsel i fotgjengerfelt. Oppdateres.",
-            "createdOn": "2026-12-17T07:15:31.6333284+00:00",
-            "updatedOn": "2026-12-17T07:15:31.6836259+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "2622pl-1",
-            "text": "Brann og helse er på stedet. Ingen trafikale problemer. Påkjørt fotgjenger er et barn og blir ivaretatt av helse.",
-            "createdOn": "2026-12-17T07:21:34.2240981+00:00",
-            "updatedOn": "2026-12-17T07:21:34.2240981+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "2622pl-2",
-            "text": "Politiet er på stedet og er i kontakt med bilfører og fotgjenger. Fotgjenger er oppegående og fremstår lettere skadet.",
-            "createdOn": "2026-12-17T07:35:13.2710712+00:00",
-            "updatedOn": "2026-12-17T07:35:13.2710712+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "2622pl-3",
-            "text": "Politiarbeid på stedet. Fotgjenger er tatt med til SUS for sjekk.",
-            "createdOn": "2026-12-17T07:57:10.8300258+00:00",
-            "updatedOn": "2026-12-17T07:57:10.8300258+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "2622pl-4",
-            "text": "Politiet har avhørt bilfører og tatt beslag i førerkortet. Det blir opprettet sak på forholdet.",
-            "createdOn": "2026-12-17T08:41:38.8861975+00:00",
-            "updatedOn": "2026-12-17T08:41:38.8861975+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
+    {
+      "title": "Oslo brukte 3,6 milliarder på private botilbud",
+      "link": "https://www.vg.no/nyheter/i/VxqJz4/oslo-brukte-minst-3-6-milliarder-paa-private-botilbud?utm_medium=rss",
+      "pubDate": "Fri, 18 Dec 2026 07:44:46 GMT"
+    },
+    {
+      "title": "Spansk sykkellegende pågrepet etter voldsanklage",
+      "link": "https://www.vg.no/sport/i/6PklWW/spansk-sykkellegende-paagrepet-etter-voldsanklage?utm_medium=rss",
+      "pubDate": "Fri, 18 Dec 2026 07:43:50 GMT"
+    },
+    {
+      "title": "Grangex ber staten om 400 millioner: – Svært positivt",
+      "link": "https://www.vg.no/nyheter/i/0v43LJ/regjeringen-stoetter-gruvecomeback-med-betydelig-sum?utm_medium=rss",
+      "pubDate": "Fri, 18 Dec 2026 07:15:26 GMT"
+    },
+    {
+      "title": "Justin Timberlake forteller om overgrep som treåring",
+      "link": "https://www.vg.no/rampelys/i/dJmqJJ/justin-timberlake-forteller-om-overgrep-som-treaaring?utm_medium=rss",
+      "pubDate": "Fri, 18 Dec 2026 07:04:53 GMT"
+    },
+    {
+      "title": "Brandsegg-Nygård scoret da Detroit slo Washington: – Den fikk jeg gratis",
+      "link": "https://www.vg.no/sport/i/JnEvr6/brandsegg-nygaard-scoret-da-detroit-slo-washington-den-fikk-jeg-gratis?utm_medium=rss",
+      "pubDate": "Fri, 18 Dec 2026 06:20:43 GMT"
+    },
     {
       "title": "Ukjente ber om info om vannverk i Norge – regjeringen advarer",
       "link": "https://www.vg.no/nyheter/i/qORm6o/likelydende-krav-om-innsyn-i-vannverkene?utm_medium=rss",
@@ -3342,31 +3349,6 @@
       "title": "98 mot én: Den eneste som støttet Trump",
       "link": "https://www.vg.no/nyheter/i/53njwm/tommy-tuberville-stemte-mot-aa-overstyre-donald-trumps-veto?utm_medium=rss",
       "pubDate": "Thu, 17 Dec 2026 22:34:53 GMT"
-    },
-    {
-      "title": "Brann-nedtur i Belgia– nå venter skjebnekamper",
-      "link": "https://www.vg.no/sport/i/0v4oJ6/brann-tapte-og-maa-ut-i-ekstra-runde-i-europa?utm_medium=rss",
-      "pubDate": "Thu, 17 Dec 2026 21:57:15 GMT"
-    },
-    {
-      "title": "Beslagla syv reinsdyr: Leter etter eieren",
-      "link": "https://www.vg.no/nyheter/i/JnEBw8/syv-reinsdyr-funnet-i-varebil-i-danmark?utm_medium=rss",
-      "pubDate": "Thu, 17 Dec 2026 21:42:18 GMT"
-    },
-    {
-      "title": "Én tiltalt for trusler mot Frps Simen Velle",
-      "link": "https://www.vg.no/nyheter/i/dJmk8o/tiltalt-etter-trusler-mot-simen-velle?utm_medium=rss",
-      "pubDate": "Thu, 17 Dec 2026 21:31:19 GMT"
-    },
-    {
-      "title": "Pengekrangel i travsporten – stenger travbane fra nyttår",
-      "link": "https://www.vg.no/sport/i/Wmqk1g/pengekrangel-i-travsporten-stenger-travbane-fra-nyttaar?utm_medium=rss",
-      "pubDate": "Thu, 17 Dec 2026 21:16:39 GMT"
-    },
-    {
-      "title": "Hun var ni uker da eventyret startet: – Helt enormt stort",
-      "link": "https://www.vg.no/sport/i/3B9LBA/camilla-herrem-var-ni-uker-da-eventyret-startet-helt-enormt-stort?utm_medium=rss",
-      "pubDate": "Thu, 17 Dec 2026 20:54:36 GMT"
     }
   ],
   "guardian": [
@@ -3446,6 +3428,16 @@
       "pubDate": "Wed, 16 Dec 2026 01:50:29 GMT"
     },
     {
+      "title": "‘Toughest battle of my life’: Helen Haines sends Christmas message to supporters after alleged attack",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/18/mp-helen-haines-christmas-message-after-alleged-attack-ntwnfb",
+      "pubDate": "Fri, 18 Dec 2026 07:31:00 GMT"
+    },
+    {
+      "title": "Hundreds of files related to Joanna Howe are being investigated by Adelaide University, court told",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/18/joanna-howe-adelaide-university-abortion-legal-action-fair-work-academic-freedom-ntwnfb",
+      "pubDate": "Fri, 18 Dec 2026 06:58:38 GMT"
+    },
+    {
       "title": "Extinction fears for endangered birds grow after rocket launch site approved in SA conservation area",
       "link": "https://www.theguardian.com/australia-news/2026/dec/18/extinction-fears-endangered-birds-southern-launch-whalers-way-orbital-launch-complex-sa",
       "pubDate": "Fri, 18 Dec 2026 05:48:48 GMT"
@@ -3459,30 +3451,20 @@
       "title": "Victoria police investigating new Liberal MP over allegations he groomed a teenager",
       "link": "https://www.theguardian.com/australia-news/2026/dec/18/victorian-liberal-mp-grooming-allegations-teenager-police-investigation-ntwnfb",
       "pubDate": "Fri, 18 Dec 2026 04:55:49 GMT"
-    },
-    {
-      "title": "Rare crocodile attack at Queensland’s popular Fitzroy Island leaves woman in hospital",
-      "link": "https://www.theguardian.com/environment/2026/dec/18/woman-bitten-by-crocodile-attack-fitzroy-island-qld",
-      "pubDate": "Fri, 18 Dec 2026 04:22:24 GMT"
-    },
-    {
-      "title": "Coles urges Christmas grocery shopping be done by Monday amid fears over already stretched supply lines",
-      "link": "https://www.theguardian.com/business/2026/dec/18/coles-urges-christmas-grocery-shopping-by-monday-stretched-supply-lines-woolworths-cyber-attacks",
-      "pubDate": "Fri, 18 Dec 2026 04:02:24 GMT"
     }
   ],
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-18T06:58:31.484137+00:00"
+      "updated": "2026-12-18T08:03:51.630013+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-18T06:58:32.204009+00:00"
+      "updated": "2026-12-18T08:03:52.377882+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-18T06:58:32.248036+00:00"
+      "updated": "2026-12-18T08:03:52.441792+00:00"
     }
   }
 }
