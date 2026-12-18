@@ -2,6 +2,38 @@
   "police": {
     "messageThreads": [
       {
+        "id": "26xgjz",
+        "district": "Øst Politidistrikt",
+        "districtId": 202,
+        "category": "Ulykke",
+        "municipality": "Lillestrøm",
+        "area": "Frogner",
+        "createdOn": "2026-12-18T23:18:47.7414373+00:00",
+        "updatedOn": "2026-12-18T23:24:54.6328261+00:00",
+        "lastMessageOn": "2026-12-18T23:24:54.6328261+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26xgjz-0",
+            "text": "Politiet rykker ut til Frognerveien etter melding om et trafikkuhell. En bil som skal ha snurret, fører er ute av bil. Skadeomfang er ukjent.",
+            "createdOn": "2026-12-18T23:18:47.7412374+00:00",
+            "updatedOn": "2026-12-18T23:18:47.7902555+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26xgjz-2",
+            "text": "Patruljen på stedet. En bil ligger på taket midt i kjørebanen.",
+            "createdOn": "2026-12-18T23:24:54.6328261+00:00",
+            "updatedOn": "2026-12-18T23:24:54.6328261+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "26ncfx",
         "district": "Innlandet Politidistrikt",
         "districtId": 203,
@@ -91,29 +123,6 @@
             "text": "Kl.2026, politiet stanset en person som kjørte en crosser uten å gyldig førerkort. Fører blir anmeldt for forholdet.",
             "createdOn": "2026-12-18T21:17:58.592312+00:00",
             "updatedOn": "2026-12-18T21:17:58.6457794+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26g507",
-        "district": "Vest Politidistrikt",
-        "districtId": 207,
-        "category": "Trafikk",
-        "municipality": "Lærdal",
-        "area": "Rv. 52 Borgund",
-        "createdOn": "2026-12-18T20:26:17.9470706+00:00",
-        "updatedOn": "2026-12-18T20:26:17.9470706+00:00",
-        "lastMessageOn": "2026-12-18T20:26:17.9468727+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26g507-0",
-            "text": "Melding om trafikkulykke på stedet. En bil som har kjørt i fjellveggen.",
-            "createdOn": "2026-12-18T20:26:17.9468727+00:00",
-            "updatedOn": "2026-12-18T20:26:17.9968699+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -237,6 +246,38 @@
             "text": "Brannen skal være slukket av de på stedet.",
             "createdOn": "2026-12-18T16:12:47.4425696+00:00",
             "updatedOn": "2026-12-18T16:12:47.4425696+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26g507",
+        "district": "Vest Politidistrikt",
+        "districtId": 207,
+        "category": "Trafikk",
+        "municipality": "Lærdal",
+        "area": "Rv. 52 Borgund",
+        "createdOn": "2026-12-18T20:26:17.9470706+00:00",
+        "updatedOn": "2026-12-18T23:39:18.8232018+00:00",
+        "lastMessageOn": "2026-12-18T23:39:17.1122125+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26g507-0",
+            "text": "Melding om trafikkulykke på stedet. En bil som har kjørt i fjellveggen.",
+            "createdOn": "2026-12-18T20:26:17.9468727+00:00",
+            "updatedOn": "2026-12-18T20:26:17.9968699+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26g507-4",
+            "text": "2 personer kjørt til sykehus for sjekk, fremstår uskadd/lettere skadd. \nVeien er ryddet og åpen.\n\nVi avslutter på stedet.",
+            "createdOn": "2026-12-18T23:39:17.1122125+00:00",
+            "updatedOn": "2026-12-18T23:39:17.1122125+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -3357,34 +3398,16 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "260h0t",
-        "district": "Oslo Politidistrikt",
-        "districtId": 201,
-        "category": "Trafikk",
-        "municipality": "Oslo",
-        "area": "Hausmanns Gate",
-        "createdOn": "2026-12-17T19:41:11.9046109+00:00",
-        "updatedOn": "2026-12-17T19:41:14.8911443+00:00",
-        "lastMessageOn": "2026-12-17T19:41:11.9043941+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "260h0t-0",
-            "text": "Politiet har avholdt kontroll i Hausmanns gate sammen med statens Vegvesen. \n\nResultatet ble 4 anmeldelser for kjøring med uregistrert motorvogn (ulovlig raske el-sykler), en anmeldelse for kjøring i ruspåvirket tilstand og statens vegvesen har avskiltet to biler.",
-            "createdOn": "2026-12-17T19:41:11.9043941+00:00",
-            "updatedOn": "2026-12-17T19:41:11.9710805+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
+    {
+      "title": "Trump truer med å trekke soldater ut av Sør-Korea",
+      "link": "https://www.vg.no/nyheter/i/z0r9dK/trump-truer-med-aa-trekke-soldater-ut-av-soer-korea?utm_medium=rss",
+      "pubDate": "Fri, 18 Dec 2026 23:40:50 GMT"
+    },
     {
       "title": "Trump varsler mulig møte med Kim Jong-un",
       "link": "https://www.vg.no/nyheter/i/kM3K2B/trump-varsler-mulig-moete-med-kim-jong-un?utm_medium=rss",
@@ -3479,11 +3502,6 @@
       "title": "IBU rammet av dataangrep – personopplysninger kan være på avveie",
       "link": "https://www.vg.no/nyheter/i/ezPk54/ibu-rammet-av-dataangrep-personopplysninger-kan-vaere-paa-avveie?utm_medium=rss",
       "pubDate": "Fri, 18 Dec 2026 16:50:10 GMT"
-    },
-    {
-      "title": "Kombinert: Oftebro på pallen i Ramsau – verdenscuplederen vant på hjemmebane",
-      "link": "https://www.vg.no/sport/i/KLpbr4/kombinert-oftebro-paa-pallen-i-ramsau-verdenscuplederen-vant-paa-hjemmebane?utm_medium=rss",
-      "pubDate": "Fri, 18 Dec 2026 16:21:39 GMT"
     }
   ],
   "guardian": [
@@ -3591,15 +3609,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-18T23:09:50.193095+00:00"
+      "updated": "2026-12-18T23:50:24.475329+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-18T23:09:50.579403+00:00"
+      "updated": "2026-12-18T23:50:24.888384+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-18T23:09:50.713254+00:00"
+      "updated": "2026-12-18T23:50:24.945781+00:00"
     }
   }
 }
