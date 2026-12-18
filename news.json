@@ -2,22 +2,22 @@
   "police": {
     "messageThreads": [
       {
-        "id": "265d0g",
+        "id": "26ncfx",
         "district": "Innlandet Politidistrikt",
         "districtId": 203,
         "category": "Trafikk",
-        "municipality": "Tynset",
-        "area": "Tynset Sentrum",
-        "createdOn": "2026-12-18T21:17:58.5925259+00:00",
-        "updatedOn": "2026-12-18T21:17:58.5925259+00:00",
-        "lastMessageOn": "2026-12-18T21:17:58.592312+00:00",
+        "municipality": "Vågå",
+        "area": "Vågåmo",
+        "createdOn": "2026-12-18T23:07:24.0116604+00:00",
+        "updatedOn": "2026-12-18T23:07:24.0116604+00:00",
+        "lastMessageOn": "2026-12-18T23:07:24.0114624+00:00",
         "isActive": true,
         "messages": [
           {
-            "id": "265d0g-0",
-            "text": "Kl.2026, politiet stanset en person som kjørte en crosser uten å gyldig førerkort. Fører blir anmeldt for forholdet.",
-            "createdOn": "2026-12-18T21:17:58.592312+00:00",
-            "updatedOn": "2026-12-18T21:17:58.6457794+00:00",
+            "id": "26ncfx-0",
+            "text": "Politiet kom under patruljekjøring over et trafikkuhell. En personbil kjørte av vegen og inn i en lyktestolpe som knakk i sammenstøtet. Ingen personskader, men større materielle skader på kjøretøyet. Bilfører har fått sitt førerkort beslaglagt og er siktet for uaktsom kjøring.",
+            "createdOn": "2026-12-18T23:07:24.0114624+00:00",
+            "updatedOn": "2026-12-18T23:07:24.0587051+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -32,8 +32,8 @@
         "municipality": "Ålesund",
         "area": "",
         "createdOn": "2026-12-18T20:14:33.7761216+00:00",
-        "updatedOn": "2026-12-18T21:00:38.8254396+00:00",
-        "lastMessageOn": "2026-12-18T21:00:38.8254396+00:00",
+        "updatedOn": "2026-12-18T22:51:32.1436036+00:00",
+        "lastMessageOn": "2026-12-18T22:51:32.1436036+00:00",
         "isActive": true,
         "messages": [
           {
@@ -59,6 +59,38 @@
             "text": "Nødetatene jobber på stedet. Det var 3 personer involvert i ulykken.  De to i den ene bilen har blitt sendt til Ålesund Sykehus med luftambulanse og ambulansebil. Fører på andre bil har akkurat blitt frigjort og blir fraktet til Ålesund Sykehus.",
             "createdOn": "2026-12-18T21:00:38.8254396+00:00",
             "updatedOn": "2026-12-18T21:00:38.8254396+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26321n-3",
+            "text": "Statens ulykkesgruppe og kriminalteknikere på vei mot stedet for å gjøre sine undersøkelser.",
+            "createdOn": "2026-12-18T22:51:32.1436036+00:00",
+            "updatedOn": "2026-12-18T22:51:32.1436036+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "265d0g",
+        "district": "Innlandet Politidistrikt",
+        "districtId": 203,
+        "category": "Trafikk",
+        "municipality": "Tynset",
+        "area": "Tynset Sentrum",
+        "createdOn": "2026-12-18T21:17:58.5925259+00:00",
+        "updatedOn": "2026-12-18T21:17:58.5925259+00:00",
+        "lastMessageOn": "2026-12-18T21:17:58.592312+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "265d0g-0",
+            "text": "Kl.2026, politiet stanset en person som kjørte en crosser uten å gyldig førerkort. Fører blir anmeldt for forholdet.",
+            "createdOn": "2026-12-18T21:17:58.592312+00:00",
+            "updatedOn": "2026-12-18T21:17:58.6457794+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -3348,34 +3380,21 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "26nc06",
-        "district": "Sør-Øst Politidistrikt",
-        "districtId": 204,
-        "category": "Brann",
-        "municipality": "Holmestrand",
-        "area": "Klokkerjordet Skole",
-        "createdOn": "2026-12-17T19:40:00.6146449+00:00",
-        "updatedOn": "2026-12-17T19:43:05.1098971+00:00",
-        "lastMessageOn": "2026-12-17T19:40:00.614436+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26nc06-0",
-            "text": "19:02 Melding fra brannvesenet om utløst brannalarm i garderoben tilhørende gymsalen til Klokkerjordet skole. Brannvesenet og politiet har vært på stedet. Det viser seg at det har brent i noe papir, og ble raskt slukket. Trolig påtent. Politiet oppretter sak for videre etterforskning.",
-            "createdOn": "2026-12-17T19:40:00.614436+00:00",
-            "updatedOn": "2026-12-17T19:40:00.6767488+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
+    {
+      "title": "Trump varsler mulig møte med Kim Jong-un",
+      "link": "https://www.vg.no/nyheter/i/kM3K2B/trump-varsler-mulig-moete-med-kim-jong-un?utm_medium=rss",
+      "pubDate": "Fri, 18 Dec 2026 22:55:04 GMT"
+    },
+    {
+      "title": "Peikt på etter Vedum-exit: – Kjekt å bli nemnt",
+      "link": "https://www.vg.no/nyheter/i/xJ49np/peikt-paa-etter-vedum-exit-kjekt-aa-bli-nemnt?utm_medium=rss",
+      "pubDate": "Fri, 18 Dec 2026 22:46:05 GMT"
+    },
     {
       "title": "Knust etter avgjørende utvisning: – Jeg har skyldfølelse",
       "link": "https://www.vg.no/sport/i/r8W9Q3/live-rushfeldt-deila-tok-paa-seg-skylden-etter-dramaet?utm_medium=rss",
@@ -3465,16 +3484,6 @@
       "title": "Kombinert: Oftebro på pallen i Ramsau – verdenscuplederen vant på hjemmebane",
       "link": "https://www.vg.no/sport/i/KLpbr4/kombinert-oftebro-paa-pallen-i-ramsau-verdenscuplederen-vant-paa-hjemmebane?utm_medium=rss",
       "pubDate": "Fri, 18 Dec 2026 16:21:39 GMT"
-    },
-    {
-      "title": "Zelenskyj: God mulighet for permanent våpenhvile",
-      "link": "https://www.vg.no/nyheter/i/6Pk543/zelenskyj-god-mulighet-for-permanent-vaapenhvile?utm_medium=rss",
-      "pubDate": "Fri, 18 Dec 2026 16:13:45 GMT"
-    },
-    {
-      "title": "Belarus kan bli en hodepine for Norge",
-      "link": "https://www.vg.no/sport/i/kMR1dA/nye-eu-sanksjoner-kan-skape-hodebry-for-norges-landslag?utm_medium=rss",
-      "pubDate": "Fri, 18 Dec 2026 15:48:42 GMT"
     }
   ],
   "guardian": [
@@ -3554,7 +3563,7 @@
       "pubDate": "Fri, 18 Dec 2026 10:14:12 GMT"
     },
     {
-      "title": "Australian of the year Katherine Bennell-Pegg knocked back for mission to International Space Station",
+      "title": "European Space Agency knocks back Australia’s bid to send Katherine Bennell-Pegg to space",
       "link": "https://www.theguardian.com/australia-news/2026/dec/19/australian-of-the-year-katherine-bennell-pegg-knocked-back-for-mission-to-international-space-station",
       "pubDate": "Fri, 18 Dec 2026 22:26:37 GMT"
     },
@@ -3582,15 +3591,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-18T22:37:05.024643+00:00"
+      "updated": "2026-12-18T23:09:50.193095+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-18T22:37:05.732412+00:00"
+      "updated": "2026-12-18T23:09:50.579403+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-18T22:37:05.831312+00:00"
+      "updated": "2026-12-18T23:09:50.713254+00:00"
     }
   }
 }
