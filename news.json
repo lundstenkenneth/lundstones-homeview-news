@@ -2,6 +2,29 @@
   "police": {
     "messageThreads": [
       {
+        "id": "26c4sf",
+        "district": "Troms Politidistrikt",
+        "districtId": 211,
+        "category": "Trafikk",
+        "municipality": "Tromsø",
+        "area": "E8 - Berg",
+        "createdOn": "2026-12-18T03:36:35.7903929+00:00",
+        "updatedOn": "2026-12-18T03:36:35.7903929+00:00",
+        "lastMessageOn": "2026-12-18T03:36:35.7901961+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26c4sf-0",
+            "text": "Melding om utforkjøring og mistanke om alkoholpåvirket kjøring. Politiet rykket ut og påtraff en person i bilen. Vedkommende var åpenbart beruset og ble tatt med for rustesting. Sak opprettet og førerkort beslaglagt.",
+            "createdOn": "2026-12-18T03:36:35.7901961+00:00",
+            "updatedOn": "2026-12-18T03:36:35.840547+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "26ns64",
         "district": "Nordland Politidistrikt",
         "districtId": 210,
@@ -27,29 +50,6 @@
             "text": "Ambulanse tar med seg alle tre involverte til helsesjekk. Patruljen blir igjen på stedet og gjør videre undersøkelser.",
             "createdOn": "2026-12-18T02:44:03.3588682+00:00",
             "updatedOn": "2026-12-18T02:44:03.3588682+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "269vtm",
-        "district": "Trøndelag Politidistrikt",
-        "districtId": 209,
-        "category": "Ro og orden",
-        "municipality": "Trondheim",
-        "area": "Sentrum",
-        "createdOn": "2026-12-18T02:23:51.989327+00:00",
-        "updatedOn": "2026-12-18T02:23:51.989327+00:00",
-        "lastMessageOn": "2026-12-18T02:23:51.9891289+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "269vtm-0",
-            "text": "Politiet har vært utenfor et utested etter melding om slåssing på stedet. To personer skal ha vært uenige og det skal ha blitt utdelt slag. Ingen er alvorlig skadet.",
-            "createdOn": "2026-12-18T02:23:51.9891289+00:00",
-            "updatedOn": "2026-12-18T02:23:52.0393632+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -132,6 +132,61 @@
             "text": "Brannen i Karasjok viser seg vanskelig å slukke.  Det har vært røyk i området over lang tid og vil nok vare en tid til.  Lukk ventiler og inntak og ikke ferdes i området slik at du utsettes for røyk sot og askenedfall.",
             "createdOn": "2026-12-17T21:24:23.0877247+00:00",
             "updatedOn": "2026-12-17T21:24:23.0877247+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "269vtm",
+        "district": "Trøndelag Politidistrikt",
+        "districtId": 209,
+        "category": "Ro og orden",
+        "municipality": "Trondheim",
+        "area": "Sentrum",
+        "createdOn": "2026-12-18T02:23:51.989327+00:00",
+        "updatedOn": "2026-12-18T04:18:11.2481825+00:00",
+        "lastMessageOn": "2026-12-18T04:18:09.0650858+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "269vtm-0",
+            "text": "Politiet har vært utenfor et utested etter melding om slåssing på stedet. To personer skal ha vært uenige og det skal ha blitt utdelt slag. Ingen er alvorlig skadet.",
+            "createdOn": "2026-12-18T02:23:51.9891289+00:00",
+            "updatedOn": "2026-12-18T02:23:52.0393632+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "269vtm-1",
+            "text": "Begge de involverte ble bortvist fra stedet.",
+            "createdOn": "2026-12-18T04:18:09.0650858+00:00",
+            "updatedOn": "2026-12-18T04:18:09.0650858+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26r8r0",
+        "district": "Vest Politidistrikt",
+        "districtId": 207,
+        "category": "Ro og orden",
+        "municipality": "Bergen",
+        "area": "Minde",
+        "createdOn": "2026-12-18T04:03:17.8428409+00:00",
+        "updatedOn": "2026-12-18T04:03:24.4289398+00:00",
+        "lastMessageOn": "2026-12-18T04:03:17.8426352+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26r8r0-0",
+            "text": "Kl 0405: Politiet rykket ut til en adresse etter høylytt krangling mellom en mann og kvinne. Ingen er skadet, uklart hva som årsaken til kranglingen mellom kjæresteparet. De ønsker ikke å anmelde hverandre. Mannen ble bortvist fra adressen til i morgen.",
+            "createdOn": "2026-12-18T04:03:17.8426352+00:00",
+            "updatedOn": "2026-12-18T04:03:17.9008342+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -3253,84 +3308,21 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "2667ss",
-        "district": "Vest Politidistrikt",
-        "districtId": 207,
-        "category": "Trafikk",
-        "municipality": "Sunnfjord",
-        "area": "Fv. 613   Holsavegen    Moskog",
-        "createdOn": "2026-12-17T06:31:42.683623+00:00",
-        "updatedOn": "2026-12-17T06:48:54.4466421+00:00",
-        "lastMessageOn": "2026-12-17T06:48:52.3337113+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "2667ss-0",
-            "text": "Kl. 0714:  Bil utfor vegen på veg mot Moskog. Glatt veg. Står halvveis i grøften i en sving. Brannmannskap er på stedet. I kontakt med bilfører, mann i 30-årene. Ingen personskader. Bilberger blir rekvirert. Ingen utrykning fra verken politi eller helse.",
-            "createdOn": "2026-12-17T06:31:42.6834234+00:00",
-            "updatedOn": "2026-12-17T06:31:42.7276487+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "2667ss-1",
-            "text": "Brannmannskap avslutter. Bil står med nødblink på i påvente av bilberger. Varseltrekanter er satt ut.",
-            "createdOn": "2026-12-17T06:48:52.3337113+00:00",
-            "updatedOn": "2026-12-17T06:48:52.3337113+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "261mt5",
-        "district": "Vest Politidistrikt",
-        "districtId": 207,
-        "category": "Trafikk",
-        "municipality": "Austevoll",
-        "area": "Fv 5136 Bekkjarvik",
-        "createdOn": "2026-12-17T05:12:45.9121797+00:00",
-        "updatedOn": "2026-12-17T06:47:43.0527132+00:00",
-        "lastMessageOn": "2026-12-17T06:47:40.6141661+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "261mt5-0",
-            "text": "Kl 0542: Singelulykke mellom Vardhaugen og Ovnshaugen, personbil har kjørt inn i en stabbesteinsmur. Kvinnelig bilfører skal være uskadd, veien er helt sperret. ETA bilberger kl 0640.",
-            "createdOn": "2026-12-17T05:12:45.9119788+00:00",
-            "updatedOn": "2026-12-17T05:12:46.0144947+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "261mt5-1",
-            "text": "Bilfører, kvinne i 20-årene, blir tatt med til legevakten av patruljen. Ikke opplyst å være personskade. Ingen mistanke om påvirkning. Bergingsbil beregnet ankomst ca. kl. 0630. Glatt veg på stedet.",
-            "createdOn": "2026-12-17T05:54:04.2221564+00:00",
-            "updatedOn": "2026-12-17T05:54:04.2221564+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "261mt5-2",
-            "text": "Patruljen avslutter. Fører overlevert til helse. Sak opprettes.",
-            "createdOn": "2026-12-17T06:47:40.6141661+00:00",
-            "updatedOn": "2026-12-17T06:47:40.6141661+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
+    {
+      "title": "Mann dømt til åtte års forvaring for voldtekt av flere barn",
+      "link": "https://www.vg.no/nyheter/i/ezPd2O/mann-doemt-til-aatte-aars-forvaring-for-voldtekt-av-flere-barn?utm_medium=rss",
+      "pubDate": "Fri, 18 Dec 2026 03:45:35 GMT"
+    },
+    {
+      "title": "Beklager etter skredtragedie: – Vi sviktet",
+      "link": "https://www.vg.no/nyheter/i/z0r8v1/etter-skredtragedien-vi-sviktet?utm_medium=rss",
+      "pubDate": "Fri, 18 Dec 2026 03:24:39 GMT"
+    },
     {
       "title": "86-åring siktet for drap på ektemannen",
       "link": "https://www.vg.no/nyheter/i/Vx1Gm1/86-aaring-siktet-for-drap-paa-ektemannen?utm_medium=rss",
@@ -3420,16 +3412,6 @@
       "title": "Vil kutte tross nødhjelp: – Brann­slukking med vannpistol",
       "link": "https://www.vg.no/nyheter/i/2vd76a/budsjettforlik-sykehusdirektoer-holder-fast-ved-kuttplaner?utm_medium=rss",
       "pubDate": "Thu, 17 Dec 2026 19:02:25 GMT"
-    },
-    {
-      "title": "Kong Harald reagerte på politiets registrering",
-      "link": "https://www.vg.no/nyheter/i/QrxjrJ/kong-harald-reagerte-paa-politiets-registrering?utm_medium=rss",
-      "pubDate": "Thu, 17 Dec 2026 18:52:58 GMT"
-    },
-    {
-      "title": "Kongsvinger svarte på HamKams sjokkstart – 1-1 i første kvalikkamp",
-      "link": "https://www.vg.no/sport/i/qORkk1/eliteseriekvalifisering-kongsvinger-hamkam-11?utm_medium=rss",
-      "pubDate": "Thu, 17 Dec 2026 18:52:20 GMT"
     }
   ],
   "guardian": [
@@ -3484,6 +3466,11 @@
       "pubDate": "Thu, 17 Dec 2026 05:00:05 GMT"
     },
     {
+      "title": "US says China quoted Trump inaccurately after remarks trigger outrage in Taiwan",
+      "link": "https://www.theguardian.com/world/2026/dec/18/us-says-china-trump-xi-taiwan-comments-inaccurate",
+      "pubDate": "Fri, 18 Dec 2026 03:33:59 GMT"
+    },
+    {
       "title": "Former US marines pilot Daniel Duggan accused of ‘profound betrayal’ as he is extradited from Australia",
       "link": "https://www.theguardian.com/australia-news/2026/dec/17/daniel-duggan-extradited-australia-us-former-marines-pilot-ntwnfb",
       "pubDate": "Thu, 17 Dec 2026 22:51:33 GMT"
@@ -3504,9 +3491,9 @@
       "pubDate": "Wed, 16 Dec 2026 01:50:29 GMT"
     },
     {
-      "title": "Japan sentences remote ringleader of tokuryū crime gang to death",
-      "link": "https://www.theguardian.com/world/2026/dec/14/japan-ringleader-of-tokuryu-gang-yuki-watanabe-sentenced-to-death",
-      "pubDate": "Mon, 14 Dec 2026 13:45:09 GMT"
+      "title": "Coles urges Christmas grocery shopping be done by Monday amid fears over already stretched supply lines",
+      "link": "https://www.theguardian.com/business/2026/dec/18/coles-urges-christmas-grocery-shopping-by-monday-stretched-supply-lines-woolworths-cyber-attacks",
+      "pubDate": "Fri, 18 Dec 2026 04:02:24 GMT"
     },
     {
       "title": "What’s the latest update on the Woolworths cyber-attack? And is Coles going to cope with a Christmas rush?",
@@ -3519,14 +3506,9 @@
       "pubDate": "Fri, 18 Dec 2026 03:03:05 GMT"
     },
     {
-      "title": "Gabrielle Williams elected Victorian Labor leader as party of just nine MPs seeks to rebuild",
+      "title": "Gabrielle Williams elected new Victorian Labor leader after crushing state election loss",
       "link": "https://www.theguardian.com/australia-news/2026/dec/18/gabrielle-williams-elected-victorian-labor-leader-natalie-suleyman-deputy",
       "pubDate": "Fri, 18 Dec 2026 03:02:25 GMT"
-    },
-    {
-      "title": "Coles urges Christmas grocery shopping be done by Monday amid fears over already stretched supply lines",
-      "link": "https://www.theguardian.com/business/2026/dec/18/coles-urges-christmas-grocery-shopping-by-monday-stretched-supply-lines-woolworths-cyber-attacks",
-      "pubDate": "Fri, 18 Dec 2026 00:18:36 GMT"
     },
     {
       "title": "The UK and New Zealand are telling people to stockpile essentials. Why isn’t Australia doing the same?",
@@ -3537,15 +3519,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-18T03:29:36.192069+00:00"
+      "updated": "2026-12-18T04:23:27.987012+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-18T03:29:36.799993+00:00"
+      "updated": "2026-12-18T04:23:28.762600+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-18T03:29:36.869206+00:00"
+      "updated": "2026-12-18T04:23:28.875680+00:00"
     }
   }
 }
