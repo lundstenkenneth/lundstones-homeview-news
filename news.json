@@ -2,6 +2,75 @@
   "police": {
     "messageThreads": [
       {
+        "id": "267p66",
+        "district": "Trøndelag Politidistrikt",
+        "districtId": 209,
+        "category": "Trafikk",
+        "municipality": "Tydal",
+        "area": "Berggardsmyrvegen",
+        "createdOn": "2026-12-18T06:48:04.2061251+00:00",
+        "updatedOn": "2026-12-18T06:48:04.2061251+00:00",
+        "lastMessageOn": "2026-12-18T06:48:04.2059249+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "267p66-0",
+            "text": "Kl.06.55: Vi rykker ut til Berggardsmyrvegen i Tydal etter melding om trafikkuhell. En bil har kjørt av vegen og havnet på taket. Totalt var det fem personer i kjøretøyet, alle har kommet seg ut av kjøretøyet.",
+            "createdOn": "2026-12-18T06:48:04.2059249+00:00",
+            "updatedOn": "2026-12-18T06:48:04.2938827+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26xwqm",
+        "district": "Sør-Øst Politidistrikt",
+        "districtId": 204,
+        "category": "Ulykke",
+        "municipality": "Larvik",
+        "area": "Lågendalsveien",
+        "createdOn": "2026-12-18T06:40:28.5174333+00:00",
+        "updatedOn": "2026-12-18T06:40:28.5174333+00:00",
+        "lastMessageOn": "2026-12-18T06:40:28.5172367+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26xwqm-0",
+            "text": "Klokken 0715:\n\nPoliti og helse rykker ut etter melding om arbeidsulykke i pukkverket tilhørende NCC i Lågendalen.\n\nDet skal dreie seg om en fallulykke og det er snakk om mindre personskade, pasienten er våken og bevist.\n\nOppdateres.",
+            "createdOn": "2026-12-18T06:40:28.5172367+00:00",
+            "updatedOn": "2026-12-18T06:40:28.5686249+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26jsq0",
+        "district": "Sør-Øst Politidistrikt",
+        "districtId": 204,
+        "category": "Trafikk",
+        "municipality": "Larvik",
+        "area": "Liverødveien",
+        "createdOn": "2026-12-18T06:32:48.4876459+00:00",
+        "updatedOn": "2026-12-18T06:32:48.4876459+00:00",
+        "lastMessageOn": "2026-12-18T06:32:48.4874457+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26jsq0-0",
+            "text": "klokken 0726:\n\nNødetatene rykker ut etter melding om at en buss har sklidd av veien. \n\nDet skal kun være sjåfør i bussen og han skal være uskadd men bussen står sånn til at fører av bussen ikke kommer seg ut.\n\nNødetatene er ikke fremme.\n\nOppdateres.",
+            "createdOn": "2026-12-18T06:32:48.4874457+00:00",
+            "updatedOn": "2026-12-18T06:32:48.6066661+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "26tkrv",
         "district": "Øst Politidistrikt",
         "districtId": 202,
@@ -123,6 +192,47 @@
             "text": "Brannen i Karasjok viser seg vanskelig å slukke.  Det har vært røyk i området over lang tid og vil nok vare en tid til.  Lukk ventiler og inntak og ikke ferdes i området slik at du utsettes for røyk sot og askenedfall.",
             "createdOn": "2026-12-17T21:24:23.0877247+00:00",
             "updatedOn": "2026-12-17T21:24:23.0877247+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "265pqf",
+        "district": "Oslo Politidistrikt",
+        "districtId": 201,
+        "category": "Trafikk",
+        "municipality": "Oslo",
+        "area": "Mosseveien",
+        "createdOn": "2026-12-18T06:23:59.0831626+00:00",
+        "updatedOn": "2026-12-18T06:56:12.7194639+00:00",
+        "lastMessageOn": "2026-12-18T06:56:06.2602432+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "265pqf-0",
+            "text": "Vi er på Mosseveien ved Ljan/Fiskevollen, der er et utfordrende kjøreforhold, en buss har sklidd av veien og en bli har truffet en lyktestople. Ingen personskader. Det jobbes med å berge de havarerte, dette kan medføre kø forbi stedet i begge retninger.",
+            "createdOn": "2026-12-18T06:23:59.082921+00:00",
+            "updatedOn": "2026-12-18T06:23:59.1314154+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "265pqf-1",
+            "text": "Bussen er nå fjernet. Strøbil er straks på stedet.",
+            "createdOn": "2026-12-18T06:50:39.0711762+00:00",
+            "updatedOn": "2026-12-18T06:50:39.0711762+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "265pqf-2",
+            "text": "Politiet er ferdig på stedet. Det jobbes fortsatt med bergning på stedet.",
+            "createdOn": "2026-12-18T06:56:06.2602432+00:00",
+            "updatedOn": "2026-12-18T06:56:06.2602432+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -3153,157 +3263,16 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "26rqp4",
-        "district": "Troms Politidistrikt",
-        "districtId": 211,
-        "category": "Ro og orden",
-        "municipality": "Tromsø",
-        "area": "",
-        "createdOn": "2026-12-17T07:03:53.6903777+00:00",
-        "updatedOn": "2026-12-17T08:23:04.7339624+00:00",
-        "lastMessageOn": "2026-12-17T08:22:56.7500787+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26rqp4-0",
-            "text": "En ruset og utagerende kvinne i 30-årene utagerte på en institusjon og forlot deretter stedet. Vi har kontroll på kvinnen. Hun utagerte i den forbindelse og sparket til en politibetjent og vil bli anmeldt for dette. Kvinnen fremstilles for lege før evt innsettelse i arrest. Politibetjenten ble ikke skadet.",
-            "createdOn": "2026-12-17T07:03:53.6901784+00:00",
-            "updatedOn": "2026-12-17T07:03:53.7512976+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26rqp4-1",
-            "text": "Kvinnen overlates til helsevesenet for videre oppfølgning.",
-            "createdOn": "2026-12-17T08:22:56.7500787+00:00",
-            "updatedOn": "2026-12-17T08:22:56.7500787+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "265cnc",
-        "district": "Nordland Politidistrikt",
-        "districtId": 210,
-        "category": "Andre hendelser",
-        "municipality": "Evenes",
-        "area": "Lufthavn",
-        "createdOn": "2026-12-17T08:08:12.3007645+00:00",
-        "updatedOn": "2026-12-17T14:18:02.3017184+00:00",
-        "lastMessageOn": "2026-12-17T08:22:06.5595853+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "265cnc-0",
-            "text": "Kl 0824 fikk politiet melding fra flytårnet på Evenes om røykutvikling i cocpit  på militært fly under innflyging til Evenes. Nødetater rykket ut til stedet.",
-            "createdOn": "2026-12-17T08:08:12.3005642+00:00",
-            "updatedOn": "2026-12-17T08:08:12.3546936+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "265cnc-1",
-            "text": "Flyet landet kl 0905. Passasjerer og mannskap blir evakuert.",
-            "createdOn": "2026-12-17T08:10:59.2073139+00:00",
-            "updatedOn": "2026-12-17T08:10:59.2073139+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "265cnc-3",
-            "text": "Ingen av mannskap eller passasjerer har behov for helsetilsyn.",
-            "createdOn": "2026-12-17T08:22:06.5595853+00:00",
-            "updatedOn": "2026-12-17T08:22:06.5595853+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26g5p5",
-        "district": "Agder Politidistrikt",
-        "districtId": 205,
-        "category": "Trafikk",
-        "municipality": "Lindesnes",
-        "area": "Songdalsvegen",
-        "createdOn": "2026-12-17T07:15:58.8056977+00:00",
-        "updatedOn": "2026-12-17T08:04:43.9167833+00:00",
-        "lastMessageOn": "2026-12-17T08:04:38.5307125+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26g5p5-0",
-            "text": "Politi og ambulanse er tilstede på Songdalsvegen nord for Marnardal etter melding om trafikkulykke. Enslig bil ut av vei. Fører er i kontakt med politiet, sier seg uskadd. Trafikken skal gå greit forbi ulykkesstedet.",
-            "createdOn": "2026-12-17T07:15:58.8049156+00:00",
-            "updatedOn": "2026-12-17T07:15:58.8554797+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26g5p5-2",
-            "text": "Politiet er ferdig på stedet. Ingen skade på person. Fører ordner selv med berging. Kun materielle skader på bilen. Opprettes ikke sak.",
-            "createdOn": "2026-12-17T08:04:38.5307125+00:00",
-            "updatedOn": "2026-12-17T08:04:38.5307125+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "260sqs",
-        "district": "Sør-Øst Politidistrikt",
-        "districtId": 204,
-        "category": "Trafikk",
-        "municipality": "Skien",
-        "area": "Slemdalsgate/Mælagata",
-        "createdOn": "2026-12-17T06:50:07.6620389+00:00",
-        "updatedOn": "2026-12-17T09:32:32.9392672+00:00",
-        "lastMessageOn": "2026-12-17T07:55:30.9250772+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "260sqs-0",
-            "text": "Klokken 0747:\n\nNødetatene rykker ut etter melding om trafikkulykke mellom tre biler i krysset på stedet.\n\nDet er ikke meldt om alvorlig personskade.\n\nNødetatene er ikke fremme enda.\n\nOppdateres.",
-            "createdOn": "2026-12-17T06:50:07.6616069+00:00",
-            "updatedOn": "2026-12-17T06:50:07.7511242+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "260sqs-1",
-            "text": "Klokken 0810:\n\nDet er noe trafikale utfordringer på stedet, politiet dirigerer trafikken forbi og de involverte får tilsyn av helse.\n\nBilberger er på vei.",
-            "createdOn": "2026-12-17T07:13:22.6442135+00:00",
-            "updatedOn": "2026-12-17T07:13:22.6442135+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "260sqs-2",
-            "text": "Klokken 0855:\n\nEn person er tatt med av ambulanse til sykehus for ytterligere sjekk på grunn av smerter.\n\nDet blir opprettet sak på hendelsen.\n\nBilberger er straks ferdig på stedet.",
-            "createdOn": "2026-12-17T07:55:30.9250772+00:00",
-            "updatedOn": "2026-12-17T07:55:30.9250772+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
+    {
+      "title": "Ukjente ber om info om vannverk i Norge – regjeringen advarer",
+      "link": "https://www.vg.no/nyheter/i/qORm6o/likelydende-krav-om-innsyn-i-vannverkene?utm_medium=rss",
+      "pubDate": "Fri, 18 Dec 2026 06:16:13 GMT"
+    },
     {
       "title": "Fredag 18. desember: Dette har skjedd i natt",
       "link": "https://www.vg.no/nyheter/i/KLpWpX/fredag-18-desember-dette-har-skjedd-i-natt?utm_medium=rss",
@@ -3398,11 +3367,6 @@
       "title": "Hun var ni uker da eventyret startet: – Helt enormt stort",
       "link": "https://www.vg.no/sport/i/3B9LBA/camilla-herrem-var-ni-uker-da-eventyret-startet-helt-enormt-stort?utm_medium=rss",
       "pubDate": "Thu, 17 Dec 2026 20:54:36 GMT"
-    },
-    {
-      "title": "Mark Zuckerberg har fått sitt fjerde barn",
-      "link": "https://www.vg.no/rampelys/i/QrxjWV/mark-zuckerberg-og-priscilla-chan-har-faatt-sitt-fjerde-barn?utm_medium=rss",
-      "pubDate": "Thu, 17 Dec 2026 20:53:15 GMT"
     }
   ],
   "guardian": [
@@ -3482,6 +3446,11 @@
       "pubDate": "Wed, 16 Dec 2026 01:50:29 GMT"
     },
     {
+      "title": "Extinction fears for endangered birds grow after rocket launch site approved in SA conservation area",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/18/extinction-fears-endangered-birds-southern-launch-whalers-way-orbital-launch-complex-sa",
+      "pubDate": "Fri, 18 Dec 2026 05:48:48 GMT"
+    },
+    {
       "title": "Angus Taylor says antisemitism royal commission report ‘not good enough’ as peak Jewish group welcomes findings",
       "link": "https://www.theguardian.com/australia-news/2026/dec/18/angus-taylor-royal-commission-report-antisemitism-social-cohesion-bondi-attack-ntwnfb",
       "pubDate": "Fri, 18 Dec 2026 05:31:04 GMT"
@@ -3500,25 +3469,20 @@
       "title": "Coles urges Christmas grocery shopping be done by Monday amid fears over already stretched supply lines",
       "link": "https://www.theguardian.com/business/2026/dec/18/coles-urges-christmas-grocery-shopping-by-monday-stretched-supply-lines-woolworths-cyber-attacks",
       "pubDate": "Fri, 18 Dec 2026 04:02:24 GMT"
-    },
-    {
-      "title": "What’s the latest update on the Woolworths cyber-attack? And is Coles going to cope with a Christmas rush?",
-      "link": "https://www.theguardian.com/technology/2026/dec/18/woolworths-cyber-attack-hack-coles-supermarkets-online-shopping-update-latest",
-      "pubDate": "Fri, 18 Dec 2026 03:04:53 GMT"
     }
   ],
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-18T05:59:50.508143+00:00"
+      "updated": "2026-12-18T06:58:31.484137+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-18T05:59:50.894672+00:00"
+      "updated": "2026-12-18T06:58:32.204009+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-18T05:59:50.918649+00:00"
+      "updated": "2026-12-18T06:58:32.248036+00:00"
     }
   }
 }
