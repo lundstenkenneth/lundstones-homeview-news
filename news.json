@@ -267,38 +267,6 @@
         ]
       },
       {
-        "id": "268kg7",
-        "district": "Oslo Politidistrikt",
-        "districtId": 201,
-        "category": "Trafikk",
-        "municipality": "Oslo",
-        "area": "Storo",
-        "createdOn": "2026-12-18T12:40:43.3434554+00:00",
-        "updatedOn": "2026-12-18T12:43:16.4878456+00:00",
-        "lastMessageOn": "2026-12-18T12:43:16.4878456+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "268kg7-0",
-            "text": "Nødetatene er på vei til Storo senter, der en bil har kjørt i veggen på parkeringshuset. Store trafikale utfordringer på stedet og i området.",
-            "createdOn": "2026-12-18T12:40:43.3432639+00:00",
-            "updatedOn": "2026-12-18T12:40:43.4223383+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "268kg7-1",
-            "text": "Det var noe usikkert om bilen kunne falle ned fra 4. etg, men brannvesenet vurderer det som lite sannsynlig. Ingen av de involverte personene fremstår skadet.",
-            "createdOn": "2026-12-18T12:43:16.4878456+00:00",
-            "updatedOn": "2026-12-18T12:43:16.4878456+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
         "id": "26np27",
         "district": "Vest Politidistrikt",
         "districtId": 207,
@@ -1517,6 +1485,38 @@
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Edited"
+          }
+        ]
+      },
+      {
+        "id": "268kg7",
+        "district": "Oslo Politidistrikt",
+        "districtId": 201,
+        "category": "Trafikk",
+        "municipality": "Oslo",
+        "area": "Storo",
+        "createdOn": "2026-12-18T12:40:43.3434554+00:00",
+        "updatedOn": "2026-12-18T21:25:08.1220367+00:00",
+        "lastMessageOn": "2026-12-18T12:43:16.4878456+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "268kg7-0",
+            "text": "Nødetatene er på vei til Storo senter, der en bil har kjørt i veggen på parkeringshuset. Store trafikale utfordringer på stedet og i området.",
+            "createdOn": "2026-12-18T12:40:43.3432639+00:00",
+            "updatedOn": "2026-12-18T12:40:43.4223383+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "268kg7-1",
+            "text": "Det var noe usikkert om bilen kunne falle ned fra 4. etg, men brannvesenet vurderer det som lite sannsynlig. Ingen av de involverte personene fremstår skadet.",
+            "createdOn": "2026-12-18T12:43:16.4878456+00:00",
+            "updatedOn": "2026-12-18T12:43:16.4878456+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
           }
         ]
       },
@@ -3368,6 +3368,16 @@
   },
   "vg": [
     {
+      "title": "Luigi Mangione dømt til over 35 års fengsel etter drapet på helseforsikringstopp",
+      "link": "https://www.vg.no/nyheter/i/53nrLm/drapet-rystet-usa-i-dag-faar-han-straffen?utm_medium=rss",
+      "pubDate": "Fri, 18 Dec 2026 21:29:08 GMT"
+    },
+    {
+      "title": "Tapte brutalt semifinaledrama: – Skikkelig kjipt",
+      "link": "https://www.vg.no/sport/i/ezPkRl/norges-semifinalerekke-brutt?utm_medium=rss",
+      "pubDate": "Fri, 18 Dec 2026 21:23:47 GMT"
+    },
+    {
       "title": "Odd Nerdrum siktet for overgrep: Slik har fornærmede forklart seg",
       "link": "https://www.vg.no/nyheter/i/mM1vd1/odd-nerdrum-siktet-for-seksuelle-overgrep-mot-ung-jente?utm_medium=rss",
       "pubDate": "Fri, 18 Dec 2026 20:57:43 GMT"
@@ -3456,16 +3466,6 @@
       "title": "Glatt juleutfart over hele landet – farevarsel om is",
       "link": "https://www.vg.no/nyheter/i/2v3jQx/glatt-juleutfart-over-hele-landet?utm_medium=rss",
       "pubDate": "Fri, 18 Dec 2026 14:42:52 GMT"
-    },
-    {
-      "title": "Minst 135 kommuner har fått anonymt innsynskrav om vanninfrastruktur – flere har svart",
-      "link": "https://www.vg.no/nyheter/i/9BE82E/minst-135-kommuner-har-faatt-anonymt-innsynskrav-om-vanninfrastruktur-flere-har-svart?utm_medium=rss",
-      "pubDate": "Fri, 18 Dec 2026 14:08:22 GMT"
-    },
-    {
-      "title": "Høiby får unntak fra varetekt for å feire julaften med familien",
-      "link": "https://www.vg.no/nyheter/i/Oy3W7E/marius-borg-hoeiby-faar-feire-julaften-med-familien?utm_medium=rss",
-      "pubDate": "Fri, 18 Dec 2026 13:55:38 GMT"
     }
   ],
   "guardian": [
@@ -3573,15 +3573,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-18T21:19:27.044365+00:00"
+      "updated": "2026-12-18T21:55:21.213979+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-18T21:19:27.645240+00:00"
+      "updated": "2026-12-18T21:55:21.737406+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-18T21:19:27.677615+00:00"
+      "updated": "2026-12-18T21:55:21.848066+00:00"
     }
   }
 }
