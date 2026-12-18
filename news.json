@@ -2,22 +2,54 @@
   "police": {
     "messageThreads": [
       {
-        "id": "26g507",
-        "district": "Vest Politidistrikt",
-        "districtId": 207,
-        "category": "Trafikk",
-        "municipality": "Lærdal",
-        "area": "Rv. 52 Borgund",
-        "createdOn": "2026-12-18T20:26:17.9470706+00:00",
-        "updatedOn": "2026-12-18T20:26:17.9470706+00:00",
-        "lastMessageOn": "2026-12-18T20:26:17.9468727+00:00",
+        "id": "26v80w",
+        "district": "Agder Politidistrikt",
+        "districtId": 205,
+        "category": "Ro og orden",
+        "municipality": "Kristiansand",
+        "area": "Vågsbygd",
+        "createdOn": "2026-12-18T21:15:44.3218104+00:00",
+        "updatedOn": "2026-12-18T21:18:31.3119084+00:00",
+        "lastMessageOn": "2026-12-18T21:18:31.3119084+00:00",
         "isActive": true,
         "messages": [
           {
-            "id": "26g507-0",
-            "text": "Melding om trafikkulykke på stedet. En bil som har kjørt i fjellveggen.",
-            "createdOn": "2026-12-18T20:26:17.9468727+00:00",
-            "updatedOn": "2026-12-18T20:26:17.9968699+00:00",
+            "id": "26v80w-0",
+            "text": "Politiet er på vei til Lumber etter melding om slagsmål mellom flere ungdommer.",
+            "createdOn": "2026-12-18T21:15:44.3215967+00:00",
+            "updatedOn": "2026-12-18T21:15:44.4367419+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26v80w-1",
+            "text": "Slagsmålet har opphørt og flere av de involverte har dratt fra stedet. Politiet er på stedet og snakker med noen av de involverte og vitner til hendelsen.",
+            "createdOn": "2026-12-18T21:18:31.3119084+00:00",
+            "updatedOn": "2026-12-18T21:18:31.3119084+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "265d0g",
+        "district": "Innlandet Politidistrikt",
+        "districtId": 203,
+        "category": "Trafikk",
+        "municipality": "Tynset",
+        "area": "Tynset Sentrum",
+        "createdOn": "2026-12-18T21:17:58.5925259+00:00",
+        "updatedOn": "2026-12-18T21:17:58.5925259+00:00",
+        "lastMessageOn": "2026-12-18T21:17:58.592312+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "265d0g-0",
+            "text": "Kl.2026, politiet stanset en person som kjørte en crosser uten å gyldig førerkort. Fører blir anmeldt for forholdet.",
+            "createdOn": "2026-12-18T21:17:58.592312+00:00",
+            "updatedOn": "2026-12-18T21:17:58.6457794+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -32,8 +64,8 @@
         "municipality": "Ålesund",
         "area": "",
         "createdOn": "2026-12-18T20:14:33.7761216+00:00",
-        "updatedOn": "2026-12-18T20:22:20.0422814+00:00",
-        "lastMessageOn": "2026-12-18T20:22:20.0422814+00:00",
+        "updatedOn": "2026-12-18T21:00:38.8254396+00:00",
+        "lastMessageOn": "2026-12-18T21:00:38.8254396+00:00",
         "isActive": true,
         "messages": [
           {
@@ -53,121 +85,35 @@
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
+          },
+          {
+            "id": "26321n-2",
+            "text": "Nødetatene jobber på stedet. Det var 3 personer involvert i ulykken.  De to i den ene bilen har blitt sendt til Ålesund Sykehus med luftambulanse og ambulansebil. Fører på andre bil har akkurat blitt frigjort og blir fraktet til Ålesund Sykehus.",
+            "createdOn": "2026-12-18T21:00:38.8254396+00:00",
+            "updatedOn": "2026-12-18T21:00:38.8254396+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
           }
         ]
       },
       {
-        "id": "26np27",
+        "id": "26g507",
         "district": "Vest Politidistrikt",
         "districtId": 207,
-        "category": "Brann",
-        "municipality": "Høyanger",
-        "area": "E39 - Lavikvegen",
-        "createdOn": "2026-12-18T18:48:46.1110563+00:00",
-        "updatedOn": "2026-12-18T19:24:44.2280186+00:00",
-        "lastMessageOn": "2026-12-18T19:24:44.2280186+00:00",
+        "category": "Trafikk",
+        "municipality": "Lærdal",
+        "area": "Rv. 52 Borgund",
+        "createdOn": "2026-12-18T20:26:17.9470706+00:00",
+        "updatedOn": "2026-12-18T20:26:17.9470706+00:00",
+        "lastMessageOn": "2026-12-18T20:26:17.9468727+00:00",
         "isActive": true,
         "messages": [
           {
-            "id": "26np27-0",
-            "text": "Nødetatene på vei til stedet etter melding om brann i kjøretøy. Skal være på E39.",
-            "createdOn": "2026-12-18T18:48:46.1108437+00:00",
-            "updatedOn": "2026-12-18T18:48:46.1925945+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26np27-3",
-            "text": "Forholdet skal ha skjedd mellom Vadheim og Vadheimstunnelen. Veien er stengt i begge retninger.",
-            "createdOn": "2026-12-18T18:53:08.4964457+00:00",
-            "updatedOn": "2026-12-18T18:53:08.4964457+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26np27-8",
-            "text": "Bilberger er på på vei, men man må påregne at veien blir stengt en stund framover.",
-            "createdOn": "2026-12-18T19:24:44.2280186+00:00",
-            "updatedOn": "2026-12-18T19:24:44.2280186+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26qj5n",
-        "district": "Sør-Vest Politidistrikt",
-        "districtId": 206,
-        "category": "Ulykke",
-        "municipality": "Bokn",
-        "area": "Arsvågen",
-        "createdOn": "2026-12-18T17:14:36.420425+00:00",
-        "updatedOn": "2026-12-18T19:10:43.7680746+00:00",
-        "lastMessageOn": "2026-12-18T19:10:43.7680746+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26qj5n-0",
-            "text": "Melding om at en lastebil har veltet om bord på ferje som går mellom Mortavika og Arsvågen. Vi har ikke mottatt melding om skadet personer, men sender flere resurser til Arsvågen da ferjen er på vei inn til kai. Oppdateres.",
-            "createdOn": "2026-12-18T17:14:36.4202076+00:00",
-            "updatedOn": "2026-12-18T17:14:36.4689443+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26qj5n-1",
-            "text": "Brannvesenet er fremme med ferjen som nå er lagt til kai.",
-            "createdOn": "2026-12-18T17:18:03.1902242+00:00",
-            "updatedOn": "2026-12-18T17:18:03.1902242+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26qj5n-2",
-            "text": "Det er bekreftet at det er minst 2 lastebiler som har veltet. Det har vært personer om i disse når det skjedde. Bakgrunnen for velt er ukjent. Politiet er nå fremme på stedet. Det er ikke meldt om noen er skadet. Det er også sendt legehelikopter og redningshelikopter mot stedet.",
-            "createdOn": "2026-12-18T17:27:49.3493055+00:00",
-            "updatedOn": "2026-12-18T17:27:49.3493055+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26qj5n-3",
-            "text": "Det er bekreftet at ingen er skadet. Luftambulanse returnerer. Politiet starter undersøkelser for å avdekke hva som er bakgrunnen for velt om bord.",
-            "createdOn": "2026-12-18T17:37:41.9451336+00:00",
-            "updatedOn": "2026-12-18T17:37:41.9451336+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26qj5n-4",
-            "text": "Jobber med å sikre skadested og ferjens stabilitet. Om lag 300 griser i den ene lastebilen. Det er lastebil på vei for å hente disse.",
-            "createdOn": "2026-12-18T17:44:43.1676289+00:00",
-            "updatedOn": "2026-12-18T17:44:43.1676289+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26qj5n-5",
-            "text": "Det opplyses nå at grisene allerede var slaktet og døde.",
-            "createdOn": "2026-12-18T18:16:38.4281734+00:00",
-            "updatedOn": "2026-12-18T18:16:38.4281734+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26qj5n-6",
-            "text": "Tungberger er på stedet og det jobbes med å hente nødvendig utstyr fra Stavanger. Det jobbes med en plan for å sikre lastebilene slik at resterende kjøretøy kan forlate ferjen.",
-            "createdOn": "2026-12-18T19:10:43.7680746+00:00",
-            "updatedOn": "2026-12-18T19:10:43.7680746+00:00",
+            "id": "26g507-0",
+            "text": "Melding om trafikkulykke på stedet. En bil som har kjørt i fjellveggen.",
+            "createdOn": "2026-12-18T20:26:17.9468727+00:00",
+            "updatedOn": "2026-12-18T20:26:17.9968699+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -346,6 +292,151 @@
             "text": "Det var noe usikkert om bilen kunne falle ned fra 4. etg, men brannvesenet vurderer det som lite sannsynlig. Ingen av de involverte personene fremstår skadet.",
             "createdOn": "2026-12-18T12:43:16.4878456+00:00",
             "updatedOn": "2026-12-18T12:43:16.4878456+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26np27",
+        "district": "Vest Politidistrikt",
+        "districtId": 207,
+        "category": "Brann",
+        "municipality": "Høyanger",
+        "area": "E39 - Lavikvegen",
+        "createdOn": "2026-12-18T18:48:46.1110563+00:00",
+        "updatedOn": "2026-12-18T21:09:14.7683832+00:00",
+        "lastMessageOn": "2026-12-18T21:08:38.7733218+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26np27-0",
+            "text": "Nødetatene på vei til stedet etter melding om brann i kjøretøy. Skal være på E39.",
+            "createdOn": "2026-12-18T18:48:46.1108437+00:00",
+            "updatedOn": "2026-12-18T18:48:46.1925945+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26np27-3",
+            "text": "Forholdet skal ha skjedd mellom Vadheim og Vadheimstunnelen. Veien er stengt i begge retninger.",
+            "createdOn": "2026-12-18T18:53:08.4964457+00:00",
+            "updatedOn": "2026-12-18T18:53:08.4964457+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26np27-8",
+            "text": "Bilberger er på på vei, men man må påregne at veien blir stengt en stund framover.",
+            "createdOn": "2026-12-18T19:24:44.2280186+00:00",
+            "updatedOn": "2026-12-18T19:24:44.2280186+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26np27-10",
+            "text": "Veien er fortsatt stengt.",
+            "createdOn": "2026-12-18T21:02:13.5403224+00:00",
+            "updatedOn": "2026-12-18T21:02:13.5403224+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26np27-11",
+            "text": "Veien er nå åpnet igjen.",
+            "createdOn": "2026-12-18T21:08:38.7733218+00:00",
+            "updatedOn": "2026-12-18T21:08:38.7733218+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26qj5n",
+        "district": "Sør-Vest Politidistrikt",
+        "districtId": 206,
+        "category": "Ulykke",
+        "municipality": "Bokn",
+        "area": "Arsvågen",
+        "createdOn": "2026-12-18T17:14:36.420425+00:00",
+        "updatedOn": "2026-12-18T21:03:36.1579308+00:00",
+        "lastMessageOn": "2026-12-18T21:00:19.4104613+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26qj5n-0",
+            "text": "Melding om at en lastebil har veltet om bord på ferje som går mellom Mortavika og Arsvågen. Vi har ikke mottatt melding om skadet personer, men sender flere resurser til Arsvågen da ferjen er på vei inn til kai. Oppdateres.",
+            "createdOn": "2026-12-18T17:14:36.4202076+00:00",
+            "updatedOn": "2026-12-18T17:14:36.4689443+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26qj5n-1",
+            "text": "Brannvesenet er fremme med ferjen som nå er lagt til kai.",
+            "createdOn": "2026-12-18T17:18:03.1902242+00:00",
+            "updatedOn": "2026-12-18T17:18:03.1902242+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26qj5n-2",
+            "text": "Det er bekreftet at det er minst 2 lastebiler som har veltet. Det har vært personer om i disse når det skjedde. Bakgrunnen for velt er ukjent. Politiet er nå fremme på stedet. Det er ikke meldt om noen er skadet. Det er også sendt legehelikopter og redningshelikopter mot stedet.",
+            "createdOn": "2026-12-18T17:27:49.3493055+00:00",
+            "updatedOn": "2026-12-18T17:27:49.3493055+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26qj5n-3",
+            "text": "Det er bekreftet at ingen er skadet. Luftambulanse returnerer. Politiet starter undersøkelser for å avdekke hva som er bakgrunnen for velt om bord.",
+            "createdOn": "2026-12-18T17:37:41.9451336+00:00",
+            "updatedOn": "2026-12-18T17:37:41.9451336+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26qj5n-4",
+            "text": "Jobber med å sikre skadested og ferjens stabilitet. Om lag 300 griser i den ene lastebilen. Det er lastebil på vei for å hente disse.",
+            "createdOn": "2026-12-18T17:44:43.1676289+00:00",
+            "updatedOn": "2026-12-18T17:44:43.1676289+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26qj5n-5",
+            "text": "Det opplyses nå at grisene allerede var slaktet og døde.",
+            "createdOn": "2026-12-18T18:16:38.4281734+00:00",
+            "updatedOn": "2026-12-18T18:16:38.4281734+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26qj5n-6",
+            "text": "Tungberger er på stedet og det jobbes med å hente nødvendig utstyr fra Stavanger. Det jobbes med en plan for å sikre lastebilene slik at resterende kjøretøy kan forlate ferjen.",
+            "createdOn": "2026-12-18T19:10:43.7680746+00:00",
+            "updatedOn": "2026-12-18T19:10:43.7680746+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26qj5n-7",
+            "text": "Politiet har forlatt stedet. Oppretter sak.",
+            "createdOn": "2026-12-18T21:00:19.4104613+00:00",
+            "updatedOn": "2026-12-18T21:00:19.4104613+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -3271,86 +3362,18 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "26z500",
-        "district": "Øst Politidistrikt",
-        "districtId": 202,
-        "category": "Brann",
-        "municipality": "Lillestrøm",
-        "area": "Lørenskog",
-        "createdOn": "2026-12-17T18:48:06.1773268+00:00",
-        "updatedOn": "2026-12-17T19:46:45.72981+00:00",
-        "lastMessageOn": "2026-12-17T18:58:57.4510149+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26z500-0",
-            "text": "Melding om brann i kjøretøy, skal brenne i motorrom. Spredningsfare til nærliggende hus/garasje.",
-            "createdOn": "2026-12-17T18:48:06.1771006+00:00",
-            "updatedOn": "2026-12-17T18:48:06.2783504+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26z500-2",
-            "text": "Brannvesenet på stedet. Brenner kraftig i kjøretøyet.",
-            "createdOn": "2026-12-17T18:50:21.5641651+00:00",
-            "updatedOn": "2026-12-17T18:50:21.5641651+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26z500-3",
-            "text": "Brannen er slukket.",
-            "createdOn": "2026-12-17T18:58:57.4510149+00:00",
-            "updatedOn": "2026-12-17T18:58:57.4510149+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26hs2m",
-        "district": "Agder Politidistrikt",
-        "districtId": 205,
-        "category": "Trafikk",
-        "municipality": "Kvinesdal",
-        "area": "Vatlandstunnelen",
-        "createdOn": "2026-12-17T18:09:22.7329031+00:00",
-        "updatedOn": "2026-12-17T18:50:25.3743201+00:00",
-        "lastMessageOn": "2026-12-17T18:50:20.1725424+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26hs2m-0",
-            "text": "Melding om to steiner som falt ned fra taket i Vatlandstunnelen. Steinene er 40x70 cm store. Veitrafikksentralen er varslet og de har stengt tunnelen. En bil kjørte over steinene og er ikke kjørbar  Ingen personer ble skadet.",
-            "createdOn": "2026-12-17T18:09:22.7327008+00:00",
-            "updatedOn": "2026-12-17T18:09:22.7782713+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26hs2m-1",
-            "text": "Entreprenør er på stedet for å fjerne steiner og vurdere forholdene i tunnelen. Tunnelen er fortsatt stengt. Politiet har ikke rykket ut til hendelsen.",
-            "createdOn": "2026-12-17T18:50:20.1725424+00:00",
-            "updatedOn": "2026-12-17T18:50:20.1725424+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
     {
-      "title": "Alvorlig trafikkulykke i Ålesund",
+      "title": "Odd Nerdrum siktet for overgrep: Slik har fornærmede forklart seg",
+      "link": "https://www.vg.no/nyheter/i/mM1vd1/odd-nerdrum-siktet-for-seksuelle-overgrep-mot-ung-jente?utm_medium=rss",
+      "pubDate": "Fri, 18 Dec 2026 20:57:43 GMT"
+    },
+    {
+      "title": "Alvorlig trafikkulykke i Ålesund: Tre til sykehus",
       "link": "https://www.vg.no/nyheter/i/JnEp5J/front-mot-front-ulykke-i-aalesund?utm_medium=rss",
       "pubDate": "Fri, 18 Dec 2026 20:23:36 GMT"
     },
@@ -3443,11 +3466,6 @@
       "title": "Høiby får unntak fra varetekt for å feire julaften med familien",
       "link": "https://www.vg.no/nyheter/i/Oy3W7E/marius-borg-hoeiby-faar-feire-julaften-med-familien?utm_medium=rss",
       "pubDate": "Fri, 18 Dec 2026 13:55:38 GMT"
-    },
-    {
-      "title": "Full jubel og full krise: – Kan ikke drive på den måten",
-      "link": "https://www.vg.no/sport/i/3B651q/haandballkrise-i-norge-vi-sliter-jeg-har-vondt-i-magen?utm_medium=rss",
-      "pubDate": "Fri, 18 Dec 2026 13:53:30 GMT"
     }
   ],
   "guardian": [
@@ -3477,6 +3495,11 @@
       "pubDate": "Tue, 15 Dec 2026 05:00:12 GMT"
     },
     {
+      "title": "Geneviève Bujold, star of Anne of the Thousand Days and Coma, dies aged 84",
+      "link": "https://www.theguardian.com/film/2026/dec/18/genevieve-bujold-dead",
+      "pubDate": "Fri, 18 Dec 2026 20:48:02 GMT"
+    },
+    {
       "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
       "link": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
       "pubDate": "Fri, 18 Dec 2026 19:23:13 GMT"
@@ -3495,11 +3518,6 @@
       "title": "Maduro’s lawyer urges US judge to grant ousted Venezuelan president immunity",
       "link": "https://www.theguardian.com/world/2026/dec/17/nicolas-maduro-venezuela-immunity-court",
       "pubDate": "Thu, 17 Dec 2026 17:52:54 GMT"
-    },
-    {
-      "title": "Mark Carney fined C$100 for failing to disclose friendship with Telesat CEO",
-      "link": "https://www.theguardian.com/world/2026/dec/17/mark-carney-100-dollars-fine-telesat-friendship",
-      "pubDate": "Thu, 17 Dec 2026 16:38:44 GMT"
     },
     {
       "title": "First showings of Dune: Part Three in China reportedly cancelled after Dalai Lama comment",
@@ -3555,15 +3573,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-18T20:38:25.461726+00:00"
+      "updated": "2026-12-18T21:19:27.044365+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-18T20:38:26.028097+00:00"
+      "updated": "2026-12-18T21:19:27.645240+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-18T20:38:26.119873+00:00"
+      "updated": "2026-12-18T21:19:27.677615+00:00"
     }
   }
 }
