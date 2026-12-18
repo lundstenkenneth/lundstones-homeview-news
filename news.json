@@ -2,6 +2,61 @@
   "police": {
     "messageThreads": [
       {
+        "id": "26tkrv",
+        "district": "Øst Politidistrikt",
+        "districtId": 202,
+        "category": "Ro og orden",
+        "municipality": "Fredrikstad",
+        "area": "",
+        "createdOn": "2026-12-18T05:08:18.9078946+00:00",
+        "updatedOn": "2026-12-18T05:08:18.9078946+00:00",
+        "lastMessageOn": "2026-12-18T05:08:18.9076885+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26tkrv-0",
+            "text": "Patrulje måtte rykke ut til melding om ruset person som utagerte i en privatbolig.  Er fremme og har kontroll. Mannen utagerte mot patruljen. På adressen befant deg seg også en kvinne som var svært rusa. Mulig overdose og tilsees av ambulanse.",
+            "createdOn": "2026-12-18T05:08:18.9076885+00:00",
+            "updatedOn": "2026-12-18T05:08:18.9579435+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26ggr6",
+        "district": "Sør-Øst Politidistrikt",
+        "districtId": 204,
+        "category": "Brann",
+        "municipality": "Tønsberg",
+        "area": "Sykehuset",
+        "createdOn": "2026-12-18T04:49:21.8041714+00:00",
+        "updatedOn": "2026-12-18T05:04:40.3268224+00:00",
+        "lastMessageOn": "2026-12-18T05:04:40.3268224+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26ggr6-0",
+            "text": "Kl. 0536 - Nødetater rykker ut etter utløst brannalarm på sykehuset. Det er vektere på stedet som er melder til nødetatene. De har trolig slukket brannen som fremstår å ha oppstått i maskineri i et rom. Det ryker fortsatt fra rommet. Pr. nå er det ikke meldt om at dette vil påvirke pasienter på sykehuset. De to vekterne som meldte fra om brann og startet slukking er sendt til akuttmottaket etter å ha pustet inn røyk.",
+            "createdOn": "2026-12-18T04:49:21.8035417+00:00",
+            "updatedOn": "2026-12-18T04:49:21.8560243+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26ggr6-1",
+            "text": "Brannen er bekreftet slukket, og brannvesenet har startet utlufting.",
+            "createdOn": "2026-12-18T05:04:40.3268224+00:00",
+            "updatedOn": "2026-12-18T05:04:40.3268224+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "26c4sf",
         "district": "Troms Politidistrikt",
         "districtId": 211,
@@ -3244,75 +3299,31 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "26t8ps",
-        "district": "Vest Politidistrikt",
-        "districtId": 207,
-        "category": "Trafikk",
-        "municipality": "Osterøy",
-        "area": "Fv. 567   Osterøyvegen    Lonevåg",
-        "createdOn": "2026-12-17T07:39:46.0642463+00:00",
-        "updatedOn": "2026-12-17T07:40:10.9032678+00:00",
-        "lastMessageOn": "2026-12-17T07:39:46.0640429+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26t8ps-0",
-            "text": "Kl. 0829:   Bil sklidd i en bakke og truffet autovern. Bil hektet seg fast i autovernet. Ingen personskader. Ingen airbag utløst. Et felt sperret. Opplyst å være glatt veg på stedet. Fører har selv bestilt  bergingsbil. Entreprenør på veg frem for å strø. Ingen nødetater rykker ut til stedet. Skal ha skjedd i nærheten av avkjøring til Litland.",
-            "createdOn": "2026-12-17T07:39:46.0640429+00:00",
-            "updatedOn": "2026-12-17T07:39:46.113025+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26kbrc",
-        "district": "Oslo Politidistrikt",
-        "districtId": 201,
-        "category": "Trafikk",
-        "municipality": "Oslo",
-        "area": "Gaustad",
-        "createdOn": "2026-12-17T06:39:13.2548547+00:00",
-        "updatedOn": "2026-12-17T07:15:34.4836022+00:00",
-        "lastMessageOn": "2026-12-17T07:15:31.4075079+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26kbrc-0",
-            "text": "Nødetatene er på Ring 3 vestgående ved Gaustad etter melding om trafikkuhell mellom to biler. Det er ikke meldt om personskader, men ulykken fører til kø på stedet. Trafikken går forbi i ett felt.",
-            "createdOn": "2026-12-17T06:39:13.2546471+00:00",
-            "updatedOn": "2026-12-17T06:39:13.3477599+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26kbrc-1",
-            "text": "Bilene er ute av kjørebanen og begge kjørefelt er åpnet igjen.",
-            "createdOn": "2026-12-17T07:14:16.4613373+00:00",
-            "updatedOn": "2026-12-17T07:14:16.4613373+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26kbrc-2",
-            "text": "Politiet oppretter sak.",
-            "createdOn": "2026-12-17T07:15:31.4075079+00:00",
-            "updatedOn": "2026-12-17T07:15:31.4075079+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
+    {
+      "title": "Opplysninger til VG: Mehl har uttrykt ambisjoner om å overta Sp i 2027",
+      "link": "https://www.vg.no/nyheter/i/JnEB4P/opplysninger-til-vg-emilie-enger-mehl-har-uttrykt-ambisjoner-om-aa-overta-senterpartiet-i-2027?utm_medium=rss",
+      "pubDate": "Fri, 18 Dec 2026 05:09:06 GMT"
+    },
+    {
+      "title": "Netflix skal vise VM i USA og Puerto Rico",
+      "link": "https://www.vg.no/sport/i/R1yO0x/netflix-sikrer-seg-eksklusive-vm-rettigheter-i-usa-og-puerto-rico?utm_medium=rss",
+      "pubDate": "Fri, 18 Dec 2026 04:58:00 GMT"
+    },
+    {
+      "title": "Theranos-gründer vil ha bedrageridom opphevet",
+      "link": "https://www.vg.no/rampelys/i/ezPq14/theranos-grunder-vil-ha-bedrageridom-opphevet?utm_medium=rss",
+      "pubDate": "Fri, 18 Dec 2026 04:49:25 GMT"
+    },
+    {
+      "title": "Iran: Tankskip gikk på sjøminer i Hormuzstredet",
+      "link": "https://www.vg.no/nyheter/i/Xo6Wlm/iran-tankskip-gikk-paa-sjoeminer-i-hormuzstredet?utm_medium=rss",
+      "pubDate": "Fri, 18 Dec 2026 04:32:30 GMT"
+    },
     {
       "title": "Mann dømt til åtte års forvaring for voldtekt av flere barn",
       "link": "https://www.vg.no/nyheter/i/ezPd2O/mann-doemt-til-aatte-aars-forvaring-for-voldtekt-av-flere-barn?utm_medium=rss",
@@ -3392,26 +3403,6 @@
       "title": "RB Leipzig-sjef avviser Nusa-salg i januar",
       "link": "https://www.vg.no/sport/i/KLpjzG/rb-leipzig-antonio-nusa-er-uroerlig-i-vinter?utm_medium=rss",
       "pubDate": "Thu, 17 Dec 2026 20:08:45 GMT"
-    },
-    {
-      "title": "Hafslund tror de har funnet årsaken til rørbruddene i Oslo",
-      "link": "https://www.vg.no/nyheter/i/oM6780/hafslund-korrosjon-kan-ligge-bak-begge-lekkasjene?utm_medium=rss",
-      "pubDate": "Thu, 17 Dec 2026 19:59:05 GMT"
-    },
-    {
-      "title": "– Vil slippe å gå rundt og være utslitt",
-      "link": "https://www.vg.no/helse/i/5pO1eE/mona-haagensen-om-ektemannen-stig-isaksen-jeg-vil-slippe-aa-gaa-rundt-og-vaere-utslitt?utm_medium=rss",
-      "pubDate": "Thu, 17 Dec 2026 19:19:29 GMT"
-    },
-    {
-      "title": "Opplysninger til VG: Ny sesong av «Harry Hole» på Netflix",
-      "link": "https://www.vg.no/rampelys/i/Wmqkmk/jo-nesboes-harry-hole-sesong-2-naa-kan-det-vaere-klart?utm_medium=rss",
-      "pubDate": "Thu, 17 Dec 2026 19:17:13 GMT"
-    },
-    {
-      "title": "Vil kutte tross nødhjelp: – Brann­slukking med vannpistol",
-      "link": "https://www.vg.no/nyheter/i/2vd76a/budsjettforlik-sykehusdirektoer-holder-fast-ved-kuttplaner?utm_medium=rss",
-      "pubDate": "Thu, 17 Dec 2026 19:02:25 GMT"
     }
   ],
   "guardian": [
@@ -3491,6 +3482,21 @@
       "pubDate": "Wed, 16 Dec 2026 01:50:29 GMT"
     },
     {
+      "title": "Victoria police investigating new Liberal MP over allegations he groomed a teenager",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/18/victorian-liberal-mp-grooming-allegations-teenager-police-investigation-ntwnfb",
+      "pubDate": "Fri, 18 Dec 2026 04:55:49 GMT"
+    },
+    {
+      "title": "Angus Taylor says antisemitism royal commission report ‘not good enough’ as peak Jewish group welcomes findings",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/18/angus-taylor-royal-commission-report-antisemitism-social-cohesion-bondi-attack-ntwnfb",
+      "pubDate": "Fri, 18 Dec 2026 04:46:56 GMT"
+    },
+    {
+      "title": "Rare crocodile attack at Queensland’s popular Fitzroy Island leaves woman in hospital",
+      "link": "https://www.theguardian.com/environment/2026/dec/18/woman-bitten-by-crocodile-attack-fitzroy-island-qld",
+      "pubDate": "Fri, 18 Dec 2026 04:22:24 GMT"
+    },
+    {
       "title": "Coles urges Christmas grocery shopping be done by Monday amid fears over already stretched supply lines",
       "link": "https://www.theguardian.com/business/2026/dec/18/coles-urges-christmas-grocery-shopping-by-monday-stretched-supply-lines-woolworths-cyber-attacks",
       "pubDate": "Fri, 18 Dec 2026 04:02:24 GMT"
@@ -3499,35 +3505,20 @@
       "title": "What’s the latest update on the Woolworths cyber-attack? And is Coles going to cope with a Christmas rush?",
       "link": "https://www.theguardian.com/technology/2026/dec/18/woolworths-cyber-attack-hack-coles-supermarkets-online-shopping-update-latest",
       "pubDate": "Fri, 18 Dec 2026 03:04:53 GMT"
-    },
-    {
-      "title": "‘No reasonable basis’ to suggest intelligence failings led to Bondi beach terror attack, royal commission finds",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/18/royal-commission-report-bondi-antisemitism-ntwnfb",
-      "pubDate": "Fri, 18 Dec 2026 03:03:05 GMT"
-    },
-    {
-      "title": "Gabrielle Williams elected new Victorian Labor leader after crushing state election loss",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/18/gabrielle-williams-elected-victorian-labor-leader-natalie-suleyman-deputy",
-      "pubDate": "Fri, 18 Dec 2026 03:02:25 GMT"
-    },
-    {
-      "title": "The UK and New Zealand are telling people to stockpile essentials. Why isn’t Australia doing the same?",
-      "link": "https://www.theguardian.com/technology/2026/dec/18/cyberattack-stockpile-labor-australia-uk-new-zealand",
-      "pubDate": "Thu, 17 Dec 2026 14:00:42 GMT"
     }
   ],
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-18T04:23:27.987012+00:00"
+      "updated": "2026-12-18T05:18:46.735516+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-18T04:23:28.762600+00:00"
+      "updated": "2026-12-18T05:18:47.310516+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-18T04:23:28.875680+00:00"
+      "updated": "2026-12-18T05:18:47.336820+00:00"
     }
   }
 }
