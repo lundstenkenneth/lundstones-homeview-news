@@ -2,22 +2,22 @@
   "police": {
     "messageThreads": [
       {
-        "id": "26bwf0",
-        "district": "Innlandet Politidistrikt",
-        "districtId": 203,
+        "id": "26f5dv",
+        "district": "Sør-Øst Politidistrikt",
+        "districtId": 204,
         "category": "Trafikk",
-        "municipality": "Hamar",
-        "area": "Åker",
-        "createdOn": "2026-12-18T13:37:17.7330513+00:00",
-        "updatedOn": "2026-12-18T13:37:17.7330513+00:00",
-        "lastMessageOn": "2026-12-18T13:37:17.7328492+00:00",
+        "municipality": "Larvik",
+        "area": "Kvelde/Hedrumveien",
+        "createdOn": "2026-12-18T14:30:34.9735777+00:00",
+        "updatedOn": "2026-12-18T14:30:34.9735777+00:00",
+        "lastMessageOn": "2026-12-18T14:30:34.9733799+00:00",
         "isActive": true,
         "messages": [
           {
-            "id": "26bwf0-0",
-            "text": "En uregistrert bil ble stanset av en patrulje fra UP i 14 tida på RV25 ved Åker gård. Det viste seg at skiltene var   tatt av Statens Vegvesen tidligere på dagen grunnet tekniske mangler på bilen, og at den var ilagt bruksforbud. Føreren kan vente seg et forelegg for forholdet.",
-            "createdOn": "2026-12-18T13:37:17.7328492+00:00",
-            "updatedOn": "2026-12-18T13:37:17.782607+00:00",
+            "id": "26f5dv-0",
+            "text": "Melding om en ATV som har sklidd av veien og ned en bakken. Fører av ATV har fått fikk foten i klem. Ukjent skadegrad. Patruljen og ambulansen er på vei til stedet. Pasienten er ikke lenger i klem under ATV. Har brukt verneutstyr.",
+            "createdOn": "2026-12-18T14:30:34.9733799+00:00",
+            "updatedOn": "2026-12-18T14:30:35.023805+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -25,40 +25,22 @@
         ]
       },
       {
-        "id": "26xggn",
-        "district": "Agder Politidistrikt",
-        "districtId": 205,
-        "category": "Trafikk",
-        "municipality": "Arendal",
-        "area": "Fv3552, Natvig",
-        "createdOn": "2026-12-18T12:31:51.0012192+00:00",
-        "updatedOn": "2026-12-18T13:22:33.6845295+00:00",
-        "lastMessageOn": "2026-12-18T13:22:33.6845295+00:00",
+        "id": "26qfnb",
+        "district": "Øst Politidistrikt",
+        "districtId": 202,
+        "category": "Ulykke",
+        "municipality": "Ullensaker",
+        "area": "",
+        "createdOn": "2026-12-18T14:11:45.176423+00:00",
+        "updatedOn": "2026-12-18T14:11:45.176423+00:00",
+        "lastMessageOn": "2026-12-18T14:11:45.1762278+00:00",
         "isActive": true,
         "messages": [
           {
-            "id": "26xggn-0",
-            "text": "Nødetatene er på vei til trafikkulykke. Enslig bil som har kjørt ut og truffet et tre. En person involvert. Vedkommende er våken og ute av bilen. Ukjent skadeomfang.",
-            "createdOn": "2026-12-18T12:31:51.000983+00:00",
-            "updatedOn": "2026-12-18T12:31:51.1207529+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26xggn-2",
-            "text": "Nødetatene er fremme på stedet. Ambulansen kjører fører til sykehuset for videre sjekk. Trafikken dirigeres forbi stedet.",
-            "createdOn": "2026-12-18T12:51:18.0064761+00:00",
-            "updatedOn": "2026-12-18T12:51:18.0064761+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26xggn-3",
-            "text": "Fører, en mann i 40 årene, er kjørt til traumemottaket i Arendal med ukjent skadeomfang. Bilen står ikke til hinder, veien er ryddet og trafikken går som normalt.",
-            "createdOn": "2026-12-18T13:22:33.6845295+00:00",
-            "updatedOn": "2026-12-18T13:22:33.6845295+00:00",
+            "id": "26qfnb-0",
+            "text": "Nødetatene rykker ut etter melding om en bil som har kjørt av veien langs Mogreinavegen. Skal være veldig glatt på stedet.",
+            "createdOn": "2026-12-18T14:11:45.1762278+00:00",
+            "updatedOn": "2026-12-18T14:11:45.2258663+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -178,6 +160,102 @@
             "text": "Brannen i Karasjok viser seg vanskelig å slukke.  Det har vært røyk i området over lang tid og vil nok vare en tid til.  Lukk ventiler og inntak og ikke ferdes i området slik at du utsettes for røyk sot og askenedfall.",
             "createdOn": "2026-12-17T21:24:23.0877247+00:00",
             "updatedOn": "2026-12-17T21:24:23.0877247+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26xggn",
+        "district": "Agder Politidistrikt",
+        "districtId": 205,
+        "category": "Trafikk",
+        "municipality": "Arendal",
+        "area": "Fv3552, Natvig",
+        "createdOn": "2026-12-18T12:31:51.0012192+00:00",
+        "updatedOn": "2026-12-18T14:17:03.0226232+00:00",
+        "lastMessageOn": "2026-12-18T14:16:52.4871025+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26xggn-0",
+            "text": "Nødetatene er på vei til trafikkulykke. Enslig bil som har kjørt ut og truffet et tre. En person involvert. Vedkommende er våken og ute av bilen. Ukjent skadeomfang.",
+            "createdOn": "2026-12-18T12:31:51.000983+00:00",
+            "updatedOn": "2026-12-18T12:31:51.1207529+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26xggn-2",
+            "text": "Nødetatene er fremme på stedet. Ambulansen kjører fører til sykehuset for videre sjekk. Trafikken dirigeres forbi stedet.",
+            "createdOn": "2026-12-18T12:51:18.0064761+00:00",
+            "updatedOn": "2026-12-18T12:51:18.0064761+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26xggn-3",
+            "text": "Fører, en mann i 40 årene, er kjørt til traumemottaket i Arendal med ukjent skadeomfang. Bilen står ikke til hinder, veien er ryddet og trafikken går som normalt.",
+            "createdOn": "2026-12-18T13:22:33.6845295+00:00",
+            "updatedOn": "2026-12-18T13:22:33.6845295+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26xggn-4",
+            "text": "Bergingsbil er rekvirert. Politiet avslutter på stedet og oppretter sak på forholdet.",
+            "createdOn": "2026-12-18T14:16:52.4871025+00:00",
+            "updatedOn": "2026-12-18T14:16:52.4871025+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "2611d7",
+        "district": "Agder Politidistrikt",
+        "districtId": 205,
+        "category": "Trafikk",
+        "municipality": "Arendal",
+        "area": "Stoa",
+        "createdOn": "2026-12-18T14:15:51.7517716+00:00",
+        "updatedOn": "2026-12-18T14:15:58.5863208+00:00",
+        "lastMessageOn": "2026-12-18T14:15:51.7515732+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "2611d7-0",
+            "text": "UP har gjennomført ruskontroll av 41 førere mellom kl. 14 og 15 i dag. Ingen blåste over lovlig verdi.",
+            "createdOn": "2026-12-18T14:15:51.7515732+00:00",
+            "updatedOn": "2026-12-18T14:15:51.7975566+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26bwf0",
+        "district": "Innlandet Politidistrikt",
+        "districtId": 203,
+        "category": "Trafikk",
+        "municipality": "Hamar",
+        "area": "Åker",
+        "createdOn": "2026-12-18T13:37:17.7330513+00:00",
+        "updatedOn": "2026-12-18T14:20:05.9967406+00:00",
+        "lastMessageOn": "2026-12-18T13:37:17.7328492+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26bwf0-0",
+            "text": "En uregistrert bil ble stanset av en patrulje fra UP i 14 tida på RV25 ved Åker gård. Det viste seg at skiltene var   tatt av Statens Vegvesen tidligere på dagen grunnet tekniske mangler på bilen, og at den var ilagt bruksforbud. Føreren kan vente seg et forelegg for forholdet.",
+            "createdOn": "2026-12-18T13:37:17.7328492+00:00",
+            "updatedOn": "2026-12-18T13:37:17.782607+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -3158,80 +3236,31 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "26dwbt",
-        "district": "Øst Politidistrikt",
-        "districtId": 202,
-        "category": "Andre hendelser",
-        "municipality": "Enebakk",
-        "area": "Kjølstadveien",
-        "createdOn": "2026-12-17T14:32:17.3301414+00:00",
-        "updatedOn": "2026-12-17T15:20:34.1205952+00:00",
-        "lastMessageOn": "2026-12-17T14:32:17.3299433+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26dwbt-0",
-            "text": "Kl. 16:00 i dag skal det sprenges et tre i området. Dette er godkjent av både politi og brannvesenet. Det skal kun være ett smell i forbindelse med sprengningen.",
-            "createdOn": "2026-12-17T14:32:17.3299433+00:00",
-            "updatedOn": "2026-12-17T14:32:17.378668+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "261sb6",
-        "district": "Trøndelag Politidistrikt",
-        "districtId": 209,
-        "category": "Trafikk",
-        "municipality": "Stjørdal",
-        "area": "Kjøpmannsgata",
-        "createdOn": "2026-12-17T14:27:39.1162394+00:00",
-        "updatedOn": "2026-12-17T21:10:06.760136+00:00",
-        "lastMessageOn": "2026-12-17T14:27:39.1160336+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "261sb6-0",
-            "text": "Nødetaten rykker ut til Kjøpmannsgata etter melding om at en eldre mann er påkjørt. Uvisst skadeomfang, mannen undersøkes av helse på stedet.",
-            "createdOn": "2026-12-17T14:27:39.1160336+00:00",
-            "updatedOn": "2026-12-17T14:27:39.1747812+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26blcg",
-        "district": "Innlandet Politidistrikt",
-        "districtId": 203,
-        "category": "Trafikk",
-        "municipality": "Trysil",
-        "area": "Vikavegen",
-        "createdOn": "2026-12-17T14:19:40.1121031+00:00",
-        "updatedOn": "2026-12-17T14:49:36.6846061+00:00",
-        "lastMessageOn": "2026-12-17T14:19:40.1119023+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26blcg-0",
-            "text": "Kl.14:41 - Politiet har avholdt en laserkontroll på stedet. Det ble utferdiget 2 forenklede forelegg for fart, og høyeste hastighet var 55 km/t i 30-sone.",
-            "createdOn": "2026-12-17T14:19:40.1119023+00:00",
-            "updatedOn": "2026-12-17T14:19:40.1657878+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
+    {
+      "title": "Glatt juleutfart over hele landet – farevarsel om is",
+      "link": "https://www.vg.no/nyheter/i/2v3jQx/glatt-juleutfart-over-hele-landet?utm_medium=rss",
+      "pubDate": "Fri, 18 Dec 2026 14:42:52 GMT"
+    },
+    {
+      "title": "Minst 135 kommuner har fått anonymt innsynskrav om vanninfrastruktur – flere har svart",
+      "link": "https://www.vg.no/nyheter/i/9BE82E/minst-135-kommuner-har-faatt-anonymt-innsynskrav-om-vanninfrastruktur-flere-har-svart?utm_medium=rss",
+      "pubDate": "Fri, 18 Dec 2026 14:08:22 GMT"
+    },
+    {
+      "title": "Høiby får unntak fra varetekt for å feire julaften med familien",
+      "link": "https://www.vg.no/nyheter/i/Oy3W7E/marius-borg-hoeiby-faar-feire-julaften-med-familien?utm_medium=rss",
+      "pubDate": "Fri, 18 Dec 2026 13:55:38 GMT"
+    },
+    {
+      "title": "Full jubel og full krise: – Kan ikke drive på den måten",
+      "link": "https://www.vg.no/sport/i/3B651q/haandballkrise-i-norge-vi-sliter-jeg-har-vondt-i-magen?utm_medium=rss",
+      "pubDate": "Fri, 18 Dec 2026 13:53:30 GMT"
+    },
     {
       "title": "Hør Fotballpodden her! På innsiden av VM: Kaoset, tomheten og eventyret",
       "link": "https://www.vg.no/sport/i/KLpG9E/hoer-fotballpodden-her-paa-innsiden-av-vm-kaoset-tomheten-og-eventyret?utm_medium=rss",
@@ -3311,26 +3340,6 @@
       "title": "Finsk foreldrepar anker overlevering til Finland",
       "link": "https://www.vg.no/nyheter/i/dJmqe1/finsk-foreldrepar-anker-overlevering-til-lagmannsretten?utm_medium=rss",
       "pubDate": "Fri, 18 Dec 2026 09:16:45 GMT"
-    },
-    {
-      "title": "People: Kaia Gerber er blitt singel",
-      "link": "https://www.vg.no/rampelys/i/Qrx9aJ/people-kaia-gerber-og-lewis-pullman-har-gaatt-fra-hverandre?utm_medium=rss",
-      "pubDate": "Fri, 18 Dec 2026 08:35:07 GMT"
-    },
-    {
-      "title": "Kajsa Vickhoff Lie overrasket etter skademareritt: – Et mirakel",
-      "link": "https://www.vg.no/sport/i/53nj0X/kajsa-vickhoff-lie-det-foeles-som-om-jeg-har-byttet-ut-kneet-mitt?utm_medium=rss",
-      "pubDate": "Fri, 18 Dec 2026 08:27:14 GMT"
-    },
-    {
-      "title": "Chris Noth kommenterer ny utroskapspåstand",
-      "link": "https://www.vg.no/rampelys/i/bkzqQk/chris-noth-kommenterer-ny-utroskapspaastand?utm_medium=rss",
-      "pubDate": "Fri, 18 Dec 2026 08:17:30 GMT"
-    },
-    {
-      "title": "Oslo brukte 3,6 milliarder på private botilbud",
-      "link": "https://www.vg.no/nyheter/i/VxqJz4/oslo-brukte-minst-3-6-milliarder-paa-private-botilbud?utm_medium=rss",
-      "pubDate": "Fri, 18 Dec 2026 07:44:46 GMT"
     }
   ],
   "guardian": [
@@ -3410,6 +3419,11 @@
       "pubDate": "Thu, 17 Dec 2026 22:51:33 GMT"
     },
     {
+      "title": "Attempt to widen eligibility of Australia’s PBS subsidy for weight loss drug Wegovy rejected",
+      "link": "https://www.theguardian.com/science/2026/dec/19/glp-1-drugs-obesity-weight-loss-wegovy-rejected",
+      "pubDate": "Fri, 18 Dec 2026 14:00:08 GMT"
+    },
+    {
       "title": "Alan Jones can travel freely during months-long wait for verdict in indecent assault case, court hears",
       "link": "https://www.theguardian.com/australia-news/2026/dec/18/alan-jones-trial-travel-verdict-indecent-assault-case-ntwnfb",
       "pubDate": "Fri, 18 Dec 2026 08:30:13 GMT"
@@ -3428,25 +3442,20 @@
       "title": "‘Toughest battle of my life’: Helen Haines sends Christmas message to supporters after alleged attack",
       "link": "https://www.theguardian.com/australia-news/2026/dec/18/mp-helen-haines-christmas-message-after-alleged-attack-ntwnfb",
       "pubDate": "Fri, 18 Dec 2026 07:31:00 GMT"
-    },
-    {
-      "title": "Hundreds of files related to Joanna Howe are being investigated by Adelaide University, court told",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/18/joanna-howe-adelaide-university-abortion-legal-action-fair-work-academic-freedom-ntwnfb",
-      "pubDate": "Fri, 18 Dec 2026 06:58:38 GMT"
     }
   ],
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-18T13:55:30.337873+00:00"
+      "updated": "2026-12-18T14:48:16.260829+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-18T13:55:30.598929+00:00"
+      "updated": "2026-12-18T14:48:16.867898+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-18T13:55:30.617932+00:00"
+      "updated": "2026-12-18T14:48:16.904741+00:00"
     }
   }
 }
