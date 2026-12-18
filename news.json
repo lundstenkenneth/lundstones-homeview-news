@@ -2,22 +2,45 @@
   "police": {
     "messageThreads": [
       {
-        "id": "2663lv",
+        "id": "260mkv",
         "district": "Sør-Øst Politidistrikt",
         "districtId": 204,
         "category": "Trafikk",
-        "municipality": "Hjartdal",
-        "area": "Saulandsvegen / Hanfoss",
-        "createdOn": "2026-12-18T10:16:05.3109436+00:00",
-        "updatedOn": "2026-12-18T10:16:05.3109436+00:00",
-        "lastMessageOn": "2026-12-18T10:16:05.3105601+00:00",
+        "municipality": "Drammen",
+        "area": "Danvik/ Austad",
+        "createdOn": "2026-12-18T11:06:29.5156197+00:00",
+        "updatedOn": "2026-12-18T11:06:29.5156197+00:00",
+        "lastMessageOn": "2026-12-18T11:06:29.5126441+00:00",
         "isActive": true,
         "messages": [
           {
-            "id": "2663lv-0",
-            "text": "Klokken 1109:\n\nNødetatene rykker ut etter melding om trafikkulykke på E134 Saulandsvegen.\n\nDet skal være front mot frontulykke, to kjøretøy og tre personer.\n\nFremstår ikke som alvorlig personskade, men det er store materielle skader på bilene og E134 er fysisk stengt i begge retninger.\n\nVTS er varslet.\n\nBilberger er varslet og vil sette retningen.",
-            "createdOn": "2026-12-18T10:16:05.3105601+00:00",
-            "updatedOn": "2026-12-18T10:16:05.3611888+00:00",
+            "id": "260mkv-0",
+            "text": "Klokken 1132:\n\nUtrykningspolitiet stanset en bil for kontroll som hadde særdeles dårlig utsyn i forbindelse med at han ikke hadde skrapet vinduet.\n\nFører en mann i starten av 30 årene fikk førerkortet beslaglagt på stedet.\n\nSak er opprettet.",
+            "createdOn": "2026-12-18T11:06:29.5126441+00:00",
+            "updatedOn": "2026-12-18T11:06:29.5626214+00:00",
+            "hasImage": true,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26njk7",
+        "district": "Nordland Politidistrikt",
+        "districtId": 210,
+        "category": "Brann",
+        "municipality": "Bodø",
+        "area": "Tverlandet",
+        "createdOn": "2026-12-18T11:06:22.3478113+00:00",
+        "updatedOn": "2026-12-18T11:06:22.3478113+00:00",
+        "lastMessageOn": "2026-12-18T11:06:22.3461998+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26njk7-0",
+            "text": "Nødetater rykker ut etter melding om brann / røykutvikling i kasserolle.",
+            "createdOn": "2026-12-18T11:06:22.3461998+00:00",
+            "updatedOn": "2026-12-18T11:06:22.3945131+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -25,25 +48,25 @@
         ]
       },
       {
-        "id": "26sqmf",
-        "district": "Oslo Politidistrikt",
-        "districtId": 201,
-        "category": "Voldshendelse",
-        "municipality": "Oslo",
-        "area": "Lindeberg",
-        "createdOn": "2026-12-18T10:02:15.1315561+00:00",
-        "updatedOn": "2026-12-18T10:02:15.1315561+00:00",
-        "lastMessageOn": "2026-12-18T10:02:15.1311371+00:00",
+        "id": "269fkm",
+        "district": "Troms Politidistrikt",
+        "districtId": 211,
+        "category": "Ro og orden",
+        "municipality": "Tromsø",
+        "area": "Bjerkaker",
+        "createdOn": "2026-12-18T11:05:02.455108+00:00",
+        "updatedOn": "2026-12-18T11:05:02.455108+00:00",
+        "lastMessageOn": "2026-12-18T11:05:02.4548992+00:00",
         "isActive": true,
         "messages": [
           {
-            "id": "26sqmf-0",
-            "text": "Vi er på Lindeberg skole etter en melding om at en elev skal ha blitt rispet med kniv. Vi er i samtale med eleven og skolen. Vi har patruljer i søk etter gjerningsperson. Det per nå intet som tyder på at andre er skadet eller i fare på noen måte. Vi har godt med enheter på stedet og i området for å ivareta situasjonen. Fornærmede beskrives som lettere skadet.",
-            "createdOn": "2026-12-18T10:02:15.1311371+00:00",
-            "updatedOn": "2026-12-18T10:04:36.7256762+00:00",
+            "id": "269fkm-0",
+            "text": "Politiet rykker ut etter melding om en utagerende person ved Extra på Bjerkaker. Oppdateres da vi har ressurs på stedet.",
+            "createdOn": "2026-12-18T11:05:02.4548992+00:00",
+            "updatedOn": "2026-12-18T11:05:02.5015328+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
-            "type": "Edited"
+            "type": "Published"
           }
         ]
       },
@@ -55,8 +78,8 @@
         "municipality": "Oslo",
         "area": "Inkognitogata",
         "createdOn": "2026-12-18T08:42:46.1061303+00:00",
-        "updatedOn": "2026-12-18T09:26:35.2038865+00:00",
-        "lastMessageOn": "2026-12-18T09:26:35.2038865+00:00",
+        "updatedOn": "2026-12-18T11:03:13.1553015+00:00",
+        "lastMessageOn": "2026-12-18T11:03:13.1553015+00:00",
         "isActive": true,
         "messages": [
           {
@@ -85,6 +108,79 @@
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
+          },
+          {
+            "id": "265pff-4",
+            "text": "Det er snakk om brann i batteripakke til en elbil. Det er kontroll på stedet, men noe utfordringer med å få dratt bilen ut av garasjeanlegget.",
+            "createdOn": "2026-12-18T11:03:13.1553015+00:00",
+            "updatedOn": "2026-12-18T11:03:13.1553015+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "2663lv",
+        "district": "Sør-Øst Politidistrikt",
+        "districtId": 204,
+        "category": "Trafikk",
+        "municipality": "Hjartdal",
+        "area": "Saulandsvegen / Hanfoss",
+        "createdOn": "2026-12-18T10:16:05.3109436+00:00",
+        "updatedOn": "2026-12-18T10:45:39.4415318+00:00",
+        "lastMessageOn": "2026-12-18T10:45:39.4415318+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "2663lv-0",
+            "text": "Klokken 1109:\n\nNødetatene rykker ut etter melding om trafikkulykke på E134 Saulandsvegen.\n\nDet skal være front mot frontulykke, to kjøretøy og tre personer.\n\nFremstår ikke som alvorlig personskade, men det er store materielle skader på bilene og E134 er fysisk stengt i begge retninger.\n\nVTS er varslet.\n\nBilberger er varslet og vil sette retningen.",
+            "createdOn": "2026-12-18T10:16:05.3105601+00:00",
+            "updatedOn": "2026-12-18T10:16:05.3611888+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "2663lv-1",
+            "text": "Klokken 1123:\n\nPolitiet er fremme på stedet, melder om tre personer som er involvert og de klager over smerter i brystregionen.\n\nMeldes om snøvær og til dels glatt veibane.\n\nOppdateres.",
+            "createdOn": "2026-12-18T10:31:24.7031808+00:00",
+            "updatedOn": "2026-12-18T10:31:24.7031808+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "2663lv-2",
+            "text": "Klokken 1145:\n\nPolitiet åpner et felt forbi ulykkesstedet og dirigerer trafikken forbi manuelt.",
+            "createdOn": "2026-12-18T10:45:39.4415318+00:00",
+            "updatedOn": "2026-12-18T10:45:39.4415318+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26sqmf",
+        "district": "Oslo Politidistrikt",
+        "districtId": 201,
+        "category": "Voldshendelse",
+        "municipality": "Oslo",
+        "area": "Lindeberg",
+        "createdOn": "2026-12-18T10:02:15.1315561+00:00",
+        "updatedOn": "2026-12-18T10:02:15.1315561+00:00",
+        "lastMessageOn": "2026-12-18T10:02:15.1311371+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26sqmf-0",
+            "text": "Vi er på Lindeberg skole etter en melding om at en elev skal ha blitt rispet med kniv. Vi er i samtale med eleven og skolen. Vi har patruljer i søk etter gjerningsperson. Det per nå intet som tyder på at andre er skadet eller i fare på noen måte. Vi har godt med enheter på stedet og i området for å ivareta situasjonen. Fornærmede beskrives som lettere skadet.",
+            "createdOn": "2026-12-18T10:02:15.1311371+00:00",
+            "updatedOn": "2026-12-18T10:04:36.7256762+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Edited"
           }
         ]
       },
@@ -123,6 +219,47 @@
             "text": "Brannen i Karasjok viser seg vanskelig å slukke.  Det har vært røyk i området over lang tid og vil nok vare en tid til.  Lukk ventiler og inntak og ikke ferdes i området slik at du utsettes for røyk sot og askenedfall.",
             "createdOn": "2026-12-17T21:24:23.0877247+00:00",
             "updatedOn": "2026-12-17T21:24:23.0877247+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26z9k0",
+        "district": "Nordland Politidistrikt",
+        "districtId": 210,
+        "category": "Brann",
+        "municipality": "Brønnøy",
+        "area": "Biskopholmen",
+        "createdOn": "2026-12-18T10:35:33.0982194+00:00",
+        "updatedOn": "2026-12-18T11:13:14.7510154+00:00",
+        "lastMessageOn": "2026-12-18T11:13:12.0322275+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26z9k0-0",
+            "text": "Melding om røykutvikling i bygning. Nødetater rykker ut.",
+            "createdOn": "2026-12-18T10:35:33.0980207+00:00",
+            "updatedOn": "2026-12-18T10:35:33.1674793+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26z9k0-2",
+            "text": "Skal være brann i en produksjonslinje i en bedrift. De ansatte blir evakuert. Noen skal ha pustet inn røyk. Brannvesenet starter slukkeinnsats.",
+            "createdOn": "2026-12-18T10:45:08.9911812+00:00",
+            "updatedOn": "2026-12-18T10:45:41.246265+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Edited"
+          },
+          {
+            "id": "26z9k0-3",
+            "text": "Brannen er slukket. En person har fått behandling på stedet, etter å ha pustet inn røyk. Politiet gjør undersøkelser på stedet og oppretter sak.",
+            "createdOn": "2026-12-18T11:13:12.0322275+00:00",
+            "updatedOn": "2026-12-18T11:13:12.0322275+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -3054,148 +3191,26 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "26n7h5",
-        "district": "Sør-Øst Politidistrikt",
-        "districtId": 204,
-        "category": "Redning",
-        "municipality": "Drammen",
-        "area": "Kiwi Øvre Storgate",
-        "createdOn": "2026-12-17T11:59:44.2206965+00:00",
-        "updatedOn": "2026-12-17T12:01:46.6614414+00:00",
-        "lastMessageOn": "2026-12-17T12:01:09.1311436+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26n7h5-0",
-            "text": "Klokken 1250:\n\nPolitiet leter etter en eldre herremann i området.\n\nBeskrivelse:\n\nNorsk mann\n\n72 år\n\nKort hår\n\nLitt skjegg\n\nGrønn og brun jakke\n\nOlabukse\n\nVed observasjon ta kontakt med politiet på 02800.",
-            "createdOn": "2026-12-17T11:59:44.220401+00:00",
-            "updatedOn": "2026-12-17T11:59:44.3053953+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26n7h5-1",
-            "text": "Klokken 1300:\n\nPolitiet har kontroll på savnede.",
-            "createdOn": "2026-12-17T12:01:09.1311436+00:00",
-            "updatedOn": "2026-12-17T12:01:09.1311436+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26hmkl",
-        "district": "Møre og Romsdal Politidistrikt",
-        "districtId": 208,
-        "category": "Trafikk",
-        "municipality": "Vestnes",
-        "area": "",
-        "createdOn": "2026-12-17T10:52:22.3378711+00:00",
-        "updatedOn": "2026-12-17T12:01:09.3891296+00:00",
-        "lastMessageOn": "2026-12-17T12:00:34.2091782+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26hmkl-0",
-            "text": "Politi og ambulanse rykker ut til Vestnes etter melding om trafikkuhell.  Det er melding om en personbil med to personer involvert.  Fremstår ikke til å være alvorlig.  Oppdateres.",
-            "createdOn": "2026-12-17T10:52:22.3370181+00:00",
-            "updatedOn": "2026-12-17T10:52:22.3874588+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26hmkl-1",
-            "text": "Politiet er på stedet.  Det er ikke meldt om personskader.  Det er skader på en lyktestolpe.   Entreprenør er på stedet for å utbedre skadene på lyktestolpen. Bergingsbil har også tatt med seg bilen.  Det blir opprettet sak på forholdet.  Ingen mistanke om ruspåvirket kjøring.",
-            "createdOn": "2026-12-17T12:00:34.2091782+00:00",
-            "updatedOn": "2026-12-17T12:00:34.2091782+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "263jk9",
-        "district": "Troms Politidistrikt",
-        "districtId": 211,
-        "category": "Brann",
-        "municipality": "Nordreisa",
-        "area": "Rotsund",
-        "createdOn": "2026-12-17T10:51:35.1971794+00:00",
-        "updatedOn": "2026-12-17T11:40:42.2522548+00:00",
-        "lastMessageOn": "2026-12-17T11:40:25.885246+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "263jk9-0",
-            "text": "Brann i en lastebilhenger. Brannvesenet er fremme på stedet og har iverksatt slukking. Vegen er foreløpig stengt på stedet. Ikke meldt om personskader.",
-            "createdOn": "2026-12-17T10:51:35.1969818+00:00",
-            "updatedOn": "2026-12-17T10:51:35.2457483+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "263jk9-1",
-            "text": "Det var åpne flammer i hjulbuene på tilhengeren. Brannvesenet har kontroll på stedet. Tilhengeren er koblet fra trekkvogna. Vi jobber med å få flyttet unna kjøretøyene slik at E6 kan åpnes igjen.",
-            "createdOn": "2026-12-17T10:54:24.0798197+00:00",
-            "updatedOn": "2026-12-17T10:54:24.0798197+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "263jk9-2",
-            "text": "Årsaken til brannen er varmgang i bremsene på tilhengeren. Vi dirigerer trafikken på stedet i påvente av bilberging.",
-            "createdOn": "2026-12-17T11:23:27.539121+00:00",
-            "updatedOn": "2026-12-17T11:23:27.539121+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "263jk9-3",
-            "text": "Tilhengeren står på en busslomme og blir berget på et senere tidspunkt. Trafikken går som normalt på stedet. Nødetatene er ferdige og forlater.",
-            "createdOn": "2026-12-17T11:40:25.885246+00:00",
-            "updatedOn": "2026-12-17T11:40:25.885246+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "2693hl",
-        "district": "Finnmark Politidistrikt",
-        "districtId": 212,
-        "category": "Trafikk",
-        "municipality": "Porsanger",
-        "area": "",
-        "createdOn": "2026-12-17T11:39:03.2241025+00:00",
-        "updatedOn": "2026-12-17T11:39:06.6491984+00:00",
-        "lastMessageOn": "2026-12-17T11:39:03.2238991+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "2693hl-0",
-            "text": "kl. 1025: UP har gjennomført fartskontroll i Lakselv sentrum. Skiltet 60 km/t sone. 1 FF for fart skrevet ut. 70 km/t.",
-            "createdOn": "2026-12-17T11:39:03.2238991+00:00",
-            "updatedOn": "2026-12-17T11:39:03.2731975+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
+    {
+      "title": "Lanserer lokalt forslag: Vil holde reinen på Fosen",
+      "link": "https://www.vg.no/nyheter/i/4Ez1Ge/varaordfoerer-rekker-ut-haanden-om-fosen-rein-faar-ikke-svar?utm_medium=rss",
+      "pubDate": "Fri, 18 Dec 2026 10:53:44 GMT"
+    },
+    {
+      "title": "Ahmed Shahbaz Dad blant 14 tiltalte for organisert kriminalitet",
+      "link": "https://www.vg.no/nyheter/i/2v3jdq/14-menn-tiltalt-i-omfattende-straffesak?utm_medium=rss",
+      "pubDate": "Fri, 18 Dec 2026 10:34:23 GMT"
+    },
+    {
+      "title": "Billigere julemat i år: - Overraskende julegave!",
+      "link": "https://www.vg.no/forbruker/i/1v7MmM/vgs-julematboers-2026-her-er-billigste-matvarekjede?utm_medium=rss",
+      "pubDate": "Fri, 18 Dec 2026 10:32:23 GMT"
+    },
     {
       "title": "Rihanna om kuleregnet: – Sjelen forlot kroppen",
       "link": "https://www.vg.no/rampelys/i/9BEo8p/rihanna-om-skuddene-sjelen-forlot-kroppen?utm_medium=rss",
@@ -3280,21 +3295,6 @@
       "title": "Opplysninger til VG: Mehl har uttrykt ambisjoner om å overta Sp i 2027",
       "link": "https://www.vg.no/nyheter/i/JnEB4P/opplysninger-til-vg-emilie-enger-mehl-har-uttrykt-ambisjoner-om-aa-overta-senterpartiet-i-2027?utm_medium=rss",
       "pubDate": "Fri, 18 Dec 2026 05:09:06 GMT"
-    },
-    {
-      "title": "Netflix skal vise VM i USA og Puerto Rico",
-      "link": "https://www.vg.no/sport/i/R1yO0x/netflix-sikrer-seg-eksklusive-vm-rettigheter-i-usa-og-puerto-rico?utm_medium=rss",
-      "pubDate": "Fri, 18 Dec 2026 04:58:00 GMT"
-    },
-    {
-      "title": "Theranos-gründer vil ha bedrageridom opphevet",
-      "link": "https://www.vg.no/rampelys/i/ezPq14/theranos-grunder-vil-ha-bedrageridom-opphevet?utm_medium=rss",
-      "pubDate": "Fri, 18 Dec 2026 04:49:25 GMT"
-    },
-    {
-      "title": "Iran: Tankskip gikk på sjøminer i Hormuzstredet",
-      "link": "https://www.vg.no/nyheter/i/Xo6Wlm/iran-tankskip-gikk-paa-sjoeminer-i-hormuzstredet?utm_medium=rss",
-      "pubDate": "Fri, 18 Dec 2026 04:32:30 GMT"
     }
   ],
   "guardian": [
@@ -3349,6 +3349,11 @@
       "pubDate": "Thu, 17 Dec 2026 05:00:05 GMT"
     },
     {
+      "title": "RFK Jr said a tragedy in Samoa created a ‘natural experiment’, then tried to exploit it",
+      "link": "https://www.theguardian.com/us-news/2026/dec/18/rfk-jr-samoa-measles",
+      "pubDate": "Fri, 18 Dec 2026 11:00:06 GMT"
+    },
+    {
       "title": "Japan announces record defence spending as it tells citizens to prepare for conflict",
       "link": "https://www.theguardian.com/world/2026/dec/18/japan-announces-record-defence-spending-tells-citizens-prepare-for-conflict",
       "pubDate": "Fri, 18 Dec 2026 10:14:12 GMT"
@@ -3367,11 +3372,6 @@
       "title": "Philippine senate convicts Sara Duterte in move that ends her 2028 presidential bid",
       "link": "https://www.theguardian.com/world/2026/dec/17/philippines-senate-convicts-sara-duterte-ends-her-2028-presidential-bid",
       "pubDate": "Thu, 17 Dec 2026 15:09:39 GMT"
-    },
-    {
-      "title": "Beijing ‘distorting’ US position on Taiwan after Trump-Xi meeting, Taipei claims",
-      "link": "https://www.theguardian.com/world/2026/dec/17/beijing-distorting-us-position-on-taiwan-after-trump-xi-meeting-taipei-claims",
-      "pubDate": "Thu, 17 Dec 2026 04:40:14 GMT"
     },
     {
       "title": "Alan Jones can travel freely during months-long wait for verdict in indecent assault case, court hears",
@@ -3402,15 +3402,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-18T10:27:53.718167+00:00"
+      "updated": "2026-12-18T11:15:04.106064+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-18T10:27:54.221486+00:00"
+      "updated": "2026-12-18T11:15:04.590787+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-18T10:27:54.352523+00:00"
+      "updated": "2026-12-18T11:15:04.675144+00:00"
     }
   }
 }
