@@ -2,6 +2,102 @@
   "police": {
     "messageThreads": [
       {
+        "id": "26g507",
+        "district": "Vest Politidistrikt",
+        "districtId": 207,
+        "category": "Trafikk",
+        "municipality": "Lærdal",
+        "area": "Rv. 52 Borgund",
+        "createdOn": "2026-12-18T20:26:17.9470706+00:00",
+        "updatedOn": "2026-12-18T20:26:17.9470706+00:00",
+        "lastMessageOn": "2026-12-18T20:26:17.9468727+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26g507-0",
+            "text": "Melding om trafikkulykke på stedet. En bil som har kjørt i fjellveggen.",
+            "createdOn": "2026-12-18T20:26:17.9468727+00:00",
+            "updatedOn": "2026-12-18T20:26:17.9968699+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26321n",
+        "district": "Møre og Romsdal Politidistrikt",
+        "districtId": 208,
+        "category": "Trafikk",
+        "municipality": "Ålesund",
+        "area": "",
+        "createdOn": "2026-12-18T20:14:33.7761216+00:00",
+        "updatedOn": "2026-12-18T20:22:20.0422814+00:00",
+        "lastMessageOn": "2026-12-18T20:22:20.0422814+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26321n-0",
+            "text": "Nødetatene rykker ut til E39 ved Håhjem Næringspark etter melding om trafikkulykke. Det skal være to personbiler involvert.  Oppdateres.",
+            "createdOn": "2026-12-18T20:14:33.7759243+00:00",
+            "updatedOn": "2026-12-18T20:14:33.8372952+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26321n-1",
+            "text": "Det fremstår til å være en alvorlig trafikkulykke. Skal formentlig være front mot front.  Vegen er stengt på stedet og det vil bli omkjøring via Skodje.",
+            "createdOn": "2026-12-18T20:22:20.0422814+00:00",
+            "updatedOn": "2026-12-18T20:22:20.0422814+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26np27",
+        "district": "Vest Politidistrikt",
+        "districtId": 207,
+        "category": "Brann",
+        "municipality": "Høyanger",
+        "area": "E39 - Lavikvegen",
+        "createdOn": "2026-12-18T18:48:46.1110563+00:00",
+        "updatedOn": "2026-12-18T19:24:44.2280186+00:00",
+        "lastMessageOn": "2026-12-18T19:24:44.2280186+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26np27-0",
+            "text": "Nødetatene på vei til stedet etter melding om brann i kjøretøy. Skal være på E39.",
+            "createdOn": "2026-12-18T18:48:46.1108437+00:00",
+            "updatedOn": "2026-12-18T18:48:46.1925945+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26np27-3",
+            "text": "Forholdet skal ha skjedd mellom Vadheim og Vadheimstunnelen. Veien er stengt i begge retninger.",
+            "createdOn": "2026-12-18T18:53:08.4964457+00:00",
+            "updatedOn": "2026-12-18T18:53:08.4964457+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26np27-8",
+            "text": "Bilberger er på på vei, men man må påregne at veien blir stengt en stund framover.",
+            "createdOn": "2026-12-18T19:24:44.2280186+00:00",
+            "updatedOn": "2026-12-18T19:24:44.2280186+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "26qj5n",
         "district": "Sør-Vest Politidistrikt",
         "districtId": 206,
@@ -79,47 +175,6 @@
         ]
       },
       {
-        "id": "269k2n",
-        "district": "Øst Politidistrikt",
-        "districtId": 202,
-        "category": "Brann",
-        "municipality": "Halden",
-        "area": "Tistedal",
-        "createdOn": "2026-12-18T18:39:29.2807121+00:00",
-        "updatedOn": "2026-12-18T18:57:28.4674043+00:00",
-        "lastMessageOn": "2026-12-18T18:57:28.4674043+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "269k2n-0",
-            "text": "Nødetatene har rykket ut etter melding om mulig pipebrann i en flermannsbolig.",
-            "createdOn": "2026-12-18T18:39:29.2805156+00:00",
-            "updatedOn": "2026-12-18T18:39:29.3792016+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "269k2n-2",
-            "text": "Brannvesenet er fremme og undersøker. Ingen synlige flammer nå.",
-            "createdOn": "2026-12-18T18:40:36.793596+00:00",
-            "updatedOn": "2026-12-18T18:40:36.793596+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "269k2n-3",
-            "text": "Brannvesenet har kontroll på stedet. Det er ingen behov for evakuering av beboere.",
-            "createdOn": "2026-12-18T18:57:28.4674043+00:00",
-            "updatedOn": "2026-12-18T18:57:28.4674043+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
         "id": "26b6gv",
         "district": "Trøndelag Politidistrikt",
         "districtId": 209,
@@ -163,143 +218,6 @@
             "text": "Brannvesenet begynner å få kontroll på stedet.\nGjort funn av en død hund i huset.",
             "createdOn": "2026-12-18T18:55:27.1525559+00:00",
             "updatedOn": "2026-12-18T18:55:27.1525559+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26np27",
-        "district": "Vest Politidistrikt",
-        "districtId": 207,
-        "category": "Brann",
-        "municipality": "Høyanger",
-        "area": "E39 - Lavikvegen",
-        "createdOn": "2026-12-18T18:48:46.1110563+00:00",
-        "updatedOn": "2026-12-18T18:53:08.4964457+00:00",
-        "lastMessageOn": "2026-12-18T18:53:08.4964457+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26np27-0",
-            "text": "Nødetatene på vei til stedet etter melding om brann i kjøretøy. Skal være på E39.",
-            "createdOn": "2026-12-18T18:48:46.1108437+00:00",
-            "updatedOn": "2026-12-18T18:48:46.1925945+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26np27-3",
-            "text": "Forholdet skal ha skjedd mellom Vadheim og Vadheimstunnelen. Veien er stengt i begge retninger.",
-            "createdOn": "2026-12-18T18:53:08.4964457+00:00",
-            "updatedOn": "2026-12-18T18:53:08.4964457+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26fr5v",
-        "district": "Agder Politidistrikt",
-        "districtId": 205,
-        "category": "Trafikk",
-        "municipality": "Kristiansand",
-        "area": "Tordenskjolds Gate",
-        "createdOn": "2026-12-18T17:20:03.3731244+00:00",
-        "updatedOn": "2026-12-18T18:52:29.6243865+00:00",
-        "lastMessageOn": "2026-12-18T18:52:29.6243865+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26fr5v-0",
-            "text": "Politiet er på vei til et trafikkuhell i Tordenskjolds gate - Festnings gata. Det er ikke meldt om personskade, men det er noe trafikale utfordringer på stedet.",
-            "createdOn": "2026-12-18T17:20:03.3729189+00:00",
-            "updatedOn": "2026-12-18T17:20:03.4358849+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26fr5v-1",
-            "text": "Politiet er på stedet og i kontakt med involverte personer. Begge bilene står i veibanen. Bergingsbil er rekvirert.",
-            "createdOn": "2026-12-18T17:33:45.5697491+00:00",
-            "updatedOn": "2026-12-18T17:33:45.5697491+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26fr5v-2",
-            "text": "Bergingsbil er på stedet.",
-            "createdOn": "2026-12-18T18:25:35.4670378+00:00",
-            "updatedOn": "2026-12-18T18:25:35.4670378+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26fr5v-3",
-            "text": "Bilene er fjernet og trafikken går som normalt. Politiet har avhørt begge bilførerne og oppretter sak på forholdet.",
-            "createdOn": "2026-12-18T18:52:29.6243865+00:00",
-            "updatedOn": "2026-12-18T18:52:29.6243865+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26zg21",
-        "district": "Agder Politidistrikt",
-        "districtId": 205,
-        "category": "Trafikk",
-        "municipality": "Bygland",
-        "area": "Rv9 Storstraumen",
-        "createdOn": "2026-12-18T18:35:36.3953064+00:00",
-        "updatedOn": "2026-12-18T18:35:36.3953064+00:00",
-        "lastMessageOn": "2026-12-18T18:35:36.3951104+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26zg21-0",
-            "text": "Melding om personbil som har kjørt av veien på Rv 9, like nord for Storstraumen. Bilfører var alene i bilen og sier seg uskadd. Trafikken skal gå som normalt. Politi og ambulanse er på vei til stedet.",
-            "createdOn": "2026-12-18T18:35:36.3951104+00:00",
-            "updatedOn": "2026-12-18T18:35:36.4440142+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26w437",
-        "district": "Troms Politidistrikt",
-        "districtId": 211,
-        "category": "Brann",
-        "municipality": "Tromsø",
-        "area": "Breivika",
-        "createdOn": "2026-12-18T17:46:21.4967685+00:00",
-        "updatedOn": "2026-12-18T18:03:22.0090357+00:00",
-        "lastMessageOn": "2026-12-18T18:03:22.0090357+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26w437-0",
-            "text": "Brann og politi rukker ut til røyklukt i Terminalgata 17 som er henteterminalen til bring. Brannalarm går. Brann på stedet og forsøker å lokalisere hvor røyklukten kommer fra.",
-            "createdOn": "2026-12-18T17:46:21.4965397+00:00",
-            "updatedOn": "2026-12-18T17:46:21.5457787+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26w437-1",
-            "text": "Brann har sjekket ut bygget og ikke funnet noen brann eller årsak til røyklukt.",
-            "createdOn": "2026-12-18T18:03:22.0090357+00:00",
-            "updatedOn": "2026-12-18T18:03:22.0090357+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -435,40 +353,145 @@
         ]
       },
       {
-        "id": "26lzjd",
-        "district": "Finnmark Politidistrikt",
-        "districtId": 212,
-        "category": "Brann",
-        "municipality": "Karasjok",
-        "area": "",
-        "createdOn": "2026-12-17T11:08:04.2694418+00:00",
-        "updatedOn": "2026-12-17T21:24:23.0877247+00:00",
-        "lastMessageOn": "2026-12-17T21:24:23.0877247+00:00",
-        "isActive": true,
+        "id": "26cw1g",
+        "district": "Troms Politidistrikt",
+        "districtId": 211,
+        "category": "Ro og orden",
+        "municipality": "Tromsø",
+        "area": "Sentrum",
+        "createdOn": "2026-12-18T20:01:39.2627162+00:00",
+        "updatedOn": "2026-12-18T20:02:02.6277748+00:00",
+        "lastMessageOn": "2026-12-18T20:01:39.2625188+00:00",
+        "isActive": false,
         "messages": [
           {
-            "id": "26lzjd-0",
-            "text": "kl. 1156: melding om røyk fra en bolig i Karasjok sentrum. Nødetatene rykker ut.",
-            "createdOn": "2026-12-17T11:08:04.2692406+00:00",
-            "updatedOn": "2026-12-17T11:08:04.317144+00:00",
+            "id": "26cw1g-0",
+            "text": "To menn i førtiårene havnet i krangel på et utested i Tromsø sentrum. Politiet ble tilkalt for å roe de ned. Den ene av de var ikke villig til rette seg etter det politiet hadde å si. Han ble innbrakt og satt i arrest. Anmeldes for å ikke etterkomme pålegg fra politiet.",
+            "createdOn": "2026-12-18T20:01:39.2625188+00:00",
+            "updatedOn": "2026-12-18T20:01:39.3061319+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26zg21",
+        "district": "Agder Politidistrikt",
+        "districtId": 205,
+        "category": "Trafikk",
+        "municipality": "Bygland",
+        "area": "Rv9 Storstraumen",
+        "createdOn": "2026-12-18T18:35:36.3953064+00:00",
+        "updatedOn": "2026-12-18T19:32:29.4243523+00:00",
+        "lastMessageOn": "2026-12-18T19:32:21.5447468+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26zg21-0",
+            "text": "Melding om personbil som har kjørt av veien på Rv 9, like nord for Storstraumen. Bilfører var alene i bilen og sier seg uskadd. Trafikken skal gå som normalt. Politi og ambulanse er på vei til stedet.",
+            "createdOn": "2026-12-18T18:35:36.3951104+00:00",
+            "updatedOn": "2026-12-18T18:35:36.4440142+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
           },
           {
-            "id": "26lzjd-1",
-            "text": "nødetatene er på stedet. Det kommer røyk ut fra adressen. Brann går i gang med undersøkelser i saken. Politiet er i kontakt med eier av boligen. Det skal ikke være personell i boligen.",
-            "createdOn": "2026-12-17T11:09:35.747477+00:00",
-            "updatedOn": "2026-12-17T11:09:35.747477+00:00",
+            "id": "26zg21-1",
+            "text": "Bilfører er sjekket av ambulansepersonell og har ikke behov for videre helsetilsyn. Bilen har sklidd av veien på glatt underlag. Bilfører sørger selv for berging. Politiet avslutter på stedet.",
+            "createdOn": "2026-12-18T19:32:21.5447468+00:00",
+            "updatedOn": "2026-12-18T19:32:21.5447468+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "269k2n",
+        "district": "Øst Politidistrikt",
+        "districtId": 202,
+        "category": "Brann",
+        "municipality": "Halden",
+        "area": "Tistedal",
+        "createdOn": "2026-12-18T18:39:29.2807121+00:00",
+        "updatedOn": "2026-12-18T19:34:21.8524172+00:00",
+        "lastMessageOn": "2026-12-18T18:57:28.4674043+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "269k2n-0",
+            "text": "Nødetatene har rykket ut etter melding om mulig pipebrann i en flermannsbolig.",
+            "createdOn": "2026-12-18T18:39:29.2805156+00:00",
+            "updatedOn": "2026-12-18T18:39:29.3792016+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
           },
           {
-            "id": "26lzjd-2",
-            "text": "Brannen i Karasjok viser seg vanskelig å slukke.  Det har vært røyk i området over lang tid og vil nok vare en tid til.  Lukk ventiler og inntak og ikke ferdes i området slik at du utsettes for røyk sot og askenedfall.",
-            "createdOn": "2026-12-17T21:24:23.0877247+00:00",
-            "updatedOn": "2026-12-17T21:24:23.0877247+00:00",
+            "id": "269k2n-2",
+            "text": "Brannvesenet er fremme og undersøker. Ingen synlige flammer nå.",
+            "createdOn": "2026-12-18T18:40:36.793596+00:00",
+            "updatedOn": "2026-12-18T18:40:36.793596+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "269k2n-3",
+            "text": "Brannvesenet har kontroll på stedet. Det er ingen behov for evakuering av beboere.",
+            "createdOn": "2026-12-18T18:57:28.4674043+00:00",
+            "updatedOn": "2026-12-18T18:57:28.4674043+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26fr5v",
+        "district": "Agder Politidistrikt",
+        "districtId": 205,
+        "category": "Trafikk",
+        "municipality": "Kristiansand",
+        "area": "Tordenskjolds Gate",
+        "createdOn": "2026-12-18T17:20:03.3731244+00:00",
+        "updatedOn": "2026-12-18T19:30:31.9187836+00:00",
+        "lastMessageOn": "2026-12-18T18:52:29.6243865+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26fr5v-0",
+            "text": "Politiet er på vei til et trafikkuhell i Tordenskjolds gate - Festnings gata. Det er ikke meldt om personskade, men det er noe trafikale utfordringer på stedet.",
+            "createdOn": "2026-12-18T17:20:03.3729189+00:00",
+            "updatedOn": "2026-12-18T17:20:03.4358849+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26fr5v-1",
+            "text": "Politiet er på stedet og i kontakt med involverte personer. Begge bilene står i veibanen. Bergingsbil er rekvirert.",
+            "createdOn": "2026-12-18T17:33:45.5697491+00:00",
+            "updatedOn": "2026-12-18T17:33:45.5697491+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26fr5v-2",
+            "text": "Bergingsbil er på stedet.",
+            "createdOn": "2026-12-18T18:25:35.4670378+00:00",
+            "updatedOn": "2026-12-18T18:25:35.4670378+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26fr5v-3",
+            "text": "Bilene er fjernet og trafikken går som normalt. Politiet har avhørt begge bilførerne og oppretter sak på forholdet.",
+            "createdOn": "2026-12-18T18:52:29.6243865+00:00",
+            "updatedOn": "2026-12-18T18:52:29.6243865+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -669,6 +692,38 @@
             "text": "Veien er ryddet og åpen for fri ferdsel.",
             "createdOn": "2026-12-18T18:21:35.784816+00:00",
             "updatedOn": "2026-12-18T18:21:35.784816+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26w437",
+        "district": "Troms Politidistrikt",
+        "districtId": 211,
+        "category": "Brann",
+        "municipality": "Tromsø",
+        "area": "Breivika",
+        "createdOn": "2026-12-18T17:46:21.4967685+00:00",
+        "updatedOn": "2026-12-18T19:18:34.5665451+00:00",
+        "lastMessageOn": "2026-12-18T18:03:22.0090357+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26w437-0",
+            "text": "Brann og politi rukker ut til røyklukt i Terminalgata 17 som er henteterminalen til bring. Brannalarm går. Brann på stedet og forsøker å lokalisere hvor røyklukten kommer fra.",
+            "createdOn": "2026-12-18T17:46:21.4965397+00:00",
+            "updatedOn": "2026-12-18T17:46:21.5457787+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26w437-1",
+            "text": "Brann har sjekket ut bygget og ikke funnet noen brann eller årsak til røyklukt.",
+            "createdOn": "2026-12-18T18:03:22.0090357+00:00",
+            "updatedOn": "2026-12-18T18:03:22.0090357+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -2939,6 +2994,47 @@
         ]
       },
       {
+        "id": "26lzjd",
+        "district": "Finnmark Politidistrikt",
+        "districtId": 212,
+        "category": "Brann",
+        "municipality": "Karasjok",
+        "area": "",
+        "createdOn": "2026-12-17T11:08:04.2694418+00:00",
+        "updatedOn": "2026-12-18T20:28:32.7736005+00:00",
+        "lastMessageOn": "2026-12-17T21:24:23.0877247+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26lzjd-0",
+            "text": "kl. 1156: melding om røyk fra en bolig i Karasjok sentrum. Nødetatene rykker ut.",
+            "createdOn": "2026-12-17T11:08:04.2692406+00:00",
+            "updatedOn": "2026-12-17T11:08:04.317144+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26lzjd-1",
+            "text": "nødetatene er på stedet. Det kommer røyk ut fra adressen. Brann går i gang med undersøkelser i saken. Politiet er i kontakt med eier av boligen. Det skal ikke være personell i boligen.",
+            "createdOn": "2026-12-17T11:09:35.747477+00:00",
+            "updatedOn": "2026-12-17T11:09:35.747477+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26lzjd-2",
+            "text": "Brannen i Karasjok viser seg vanskelig å slukke.  Det har vært røyk i området over lang tid og vil nok vare en tid til.  Lukk ventiler og inntak og ikke ferdes i området slik at du utsettes for røyk sot og askenedfall.",
+            "createdOn": "2026-12-17T21:24:23.0877247+00:00",
+            "updatedOn": "2026-12-17T21:24:23.0877247+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "269t9w",
         "district": "Øst Politidistrikt",
         "districtId": 202,
@@ -3248,109 +3344,28 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "264n2p",
-        "district": "Øst Politidistrikt",
-        "districtId": 202,
-        "category": "Ulykke",
-        "municipality": "Ullensaker",
-        "area": "Jessheim",
-        "createdOn": "2026-12-17T17:50:06.971453+00:00",
-        "updatedOn": "2026-12-17T19:00:54.3287839+00:00",
-        "lastMessageOn": "2026-12-17T18:49:28.9052396+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "264n2p-0",
-            "text": "Melding om mindre trafikkulykke på Trondheimsveien - Kløfta. Nødetatene på vei til stedet,.",
-            "createdOn": "2026-12-17T17:50:06.9712566+00:00",
-            "updatedOn": "2026-12-17T17:50:07.0154232+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "264n2p-3",
-            "text": "Begynt å åpne for trafikk forbi ulykkesstedet. Det har vært svært glatt på stedet, strøbil er på vei.",
-            "createdOn": "2026-12-17T18:34:13.2114825+00:00",
-            "updatedOn": "2026-12-17T18:34:13.2114825+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "264n2p-5",
-            "text": "Bilene er berget og veien er åpnet for trafikk.",
-            "createdOn": "2026-12-17T18:49:28.9052396+00:00",
-            "updatedOn": "2026-12-17T18:49:28.9052396+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26ww16",
-        "district": "Nordland Politidistrikt",
-        "districtId": 210,
-        "category": "Trafikk",
-        "municipality": "Rana",
-        "area": "E6/Finneidfjord",
-        "createdOn": "2026-12-17T18:11:53.6732579+00:00",
-        "updatedOn": "2026-12-17T18:36:16.9149188+00:00",
-        "lastMessageOn": "2026-12-17T18:11:53.6730544+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26ww16-0",
-            "text": "UP har gjennomført  trafikkontroll med laser i 80 sone. Resultat, 4 FF, høyeste hastighet 99 km/t.",
-            "createdOn": "2026-12-17T18:11:53.6730544+00:00",
-            "updatedOn": "2026-12-17T18:11:53.7231526+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26dg3t",
-        "district": "Troms Politidistrikt",
-        "districtId": 211,
-        "category": "Trafikk",
-        "municipality": "Karlsøy",
-        "area": "Lanes",
-        "createdOn": "2026-12-17T17:21:56.5507008+00:00",
-        "updatedOn": "2026-12-17T20:32:37.7310871+00:00",
-        "lastMessageOn": "2026-12-17T17:58:33.6458863+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26dg3t-0",
-            "text": "Nødetatene er på vei til Lanes etter melding om en trafikkulykke på Langsundveien utenfor Hansnes. Det skal være en bil involvert. Bilen har havnet på taket utenfor veien. Fører ute av bilen og oppegående. Oppdateres.",
-            "createdOn": "2026-12-17T17:21:56.5504881+00:00",
-            "updatedOn": "2026-12-17T17:21:56.5987441+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26dg3t-1",
-            "text": "På stedet er det en bil som har kjørt av veien og havnet på taket inn mot en strømstolpe. Denne sikres av brannvesenet mens man venter på strømselskapet. Det skal ikke være snakk om personskader. Fører, en mann i 50-årene, fremstilles på legevakten da man mistenkte ruspåvirket kjøring.",
-            "createdOn": "2026-12-17T17:58:33.6458863+00:00",
-            "updatedOn": "2026-12-17T17:58:33.6458863+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
     {
-      "title": "Vedum gir seg - disse kan ta over",
+      "title": "Alvorlig trafikkulykke i Ålesund",
+      "link": "https://www.vg.no/nyheter/i/JnEp5J/front-mot-front-ulykke-i-aalesund?utm_medium=rss",
+      "pubDate": "Fri, 18 Dec 2026 20:23:36 GMT"
+    },
+    {
+      "title": "Telegraph: Hevder tidligere United-spiller Tom Cleverley tar over som RBK-trener",
+      "link": "https://www.vg.no/sport/i/0v4r72/telegraph-journalist-tidligere-engelsk-landslagsspiller-paa-vei-til-rosenborg?utm_medium=rss",
+      "pubDate": "Fri, 18 Dec 2026 20:15:49 GMT"
+    },
+    {
+      "title": "Alanis Morissette anklages for å eie Gucci-veske full av dop",
+      "link": "https://www.vg.no/rampelys/i/KLpnA6/alanis-morissette-anklages-for-aa-eie-gucci-veske-full-av-narkotika?utm_medium=rss",
+      "pubDate": "Fri, 18 Dec 2026 20:12:55 GMT"
+    },
+    {
+      "title": "Vedum gir seg – disse kan ta over",
       "link": "https://www.vg.no/nyheter/i/mM1vaE/senterpartiet-bjoern-arild-gram-aapner-opp-for-aa-bli-partileder?utm_medium=rss",
       "pubDate": "Fri, 18 Dec 2026 18:44:53 GMT"
     },
@@ -3433,24 +3448,14 @@
       "title": "Full jubel og full krise: – Kan ikke drive på den måten",
       "link": "https://www.vg.no/sport/i/3B651q/haandballkrise-i-norge-vi-sliter-jeg-har-vondt-i-magen?utm_medium=rss",
       "pubDate": "Fri, 18 Dec 2026 13:53:30 GMT"
-    },
-    {
-      "title": "Hør Fotballpodden her! På innsiden av VM: Kaoset, tomheten og eventyret",
-      "link": "https://www.vg.no/sport/i/KLpG9E/hoer-fotballpodden-her-paa-innsiden-av-vm-kaoset-tomheten-og-eventyret?utm_medium=rss",
-      "pubDate": "Fri, 18 Dec 2026 13:23:56 GMT"
-    },
-    {
-      "title": "Agder: Mann i 40-årene kritisk skadet etter utfor­kjøring",
-      "link": "https://www.vg.no/nyheter/i/dJmMBB/agder-mann-i-40-aarene-kritisk-skadet-etter-utforkjoering?utm_medium=rss",
-      "pubDate": "Fri, 18 Dec 2026 13:10:07 GMT"
-    },
-    {
-      "title": "Tinder i virkeligheten",
-      "link": "https://www.vg.no/forbruker/i/dJmn0j/rosa-skyer-og-roede-flagg-tinder-i-virkeligheten?utm_medium=rss",
-      "pubDate": "Fri, 18 Dec 2026 13:00:00 GMT"
     }
   ],
   "guardian": [
+    {
+      "title": "Equatorial Guinea could send man deported by US back to Eritrea, UN warns",
+      "link": "https://www.theguardian.com/us-news/2026/dec/18/equatorial-guinea-eritrea-us-deportation",
+      "pubDate": "Fri, 18 Dec 2026 20:06:26 GMT"
+    },
     {
       "title": "Egypt to train new police force in Gaza after deal with Trump’s Board of Peace",
       "link": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump",
@@ -3472,9 +3477,9 @@
       "pubDate": "Tue, 15 Dec 2026 05:00:12 GMT"
     },
     {
-      "title": "Morocco appoints first ambassador to Israel to deepen ties",
-      "link": "https://www.theguardian.com/world/2026/dec/14/morocco-appoints-first-israel-ambassador",
-      "pubDate": "Mon, 14 Dec 2026 22:54:23 GMT"
+      "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
+      "link": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
+      "pubDate": "Fri, 18 Dec 2026 19:23:13 GMT"
     },
     {
       "title": "Canada’s top court cites racial profiling in forbidding arbitrary police stops",
@@ -3497,9 +3502,9 @@
       "pubDate": "Thu, 17 Dec 2026 16:38:44 GMT"
     },
     {
-      "title": "‘Demonic activity is alive and well’: the exorcists of the Caribbean",
-      "link": "https://www.theguardian.com/world/2026/dec/17/exorcists-caribbean-christianity-demonic-activity-possession",
-      "pubDate": "Thu, 17 Dec 2026 11:00:40 GMT"
+      "title": "First showings of Dune: Part Three in China reportedly cancelled after Dalai Lama comment",
+      "link": "https://www.theguardian.com/world/2026/dec/18/first-showings-of-dune-part-three-in-china-reportedly-cancelled-after-dalai-lama-comment",
+      "pubDate": "Fri, 18 Dec 2026 19:13:43 GMT"
     },
     {
       "title": "Guardian publishes US government records on RFK Jr’s trip to Samoa",
@@ -3520,11 +3525,6 @@
       "title": "Japan announces record defence spending as it tells citizens to prepare for conflict",
       "link": "https://www.theguardian.com/world/2026/dec/18/japan-announces-record-defence-spending-tells-citizens-prepare-for-conflict",
       "pubDate": "Fri, 18 Dec 2026 10:14:12 GMT"
-    },
-    {
-      "title": "US says China quoted Trump inaccurately after remarks trigger outrage in Taiwan",
-      "link": "https://www.theguardian.com/world/2026/dec/18/us-says-china-trump-xi-taiwan-comments-inaccurate",
-      "pubDate": "Fri, 18 Dec 2026 03:33:59 GMT"
     },
     {
       "title": "Attempt to widen eligibility of Australia’s PBS subsidy for weight loss drug Wegovy rejected",
@@ -3555,15 +3555,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-18T19:15:29.081194+00:00"
+      "updated": "2026-12-18T20:38:25.461726+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-18T19:15:29.466643+00:00"
+      "updated": "2026-12-18T20:38:26.028097+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-18T19:15:29.506173+00:00"
+      "updated": "2026-12-18T20:38:26.119873+00:00"
     }
   }
 }
