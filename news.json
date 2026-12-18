@@ -2,6 +2,29 @@
   "police": {
     "messageThreads": [
       {
+        "id": "26bwf0",
+        "district": "Innlandet Politidistrikt",
+        "districtId": 203,
+        "category": "Trafikk",
+        "municipality": "Hamar",
+        "area": "Åker",
+        "createdOn": "2026-12-18T13:37:17.7330513+00:00",
+        "updatedOn": "2026-12-18T13:37:17.7330513+00:00",
+        "lastMessageOn": "2026-12-18T13:37:17.7328492+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26bwf0-0",
+            "text": "En uregistrert bil ble stanset av en patrulje fra UP i 14 tida på RV25 ved Åker gård. Det viste seg at skiltene var   tatt av Statens Vegvesen tidligere på dagen grunnet tekniske mangler på bilen, og at den var ilagt bruksforbud. Føreren kan vente seg et forelegg for forholdet.",
+            "createdOn": "2026-12-18T13:37:17.7328492+00:00",
+            "updatedOn": "2026-12-18T13:37:17.782607+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "26xggn",
         "district": "Agder Politidistrikt",
         "districtId": 205,
@@ -9,8 +32,8 @@
         "municipality": "Arendal",
         "area": "Fv3552, Natvig",
         "createdOn": "2026-12-18T12:31:51.0012192+00:00",
-        "updatedOn": "2026-12-18T12:51:18.0064761+00:00",
-        "lastMessageOn": "2026-12-18T12:51:18.0064761+00:00",
+        "updatedOn": "2026-12-18T13:22:33.6845295+00:00",
+        "lastMessageOn": "2026-12-18T13:22:33.6845295+00:00",
         "isActive": true,
         "messages": [
           {
@@ -27,6 +50,15 @@
             "text": "Nødetatene er fremme på stedet. Ambulansen kjører fører til sykehuset for videre sjekk. Trafikken dirigeres forbi stedet.",
             "createdOn": "2026-12-18T12:51:18.0064761+00:00",
             "updatedOn": "2026-12-18T12:51:18.0064761+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26xggn-3",
+            "text": "Fører, en mann i 40 årene, er kjørt til traumemottaket i Arendal med ukjent skadeomfang. Bilen står ikke til hinder, veien er ryddet og trafikken går som normalt.",
+            "createdOn": "2026-12-18T13:22:33.6845295+00:00",
+            "updatedOn": "2026-12-18T13:22:33.6845295+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -153,6 +185,38 @@
         ]
       },
       {
+        "id": "26jbg0",
+        "district": "Øst Politidistrikt",
+        "districtId": 202,
+        "category": "Ulykke",
+        "municipality": "Nes",
+        "area": "Aurbergmoen",
+        "createdOn": "2026-12-18T12:23:29.6987958+00:00",
+        "updatedOn": "2026-12-18T12:55:20.60272+00:00",
+        "lastMessageOn": "2026-12-18T12:55:18.9068363+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26jbg0-0",
+            "text": "Lastebil kjørt av veien på Aurbergmoen, like ved kommunegrensa. Tungberger er rekvirert, lastebilen blokkerer deler av veien. Ingen personskader. Politiet er på stedet.",
+            "createdOn": "2026-12-18T12:23:29.6985801+00:00",
+            "updatedOn": "2026-12-18T12:23:29.7926961+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26jbg0-2",
+            "text": "Politiet ferdig på stedet. Tungberger på stedet. Berging av bil kan ta tid, opp mot 2 timer. Vurder alternative veier.",
+            "createdOn": "2026-12-18T12:55:18.9068363+00:00",
+            "updatedOn": "2026-12-18T13:00:53.7246105+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Edited"
+          }
+        ]
+      },
+      {
         "id": "26g1h7",
         "district": "Agder Politidistrikt",
         "districtId": 205,
@@ -199,29 +263,6 @@
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Edited"
-          }
-        ]
-      },
-      {
-        "id": "26jbg0",
-        "district": "Øst Politidistrikt",
-        "districtId": 202,
-        "category": "Ulykke",
-        "municipality": "Nes",
-        "area": "Aurbergmoen",
-        "createdOn": "2026-12-18T12:23:29.6987958+00:00",
-        "updatedOn": "2026-12-18T12:49:29.9389148+00:00",
-        "lastMessageOn": "2026-12-18T12:23:29.6985801+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26jbg0-0",
-            "text": "Lastebil kjørt av veien på Aurbergmoen, like ved kommunegrensa. Tungberger er rekvirert, lastebilen blokkerer deler av veien. Ingen personskader. Politiet er på stedet.",
-            "createdOn": "2026-12-18T12:23:29.6985801+00:00",
-            "updatedOn": "2026-12-18T12:23:29.7926961+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
           }
         ]
       },
@@ -3186,43 +3227,26 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "26mcdt",
-        "district": "Agder Politidistrikt",
-        "districtId": 205,
-        "category": "Trafikk",
-        "municipality": "Arendal",
-        "area": "Peder Thomassons Gate",
-        "createdOn": "2026-12-17T13:50:02.6113771+00:00",
-        "updatedOn": "2026-12-17T14:17:13.7262076+00:00",
-        "lastMessageOn": "2026-12-17T14:15:48.6955217+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26mcdt-0",
-            "text": "Melding om en person som har blitt påkjørt av en buss. Personen er våken, men har smerter i et bein. Politiet og ambulanse rykker ut til stedet.",
-            "createdOn": "2026-12-17T13:50:02.611084+00:00",
-            "updatedOn": "2026-12-17T13:50:02.6885642+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26mcdt-1",
-            "text": "Politiet har pratet med partene på stedet. Fotgjengeren kjøres til legevakta for videre undersøkelser. Politiet oppretter sak.",
-            "createdOn": "2026-12-17T14:15:48.6955217+00:00",
-            "updatedOn": "2026-12-17T14:15:48.6955217+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
+    {
+      "title": "Hør Fotballpodden her! På innsiden av VM: Kaoset, tomheten og eventyret",
+      "link": "https://www.vg.no/sport/i/KLpG9E/hoer-fotballpodden-her-paa-innsiden-av-vm-kaoset-tomheten-og-eventyret?utm_medium=rss",
+      "pubDate": "Fri, 18 Dec 2026 13:23:56 GMT"
+    },
+    {
+      "title": "Agder: Mann i 40-årene kritisk skadet etter utfor­kjøring",
+      "link": "https://www.vg.no/nyheter/i/dJmMBB/agder-mann-i-40-aarene-kritisk-skadet-etter-utforkjoering?utm_medium=rss",
+      "pubDate": "Fri, 18 Dec 2026 13:10:07 GMT"
+    },
+    {
+      "title": "Tinder i virkeligheten",
+      "link": "https://www.vg.no/forbruker/i/dJmn0j/rosa-skyer-og-roede-flagg-tinder-i-virkeligheten?utm_medium=rss",
+      "pubDate": "Fri, 18 Dec 2026 13:00:00 GMT"
+    },
     {
       "title": "Herrelandslaget i fotball er «Årets navn» i VG",
       "link": "https://www.vg.no/nyheter/i/6PkqR0/vgs-lesere-har-kaaret-norges-herrelandslag-i-fotball-til-aarets-navn?utm_medium=rss",
@@ -3307,21 +3331,6 @@
       "title": "Oslo brukte 3,6 milliarder på private botilbud",
       "link": "https://www.vg.no/nyheter/i/VxqJz4/oslo-brukte-minst-3-6-milliarder-paa-private-botilbud?utm_medium=rss",
       "pubDate": "Fri, 18 Dec 2026 07:44:46 GMT"
-    },
-    {
-      "title": "Spansk sykkellegende pågrepet etter voldsanklage",
-      "link": "https://www.vg.no/sport/i/6PklWW/spansk-sykkellegende-paagrepet-etter-voldsanklage?utm_medium=rss",
-      "pubDate": "Fri, 18 Dec 2026 07:43:50 GMT"
-    },
-    {
-      "title": "Grangex ber staten om 400 millioner: – Svært positivt",
-      "link": "https://www.vg.no/nyheter/i/0v43LJ/regjeringen-stoetter-gruvecomeback-med-betydelig-sum?utm_medium=rss",
-      "pubDate": "Fri, 18 Dec 2026 07:15:26 GMT"
-    },
-    {
-      "title": "Justin Timberlake forteller om overgrep som treåring",
-      "link": "https://www.vg.no/rampelys/i/dJmqJJ/justin-timberlake-forteller-om-overgrep-som-treaaring?utm_medium=rss",
-      "pubDate": "Fri, 18 Dec 2026 07:04:53 GMT"
     }
   ],
   "guardian": [
@@ -3429,15 +3438,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-18T12:53:26.730328+00:00"
+      "updated": "2026-12-18T13:55:30.337873+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-18T12:53:27.245208+00:00"
+      "updated": "2026-12-18T13:55:30.598929+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-18T12:53:27.302035+00:00"
+      "updated": "2026-12-18T13:55:30.617932+00:00"
     }
   }
 }
