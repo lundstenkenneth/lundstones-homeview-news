@@ -2,6 +2,70 @@
   "police": {
     "messageThreads": [
       {
+        "id": "261hn7",
+        "district": "Sør-Øst Politidistrikt",
+        "districtId": 204,
+        "category": "Brann",
+        "municipality": "Horten",
+        "area": "Nykirke",
+        "createdOn": "2026-12-18T09:44:12.4187689+00:00",
+        "updatedOn": "2026-12-18T09:45:51.7175997+00:00",
+        "lastMessageOn": "2026-12-18T09:45:51.7175997+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "261hn7-0",
+            "text": "Klokken 1041:\n\nNødetatene rykker ut etter melding om røykutvikling fra enebolig.\n\nUavklart omfang og om det er folk inne.\n\nNødetatene er ikke fremme.\n\nOppdateres.",
+            "createdOn": "2026-12-18T09:44:12.4185568+00:00",
+            "updatedOn": "2026-12-18T09:44:12.4674128+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "261hn7-2",
+            "text": "Klokken 1045:\n\nDet skal være to personer på adressen og begge er gjort rede for og ute av boligen.",
+            "createdOn": "2026-12-18T09:45:51.7175997+00:00",
+            "updatedOn": "2026-12-18T09:45:51.7175997+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26qdnm",
+        "district": "Øst Politidistrikt",
+        "districtId": 202,
+        "category": "Ulykke",
+        "municipality": "Lillestrøm",
+        "area": "Trondheimsveien/Lindeberg",
+        "createdOn": "2026-12-18T09:15:13.5515458+00:00",
+        "updatedOn": "2026-12-18T09:32:55.9079784+00:00",
+        "lastMessageOn": "2026-12-18T09:32:55.9079784+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26qdnm-0",
+            "text": "Politiet er i Trondheimsveien, Lindeberg, etter melding om trafikkuhell. To biler involvert, ingen personskader. Bilberging rekvirert.",
+            "createdOn": "2026-12-18T09:15:13.5513221+00:00",
+            "updatedOn": "2026-12-18T09:15:13.7032692+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26qdnm-1",
+            "text": "En av de involverte tas med til legevakten for sjekk. Trafikken dirigeres inntil bilene er berget.",
+            "createdOn": "2026-12-18T09:32:55.9079784+00:00",
+            "updatedOn": "2026-12-18T09:32:55.9079784+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "265pff",
         "district": "Oslo Politidistrikt",
         "districtId": 201,
@@ -9,8 +73,8 @@
         "municipality": "Oslo",
         "area": "Inkognitogata",
         "createdOn": "2026-12-18T08:42:46.1061303+00:00",
-        "updatedOn": "2026-12-18T08:42:46.1061303+00:00",
-        "lastMessageOn": "2026-12-18T08:42:46.1058795+00:00",
+        "updatedOn": "2026-12-18T09:26:35.2038865+00:00",
+        "lastMessageOn": "2026-12-18T09:26:35.2038865+00:00",
         "isActive": true,
         "messages": [
           {
@@ -21,58 +85,21 @@
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26xwqm",
-        "district": "Sør-Øst Politidistrikt",
-        "districtId": 204,
-        "category": "Ulykke",
-        "municipality": "Larvik",
-        "area": "Lågendalsveien",
-        "createdOn": "2026-12-18T06:40:28.5174333+00:00",
-        "updatedOn": "2026-12-18T06:40:28.5174333+00:00",
-        "lastMessageOn": "2026-12-18T06:40:28.5172367+00:00",
-        "isActive": true,
-        "messages": [
+          },
           {
-            "id": "26xwqm-0",
-            "text": "Klokken 0715:\n\nPoliti og helse rykker ut etter melding om arbeidsulykke i pukkverket tilhørende NCC i Lågendalen.\n\nDet skal dreie seg om en fallulykke og det er snakk om mindre personskade, pasienten er våken og bevist.\n\nOppdateres.",
-            "createdOn": "2026-12-18T06:40:28.5172367+00:00",
-            "updatedOn": "2026-12-18T06:40:28.5686249+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26ggr6",
-        "district": "Sør-Øst Politidistrikt",
-        "districtId": 204,
-        "category": "Brann",
-        "municipality": "Tønsberg",
-        "area": "Sykehuset",
-        "createdOn": "2026-12-18T04:49:21.8041714+00:00",
-        "updatedOn": "2026-12-18T05:04:40.3268224+00:00",
-        "lastMessageOn": "2026-12-18T05:04:40.3268224+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26ggr6-0",
-            "text": "Kl. 0536 - Nødetater rykker ut etter utløst brannalarm på sykehuset. Det er vektere på stedet som er melder til nødetatene. De har trolig slukket brannen som fremstår å ha oppstått i maskineri i et rom. Det ryker fortsatt fra rommet. Pr. nå er det ikke meldt om at dette vil påvirke pasienter på sykehuset. De to vekterne som meldte fra om brann og startet slukking er sendt til akuttmottaket etter å ha pustet inn røyk.",
-            "createdOn": "2026-12-18T04:49:21.8035417+00:00",
-            "updatedOn": "2026-12-18T04:49:21.8560243+00:00",
+            "id": "265pff-2",
+            "text": "Det meldes om kraftig røykutvikling fra parkeringshuset. Brannvesenet gjør fortløpende vurderinger om ytterligere evakuering. Dette påvirker trafikken i Parkveien.",
+            "createdOn": "2026-12-18T08:55:11.2165168+00:00",
+            "updatedOn": "2026-12-18T08:55:11.2165168+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
           },
           {
-            "id": "26ggr6-1",
-            "text": "Brannen er bekreftet slukket, og brannvesenet har startet utlufting.",
-            "createdOn": "2026-12-18T05:04:40.3268224+00:00",
-            "updatedOn": "2026-12-18T05:04:40.3268224+00:00",
+            "id": "265pff-3",
+            "text": "Brannvesenet jobber med å få dratt aktuell bil ut fra garasjeanlegget. Hele p-huset er pr. nå stengt og det vil ta tid før bileiere kan hente bilene sine. Brannårsak er pr. nå ikke avklart.",
+            "createdOn": "2026-12-18T09:26:35.2038865+00:00",
+            "updatedOn": "2026-12-18T09:26:35.2038865+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -114,6 +141,38 @@
             "text": "Brannen i Karasjok viser seg vanskelig å slukke.  Det har vært røyk i området over lang tid og vil nok vare en tid til.  Lukk ventiler og inntak og ikke ferdes i området slik at du utsettes for røyk sot og askenedfall.",
             "createdOn": "2026-12-17T21:24:23.0877247+00:00",
             "updatedOn": "2026-12-17T21:24:23.0877247+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26b9n0",
+        "district": "Troms Politidistrikt",
+        "districtId": 211,
+        "category": "Brann",
+        "municipality": "Tjeldsund",
+        "area": "Evenskjer",
+        "createdOn": "2026-12-18T09:01:05.560551+00:00",
+        "updatedOn": "2026-12-18T09:17:37.2218622+00:00",
+        "lastMessageOn": "2026-12-18T09:17:32.6526547+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26b9n0-0",
+            "text": "Nødetatene rykker ut på melding om branntilløp i bolig. I følge melder har det tatt fyr i en mikrobølgeovn. Beboer har kommet seg ut og melder at huset er fullt av røyk. Oppdateres da vi har ressurser fremme på stedet.",
+            "createdOn": "2026-12-18T09:01:05.5603514+00:00",
+            "updatedOn": "2026-12-18T09:01:05.6205261+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26b9n0-1",
+            "text": "Brannmannskaper er fremme på stedet og har startet utlufting. Røykutviklingen skyldes svidd mat i en mikrobølgeovn og det har ikke vært noen brann. Ingen sak for politiet.",
+            "createdOn": "2026-12-18T09:17:32.6526547+00:00",
+            "updatedOn": "2026-12-18T09:17:32.6526547+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -249,6 +308,29 @@
         ]
       },
       {
+        "id": "26xwqm",
+        "district": "Sør-Øst Politidistrikt",
+        "districtId": 204,
+        "category": "Ulykke",
+        "municipality": "Larvik",
+        "area": "Lågendalsveien",
+        "createdOn": "2026-12-18T06:40:28.5174333+00:00",
+        "updatedOn": "2026-12-18T09:42:07.7426862+00:00",
+        "lastMessageOn": "2026-12-18T06:40:28.5172367+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26xwqm-0",
+            "text": "Klokken 0715:\n\nPoliti og helse rykker ut etter melding om arbeidsulykke i pukkverket tilhørende NCC i Lågendalen.\n\nDet skal dreie seg om en fallulykke og det er snakk om mindre personskade, pasienten er våken og bevist.\n\nOppdateres.",
+            "createdOn": "2026-12-18T06:40:28.5172367+00:00",
+            "updatedOn": "2026-12-18T06:40:28.5686249+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "26tkrv",
         "district": "Øst Politidistrikt",
         "districtId": 202,
@@ -265,6 +347,38 @@
             "text": "Patrulje måtte rykke ut til melding om ruset person som utagerte i en privatbolig.  Er fremme og har kontroll. Mannen utagerte mot patruljen. På adressen befant deg seg også en kvinne som var svært rusa. Mulig overdose og tilsees av ambulanse.",
             "createdOn": "2026-12-18T05:08:18.9076885+00:00",
             "updatedOn": "2026-12-18T05:08:18.9579435+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26ggr6",
+        "district": "Sør-Øst Politidistrikt",
+        "districtId": 204,
+        "category": "Brann",
+        "municipality": "Tønsberg",
+        "area": "Sykehuset",
+        "createdOn": "2026-12-18T04:49:21.8041714+00:00",
+        "updatedOn": "2026-12-18T09:42:05.493535+00:00",
+        "lastMessageOn": "2026-12-18T05:04:40.3268224+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26ggr6-0",
+            "text": "Kl. 0536 - Nødetater rykker ut etter utløst brannalarm på sykehuset. Det er vektere på stedet som er melder til nødetatene. De har trolig slukket brannen som fremstår å ha oppstått i maskineri i et rom. Det ryker fortsatt fra rommet. Pr. nå er det ikke meldt om at dette vil påvirke pasienter på sykehuset. De to vekterne som meldte fra om brann og startet slukking er sendt til akuttmottaket etter å ha pustet inn røyk.",
+            "createdOn": "2026-12-18T04:49:21.8035417+00:00",
+            "updatedOn": "2026-12-18T04:49:21.8560243+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26ggr6-1",
+            "text": "Brannen er bekreftet slukket, og brannvesenet har startet utlufting.",
+            "createdOn": "2026-12-18T05:04:40.3268224+00:00",
+            "updatedOn": "2026-12-18T05:04:40.3268224+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -3158,89 +3272,26 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "26cwqc",
-        "district": "Trøndelag Politidistrikt",
-        "districtId": 209,
-        "category": "Innbrudd",
-        "municipality": "Trondheim",
-        "area": "Rosenborg",
-        "createdOn": "2026-12-17T07:01:34.5418633+00:00",
-        "updatedOn": "2026-12-17T21:09:59.719064+00:00",
-        "lastMessageOn": "2026-12-17T09:24:11.5879834+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26cwqc-0",
-            "text": "Politiet på stedet i forbindelse med et innbrudd i barnehage. Gjerningsperson har tatt seg inn via et kjellervindu og videre brutt opp en dør.",
-            "createdOn": "2026-12-17T07:01:34.5416556+00:00",
-            "updatedOn": "2026-12-17T07:01:34.5876623+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26cwqc-3",
-            "text": "Gjerningsperson har brutt opp en inngangsdør og tatt seg inn i  et garasjeanlegg, derfra har han gått videre til en barnehage. Det er Ikke stjålet gjenstander fra barnehagen. Patruljen oppretter sak.",
-            "createdOn": "2026-12-17T09:24:11.5879834+00:00",
-            "updatedOn": "2026-12-17T09:24:11.5879834+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26xmdn",
-        "district": "Troms Politidistrikt",
-        "districtId": 211,
-        "category": "Trafikk",
-        "municipality": "Tromsø",
-        "area": "Kvaløysletta",
-        "createdOn": "2026-12-17T09:04:19.931022+00:00",
-        "updatedOn": "2026-12-17T09:04:22.1904797+00:00",
-        "lastMessageOn": "2026-12-17T09:04:19.930829+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26xmdn-0",
-            "text": "Patrulje har gjennomført trafikkontroll i Slettavegen på morgenkvisten. En bilfører ble ilagt forenklet forelegg for kjøring mot enveiskjøring.",
-            "createdOn": "2026-12-17T09:04:19.930829+00:00",
-            "updatedOn": "2026-12-17T09:04:20.0445613+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26mtms",
-        "district": "Sør-Vest Politidistrikt",
-        "districtId": 206,
-        "category": "Skadeverk",
-        "municipality": "Haugesund",
-        "area": "Haugaland Vgs",
-        "createdOn": "2026-12-17T08:46:13.8960052+00:00",
-        "updatedOn": "2026-12-17T08:46:20.2338748+00:00",
-        "lastMessageOn": "2026-12-17T08:46:13.8957751+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26mtms-0",
-            "text": "Kl 0820: melding om skadeverk på Haugaland VGS. Flere ruter er knust. Skadeverket har sannsynligvis skjedd i løpet av natten. Politiet oppretter sak på forholdet.",
-            "createdOn": "2026-12-17T08:46:13.8957751+00:00",
-            "updatedOn": "2026-12-17T08:46:13.9842634+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
+    {
+      "title": "NRK om «Skimmer»-pappaen: – Voksne må la barn være barn",
+      "link": "https://www.vg.no/rampelys/i/dJm7nJ/nrk-om-skimmer-pappaen-voksne-maa-la-barn-vaere-barn?utm_medium=rss",
+      "pubDate": "Fri, 18 Dec 2026 09:30:46 GMT"
+    },
+    {
+      "title": "Real Madrid-stjernen med sjokkbeskjed: – Jeg vil ut",
+      "link": "https://www.vg.no/sport/i/wd8nJM/real-madrid-stjernen-med-sjokkbeskjed-jeg-vil-ut?utm_medium=rss",
+      "pubDate": "Fri, 18 Dec 2026 09:19:42 GMT"
+    },
+    {
+      "title": "Finsk foreldrepar anker overlevering til Finland",
+      "link": "https://www.vg.no/nyheter/i/dJmqe1/finsk-foreldrepar-anker-overlevering-til-lagmannsretten?utm_medium=rss",
+      "pubDate": "Fri, 18 Dec 2026 09:16:45 GMT"
+    },
     {
       "title": "People: Kaia Gerber er blitt singel",
       "link": "https://www.vg.no/rampelys/i/Qrx9aJ/people-kaia-gerber-og-lewis-pullman-har-gaatt-fra-hverandre?utm_medium=rss",
@@ -3325,21 +3376,6 @@
       "title": "Beklager etter skredtragedie: – Vi sviktet",
       "link": "https://www.vg.no/nyheter/i/z0r8v1/etter-skredtragedien-vi-sviktet?utm_medium=rss",
       "pubDate": "Fri, 18 Dec 2026 03:24:39 GMT"
-    },
-    {
-      "title": "86-åring siktet for drap på ektemannen",
-      "link": "https://www.vg.no/nyheter/i/Vx1Gm1/86-aaring-siktet-for-drap-paa-ektemannen?utm_medium=rss",
-      "pubDate": "Fri, 18 Dec 2026 02:30:31 GMT"
-    },
-    {
-      "title": "Ble advart om dårlig vær før dødsstyrten",
-      "link": "https://www.vg.no/nyheter/i/8PBEo2/pilotene-ble-advart-om-daarlig-vaer-foer-doedsstyrten?utm_medium=rss",
-      "pubDate": "Fri, 18 Dec 2026 01:30:10 GMT"
-    },
-    {
-      "title": "Rumer Willis avslører foreldrenes magiske juletriks",
-      "link": "https://www.vg.no/rampelys/i/nLwW5d/rumer-willis-avsloerer-foreldrenes-magiske-juletriks?utm_medium=rss",
-      "pubDate": "Fri, 18 Dec 2026 00:43:49 GMT"
     }
   ],
   "guardian": [
@@ -3447,15 +3483,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-18T08:53:16.504660+00:00"
+      "updated": "2026-12-18T09:48:55.179328+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-18T08:53:17.185551+00:00"
+      "updated": "2026-12-18T09:48:55.592144+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-18T08:53:17.337290+00:00"
+      "updated": "2026-12-18T09:48:55.677908+00:00"
     }
   }
 }
