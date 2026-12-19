@@ -2,40 +2,45 @@
   "police": {
     "messageThreads": [
       {
-        "id": "26xrjp",
-        "district": "Nordland Politidistrikt",
-        "districtId": 210,
+        "id": "265d22",
+        "district": "Troms Politidistrikt",
+        "districtId": 211,
         "category": "Redning",
-        "municipality": "Rana",
-        "area": "Langmoheia",
-        "createdOn": "2026-12-19T03:10:17.7161068+00:00",
-        "updatedOn": "2026-12-19T08:09:05.4302481+00:00",
-        "lastMessageOn": "2026-12-19T08:09:05.4302481+00:00",
+        "municipality": "Tromsø",
+        "area": "Tromsdalen",
+        "createdOn": "2026-12-19T09:04:35.03133+00:00",
+        "updatedOn": "2026-12-19T09:04:35.03133+00:00",
+        "lastMessageOn": "2026-12-19T09:04:35.0311094+00:00",
         "isActive": true,
         "messages": [
           {
-            "id": "26xrjp-0",
-            "text": "Politiet har satt i gang søk etter en mann i 20 årene som er kommet bort fra en fest på Langmoheia.\nPolitiet har kalt ut frivillige ressurser som bidrar i søket.\nBeskrivelse: brunt hår med midtskill, er iført sort dress, sorte pensko.",
-            "createdOn": "2026-12-19T03:10:17.7159104+00:00",
-            "updatedOn": "2026-12-19T03:14:14.0975361+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Edited"
-          },
-          {
-            "id": "26xrjp-1",
-            "text": "Ved observasjon eller informasjon på mannen ta kontakt med politiet på 02800/112.",
-            "createdOn": "2026-12-19T03:13:24.1164495+00:00",
-            "updatedOn": "2026-12-19T03:13:24.1164495+00:00",
+            "id": "265d22-0",
+            "text": "Politiet har sendt ut frivillige til Sherpatrappa i Tromsdalen. En person har behov for assistanse til å kommer seg ned. Det er svært glatt i sherpatrappa. \n\nPolitiet oppfordrer personer som skal gå i trappa om å være godt skodd.",
+            "createdOn": "2026-12-19T09:04:35.0311094+00:00",
+            "updatedOn": "2026-12-19T09:04:35.0774386+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
-          },
+          }
+        ]
+      },
+      {
+        "id": "267dwx",
+        "district": "Innlandet Politidistrikt",
+        "districtId": 203,
+        "category": "Trafikk",
+        "municipality": "Åsnes",
+        "area": "Kaptein Dreyers Veg, Ved Skansen",
+        "createdOn": "2026-12-19T08:28:56.8999897+00:00",
+        "updatedOn": "2026-12-19T08:28:56.8999897+00:00",
+        "lastMessageOn": "2026-12-19T08:28:56.8997615+00:00",
+        "isActive": true,
+        "messages": [
           {
-            "id": "26xrjp-2",
-            "text": "Søket pågår fortsatt for fullt. I den forbindelse ber politiet beboere i området Langmoheia med omegn og ned mot sentrum om å sjekket egen tomt, oppgang, kjeller, uthus og garasjer. Beskrivelse av savnede; 195 cm høy, slank kroppsbygning, blondt hår i midtskill, iført sort dress og pensko.",
-            "createdOn": "2026-12-19T08:09:05.4302481+00:00",
-            "updatedOn": "2026-12-19T08:09:05.4302481+00:00",
+            "id": "267dwx-0",
+            "text": "Politiet har beslaglagt et førerkort etter at en bilfører kjørte av vegen ved Skansen på Gjesåsen i natt. Det er ikke mistanke om personskade, men indikasjoner på ruskjøring. Bilen er berget, og fører har avgitt blåseprøve for bevissikring. Fører oppsøker legevakt selv.",
+            "createdOn": "2026-12-19T08:28:56.8997615+00:00",
+            "updatedOn": "2026-12-19T08:28:56.9483383+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -603,6 +608,79 @@
             "text": "Brannen skal være slukket av de på stedet.",
             "createdOn": "2026-12-18T16:12:47.4425696+00:00",
             "updatedOn": "2026-12-18T16:12:47.4425696+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26l2dh",
+        "district": "Agder Politidistrikt",
+        "districtId": 205,
+        "category": "Trafikk",
+        "municipality": "Kristiansand",
+        "area": "E39, Vesterveien",
+        "createdOn": "2026-12-19T09:03:39.1624675+00:00",
+        "updatedOn": "2026-12-19T09:03:40.9555337+00:00",
+        "lastMessageOn": "2026-12-19T09:03:39.1622484+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26l2dh-0",
+            "text": "UP har hatt promillekontroll ved Samsen. 151 førere er kontrollert, og ingen reaksjoner.",
+            "createdOn": "2026-12-19T09:03:39.1622484+00:00",
+            "updatedOn": "2026-12-19T09:03:39.2507187+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26xrjp",
+        "district": "Nordland Politidistrikt",
+        "districtId": 210,
+        "category": "Redning",
+        "municipality": "Rana",
+        "area": "Langmoheia",
+        "createdOn": "2026-12-19T03:10:17.7161068+00:00",
+        "updatedOn": "2026-12-19T09:03:17.8904711+00:00",
+        "lastMessageOn": "2026-12-19T08:53:46.7549782+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26xrjp-0",
+            "text": "Politiet har satt i gang søk etter en mann i 20 årene som er kommet bort fra en fest på Langmoheia.\nPolitiet har kalt ut frivillige ressurser som bidrar i søket.\nBeskrivelse: brunt hår med midtskill, er iført sort dress, sorte pensko.",
+            "createdOn": "2026-12-19T03:10:17.7159104+00:00",
+            "updatedOn": "2026-12-19T03:14:14.0975361+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Edited"
+          },
+          {
+            "id": "26xrjp-1",
+            "text": "Ved observasjon eller informasjon på mannen ta kontakt med politiet på 02800/112.",
+            "createdOn": "2026-12-19T03:13:24.1164495+00:00",
+            "updatedOn": "2026-12-19T03:13:24.1164495+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26xrjp-2",
+            "text": "Søket pågår fortsatt for fullt. I den forbindelse ber politiet beboere i området Langmoheia med omegn og ned mot sentrum om å sjekket egen tomt, oppgang, kjeller, uthus og garasjer. Beskrivelse av savnede; 195 cm høy, slank kroppsbygning, blondt hår i midtskill, iført sort dress og pensko.",
+            "createdOn": "2026-12-19T08:09:05.4302481+00:00",
+            "updatedOn": "2026-12-19T08:09:05.4302481+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26xrjp-3",
+            "text": "Savnede har kommet til rette i god behold. Takk til publikum som har kommet med gode tips og stor takk til frivillige som har deltatt i søket.",
+            "createdOn": "2026-12-19T08:53:46.7549782+00:00",
+            "updatedOn": "2026-12-19T08:53:46.7549782+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -3095,89 +3173,21 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "2611d7",
-        "district": "Agder Politidistrikt",
-        "districtId": 205,
-        "category": "Trafikk",
-        "municipality": "Arendal",
-        "area": "Stoa",
-        "createdOn": "2026-12-18T14:15:51.7517716+00:00",
-        "updatedOn": "2026-12-18T14:15:58.5863208+00:00",
-        "lastMessageOn": "2026-12-18T14:15:51.7515732+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "2611d7-0",
-            "text": "UP har gjennomført ruskontroll av 41 førere mellom kl. 14 og 15 i dag. Ingen blåste over lovlig verdi.",
-            "createdOn": "2026-12-18T14:15:51.7515732+00:00",
-            "updatedOn": "2026-12-18T14:15:51.7975566+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26bwf0",
-        "district": "Innlandet Politidistrikt",
-        "districtId": 203,
-        "category": "Trafikk",
-        "municipality": "Hamar",
-        "area": "Åker",
-        "createdOn": "2026-12-18T13:37:17.7330513+00:00",
-        "updatedOn": "2026-12-18T14:20:05.9967406+00:00",
-        "lastMessageOn": "2026-12-18T13:37:17.7328492+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26bwf0-0",
-            "text": "En uregistrert bil ble stanset av en patrulje fra UP i 14 tida på RV25 ved Åker gård. Det viste seg at skiltene var   tatt av Statens Vegvesen tidligere på dagen grunnet tekniske mangler på bilen, og at den var ilagt bruksforbud. Føreren kan vente seg et forelegg for forholdet.",
-            "createdOn": "2026-12-18T13:37:17.7328492+00:00",
-            "updatedOn": "2026-12-18T13:37:17.782607+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26jbg0",
-        "district": "Øst Politidistrikt",
-        "districtId": 202,
-        "category": "Ulykke",
-        "municipality": "Nes",
-        "area": "Aurbergmoen",
-        "createdOn": "2026-12-18T12:23:29.6987958+00:00",
-        "updatedOn": "2026-12-18T12:55:20.60272+00:00",
-        "lastMessageOn": "2026-12-18T12:55:18.9068363+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26jbg0-0",
-            "text": "Lastebil kjørt av veien på Aurbergmoen, like ved kommunegrensa. Tungberger er rekvirert, lastebilen blokkerer deler av veien. Ingen personskader. Politiet er på stedet.",
-            "createdOn": "2026-12-18T12:23:29.6985801+00:00",
-            "updatedOn": "2026-12-18T12:23:29.7926961+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26jbg0-2",
-            "text": "Politiet ferdig på stedet. Tungberger på stedet. Berging av bil kan ta tid, opp mot 2 timer. Vurder alternative veier.",
-            "createdOn": "2026-12-18T12:55:18.9068363+00:00",
-            "updatedOn": "2026-12-18T13:00:53.7246105+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Edited"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
+    {
+      "title": "Banker om dataangrep: Garanterer betaling i minst syv døgn",
+      "link": "https://www.vg.no/nyheter/i/0v4WnA/banker-under-dataangrep-garanterer-betaling-i-minst-syv-doegn?utm_medium=rss",
+      "pubDate": "Sat, 19 Dec 2026 09:00:13 GMT"
+    },
+    {
+      "title": "Fikk julegave fra KISS-legende: – Utrolig stas",
+      "link": "https://www.vg.no/rampelys/i/6PkVoL/gene-simmons-sendte-gave-til-stortingspresident-masud-gharahkhani?utm_medium=rss",
+      "pubDate": "Sat, 19 Dec 2026 08:27:47 GMT"
+    },
     {
       "title": "Skien: Mann i 50-årene alvorlig skadet etter arbeidsulykke",
       "link": "https://www.vg.no/nyheter/i/Xo6aRx/skien-mann-alvorlig-skadet-etter-arbeidsulykke?utm_medium=rss",
@@ -3234,7 +3244,7 @@
       "pubDate": "Fri, 18 Dec 2026 22:55:04 GMT"
     },
     {
-      "title": "Mehl hyller Vedum: – Du er heil ved, Trygve",
+      "title": "Mehl hyller Vedum: – Du er hel ved, Trygve",
       "link": "https://www.vg.no/nyheter/i/xJ49np/peikt-paa-etter-vedum-exit-kjekt-aa-bli-nemnt?utm_medium=rss",
       "pubDate": "Fri, 18 Dec 2026 22:46:05 GMT"
     },
@@ -3267,16 +3277,6 @@
       "title": "Telegraph: Hevder tidligere United-spiller Tom Cleverley tar over som RBK-trener",
       "link": "https://www.vg.no/sport/i/0v4r72/telegraph-journalist-tidligere-engelsk-landslagsspiller-paa-vei-til-rosenborg?utm_medium=rss",
       "pubDate": "Fri, 18 Dec 2026 20:15:49 GMT"
-    },
-    {
-      "title": "Alanis Morissette anklages for å eie Gucci-veske full av dop",
-      "link": "https://www.vg.no/rampelys/i/KLpnA6/alanis-morissette-anklages-for-aa-eie-gucci-veske-full-av-narkotika?utm_medium=rss",
-      "pubDate": "Fri, 18 Dec 2026 20:12:55 GMT"
-    },
-    {
-      "title": "Vedum gir seg – disse kan ta over",
-      "link": "https://www.vg.no/nyheter/i/mM1vaE/senterpartiet-bjoern-arild-gram-aapner-opp-for-aa-bli-partileder?utm_medium=rss",
-      "pubDate": "Fri, 18 Dec 2026 18:44:53 GMT"
     }
   ],
   "guardian": [
@@ -3384,15 +3384,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-19T08:24:25.018723+00:00"
+      "updated": "2026-12-19T09:10:44.839107+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-19T08:24:25.747966+00:00"
+      "updated": "2026-12-19T09:10:45.434325+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-19T08:24:25.810031+00:00"
+      "updated": "2026-12-19T09:10:45.525945+00:00"
     }
   }
 }
