@@ -2,6 +2,29 @@
   "police": {
     "messageThreads": [
       {
+        "id": "26jzq1",
+        "district": "Oslo Politidistrikt",
+        "districtId": 201,
+        "category": "Trafikk",
+        "municipality": "Oslo",
+        "area": "Skullerud",
+        "createdOn": "2026-12-19T17:17:50.4164989+00:00",
+        "updatedOn": "2026-12-19T17:17:50.4164989+00:00",
+        "lastMessageOn": "2026-12-19T17:17:50.4162988+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26jzq1-0",
+            "text": "Nødetatene er på E6 utgående før Mortensrud etter et trafikkuhell mellom to biler. Det er store materielle skader, men ingen personskade. Hendelsen fører til kø på stedet.  Bergingsbil er rekvirert og på vei.",
+            "createdOn": "2026-12-19T17:17:50.4162988+00:00",
+            "updatedOn": "2026-12-19T17:17:50.4621386+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "26tqhv",
         "district": "Nordland Politidistrikt",
         "districtId": 210,
@@ -2889,43 +2912,21 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "26sfzg",
-        "district": "Vest Politidistrikt",
-        "districtId": 207,
-        "category": "Ro og orden",
-        "municipality": "Bergen",
-        "area": "Torget",
-        "createdOn": "2026-12-19T00:05:45.2606313+00:00",
-        "updatedOn": "2026-12-19T00:20:13.4967858+00:00",
-        "lastMessageOn": "2026-12-19T00:20:11.5767477+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26sfzg-0",
-            "text": "Kl 0057 meldt om hissig person på utested. \nVaktene på utestedet har påført vedkommende håndjern.\nVi er fremme og i kontakt med partene.",
-            "createdOn": "2026-12-19T00:05:45.2604097+00:00",
-            "updatedOn": "2026-12-19T00:05:45.3065642+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26sfzg-1",
-            "text": "Ingen personskade, ingen vold utøvd.\n\nEn mann blir bortvist fra Bergen sentrum frem til i morgen kl 0800.",
-            "createdOn": "2026-12-19T00:20:11.5767477+00:00",
-            "updatedOn": "2026-12-19T00:20:11.5767477+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
+    {
+      "title": "Nerdrums forsvarer: Kritisk til identifisering i pressen",
+      "link": "https://www.vg.no/nyheter/i/9BEXv9/odd-nerdrum-siktet-for-seksuelle-overgrep?utm_medium=rss",
+      "pubDate": "Sat, 19 Dec 2026 17:35:08 GMT"
+    },
+    {
+      "title": "Skaper reaksjoner: – Bisarr",
+      "link": "https://tv.vg.no/video/421811/skaper-reaksjoner-bisarr?utm_medium=rss",
+      "pubDate": "Sat, 19 Dec 2026 17:17:55 GMT"
+    },
     {
       "title": "Haaland-dobbel sikret sliteseier: – Umulig å forsvare seg mot",
       "link": "https://www.vg.no/sport/i/2v3baa/premier-league-manchester-city-hull-21?utm_medium=rss",
@@ -2937,7 +2938,7 @@
       "pubDate": "Sat, 19 Dec 2026 16:40:15 GMT"
     },
     {
-      "title": "Dårlig nyheter for juleværet – regn i vente",
+      "title": "Dårlige nyheter for juleværet – regn i vente",
       "link": "https://www.vg.no/nyheter/i/xJ4VjG/spoeker-for-hvit-jul-for-mange-regn-i-vente?utm_medium=rss",
       "pubDate": "Sat, 19 Dec 2026 16:21:03 GMT"
     },
@@ -2977,7 +2978,7 @@
       "pubDate": "Sat, 19 Dec 2026 12:23:18 GMT"
     },
     {
-      "title": "Redningsaksjon i Sherpatrappa i Tromsø: Advarer folk mot å gå ned",
+      "title": "Fortsatt folk i Sherpatrappa – Røde Kors på vei opp igjen",
       "link": "https://www.vg.no/nyheter/i/0v4gz6/flere-personer-har-skadet-seg-opp-sherpatrappa-i-tromsoe?utm_medium=rss",
       "pubDate": "Sat, 19 Dec 2026 11:37:19 GMT"
     },
@@ -3015,16 +3016,6 @@
       "title": "Skien: Mann i 50-årene alvorlig skadet etter arbeidsulykke",
       "link": "https://www.vg.no/nyheter/i/Xo6aRx/skien-mann-alvorlig-skadet-etter-arbeidsulykke?utm_medium=rss",
       "pubDate": "Sat, 19 Dec 2026 07:26:03 GMT"
-    },
-    {
-      "title": "Solberg og Anaheim i nytt NHL-tap mot Minnesota",
-      "link": "https://www.vg.no/sport/i/r8WVzR/nhl-stian-solberg-fikk-to-skudd-paa-maal-tapte-23-mot-minnesota?utm_medium=rss",
-      "pubDate": "Sat, 19 Dec 2026 07:23:04 GMT"
-    },
-    {
-      "title": "Martin Ødegaard: – Det er fort meg som har fått flest slag i trynet",
-      "link": "https://www.vg.no/sport/i/z0gK9v/martin-oedegaard-i-vg-intervju?utm_medium=rss",
-      "pubDate": "Sat, 19 Dec 2026 06:45:57 GMT"
     }
   ],
   "guardian": [
@@ -3132,15 +3123,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-19T17:15:13.643697+00:00"
+      "updated": "2026-12-19T17:47:57.226797+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-19T17:15:14.134306+00:00"
+      "updated": "2026-12-19T17:47:57.720442+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-19T17:15:14.208146+00:00"
+      "updated": "2026-12-19T17:47:57.884627+00:00"
     }
   }
 }
