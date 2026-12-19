@@ -2,6 +2,84 @@
   "police": {
     "messageThreads": [
       {
+        "id": "26mhwt",
+        "district": "Trøndelag Politidistrikt",
+        "districtId": 209,
+        "category": "Ro og orden",
+        "municipality": "Trondheim",
+        "area": "Nordre Gate",
+        "createdOn": "2026-12-19T03:30:54.1376396+00:00",
+        "updatedOn": "2026-12-19T03:30:54.1376396+00:00",
+        "lastMessageOn": "2026-12-19T03:30:54.1374398+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26mhwt-0",
+            "text": "Klokken 0119 fikk politiet melding om ei svært beruset kvinne i Trondheim sentrum. Hun ble beskrevet som \"fotlaus\". Politiet fikk etter kort tid kontroll på ei jente i slutten av tenårene og kjørte henne hjem.",
+            "createdOn": "2026-12-19T03:30:54.1374398+00:00",
+            "updatedOn": "2026-12-19T03:30:54.1845063+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26xrjp",
+        "district": "Nordland Politidistrikt",
+        "districtId": 210,
+        "category": "Redning",
+        "municipality": "Rana",
+        "area": "Langmoheia",
+        "createdOn": "2026-12-19T03:10:17.7161068+00:00",
+        "updatedOn": "2026-12-19T03:13:24.1164495+00:00",
+        "lastMessageOn": "2026-12-19T03:13:24.1164495+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26xrjp-0",
+            "text": "Politiet har satt i gang søk etter en mann i 20 årene som er kommet bort fra en fest på Langmoheia.\nPolitiet har kalt ut frivillige ressurser som bidrar i søket.\nBeskrivelse: brunt hår med midtskill, er iført sort dress, sorte pensko.",
+            "createdOn": "2026-12-19T03:10:17.7159104+00:00",
+            "updatedOn": "2026-12-19T03:14:14.0975361+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Edited"
+          },
+          {
+            "id": "26xrjp-1",
+            "text": "Ved observasjon eller informasjon på mannen ta kontakt med politiet på 02800/112.",
+            "createdOn": "2026-12-19T03:13:24.1164495+00:00",
+            "updatedOn": "2026-12-19T03:13:24.1164495+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "268vj8",
+        "district": "Trøndelag Politidistrikt",
+        "districtId": 209,
+        "category": "Ro og orden",
+        "municipality": "Trondheim",
+        "area": "Sentrum",
+        "createdOn": "2026-12-19T03:10:47.0557145+00:00",
+        "updatedOn": "2026-12-19T03:10:47.0557145+00:00",
+        "lastMessageOn": "2026-12-19T03:10:47.0554949+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "268vj8-0",
+            "text": "Klokken 0020 fikk politiet melding fra vektere på et utested i Trondheim om en beruset mann som nektet å forlate stedet. Han var kranglete og forlot stedet rett før like før politiet kom. Ca. 50 minutter senere kom mannen tilbake og var ufin mot vekterne. Igjen forsvant han like før politiet kom. Klokkene 0107 fikk politiet ny melding om en person som var hissig, denne gangen på et annet utested ikke så langt unna.. Når politiet kom hadde den hissige mannen forlatt stedet. Dette var trolig det samme personene. Det kom ikke noe flere meldinger om personen.",
+            "createdOn": "2026-12-19T03:10:47.0554949+00:00",
+            "updatedOn": "2026-12-19T03:10:47.1159595+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "26knj2",
         "district": "Finnmark Politidistrikt",
         "districtId": 212,
@@ -3176,102 +3254,6 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "269fkm",
-        "district": "Troms Politidistrikt",
-        "districtId": 211,
-        "category": "Ro og orden",
-        "municipality": "Tromsø",
-        "area": "Bjerkaker",
-        "createdOn": "2026-12-18T11:05:02.455108+00:00",
-        "updatedOn": "2026-12-18T11:22:30.4636672+00:00",
-        "lastMessageOn": "2026-12-18T11:22:29.0999822+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "269fkm-0",
-            "text": "Politiet rykker ut etter melding om en utagerende person ved Extra på Bjerkaker. Oppdateres da vi har ressurs på stedet.",
-            "createdOn": "2026-12-18T11:05:02.4548992+00:00",
-            "updatedOn": "2026-12-18T11:05:02.5015328+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "269fkm-1",
-            "text": "Politiet har tatt kontroll på en mann i 30 årene som har utøvd vold mot en ansatt ved Extra Bjerkaker. Mannen hadde stjålet alkohol etter at han først ble nektet å kjøpe alkohol pga. sin beruselsesgrad. Den ansatte er ikke skadet. Sak opprettes.",
-            "createdOn": "2026-12-18T11:22:29.0999822+00:00",
-            "updatedOn": "2026-12-18T11:22:29.0999822+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26crjf",
-        "district": "Møre og Romsdal Politidistrikt",
-        "districtId": 208,
-        "category": "Trafikk",
-        "municipality": "Molde",
-        "area": "",
-        "createdOn": "2026-12-18T11:16:55.5642055+00:00",
-        "updatedOn": "2026-12-18T15:37:56.3068189+00:00",
-        "lastMessageOn": "2026-12-18T11:16:55.5640107+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26crjf-0",
-            "text": "Fører av personbil mistenkes for kjøring i påvirket tilstand. Tatt med for prøvetaking. Sak opprettes. Førerkortbeslag.",
-            "createdOn": "2026-12-18T11:16:55.5640107+00:00",
-            "updatedOn": "2026-12-18T11:16:55.6185008+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26z9k0",
-        "district": "Nordland Politidistrikt",
-        "districtId": 210,
-        "category": "Brann",
-        "municipality": "Brønnøy",
-        "area": "Biskopholmen",
-        "createdOn": "2026-12-18T10:35:33.0982194+00:00",
-        "updatedOn": "2026-12-18T11:13:14.7510154+00:00",
-        "lastMessageOn": "2026-12-18T11:13:12.0322275+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26z9k0-0",
-            "text": "Melding om røykutvikling i bygning. Nødetater rykker ut.",
-            "createdOn": "2026-12-18T10:35:33.0980207+00:00",
-            "updatedOn": "2026-12-18T10:35:33.1674793+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26z9k0-2",
-            "text": "Skal være brann i en produksjonslinje i en bedrift. De ansatte blir evakuert. Noen skal ha pustet inn røyk. Brannvesenet starter slukkeinnsats.",
-            "createdOn": "2026-12-18T10:45:08.9911812+00:00",
-            "updatedOn": "2026-12-18T10:45:41.246265+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Edited"
-          },
-          {
-            "id": "26z9k0-3",
-            "text": "Brannen er slukket. En person har fått behandling på stedet, etter å ha pustet inn røyk. Politiet gjør undersøkelser på stedet og oppretter sak.",
-            "createdOn": "2026-12-18T11:13:12.0322275+00:00",
-            "updatedOn": "2026-12-18T11:13:12.0322275+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
@@ -3483,15 +3465,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-19T03:00:07.009079+00:00"
+      "updated": "2026-12-19T03:42:16.583369+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-19T03:00:07.534845+00:00"
+      "updated": "2026-12-19T03:42:17.151939+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-19T03:00:07.636583+00:00"
+      "updated": "2026-12-19T03:42:17.298906+00:00"
     }
   }
 }
