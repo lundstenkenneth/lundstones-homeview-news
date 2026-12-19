@@ -2,6 +2,38 @@
   "police": {
     "messageThreads": [
       {
+        "id": "26knj2",
+        "district": "Finnmark Politidistrikt",
+        "districtId": 212,
+        "category": "Ro og orden",
+        "municipality": "Karasjok",
+        "area": "",
+        "createdOn": "2026-12-19T02:57:34.9389332+00:00",
+        "updatedOn": "2026-12-19T03:45:05.7202154+00:00",
+        "lastMessageOn": "2026-12-19T03:45:05.7202154+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26knj2-0",
+            "text": " Det lå en person på bakken da Politiet kom til stedet i Karasjok sentrum. Han skal ha slått til en person forut, og sparket til en jente da patruljen ankom. Han er påsatt håndjern og satt i cellebilen.",
+            "createdOn": "2026-12-19T02:57:34.9386858+00:00",
+            "updatedOn": "2026-12-19T02:57:34.9854164+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26knj2-1",
+            "text": "Settes i arrest til han blir edru.",
+            "createdOn": "2026-12-19T03:45:05.7202154+00:00",
+            "updatedOn": "2026-12-19T03:45:05.7202154+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "26mhwt",
         "district": "Trøndelag Politidistrikt",
         "districtId": 209,
@@ -73,29 +105,6 @@
             "text": "Klokken 0020 fikk politiet melding fra vektere på et utested i Trondheim om en beruset mann som nektet å forlate stedet. Han var kranglete og forlot stedet rett før like før politiet kom. Ca. 50 minutter senere kom mannen tilbake og var ufin mot vekterne. Igjen forsvant han like før politiet kom. Klokkene 0107 fikk politiet ny melding om en person som var hissig, denne gangen på et annet utested ikke så langt unna.. Når politiet kom hadde den hissige mannen forlatt stedet. Dette var trolig det samme personene. Det kom ikke noe flere meldinger om personen.",
             "createdOn": "2026-12-19T03:10:47.0554949+00:00",
             "updatedOn": "2026-12-19T03:10:47.1159595+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26knj2",
-        "district": "Finnmark Politidistrikt",
-        "districtId": 212,
-        "category": "Ro og orden",
-        "municipality": "Karasjok",
-        "area": "",
-        "createdOn": "2026-12-19T02:57:34.9389332+00:00",
-        "updatedOn": "2026-12-19T02:57:34.9389332+00:00",
-        "lastMessageOn": "2026-12-19T02:57:34.9386858+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26knj2-0",
-            "text": " Det lå en person på bakken da Politiet kom til stedet i Karasjok sentrum. Han skal ha slått til en person forut, og sparket til en jente da patruljen ankom. Han er påsatt håndjern og satt i cellebilen.",
-            "createdOn": "2026-12-19T02:57:34.9386858+00:00",
-            "updatedOn": "2026-12-19T02:57:34.9854164+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -599,6 +608,52 @@
             "text": "Brannen skal være slukket av de på stedet.",
             "createdOn": "2026-12-18T16:12:47.4425696+00:00",
             "updatedOn": "2026-12-18T16:12:47.4425696+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26b4h2",
+        "district": "Agder Politidistrikt",
+        "districtId": 205,
+        "category": "Voldshendelse",
+        "municipality": "Arendal",
+        "area": "Sentrum",
+        "createdOn": "2026-12-19T04:05:37.154994+00:00",
+        "updatedOn": "2026-12-19T04:15:12.6295155+00:00",
+        "lastMessageOn": "2026-12-19T04:05:37.1547983+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26b4h2-0",
+            "text": "Kl 02:48 kom det inn melding fra AMK om at det hadde vært slagsmål på et serveringssted. Det ble meldt om at en person var skadet. Politiet og ambulanse dro til stedet. En mann var blitt utsatt for vold og ble tatt med i ambulanse for videre undersøkelser, skadeomfanget er ikke kjent. Gjerningspersonen var ikke på stedet. Politiet lette etter han, uten resultat. Politiet har sikret video av hendelsen. Sak opprettet.",
+            "createdOn": "2026-12-19T04:05:37.1547983+00:00",
+            "updatedOn": "2026-12-19T04:05:37.2006724+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "261hhx",
+        "district": "Agder Politidistrikt",
+        "districtId": 205,
+        "category": "Ro og orden",
+        "municipality": "Kristiansand",
+        "area": "Sentrum",
+        "createdOn": "2026-12-19T03:48:56.4331409+00:00",
+        "updatedOn": "2026-12-19T03:48:58.6698653+00:00",
+        "lastMessageOn": "2026-12-19T03:48:56.4329378+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "261hhx-0",
+            "text": "Kl 01:43 ble en mann bortvist av politiet fra sentrum grunnet aggressiv oppførsel ovenfor vektere. Ca kl 0200 kom personen tilbake og ble da tatt kontroll på av politiet. Han ble kjørt arrest og ble etter hvert besluttet pågrepet da han kom med hatefulle ytringer mot polititjenesteperson.",
+            "createdOn": "2026-12-19T03:48:56.4329378+00:00",
+            "updatedOn": "2026-12-19T03:48:56.4806411+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -3154,111 +3209,21 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "26njk7",
-        "district": "Nordland Politidistrikt",
-        "districtId": 210,
-        "category": "Brann",
-        "municipality": "Bodø",
-        "area": "Tverlandet",
-        "createdOn": "2026-12-18T11:06:22.3478113+00:00",
-        "updatedOn": "2026-12-18T11:39:52.701387+00:00",
-        "lastMessageOn": "2026-12-18T11:39:51.7753763+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26njk7-0",
-            "text": "Nødetater rykker ut etter melding om brann / røykutvikling i kasserolle.",
-            "createdOn": "2026-12-18T11:06:22.3461998+00:00",
-            "updatedOn": "2026-12-18T11:06:22.3945131+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26njk7-1",
-            "text": "Noe røyk i det aktuelle rommet, men ingen brann. Hendelsen har skjedd på Tverlandet skole.",
-            "createdOn": "2026-12-18T11:21:06.8210432+00:00",
-            "updatedOn": "2026-12-18T11:21:06.8210432+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26njk7-2",
-            "text": "Ingen personer har kommet til skade.",
-            "createdOn": "2026-12-18T11:21:26.3786896+00:00",
-            "updatedOn": "2026-12-18T11:21:26.3786896+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26njk7-3",
-            "text": "Politiet har gjort undersøkelser, avhørt vitner på stedet og oppretter sak.",
-            "createdOn": "2026-12-18T11:39:51.7753763+00:00",
-            "updatedOn": "2026-12-18T11:39:51.7753763+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "2663lv",
-        "district": "Sør-Øst Politidistrikt",
-        "districtId": 204,
-        "category": "Trafikk",
-        "municipality": "Hjartdal",
-        "area": "Saulandsvegen / Hanfoss",
-        "createdOn": "2026-12-18T10:16:05.3109436+00:00",
-        "updatedOn": "2026-12-18T11:23:40.7357321+00:00",
-        "lastMessageOn": "2026-12-18T11:23:36.886448+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "2663lv-0",
-            "text": "Klokken 1109:\n\nNødetatene rykker ut etter melding om trafikkulykke på E134 Saulandsvegen.\n\nDet skal være front mot frontulykke, to kjøretøy og tre personer.\n\nFremstår ikke som alvorlig personskade, men det er store materielle skader på bilene og E134 er fysisk stengt i begge retninger.\n\nVTS er varslet.\n\nBilberger er varslet og vil sette retningen.",
-            "createdOn": "2026-12-18T10:16:05.3105601+00:00",
-            "updatedOn": "2026-12-18T10:16:05.3611888+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "2663lv-1",
-            "text": "Klokken 1123:\n\nPolitiet er fremme på stedet, melder om tre personer som er involvert og de klager over smerter i brystregionen.\n\nMeldes om snøvær og til dels glatt veibane.\n\nOppdateres.",
-            "createdOn": "2026-12-18T10:31:24.7031808+00:00",
-            "updatedOn": "2026-12-18T10:31:24.7031808+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "2663lv-2",
-            "text": "Klokken 1145:\n\nPolitiet åpner et felt forbi ulykkesstedet og dirigerer trafikken forbi manuelt.",
-            "createdOn": "2026-12-18T10:45:39.4415318+00:00",
-            "updatedOn": "2026-12-18T10:45:39.4415318+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "2663lv-3",
-            "text": "Klokken 1218: \n\nBilberger er på stedet og veien åpner straks for normal trafikk.\n\nDe involverte blir kjørt til legevakt for ytterligere sjekk.\n\nPolitiet oppretter sak på forholdet.",
-            "createdOn": "2026-12-18T11:23:36.886448+00:00",
-            "updatedOn": "2026-12-18T11:23:36.886448+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
+    {
+      "title": "Spiste sitt siste måltid tre ganger",
+      "link": "https://www.vg.no/nyheter/i/GPQ5Qq/spiste-sitt-siste-maaltid-tre-ganger?utm_medium=rss",
+      "pubDate": "Sat, 19 Dec 2026 04:12:45 GMT"
+    },
+    {
+      "title": "Hafslund fant samme årsak til to fjernvarmelekkasjer i Oslo",
+      "link": "https://www.vg.no/nyheter/i/Qrxam8/hafslund-fant-samme-aarsak-til-to-fjernvarmelekkasjer-i-oslo?utm_medium=rss",
+      "pubDate": "Sat, 19 Dec 2026 03:40:32 GMT"
+    },
     {
       "title": "Ny DNA-tvil i JonBenét-saken",
       "link": "https://www.vg.no/rampelys/i/pMp9pj/ny-dna-tvil-i-jonbenet-saken?utm_medium=rss",
@@ -3348,16 +3313,6 @@
       "title": "Vedum gir seg som partileder: – På tide å gi stafettpinnen videre",
       "link": "https://www.vg.no/nyheter/i/4Ezrxg/nrk-vedum-gir-seg-som-partileder?utm_medium=rss",
       "pubDate": "Fri, 18 Dec 2026 17:55:54 GMT"
-    },
-    {
-      "title": "Julebord: Maten som imponerer",
-      "link": "https://www.godt.no/inspirasjon/julebord?utm_medium=rss",
-      "pubDate": "Fri, 18 Dec 2026 17:41:39 GMT"
-    },
-    {
-      "title": "Minst to lastebiler har veltet om bord på ferje",
-      "link": "https://www.vg.no/nyheter/i/xJ49en/lastebil-har-veltet-ombord-paa-ferje?utm_medium=rss",
-      "pubDate": "Fri, 18 Dec 2026 17:26:07 GMT"
     }
   ],
   "guardian": [
@@ -3465,15 +3420,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-19T03:42:16.583369+00:00"
+      "updated": "2026-12-19T04:25:35.484821+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-19T03:42:17.151939+00:00"
+      "updated": "2026-12-19T04:25:36.400587+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-19T03:42:17.298906+00:00"
+      "updated": "2026-12-19T04:25:36.463041+00:00"
     }
   }
 }
