@@ -2,29 +2,6 @@
   "police": {
     "messageThreads": [
       {
-        "id": "26qdqj",
-        "district": "Trøndelag Politidistrikt",
-        "districtId": 209,
-        "category": "Tyveri",
-        "municipality": "Trondheim",
-        "area": "Julemarkedet Sentrum",
-        "createdOn": "2026-12-19T15:41:34.7724974+00:00",
-        "updatedOn": "2026-12-19T15:41:34.7724974+00:00",
-        "lastMessageOn": "2026-12-19T15:41:34.772302+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26qdqj-0",
-            "text": "Vekter melder at de har tatt ei dame for å stjele fra ulike boder på julemarkedet i Trondheim. Politiet er på vei for å kontrollere vedkommende.",
-            "createdOn": "2026-12-19T15:41:34.772302+00:00",
-            "updatedOn": "2026-12-19T15:41:34.83353+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
         "id": "26b902",
         "district": "Trøndelag Politidistrikt",
         "districtId": 209,
@@ -32,8 +9,8 @@
         "municipality": "Orkland",
         "area": "Fv. 710 Ved Oldervika",
         "createdOn": "2026-12-19T15:38:49.7905924+00:00",
-        "updatedOn": "2026-12-19T15:38:49.7905924+00:00",
-        "lastMessageOn": "2026-12-19T15:38:49.7903945+00:00",
+        "updatedOn": "2026-12-19T16:33:23.5363194+00:00",
+        "lastMessageOn": "2026-12-19T16:33:23.5363194+00:00",
         "isActive": true,
         "messages": [
           {
@@ -44,26 +21,108 @@
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
+          },
+          {
+            "id": "26b902-1",
+            "text": "Tre personer er involvert i ulykken, og noen av disse er skadet. Begge bilene har fått store materielle skader og må berges. På bakgrunn av undersøkelser på stedet har politiet mistanke om at den ene bilen har kommet over i motgående kjørefelt. Førerkortet til denne føreren er beslaglagt. Ett kjørefelt er stengt i påvente av bilberging.",
+            "createdOn": "2026-12-19T16:33:23.5363194+00:00",
+            "updatedOn": "2026-12-19T16:33:23.5363194+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
           }
         ]
       },
       {
-        "id": "2660h9",
-        "district": "Trøndelag Politidistrikt",
-        "districtId": 209,
-        "category": "Trafikk",
-        "municipality": "Oppdal",
-        "area": "E6",
-        "createdOn": "2026-12-19T15:36:06.3337198+00:00",
-        "updatedOn": "2026-12-19T15:36:06.3337198+00:00",
-        "lastMessageOn": "2026-12-19T15:36:06.3335189+00:00",
+        "id": "26ks12",
+        "district": "Sør-Vest Politidistrikt",
+        "districtId": 206,
+        "category": "Ulykke",
+        "municipality": "Sirdal",
+        "area": "",
+        "createdOn": "2026-12-19T15:08:52.3948512+00:00",
+        "updatedOn": "2026-12-19T16:29:56.0598658+00:00",
+        "lastMessageOn": "2026-12-19T16:29:56.0598658+00:00",
         "isActive": true,
         "messages": [
           {
-            "id": "2660h9-0",
-            "text": "Melding om en trafikkulykke på E6 sør for Oppdal. Mottatt kl 1618. En personbil har kjørt av veien i en sving og havnet i en skråning utenfor veibanen. Fører var alene i bilen og skal være uskadd. Bilberging er bestilt, og trafikken passerer som normalt. Politiet rykker ikke ut til hendelsen.",
-            "createdOn": "2026-12-19T15:36:06.3335189+00:00",
-            "updatedOn": "2026-12-19T15:36:06.3799282+00:00",
+            "id": "26ks12-0",
+            "text": "Nødetatene rykker ut til melding om en arbeidsulykke i Sirdal. Oppdateres.",
+            "createdOn": "2026-12-19T15:08:52.3946578+00:00",
+            "updatedOn": "2026-12-19T15:08:52.4458604+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26ks12-2",
+            "text": "Ambulanse er fremme på stedet. Helse informerer om at en person er blitt fraktet til legesenteret. Det er enda ukjent hva som har skjedd i forbindelse med ulykken. Politiet vil gjøre videre undersøkelser når vi kommer frem.",
+            "createdOn": "2026-12-19T16:08:07.274266+00:00",
+            "updatedOn": "2026-12-19T16:08:07.274266+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26ks12-3",
+            "text": "Politiet er på stedet. Patruljen melder om at en person har skadet hånda si i forbindelse med arbeid som ble utført i skiheisen på Tjørhomfjellet. Sak opprettet.",
+            "createdOn": "2026-12-19T16:29:56.0598658+00:00",
+            "updatedOn": "2026-12-19T16:29:56.0598658+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26fmxr",
+        "district": "Sør-Øst Politidistrikt",
+        "districtId": 204,
+        "category": "Trafikk",
+        "municipality": "Larvik",
+        "area": "Lågendalsveien",
+        "createdOn": "2026-12-19T16:27:26.7395337+00:00",
+        "updatedOn": "2026-12-19T16:27:26.7395337+00:00",
+        "lastMessageOn": "2026-12-19T16:27:26.7393335+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26fmxr-0",
+            "text": "Melding om bil som har kjørt ut av veien, ned en skråning og ut på et jordet. Det er kun en person involvert i ulykken. Fører av bil en en mann i 70 årene. Fremstår uskadd. Mindre materielle skader og ingen skade på annen eiendom. Politiet og ambulansen er på stedet. Bilberger er bestilt.",
+            "createdOn": "2026-12-19T16:27:26.7393335+00:00",
+            "updatedOn": "2026-12-19T16:27:26.78794+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26qdqj",
+        "district": "Trøndelag Politidistrikt",
+        "districtId": 209,
+        "category": "Tyveri",
+        "municipality": "Trondheim",
+        "area": "Julemarkedet Sentrum",
+        "createdOn": "2026-12-19T15:41:34.7724974+00:00",
+        "updatedOn": "2026-12-19T16:02:36.4311118+00:00",
+        "lastMessageOn": "2026-12-19T16:02:36.4311118+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26qdqj-0",
+            "text": "Vekter melder at de har tatt ei dame for å stjele fra ulike boder på julemarkedet i Trondheim. Politiet er på vei for å kontrollere vedkommende.",
+            "createdOn": "2026-12-19T15:41:34.772302+00:00",
+            "updatedOn": "2026-12-19T15:41:34.83353+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26qdqj-2",
+            "text": "Kvinnen i 60-årene har erkjent å ha stjålet varer fra flere boder på julemarkedet, også tidligere i desember. Politiet blir med kvinnen til hennes bopel for å hente ytterligere tyvegods. Forholdene blir anmeldt, og kvinnen har fått pålegg om å holde seg unna julemarkedet frem til det avsluttes 21. desember.",
+            "createdOn": "2026-12-19T16:02:36.4311118+00:00",
+            "updatedOn": "2026-12-19T16:02:36.4311118+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -87,29 +146,6 @@
             "text": "Politiet har rykket ut til en elektrobedrift på Gomalandet som har hatt innbrudd.  Sak opprettes.",
             "createdOn": "2026-12-19T15:28:11.8455443+00:00",
             "updatedOn": "2026-12-19T15:28:11.8929863+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26ks12",
-        "district": "Sør-Vest Politidistrikt",
-        "districtId": 206,
-        "category": "Ulykke",
-        "municipality": "Sirdal",
-        "area": "",
-        "createdOn": "2026-12-19T15:08:52.3948512+00:00",
-        "updatedOn": "2026-12-19T15:08:52.3948512+00:00",
-        "lastMessageOn": "2026-12-19T15:08:52.3946578+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26ks12-0",
-            "text": "Nødetatene rykker ut til melding om en arbeidsulykke i Sirdal. Oppdateres.",
-            "createdOn": "2026-12-19T15:08:52.3946578+00:00",
-            "updatedOn": "2026-12-19T15:08:52.4458604+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -325,6 +361,61 @@
             "text": "En overstadig beruset person har vært bortvist fra bysentrum frem til kl. 0800 etter ordensforstyrrelse.  Vedkommende dukket opp igjen og ble innbrakt og innsatt i arrest.  Der blir han frem til han blir edru.  Han anmeldes for å ha brutt pålegget han hadde fått. Sak opprettes.",
             "createdOn": "2026-12-19T01:46:41.7029111+00:00",
             "updatedOn": "2026-12-19T01:46:41.7493283+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "262h9m",
+        "district": "Øst Politidistrikt",
+        "districtId": 202,
+        "category": "Ro og orden",
+        "municipality": "Indre Østfold",
+        "area": "",
+        "createdOn": "2026-12-19T16:18:48.8113246+00:00",
+        "updatedOn": "2026-12-19T16:34:46.8276816+00:00",
+        "lastMessageOn": "2026-12-19T16:30:14.4649219+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "262h9m-0",
+            "text": "Vi er på Askimtorget etter melding om en uoverensstemmelse inne på senteret. Litt uklart hva som har skjedd, men vi undersøker.",
+            "createdOn": "2026-12-19T16:18:48.8111134+00:00",
+            "updatedOn": "2026-12-19T16:18:48.9037592+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "262h9m-2",
+            "text": "En person er utsatt for vold. Vi oppretter sak på kroppskrenkelse.",
+            "createdOn": "2026-12-19T16:30:14.4649219+00:00",
+            "updatedOn": "2026-12-19T16:30:14.4649219+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "2660h9",
+        "district": "Trøndelag Politidistrikt",
+        "districtId": 209,
+        "category": "Trafikk",
+        "municipality": "Oppdal",
+        "area": "E6",
+        "createdOn": "2026-12-19T15:36:06.3337198+00:00",
+        "updatedOn": "2026-12-19T15:55:23.9002381+00:00",
+        "lastMessageOn": "2026-12-19T15:36:06.3335189+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "2660h9-0",
+            "text": "Melding om en trafikkulykke på E6 sør for Oppdal. Mottatt kl 1618. En personbil har kjørt av veien i en sving og havnet i en skråning utenfor veibanen. Fører var alene i bilen og skal være uskadd. Bilberging er bestilt, og trafikken passerer som normalt. Politiet rykker ikke ut til hendelsen.",
+            "createdOn": "2026-12-19T15:36:06.3335189+00:00",
+            "updatedOn": "2026-12-19T15:36:06.3799282+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -2821,57 +2912,16 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "264jx1",
-        "district": "Nordland Politidistrikt",
-        "districtId": 210,
-        "category": "Ro og orden",
-        "municipality": "Flakstad",
-        "area": "Napp",
-        "createdOn": "2026-12-19T00:06:05.4180834+00:00",
-        "updatedOn": "2026-12-19T00:32:01.2116555+00:00",
-        "lastMessageOn": "2026-12-19T00:06:05.4178695+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "264jx1-0",
-            "text": "En person bortvist fra en privat adresse på Napp etter at personen har gjort noe skadeverk inne på adressen.\nPålegget gitt fram til kl 1000 søndag.\nAnmeldes for skadeverk.",
-            "createdOn": "2026-12-19T00:06:05.4178695+00:00",
-            "updatedOn": "2026-12-19T00:06:05.4978583+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "2616z8",
-        "district": "Sør-Øst Politidistrikt",
-        "districtId": 204,
-        "category": "Brann",
-        "municipality": "Tønsberg",
-        "area": "Mcdonalds Tønsberg",
-        "createdOn": "2026-12-18T23:52:10.3793064+00:00",
-        "updatedOn": "2026-12-19T00:59:01.5109346+00:00",
-        "lastMessageOn": "2026-12-18T23:52:10.3790943+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "2616z8-0",
-            "text": "Kl. 00:28 Nødetatene rykket ut til brann i en frityrgryte på Mcdonalds i Nedre Langgate. Ansatte og kunder ble evakuert ut, og brannvesenet slukket brannen med pulverapparat. Ingen personer ble skadet som følge av brannen.",
-            "createdOn": "2026-12-18T23:52:10.3790943+00:00",
-            "updatedOn": "2026-12-19T00:21:27.3768863+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Edited"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
+    {
+      "title": "Dårlig nyheter for juleværet – regn i vente",
+      "link": "https://www.vg.no/nyheter/i/xJ4VjG/spoeker-for-hvit-jul-for-mange-regn-i-vente?utm_medium=rss",
+      "pubDate": "Sat, 19 Dec 2026 16:21:03 GMT"
+    },
     {
       "title": "Insisterte på å bruke sin egen rumpe",
       "link": "https://www.vg.no/rampelys/i/7P5618/axel-boeyum-insisterte-paa-aa-bruke-sin-egen-rumpe-i-rinnan?utm_medium=rss",
@@ -2966,11 +3016,6 @@
       "title": "Spiste sitt siste måltid tre ganger",
       "link": "https://www.vg.no/nyheter/i/GPQ5Qq/spiste-sitt-siste-maaltid-tre-ganger?utm_medium=rss",
       "pubDate": "Sat, 19 Dec 2026 04:12:45 GMT"
-    },
-    {
-      "title": "Hafslund fant samme årsak til to fjernvarmelekkasjer i Oslo",
-      "link": "https://www.vg.no/nyheter/i/Qrxam8/hafslund-fant-samme-aarsak-til-to-fjernvarmelekkasjer-i-oslo?utm_medium=rss",
-      "pubDate": "Sat, 19 Dec 2026 03:40:32 GMT"
     }
   ],
   "guardian": [
@@ -3000,7 +3045,7 @@
       "pubDate": "Tue, 15 Dec 2026 05:00:12 GMT"
     },
     {
-      "title": "Rio beaches zero-tolerance operation ’targeting Black and poor people’",
+      "title": "Rio beaches’ zero-tolerance operation ’targeting Black and poor people’",
       "link": "https://www.theguardian.com/world/2026/dec/19/rio-beaches-zero-tolerance-operation-targeting-black-and-poor-people",
       "pubDate": "Sat, 19 Dec 2026 11:00:36 GMT"
     },
@@ -3078,15 +3123,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-19T15:52:16.348010+00:00"
+      "updated": "2026-12-19T16:39:00.493541+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-19T15:52:17.027703+00:00"
+      "updated": "2026-12-19T16:39:01.077919+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-19T15:52:17.088198+00:00"
+      "updated": "2026-12-19T16:39:01.135588+00:00"
     }
   }
 }
