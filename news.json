@@ -9,8 +9,8 @@
         "municipality": "Eidsvoll",
         "area": "Andelva",
         "createdOn": "2026-12-19T06:50:56.8676407+00:00",
-        "updatedOn": "2026-12-19T06:50:56.8676407+00:00",
-        "lastMessageOn": "2026-12-19T06:50:56.8674438+00:00",
+        "updatedOn": "2026-12-19T07:26:59.0719486+00:00",
+        "lastMessageOn": "2026-12-19T07:26:59.0719486+00:00",
         "isActive": true,
         "messages": [
           {
@@ -18,6 +18,38 @@
             "text": "E6 sydgående ved påkjøringen fra Andelva rasteplass, en personbil som har kjørt i autovernet. Ikke meldt om personskade, men store materielle skader. Nødetatene er på stedet.\nBilberging er bestilt. Trafikken kan passere ulykken med redusert hastighet.",
             "createdOn": "2026-12-19T06:50:56.8674438+00:00",
             "updatedOn": "2026-12-19T06:50:56.9142673+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "264pf2-1",
+            "text": "Bilfører kontrollerte av helsepersonell - er uskadd. Veldig glatt på rasteplassen og i påkjøringsrampen. Entreprenør på stedet for å strø.",
+            "createdOn": "2026-12-19T07:26:59.0719486+00:00",
+            "updatedOn": "2026-12-19T07:26:59.0719486+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26hsfp",
+        "district": "Sør-Øst Politidistrikt",
+        "districtId": 204,
+        "category": "Ulykke",
+        "municipality": "Skien",
+        "area": "",
+        "createdOn": "2026-12-19T07:23:40.1024764+00:00",
+        "updatedOn": "2026-12-19T07:23:40.1024764+00:00",
+        "lastMessageOn": "2026-12-19T07:23:40.1022348+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26hsfp-0",
+            "text": "Politiet har rykket ut til melding om en arbeidsulykke i nærheten av Skien Havneterminal. En mann i 50-årene er påkjørt av en truck og er betegnet som alvorlig skadd. Pasienten blir kjørt til sykehus med ambulanse. Politiet tar avhør og gjør undersøkelser på stedet.",
+            "createdOn": "2026-12-19T07:23:40.1022348+00:00",
+            "updatedOn": "2026-12-19T07:23:40.1510035+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -3123,61 +3155,21 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "26g1h7",
-        "district": "Agder Politidistrikt",
-        "districtId": 205,
-        "category": "Trafikk",
-        "municipality": "Vennesla",
-        "area": "",
-        "createdOn": "2026-12-18T11:38:04.5540802+00:00",
-        "updatedOn": "2026-12-18T12:27:52.2421657+00:00",
-        "lastMessageOn": "2026-12-18T12:27:03.4262514+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26g1h7-0",
-            "text": "Nødetatene er på vei til stedet etter melding om en søppelbil som har kjørt ut og ligger i grøften. Ukjent skadeomfang.",
-            "createdOn": "2026-12-18T11:38:04.5538807+00:00",
-            "updatedOn": "2026-12-18T11:38:04.603421+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26g1h7-2",
-            "text": "Brannvesenet er fremme på stedet og i kontakt med fører  av søppelbilen. Vedkommende er ute av bilen og oppegående.",
-            "createdOn": "2026-12-18T11:44:19.9134368+00:00",
-            "updatedOn": "2026-12-18T11:44:19.9134368+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26g1h7-3",
-            "text": "Nødetatene er fremme på stedet. Fører har skade i en hånd, og blir undersøkt av helse. Det er glatt på stedet.",
-            "createdOn": "2026-12-18T11:55:48.4187222+00:00",
-            "updatedOn": "2026-12-18T11:55:48.4187222+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26g1h7-4",
-            "text": "Søppelbilen har sklidd av veien og rullet rundt. Den ble stående på et jordet. Fører tas med av ambulansen for videre sjekk. Eier sørger for berging av kjøretøyet. Nødetatene er ferdige på stedet. Ingen politisak.",
-            "createdOn": "2026-12-18T12:27:03.4262514+00:00",
-            "updatedOn": "2026-12-18T12:27:50.7195826+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Edited"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
+    {
+      "title": "Skien: Mann alvorlig skadet etter arbeidsulykke",
+      "link": "https://www.vg.no/nyheter/i/Xo6aRx/skien-mann-alvorlig-skadet-etter-arbeidsulykke?utm_medium=rss",
+      "pubDate": "Sat, 19 Dec 2026 07:26:03 GMT"
+    },
+    {
+      "title": "Solberg og Anaheim i nytt NHL-tap mot Minnesota",
+      "link": "https://www.vg.no/sport/i/r8WVzR/nhl-stian-solberg-fikk-to-skudd-paa-maal-tapte-23-mot-minnesota?utm_medium=rss",
+      "pubDate": "Sat, 19 Dec 2026 07:23:04 GMT"
+    },
     {
       "title": "Martin Ødegaard: – Det er fort meg som har fått flest slag i trynet",
       "link": "https://www.vg.no/sport/i/z0gK9v/martin-oedegaard-i-vg-intervju?utm_medium=rss",
@@ -3267,16 +3259,6 @@
       "title": "Vedum gir seg – disse kan ta over",
       "link": "https://www.vg.no/nyheter/i/mM1vaE/senterpartiet-bjoern-arild-gram-aapner-opp-for-aa-bli-partileder?utm_medium=rss",
       "pubDate": "Fri, 18 Dec 2026 18:44:53 GMT"
-    },
-    {
-      "title": "Støre takker Vedum: – Har grunn til å være stolt",
-      "link": "https://www.vg.no/nyheter/i/53nrwX/stoere-takker-vedum?utm_medium=rss",
-      "pubDate": "Fri, 18 Dec 2026 18:25:50 GMT"
-    },
-    {
-      "title": "Til EM-finalen etter 32 år: – Voldsomt imponert",
-      "link": "https://www.vg.no/sport/i/qOR3Og/tyskland-til-em-finalen-etter-32-aar-voldsomt-imponert?utm_medium=rss",
-      "pubDate": "Fri, 18 Dec 2026 18:17:22 GMT"
     }
   ],
   "guardian": [
@@ -3308,7 +3290,7 @@
     {
       "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
       "link": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
-      "pubDate": "Sat, 19 Dec 2026 05:08:46 GMT"
+      "pubDate": "Sat, 19 Dec 2026 06:49:56 GMT"
     },
     {
       "title": "Geneviève Bujold, star of Anne of the Thousand Days and Coma, dies aged 84",
@@ -3384,15 +3366,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-19T06:51:11.651480+00:00"
+      "updated": "2026-12-19T07:37:21.216495+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-19T06:51:12.288770+00:00"
+      "updated": "2026-12-19T07:37:21.697034+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-19T06:51:12.307937+00:00"
+      "updated": "2026-12-19T07:37:21.757242+00:00"
     }
   }
 }
