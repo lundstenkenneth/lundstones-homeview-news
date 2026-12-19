@@ -2,61 +2,6 @@
   "police": {
     "messageThreads": [
       {
-        "id": "26rvw3",
-        "district": "Sør-Øst Politidistrikt",
-        "districtId": 204,
-        "category": "Brann",
-        "municipality": "Hol",
-        "area": "Mogrendvegen",
-        "createdOn": "2026-12-19T21:30:30.440771+00:00",
-        "updatedOn": "2026-12-19T21:30:30.440771+00:00",
-        "lastMessageOn": "2026-12-19T21:30:30.4405624+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26rvw3-0",
-            "text": "Melding om brann i en container med restavfall. Brannvesenet har vært på stedet og slukket brannen. Det er ingen andre skader på stedet. Kun brent avfall i en stålcontainer. Ukjent brannårsak. Patruljen oppretter sak.",
-            "createdOn": "2026-12-19T21:30:30.4405624+00:00",
-            "updatedOn": "2026-12-19T21:30:30.4949261+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26drxh",
-        "district": "Agder Politidistrikt",
-        "districtId": 205,
-        "category": "Trafikk",
-        "municipality": "Froland",
-        "area": "Osedalen",
-        "createdOn": "2026-12-19T20:43:02.4559263+00:00",
-        "updatedOn": "2026-12-19T20:50:10.2372266+00:00",
-        "lastMessageOn": "2026-12-19T20:50:10.2372266+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26drxh-0",
-            "text": "Melding om bil som har kjørt i autovernet på Fv 3720, Jomåsveien, ved Osedalen. Det er ikke meldt om alvorlig personskade. Politi og ambulanse er på vei til stedet.",
-            "createdOn": "2026-12-19T20:43:02.4557257+00:00",
-            "updatedOn": "2026-12-19T20:43:02.5029207+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26drxh-1",
-            "text": "Det var tre personer i bilen. Samtlige blir sjekket av ambulansepersonell. Det jobbes med  flytte bilen ut av veibanen.",
-            "createdOn": "2026-12-19T20:50:10.2372266+00:00",
-            "updatedOn": "2026-12-19T20:50:10.2372266+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
         "id": "26w095",
         "district": "Nordland Politidistrikt",
         "districtId": 210,
@@ -228,6 +173,138 @@
             "text": "Begge bilene fjernet av bergingsbil. Vegen åpnet for normal ferdsel. Vi er ferdig med våre undersøkelser og oppretter sak. Vi ønsker ikke si noe om hendelsesforløp enda, og det er for tidlig å uttale seg mer om kjønn, alder og  skadegrad på de innvolverte.",
             "createdOn": "2026-12-19T04:43:53.1184745+00:00",
             "updatedOn": "2026-12-19T04:43:53.1184745+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26drxh",
+        "district": "Agder Politidistrikt",
+        "districtId": 205,
+        "category": "Trafikk",
+        "municipality": "Froland",
+        "area": "Osedalen",
+        "createdOn": "2026-12-19T20:43:02.4559263+00:00",
+        "updatedOn": "2026-12-19T21:43:09.1499278+00:00",
+        "lastMessageOn": "2026-12-19T21:43:03.8622621+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26drxh-0",
+            "text": "Melding om bil som har kjørt i autovernet på Fv 3720, Jomåsveien, ved Osedalen. Det er ikke meldt om alvorlig personskade. Politi og ambulanse er på vei til stedet.",
+            "createdOn": "2026-12-19T20:43:02.4557257+00:00",
+            "updatedOn": "2026-12-19T20:43:02.5029207+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26drxh-1",
+            "text": "Det var tre personer i bilen. Samtlige blir sjekket av ambulansepersonell. Det jobbes med  flytte bilen ut av veibanen.",
+            "createdOn": "2026-12-19T20:50:10.2372266+00:00",
+            "updatedOn": "2026-12-19T20:50:10.2372266+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26drxh-2",
+            "text": "Kl 2200: De involverte er undersøkt av helse, alle er uskadd. Politiet avslutter på stedet.",
+            "createdOn": "2026-12-19T21:43:03.8622621+00:00",
+            "updatedOn": "2026-12-19T21:43:03.8622621+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26bz3h",
+        "district": "Sør-Øst Politidistrikt",
+        "districtId": 204,
+        "category": "Andre hendelser",
+        "municipality": "Larvik",
+        "area": "Tanumveien",
+        "createdOn": "2026-12-19T18:42:55.2764728+00:00",
+        "updatedOn": "2026-12-19T21:41:43.5934547+00:00",
+        "lastMessageOn": "2026-12-19T21:41:24.0865806+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26bz3h-0",
+            "text": "Kl. 19:28 - Melding om en tankbil i Tanumveien som skal fylle på en propantank privat adresse. Brannvesenet som er på stedet og informerer om at det er lekkasje fra overluftsventil som  ligger under bakkenivå. Patruljen på stedet evakuerer beboere på de nærmeste boligene.",
+            "createdOn": "2026-12-19T18:42:55.2762772+00:00",
+            "updatedOn": "2026-12-19T18:42:55.3747644+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26bz3h-1",
+            "text": "Brannvesenet mener lekkasjen er begrenset. Det skal ikke være fare for boliger i nærheten. Det er pr. nå en sikkerhetsavstand på 50 meter.",
+            "createdOn": "2026-12-19T18:51:42.647074+00:00",
+            "updatedOn": "2026-12-19T18:51:42.647074+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26bz3h-2",
+            "text": "Brannvesenet har tatt nye målinger på stedet som viser lavere konsentrasjon av gass. Det er besluttet at evakuerte kan returnere til egen bolig og at man kan bevege seg innenfor området.",
+            "createdOn": "2026-12-19T18:59:22.6593302+00:00",
+            "updatedOn": "2026-12-19T18:59:22.6593302+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26bz3h-3",
+            "text": "Det er fortsatt noe lekkasje fra tanken som ligger under bakkenivå. Det lyktes ikke å stanse lekkasjen helt, og det kommer til å sive små mengder med gass ut fra tanken til denne er tom.",
+            "createdOn": "2026-12-19T19:16:47.9334814+00:00",
+            "updatedOn": "2026-12-19T19:16:47.9334814+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26bz3h-4",
+            "text": "På grunn av at det vil fortsette å sive gass ut fra tanken til den er tom, så vil nærmeste adresse være evakuert frem til i morgen. Området sperres av og brannvesenet kommer til å foreta nye målinger i morgen.",
+            "createdOn": "2026-12-19T19:19:57.4860019+00:00",
+            "updatedOn": "2026-12-19T19:19:57.4860019+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26bz3h-7",
+            "text": "Brannvesenet melder at de har fått tak i en  tekniker som har fått stengt lekkasjen på stedet. Samtlige evakuerte har nå fått melding om at de kan flytte tilbake til egen bolig.",
+            "createdOn": "2026-12-19T21:41:24.0865806+00:00",
+            "updatedOn": "2026-12-19T21:41:24.0865806+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26rvw3",
+        "district": "Sør-Øst Politidistrikt",
+        "districtId": 204,
+        "category": "Brann",
+        "municipality": "Hol",
+        "area": "Mogrendvegen",
+        "createdOn": "2026-12-19T21:30:30.440771+00:00",
+        "updatedOn": "2026-12-19T21:41:49.8023509+00:00",
+        "lastMessageOn": "2026-12-19T21:30:30.4405624+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26rvw3-0",
+            "text": "Melding om brann i en container med restavfall. Brannvesenet har vært på stedet og slukket brannen. Det er ingen andre skader på stedet. Kun brent avfall i en stålcontainer. Ukjent brannårsak. Patruljen oppretter sak.",
+            "createdOn": "2026-12-19T21:30:30.4405624+00:00",
+            "updatedOn": "2026-12-19T21:30:30.4949261+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -428,65 +505,6 @@
             "text": "Det er rolig i området nå og vi avslutter vår tilstedeværelse. Det blir opprettet én sak på kroppskrenkelse.",
             "createdOn": "2026-12-19T20:26:17.2633559+00:00",
             "updatedOn": "2026-12-19T20:26:17.2633559+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26bz3h",
-        "district": "Sør-Øst Politidistrikt",
-        "districtId": 204,
-        "category": "Andre hendelser",
-        "municipality": "Larvik",
-        "area": "Tanumveien",
-        "createdOn": "2026-12-19T18:42:55.2764728+00:00",
-        "updatedOn": "2026-12-19T20:36:32.9804015+00:00",
-        "lastMessageOn": "2026-12-19T19:19:57.4860019+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26bz3h-0",
-            "text": "Kl. 19:28 - Melding om en tankbil i Tanumveien som skal fylle på en propantank privat adresse. Brannvesenet som er på stedet og informerer om at det er lekkasje fra overluftsventil som  ligger under bakkenivå. Patruljen på stedet evakuerer beboere på de nærmeste boligene.",
-            "createdOn": "2026-12-19T18:42:55.2762772+00:00",
-            "updatedOn": "2026-12-19T18:42:55.3747644+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26bz3h-1",
-            "text": "Brannvesenet mener lekkasjen er begrenset. Det skal ikke være fare for boliger i nærheten. Det er pr. nå en sikkerhetsavstand på 50 meter.",
-            "createdOn": "2026-12-19T18:51:42.647074+00:00",
-            "updatedOn": "2026-12-19T18:51:42.647074+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26bz3h-2",
-            "text": "Brannvesenet har tatt nye målinger på stedet som viser lavere konsentrasjon av gass. Det er besluttet at evakuerte kan returnere til egen bolig og at man kan bevege seg innenfor området.",
-            "createdOn": "2026-12-19T18:59:22.6593302+00:00",
-            "updatedOn": "2026-12-19T18:59:22.6593302+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26bz3h-3",
-            "text": "Det er fortsatt noe lekkasje fra tanken som ligger under bakkenivå. Det lyktes ikke å stanse lekkasjen helt, og det kommer til å sive små mengder med gass ut fra tanken til denne er tom.",
-            "createdOn": "2026-12-19T19:16:47.9334814+00:00",
-            "updatedOn": "2026-12-19T19:16:47.9334814+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26bz3h-4",
-            "text": "På grunn av at det vil fortsette å sive gass ut fra tanken til den er tom, så vil nærmeste adresse være evakuert frem til i morgen. Området sperres av og brannvesenet kommer til å foreta nye målinger i morgen.",
-            "createdOn": "2026-12-19T19:19:57.4860019+00:00",
-            "updatedOn": "2026-12-19T19:19:57.4860019+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -3249,15 +3267,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-19T21:32:45.318936+00:00"
+      "updated": "2026-12-19T22:02:17.850118+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-19T21:32:45.824622+00:00"
+      "updated": "2026-12-19T22:02:18.413989+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-19T21:32:45.960843+00:00"
+      "updated": "2026-12-19T22:02:18.589668+00:00"
     }
   }
 }
