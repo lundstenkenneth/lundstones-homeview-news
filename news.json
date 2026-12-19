@@ -25,29 +25,6 @@
         ]
       },
       {
-        "id": "26gh29",
-        "district": "Sør-Vest Politidistrikt",
-        "districtId": 206,
-        "category": "Ulykke",
-        "municipality": "Tysvær",
-        "area": "Nes",
-        "createdOn": "2026-12-19T14:05:25.2057534+00:00",
-        "updatedOn": "2026-12-19T14:05:25.2057534+00:00",
-        "lastMessageOn": "2026-12-19T14:05:25.2055563+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26gh29-0",
-            "text": "Politiet er på vei til et skogsområde langs Nesvegen etter melding om arbeidsulykke i forbindelse med felling av tre/vedlikehold. En person har fått et tre over seg og skadet foten. Pasienten er løs og luftambulansen vil snart lande i området. Pasient har vært besvisst hele tiden.",
-            "createdOn": "2026-12-19T14:05:25.2055563+00:00",
-            "updatedOn": "2026-12-19T14:05:25.2512521+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
         "id": "26p490",
         "district": "Trøndelag Politidistrikt",
         "districtId": 209,
@@ -123,47 +100,6 @@
             "text": "Veien er ryddet og åpnet.\nSak opprettes og førerkort er tatt i beslag.",
             "createdOn": "2026-12-19T13:38:16.6483147+00:00",
             "updatedOn": "2026-12-19T13:38:16.6483147+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26v9xr",
-        "district": "Innlandet Politidistrikt",
-        "districtId": 203,
-        "category": "Trafikk",
-        "municipality": "Elverum",
-        "area": "Rv 25 Ørbekken / Flishøgda",
-        "createdOn": "2026-12-19T10:05:02.860173+00:00",
-        "updatedOn": "2026-12-19T11:09:46.0336229+00:00",
-        "lastMessageOn": "2026-12-19T11:09:46.0336229+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26v9xr-0",
-            "text": "kl. 10.58: Melding om trafikkulykke på RV25 i området Ørbekken / Flishøgda. Skal være to biler og flere personer involvert. Nødetatene er på veg til stedet.",
-            "createdOn": "2026-12-19T10:05:02.8599635+00:00",
-            "updatedOn": "2026-12-19T10:05:02.9069007+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26v9xr-2",
-            "text": "Nødetatene er på stedet. Det er snakk om en møteulykke hvor et kjøretøy har kommet over i feil kjørebane og truffet et motgående. Det er totalt ni personer involvert. Alle er uskadd. Trafikken går vekselvis forbi. Det er svært krevende kjøreforhold på stedet.",
-            "createdOn": "2026-12-19T10:34:40.0833188+00:00",
-            "updatedOn": "2026-12-19T10:34:40.0833188+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26v9xr-3",
-            "text": "Nødetatene avslutter på stedet. bilene blir berget. Det opprettes sak på forholdet.",
-            "createdOn": "2026-12-19T11:09:46.0336229+00:00",
-            "updatedOn": "2026-12-19T11:09:46.0336229+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -455,6 +391,61 @@
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "265p2h",
+        "district": "Sør-Øst Politidistrikt",
+        "districtId": 204,
+        "category": "Trafikk",
+        "municipality": "Horten",
+        "area": "Falkenstensveien",
+        "createdOn": "2026-12-19T15:03:57.6926919+00:00",
+        "updatedOn": "2026-12-19T15:05:17.1147524+00:00",
+        "lastMessageOn": "2026-12-19T15:03:57.6925047+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "265p2h-0",
+            "text": "UP har gjennomført en trafikkontroll på stedet. Det er skrevet ut fire forenklede forelegg for fart. Høyeste hastighet ble målt til 73 km/t i 60-sonen. Det ble opprettet en anmeldelse for fart da fører ikke var villig til å vedta et forenklet forelegg.",
+            "createdOn": "2026-12-19T15:03:57.6925047+00:00",
+            "updatedOn": "2026-12-19T15:03:57.7401077+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26gh29",
+        "district": "Sør-Vest Politidistrikt",
+        "districtId": 206,
+        "category": "Ulykke",
+        "municipality": "Tysvær",
+        "area": "Nes",
+        "createdOn": "2026-12-19T14:05:25.2057534+00:00",
+        "updatedOn": "2026-12-19T14:54:19.9958067+00:00",
+        "lastMessageOn": "2026-12-19T14:41:03.9865845+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26gh29-0",
+            "text": "Politiet er på vei til et skogsområde langs Nesvegen etter melding om arbeidsulykke i forbindelse med felling av tre/vedlikehold. En person har fått et tre over seg og skadet foten. Pasienten er løs og luftambulansen vil snart lande i området. Pasient har vært besvisst hele tiden.",
+            "createdOn": "2026-12-19T14:05:25.2055563+00:00",
+            "updatedOn": "2026-12-19T14:05:25.2512521+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26gh29-1",
+            "text": "Nødetatene er på stedet. En person er ivaretatt av helse og luftambulansen frakter vedkommende videre til sykehus. Det er muligens snakk om bruddskader i fot. Politiet oppretter sak.",
+            "createdOn": "2026-12-19T14:41:03.9865845+00:00",
+            "updatedOn": "2026-12-19T14:50:41.3573949+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Edited"
           }
         ]
       },
@@ -1037,6 +1028,47 @@
             "text": "Europris i Opsahlåsveien - ca kl. 1015 kjørte en bil mot veggen til butikken. Sammenstøtet gjorde at det falt varer ut av butikkhyller på den aktuelle veggen. Det ble synlige \"bulker\" i veggplatene hvor bilen traff. Bilen kjørte fra stedet uten at fører gav seg til kjenne.\nPolitiet har søkt etter bilen uten funn. Vitner bes ringe politiet på 02800. \nButikken vil selv anmelde forholdet.",
             "createdOn": "2026-12-19T11:22:29.6655317+00:00",
             "updatedOn": "2026-12-19T11:22:29.7130367+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26v9xr",
+        "district": "Innlandet Politidistrikt",
+        "districtId": 203,
+        "category": "Trafikk",
+        "municipality": "Elverum",
+        "area": "Rv 25 Ørbekken / Flishøgda",
+        "createdOn": "2026-12-19T10:05:02.860173+00:00",
+        "updatedOn": "2026-12-19T14:43:32.7071662+00:00",
+        "lastMessageOn": "2026-12-19T11:09:46.0336229+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26v9xr-0",
+            "text": "kl. 10.58: Melding om trafikkulykke på RV25 i området Ørbekken / Flishøgda. Skal være to biler og flere personer involvert. Nødetatene er på veg til stedet.",
+            "createdOn": "2026-12-19T10:05:02.8599635+00:00",
+            "updatedOn": "2026-12-19T10:05:02.9069007+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26v9xr-2",
+            "text": "Nødetatene er på stedet. Det er snakk om en møteulykke hvor et kjøretøy har kommet over i feil kjørebane og truffet et motgående. Det er totalt ni personer involvert. Alle er uskadd. Trafikken går vekselvis forbi. Det er svært krevende kjøreforhold på stedet.",
+            "createdOn": "2026-12-19T10:34:40.0833188+00:00",
+            "updatedOn": "2026-12-19T10:34:40.0833188+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26v9xr-3",
+            "text": "Nødetatene avslutter på stedet. bilene blir berget. Det opprettes sak på forholdet.",
+            "createdOn": "2026-12-19T11:09:46.0336229+00:00",
+            "updatedOn": "2026-12-19T11:09:46.0336229+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -2871,47 +2903,6 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "26v80w",
-        "district": "Agder Politidistrikt",
-        "districtId": 205,
-        "category": "Ro og orden",
-        "municipality": "Kristiansand",
-        "area": "Vågsbygd",
-        "createdOn": "2026-12-18T21:15:44.3218104+00:00",
-        "updatedOn": "2026-12-18T22:02:31.882764+00:00",
-        "lastMessageOn": "2026-12-18T22:02:26.9294074+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26v80w-0",
-            "text": "Politiet er på vei til Lumber etter melding om slagsmål mellom flere ungdommer.",
-            "createdOn": "2026-12-18T21:15:44.3215967+00:00",
-            "updatedOn": "2026-12-18T21:15:44.4367419+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26v80w-1",
-            "text": "Slagsmålet har opphørt og flere av de involverte har dratt fra stedet. Politiet er på stedet og snakker med noen av de involverte og vitner til hendelsen.",
-            "createdOn": "2026-12-18T21:18:31.3119084+00:00",
-            "updatedOn": "2026-12-18T21:18:31.3119084+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26v80w-2",
-            "text": "Politiet har vært i kontakt med to av de involverte. De øvrige hadde dratt fra stedet. De to sa at de hadde blitt utsatt for vold av noen andre. En av dem fikk en skade i leppen. De vurderer å anmelde forholdet.",
-            "createdOn": "2026-12-18T22:02:26.9294074+00:00",
-            "updatedOn": "2026-12-18T22:02:26.9294074+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
@@ -3095,6 +3086,11 @@
       "pubDate": "Fri, 18 Dec 2026 11:00:06 GMT"
     },
     {
+      "title": "NHS to trial ‘game-changing’ treatment for alcohol dependence",
+      "link": "https://www.theguardian.com/society/2026/dec/19/nhs-to-trial-game-changing-treatment-for-alcohol-dependence",
+      "pubDate": "Sat, 19 Dec 2026 15:00:40 GMT"
+    },
+    {
       "title": "Joe and Lauren have jobs waiting in Australia. But thanks to visa go-slow, they’re stuck in immigration limbo",
       "link": "https://www.theguardian.com/australia-news/2026/dec/20/australia-uk-working-holiday-visa-rules-delays-processing-time-backpackers-albanese-labor-immigration",
       "pubDate": "Sat, 19 Dec 2026 14:00:38 GMT"
@@ -3113,25 +3109,20 @@
       "title": "Alan Jones can travel freely during months-long wait for verdict in indecent assault case, court hears",
       "link": "https://www.theguardian.com/australia-news/2026/dec/18/alan-jones-trial-travel-verdict-indecent-assault-case-ntwnfb",
       "pubDate": "Fri, 18 Dec 2026 08:30:13 GMT"
-    },
-    {
-      "title": "Victorian Liberal MP alleged to have groomed teenager sent on leave",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/18/victorian-liberal-mp-grooming-allegations-teenager-police-investigation-ntwnfb",
-      "pubDate": "Fri, 18 Dec 2026 08:18:30 GMT"
     }
   ],
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-19T14:35:42.720791+00:00"
+      "updated": "2026-12-19T15:08:10.813687+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-19T14:35:43.117940+00:00"
+      "updated": "2026-12-19T15:08:11.272200+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-19T14:35:43.226450+00:00"
+      "updated": "2026-12-19T15:08:11.367341+00:00"
     }
   }
 }
