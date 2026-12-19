@@ -2,6 +2,29 @@
   "police": {
     "messageThreads": [
       {
+        "id": "26skgh",
+        "district": "Trøndelag Politidistrikt",
+        "districtId": 209,
+        "category": "Trafikk",
+        "municipality": "Ørland",
+        "area": "Brekstad",
+        "createdOn": "2026-12-19T05:33:23.5792613+00:00",
+        "updatedOn": "2026-12-19T05:33:23.5792613+00:00",
+        "lastMessageOn": "2026-12-19T05:33:23.5790705+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26skgh-0",
+            "text": "Klokken 0039 ble en fører kontrollert på Brekstad. Han blåste til over lovlig verdig. Politiet oppretter sak. Mannen fikk sitt førerkort beslaglagt.",
+            "createdOn": "2026-12-19T05:33:23.5790705+00:00",
+            "updatedOn": "2026-12-19T05:33:23.6267964+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "261cg8",
         "district": "Trøndelag Politidistrikt",
         "districtId": 209,
@@ -640,6 +663,38 @@
             "text": "Brannen skal være slukket av de på stedet.",
             "createdOn": "2026-12-18T16:12:47.4425696+00:00",
             "updatedOn": "2026-12-18T16:12:47.4425696+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26fggw",
+        "district": "Oslo Politidistrikt",
+        "districtId": 201,
+        "category": "Trafikk",
+        "municipality": "Oslo",
+        "area": "Ring 3 Vest, Hovin",
+        "createdOn": "2026-12-19T05:16:27.2195059+00:00",
+        "updatedOn": "2026-12-19T05:38:40.7819136+00:00",
+        "lastMessageOn": "2026-12-19T05:38:37.0358333+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26fggw-0",
+            "text": "På ring 3 vestgående retning på høyde med Hovin fikk vi melding om en forlatt bil midt i veibanen. Opptak fra overvåkningskamera viser at bilen kom kjørende i høy hastighet før den mistet kontrollen i en kurve og kolliderte med autovernet før en person forlot bilen til fots. En patrulje har nå kontroll på en person som knytter seg til kjøringen. Vedkommende fremstår uskadd og bilberging er på vei. Vi undersøker omstendighetene.",
+            "createdOn": "2026-12-19T05:16:27.2193134+00:00",
+            "updatedOn": "2026-12-19T05:16:27.3534915+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26fggw-1",
+            "text": "Bilen er berget og det er fri ferdsel på stedet. Vi mistenker at inhalering av lystgass kan være en medvirkende årsak til kollisjonen. Politiet oppretter sak.",
+            "createdOn": "2026-12-19T05:38:37.0358333+00:00",
+            "updatedOn": "2026-12-19T05:38:37.0358333+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -3118,70 +3173,6 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "26t4hv",
-        "district": "Sør-Øst Politidistrikt",
-        "districtId": 204,
-        "category": "Brann",
-        "municipality": "Sandefjord",
-        "area": "Stokkeveien",
-        "createdOn": "2026-12-18T11:58:01.3776304+00:00",
-        "updatedOn": "2026-12-18T12:14:43.6432758+00:00",
-        "lastMessageOn": "2026-12-18T12:12:16.312579+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26t4hv-0",
-            "text": "Klokken 1254:\n\nNødetatene rykker ut på en avstandsmelding om mulig brann.\n\nFremstår udramatisk, brannvesenet kjører frem sammen med politi for en kontroll.",
-            "createdOn": "2026-12-18T11:58:01.3774124+00:00",
-            "updatedOn": "2026-12-18T11:58:01.4413299+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26t4hv-1",
-            "text": "Klokken 1311:\n\nBrannvesenet har sjekket dette og det dreide seg om lys fra varmelamper i veksthus, ingen brann.\n\nBrann og politi avslutter på stedet.",
-            "createdOn": "2026-12-18T12:12:16.312579+00:00",
-            "updatedOn": "2026-12-18T12:12:16.312579+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26sqmf",
-        "district": "Oslo Politidistrikt",
-        "districtId": 201,
-        "category": "Voldshendelse",
-        "municipality": "Oslo",
-        "area": "Lindeberg",
-        "createdOn": "2026-12-18T10:02:15.1315561+00:00",
-        "updatedOn": "2026-12-18T12:02:57.8911211+00:00",
-        "lastMessageOn": "2026-12-18T12:02:48.7392785+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26sqmf-0",
-            "text": "Vi er på Lindeberg skole etter en melding om at en elev skal ha blitt rispet med kniv. Vi er i samtale med eleven og skolen. Vi har patruljer i søk etter gjerningsperson. Det per nå intet som tyder på at andre er skadet eller i fare på noen måte. Vi har godt med enheter på stedet og i området for å ivareta situasjonen. Fornærmede beskrives som lettere skadet.",
-            "createdOn": "2026-12-18T10:02:15.1311371+00:00",
-            "updatedOn": "2026-12-18T10:04:36.7256762+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Edited"
-          },
-          {
-            "id": "26sqmf-2",
-            "text": "Vi har tatt avhør av fornærmede og jobbet med å sikre oss spor. Per nå er ingen pågrepet i saken. Vi vil fortsette etterforskningen med mål om å få pågrepet den eller de som har gjort dette. Vi opplever samarbeidet med skolen som meget godt.",
-            "createdOn": "2026-12-18T12:02:48.7392785+00:00",
-            "updatedOn": "2026-12-18T12:02:48.7392785+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
@@ -3315,14 +3306,14 @@
       "pubDate": "Tue, 15 Dec 2026 05:00:12 GMT"
     },
     {
+      "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
+      "link": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
+      "pubDate": "Sat, 19 Dec 2026 05:08:46 GMT"
+    },
+    {
       "title": "Geneviève Bujold, star of Anne of the Thousand Days and Coma, dies aged 84",
       "link": "https://www.theguardian.com/film/2026/dec/18/genevieve-bujold-dead",
       "pubDate": "Fri, 18 Dec 2026 20:48:02 GMT"
-    },
-    {
-      "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
-      "link": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
-      "pubDate": "Fri, 18 Dec 2026 19:23:13 GMT"
     },
     {
       "title": "Canada’s top court cites racial profiling in forbidding arbitrary police stops",
@@ -3393,15 +3384,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-19T05:10:41.430478+00:00"
+      "updated": "2026-12-19T05:54:31.685992+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-19T05:10:42.156897+00:00"
+      "updated": "2026-12-19T05:54:32.213114+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-19T05:10:42.234723+00:00"
+      "updated": "2026-12-19T05:54:32.431884+00:00"
     }
   }
 }
