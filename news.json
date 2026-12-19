@@ -2,6 +2,29 @@
   "police": {
     "messageThreads": [
       {
+        "id": "26tqhv",
+        "district": "Nordland Politidistrikt",
+        "districtId": 210,
+        "category": "Brann",
+        "municipality": "Lødingen",
+        "area": "Erikstadveien",
+        "createdOn": "2026-12-19T16:46:52.7353548+00:00",
+        "updatedOn": "2026-12-19T16:46:52.7353548+00:00",
+        "lastMessageOn": "2026-12-19T16:46:52.7351385+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26tqhv-0",
+            "text": "Det er meldt om røykutvikling fra ei campingvogn. Vogna skal være tom for folk og ingen er skadet. Nødetatene er på tur mot stedet.",
+            "createdOn": "2026-12-19T16:46:52.7351385+00:00",
+            "updatedOn": "2026-12-19T16:46:52.8098582+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "26b902",
         "district": "Trøndelag Politidistrikt",
         "districtId": 209,
@@ -27,70 +50,6 @@
             "text": "Tre personer er involvert i ulykken, og noen av disse er skadet. Begge bilene har fått store materielle skader og må berges. På bakgrunn av undersøkelser på stedet har politiet mistanke om at den ene bilen har kommet over i motgående kjørefelt. Førerkortet til denne føreren er beslaglagt. Ett kjørefelt er stengt i påvente av bilberging.",
             "createdOn": "2026-12-19T16:33:23.5363194+00:00",
             "updatedOn": "2026-12-19T16:33:23.5363194+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26ks12",
-        "district": "Sør-Vest Politidistrikt",
-        "districtId": 206,
-        "category": "Ulykke",
-        "municipality": "Sirdal",
-        "area": "",
-        "createdOn": "2026-12-19T15:08:52.3948512+00:00",
-        "updatedOn": "2026-12-19T16:29:56.0598658+00:00",
-        "lastMessageOn": "2026-12-19T16:29:56.0598658+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26ks12-0",
-            "text": "Nødetatene rykker ut til melding om en arbeidsulykke i Sirdal. Oppdateres.",
-            "createdOn": "2026-12-19T15:08:52.3946578+00:00",
-            "updatedOn": "2026-12-19T15:08:52.4458604+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26ks12-2",
-            "text": "Ambulanse er fremme på stedet. Helse informerer om at en person er blitt fraktet til legesenteret. Det er enda ukjent hva som har skjedd i forbindelse med ulykken. Politiet vil gjøre videre undersøkelser når vi kommer frem.",
-            "createdOn": "2026-12-19T16:08:07.274266+00:00",
-            "updatedOn": "2026-12-19T16:08:07.274266+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26ks12-3",
-            "text": "Politiet er på stedet. Patruljen melder om at en person har skadet hånda si i forbindelse med arbeid som ble utført i skiheisen på Tjørhomfjellet. Sak opprettet.",
-            "createdOn": "2026-12-19T16:29:56.0598658+00:00",
-            "updatedOn": "2026-12-19T16:29:56.0598658+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26fmxr",
-        "district": "Sør-Øst Politidistrikt",
-        "districtId": 204,
-        "category": "Trafikk",
-        "municipality": "Larvik",
-        "area": "Lågendalsveien",
-        "createdOn": "2026-12-19T16:27:26.7395337+00:00",
-        "updatedOn": "2026-12-19T16:27:26.7395337+00:00",
-        "lastMessageOn": "2026-12-19T16:27:26.7393335+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26fmxr-0",
-            "text": "Melding om bil som har kjørt ut av veien, ned en skråning og ut på et jordet. Det er kun en person involvert i ulykken. Fører av bil en en mann i 70 årene. Fremstår uskadd. Mindre materielle skader og ingen skade på annen eiendom. Politiet og ambulansen er på stedet. Bilberger er bestilt.",
-            "createdOn": "2026-12-19T16:27:26.7393335+00:00",
-            "updatedOn": "2026-12-19T16:27:26.78794+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -368,6 +327,61 @@
         ]
       },
       {
+        "id": "264t33",
+        "district": "Troms Politidistrikt",
+        "districtId": 211,
+        "category": "Voldshendelse",
+        "municipality": "Harstad",
+        "area": "",
+        "createdOn": "2026-12-19T17:01:51.3639124+00:00",
+        "updatedOn": "2026-12-19T17:01:54.9227444+00:00",
+        "lastMessageOn": "2026-12-19T17:01:51.363684+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "264t33-0",
+            "text": "Det har vært en alvorlig voldshendelse i Harstad i ettermiddag. De involverte er mindreårig. Politiet har kontroll på de involverte og foresatte til de involverte er informert. Sak er opprettet og under etterforskning. I hensyn til etterforskningen så kommer ikke politiet til å utale seg om denne saken før på mandag 21.12.",
+            "createdOn": "2026-12-19T17:01:51.363684+00:00",
+            "updatedOn": "2026-12-19T17:01:51.4510907+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26fmxr",
+        "district": "Sør-Øst Politidistrikt",
+        "districtId": 204,
+        "category": "Trafikk",
+        "municipality": "Larvik",
+        "area": "Lågendalsveien",
+        "createdOn": "2026-12-19T16:27:26.7395337+00:00",
+        "updatedOn": "2026-12-19T16:53:51.8094015+00:00",
+        "lastMessageOn": "2026-12-19T16:51:52.9574865+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26fmxr-0",
+            "text": "Melding om bil som har kjørt ut av veien, ned en skråning og ut på et jordet. Det er kun en person involvert i ulykken. Fører av bil en en mann i 70 årene. Fremstår uskadd. Mindre materielle skader og ingen skade på annen eiendom. Politiet og ambulansen er på stedet. Bilberger er bestilt.",
+            "createdOn": "2026-12-19T16:27:26.7393335+00:00",
+            "updatedOn": "2026-12-19T16:27:26.78794+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26fmxr-2",
+            "text": "Ulykken har skjedd på en lang rett veistrekke. Vitneopplysninger på at bilen kjørte over i motgående kjørefelt flere ganger før den kjørte ut på et jorde. Det er besluttet førerkortbeslag i saken. Patruljen oppretter sak.",
+            "createdOn": "2026-12-19T16:51:52.9574865+00:00",
+            "updatedOn": "2026-12-19T16:51:52.9574865+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "262h9m",
         "district": "Øst Politidistrikt",
         "districtId": 202,
@@ -393,6 +407,47 @@
             "text": "En person er utsatt for vold. Vi oppretter sak på kroppskrenkelse.",
             "createdOn": "2026-12-19T16:30:14.4649219+00:00",
             "updatedOn": "2026-12-19T16:30:14.4649219+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26ks12",
+        "district": "Sør-Vest Politidistrikt",
+        "districtId": 206,
+        "category": "Ulykke",
+        "municipality": "Sirdal",
+        "area": "",
+        "createdOn": "2026-12-19T15:08:52.3948512+00:00",
+        "updatedOn": "2026-12-19T17:06:47.0273469+00:00",
+        "lastMessageOn": "2026-12-19T16:29:56.0598658+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26ks12-0",
+            "text": "Nødetatene rykker ut til melding om en arbeidsulykke i Sirdal. Oppdateres.",
+            "createdOn": "2026-12-19T15:08:52.3946578+00:00",
+            "updatedOn": "2026-12-19T15:08:52.4458604+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26ks12-2",
+            "text": "Ambulanse er fremme på stedet. Helse informerer om at en person er blitt fraktet til legesenteret. Det er enda ukjent hva som har skjedd i forbindelse med ulykken. Politiet vil gjøre videre undersøkelser når vi kommer frem.",
+            "createdOn": "2026-12-19T16:08:07.274266+00:00",
+            "updatedOn": "2026-12-19T16:08:07.274266+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26ks12-3",
+            "text": "Politiet er på stedet. Patruljen melder om at en person har skadet hånda si i forbindelse med arbeid som ble utført i skiheisen på Tjørhomfjellet. Sak opprettet.",
+            "createdOn": "2026-12-19T16:29:56.0598658+00:00",
+            "updatedOn": "2026-12-19T16:29:56.0598658+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -2866,57 +2921,21 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "266vww",
-        "district": "Nordland Politidistrikt",
-        "districtId": 210,
-        "category": "Ro og orden",
-        "municipality": "Bodø",
-        "area": "Dama Di",
-        "createdOn": "2026-12-19T00:13:53.315839+00:00",
-        "updatedOn": "2026-12-19T00:32:08.7362308+00:00",
-        "lastMessageOn": "2026-12-19T00:13:53.3156442+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "266vww-0",
-            "text": "En person bortvist fra Bodø sentrum fram til kl 0800 pga beruselse .",
-            "createdOn": "2026-12-19T00:13:53.3156442+00:00",
-            "updatedOn": "2026-12-19T00:13:53.362696+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26hmxn",
-        "district": "Nordland Politidistrikt",
-        "districtId": 210,
-        "category": "Ro og orden",
-        "municipality": "Narvik",
-        "area": "",
-        "createdOn": "2026-12-19T00:10:20.7032387+00:00",
-        "updatedOn": "2026-12-19T00:32:05.5196764+00:00",
-        "lastMessageOn": "2026-12-19T00:10:20.7030338+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26hmxn-0",
-            "text": "En person bortvist fra Narvik sentrum fram til kl 0800 etter at han nektet å forlate utestedet Nordre.\nMannen var høylytt, beruset og ufin mot andre gjester.",
-            "createdOn": "2026-12-19T00:10:20.7030338+00:00",
-            "updatedOn": "2026-12-19T00:10:20.7820081+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
+    {
+      "title": "Haaland-dobbel sikret sliteseier: – Umulig å forsvare seg mot",
+      "link": "https://www.vg.no/sport/i/2v3baa/premier-league-manchester-city-hull-21?utm_medium=rss",
+      "pubDate": "Sat, 19 Dec 2026 16:59:10 GMT"
+    },
+    {
+      "title": "Norsk biskop utnevnt til sentralt verv i Vatikanet",
+      "link": "https://www.vg.no/nyheter/i/kM3Bq6/norsk-biskop-utnevnt-til-sentralt-verv-i-vatikanet?utm_medium=rss",
+      "pubDate": "Sat, 19 Dec 2026 16:40:15 GMT"
+    },
     {
       "title": "Dårlig nyheter for juleværet – regn i vente",
       "link": "https://www.vg.no/nyheter/i/xJ4VjG/spoeker-for-hvit-jul-for-mange-regn-i-vente?utm_medium=rss",
@@ -3006,16 +3025,6 @@
       "title": "Martin Ødegaard: – Det er fort meg som har fått flest slag i trynet",
       "link": "https://www.vg.no/sport/i/z0gK9v/martin-oedegaard-i-vg-intervju?utm_medium=rss",
       "pubDate": "Sat, 19 Dec 2026 06:45:57 GMT"
-    },
-    {
-      "title": "Selvkritisk Mørk fikk trøst av kjæresten: – Oppgitt og lei meg",
-      "link": "https://www.vg.no/sport/i/4EzryR/selvkritisk-nora-moerk-fikk-troest-av-kjaeresten-oppgitt-og-lei-meg?utm_medium=rss",
-      "pubDate": "Sat, 19 Dec 2026 06:45:41 GMT"
-    },
-    {
-      "title": "Spiste sitt siste måltid tre ganger",
-      "link": "https://www.vg.no/nyheter/i/GPQ5Qq/spiste-sitt-siste-maaltid-tre-ganger?utm_medium=rss",
-      "pubDate": "Sat, 19 Dec 2026 04:12:45 GMT"
     }
   ],
   "guardian": [
@@ -3123,15 +3132,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-19T16:39:00.493541+00:00"
+      "updated": "2026-12-19T17:15:13.643697+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-19T16:39:01.077919+00:00"
+      "updated": "2026-12-19T17:15:14.134306+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-19T16:39:01.135588+00:00"
+      "updated": "2026-12-19T17:15:14.208146+00:00"
     }
   }
 }
