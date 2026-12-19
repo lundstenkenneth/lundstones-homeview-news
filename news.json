@@ -2,6 +2,93 @@
   "police": {
     "messageThreads": [
       {
+        "id": "26m8hm",
+        "district": "Innlandet Politidistrikt",
+        "districtId": 203,
+        "category": "Trafikk",
+        "municipality": "Innlandet politidistrikt",
+        "area": "",
+        "createdOn": "2026-12-19T11:06:48.0476593+00:00",
+        "updatedOn": "2026-12-19T11:06:48.0476593+00:00",
+        "lastMessageOn": "2026-12-19T11:06:48.0474322+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26m8hm-0",
+            "text": "Det har i morgentimene og på formiddagen i dag vært flere meldinger om mindre trafikkuhell, utforkjøringer og biler som står fast. Patruljene på jobb melder om svært krevende kjøreforhold ute på veiene. Friksjonen er beskrevet som vekslende og vegbanen tidvis sporete og sørpete. Dette er gjeldende både for stamvegnettet og andre mindre sideveger. Politiet oppfordrer alle som ferdes ute på vegen i dag til å ta det med ro, og å kjøre etter forholdene.",
+            "createdOn": "2026-12-19T11:06:48.0474322+00:00",
+            "updatedOn": "2026-12-19T11:06:48.1546219+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "268f88",
+        "district": "Møre og Romsdal Politidistrikt",
+        "districtId": 208,
+        "category": "Dyr",
+        "municipality": "Molde",
+        "area": "Skåla",
+        "createdOn": "2026-12-19T11:03:25.5253633+00:00",
+        "updatedOn": "2026-12-19T11:05:23.8715927+00:00",
+        "lastMessageOn": "2026-12-19T11:05:23.8715927+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "268f88-0",
+            "text": "Har du sett hunden Max som har stukket av på Skåla ?  Blanding mellom Alaska Husky og Border Collie, sort og hvit i fargen, mest sort.  Hvit under halsen og på potene.  Sist sett v innkjørselen til Ørnehaugen hyttefelt ca kl 10:00.  Ring 02800 hvis du ser hunden.",
+            "createdOn": "2026-12-19T11:03:25.5251221+00:00",
+            "updatedOn": "2026-12-19T11:03:25.5736571+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "268f88-1",
+            "text": "Foto av savnet hund.",
+            "createdOn": "2026-12-19T11:05:23.8715927+00:00",
+            "updatedOn": "2026-12-19T11:05:23.8715927+00:00",
+            "hasImage": true,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26gxb8",
+        "district": "Sør-Øst Politidistrikt",
+        "districtId": 204,
+        "category": "Trafikk",
+        "municipality": "Flå",
+        "area": "Hallingdalsveien",
+        "createdOn": "2026-12-19T10:04:19.7858223+00:00",
+        "updatedOn": "2026-12-19T10:54:46.4646651+00:00",
+        "lastMessageOn": "2026-12-19T10:54:46.4646651+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26gxb8-0",
+            "text": "Nødetatene rykker ut etter melding om en utforkjøring på Hallingdalsveien, i nærheten av sandtaket på Gulsvik. En bil skal ha kjørt i et autovern. Begge personene er oppegående, men må undersøkes av ambulansepersonell. Det meldes at det er glatt på stedet.",
+            "createdOn": "2026-12-19T10:04:19.7856258+00:00",
+            "updatedOn": "2026-12-19T10:04:19.8498551+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26gxb8-1",
+            "text": "Partene fremstår uskadd. Det er svært glatt på strekningen, og dette antas å være årsaken til ulykken. ",
+            "createdOn": "2026-12-19T10:54:46.4646651+00:00",
+            "updatedOn": "2026-12-19T10:55:10.6314292+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Edited"
+          }
+        ]
+      },
+      {
         "id": "26rqb2",
         "district": "Innlandet Politidistrikt",
         "districtId": 203,
@@ -135,29 +222,6 @@
         ]
       },
       {
-        "id": "26gxb8",
-        "district": "Sør-Øst Politidistrikt",
-        "districtId": 204,
-        "category": "Trafikk",
-        "municipality": "Flå",
-        "area": "Hallingdalsveien",
-        "createdOn": "2026-12-19T10:04:19.7858223+00:00",
-        "updatedOn": "2026-12-19T10:04:19.7858223+00:00",
-        "lastMessageOn": "2026-12-19T10:04:19.7856258+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26gxb8-0",
-            "text": "Nødetatene rykker ut etter melding om en utforkjøring på Hallingdalsveien, i nærheten av sandtaket på Gulsvik. En bil skal ha kjørt i et autovern. Begge personene er oppegående, men må undersøkes av ambulansepersonell. Det meldes at det er glatt på stedet.",
-            "createdOn": "2026-12-19T10:04:19.7856258+00:00",
-            "updatedOn": "2026-12-19T10:04:19.8498551+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
         "id": "263tbp",
         "district": "Innlandet Politidistrikt",
         "districtId": 203,
@@ -197,29 +261,6 @@
             "text": "Politiet ønsker å komme i kontakt med noen hotellgjester ved et av byens hoteller som var i kontakt med en dame ifbm en voldshendelse med en kjæreste i natt.  Ring 02800 om du har info i saken.",
             "createdOn": "2026-12-19T09:29:58.8593036+00:00",
             "updatedOn": "2026-12-19T09:29:58.9057327+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "265d22",
-        "district": "Troms Politidistrikt",
-        "districtId": 211,
-        "category": "Redning",
-        "municipality": "Tromsø",
-        "area": "Tromsdalen",
-        "createdOn": "2026-12-19T09:04:35.03133+00:00",
-        "updatedOn": "2026-12-19T09:04:35.03133+00:00",
-        "lastMessageOn": "2026-12-19T09:04:35.0311094+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "265d22-0",
-            "text": "Politiet har sendt ut frivillige til Sherpatrappa i Tromsdalen. En person har behov for assistanse til å kommer seg ned. Det er svært glatt i sherpatrappa. \n\nPolitiet oppfordrer personer som skal gå i trappa om å være godt skodd.",
-            "createdOn": "2026-12-19T09:04:35.0311094+00:00",
-            "updatedOn": "2026-12-19T09:04:35.0774386+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -416,6 +457,61 @@
             "text": "Brannvesenet begynner å få kontroll på stedet.\nGjort funn av en død hund i huset.",
             "createdOn": "2026-12-18T18:55:27.1525559+00:00",
             "updatedOn": "2026-12-18T18:55:27.1525559+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26mj8x",
+        "district": "Sør-Øst Politidistrikt",
+        "districtId": 204,
+        "category": "Trafikk",
+        "municipality": "Sandefjord",
+        "area": "",
+        "createdOn": "2026-12-19T11:05:23.0198036+00:00",
+        "updatedOn": "2026-12-19T11:05:30.0608729+00:00",
+        "lastMessageOn": "2026-12-19T11:05:23.0195734+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26mj8x-0",
+            "text": "Utrykningspolitiet har gjennomført en trafikkontroll på Stokke Ravei. Det ble utstedt 10 forenklede forelegg for fartsovertredelser. Høyeste målte hastighet var 82km/t i 60-sonen.",
+            "createdOn": "2026-12-19T11:05:23.0195734+00:00",
+            "updatedOn": "2026-12-19T11:05:23.0675136+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "265d22",
+        "district": "Troms Politidistrikt",
+        "districtId": 211,
+        "category": "Redning",
+        "municipality": "Tromsø",
+        "area": "Tromsdalen",
+        "createdOn": "2026-12-19T09:04:35.03133+00:00",
+        "updatedOn": "2026-12-19T10:52:41.0485241+00:00",
+        "lastMessageOn": "2026-12-19T10:52:22.3785828+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "265d22-0",
+            "text": "Politiet har sendt ut frivillige til Sherpatrappa i Tromsdalen. En person har behov for assistanse til å kommer seg ned. Det er svært glatt i sherpatrappa. \n\nPolitiet oppfordrer personer som skal gå i trappa om å være godt skodd.",
+            "createdOn": "2026-12-19T09:04:35.0311094+00:00",
+            "updatedOn": "2026-12-19T09:04:35.0774386+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "265d22-1",
+            "text": "Norsk folkehjelp har brakt mannen trygt ned.",
+            "createdOn": "2026-12-19T10:52:22.3785828+00:00",
+            "updatedOn": "2026-12-19T10:52:22.3785828+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -2960,125 +3056,16 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "26n297",
-        "district": "Trøndelag Politidistrikt",
-        "districtId": 209,
-        "category": "Ulykke",
-        "municipality": "Verdal",
-        "area": "Stiklestad Alle",
-        "createdOn": "2026-12-18T15:33:17.5499123+00:00",
-        "updatedOn": "2026-12-19T09:24:12.4623691+00:00",
-        "lastMessageOn": "2026-12-18T16:14:20.9880226+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26n297-0",
-            "text": "Har vært et sammenstøt mellom to biler i Stiklestad alle. To personer involvert og ingen er meldt skadd. Veien er for tiden stengt. Politi på vei til stedet.",
-            "createdOn": "2026-12-18T15:33:17.5497095+00:00",
-            "updatedOn": "2026-12-18T15:33:17.5991045+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26n297-1",
-            "text": "Air-bag utløst i begge bilene som er involvert. Er 40-sone på stedet.",
-            "createdOn": "2026-12-18T15:34:20.4211109+00:00",
-            "updatedOn": "2026-12-18T15:34:20.4211109+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26n297-2",
-            "text": "Begge førerne er lettere skadd og kjøres legevakt. Patruljen tar beslag i den enes førerkort etter at vedkommende hadde kommet over i motsatt kjørefelt.",
-            "createdOn": "2026-12-18T16:14:20.9880226+00:00",
-            "updatedOn": "2026-12-18T16:14:20.9880226+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26rd81",
-        "district": "Trøndelag Politidistrikt",
-        "districtId": 209,
-        "category": "Brann",
-        "municipality": "Rennebu",
-        "area": "Olsmeddalen",
-        "createdOn": "2026-12-18T15:41:06.1452664+00:00",
-        "updatedOn": "2026-12-19T09:24:09.2003987+00:00",
-        "lastMessageOn": "2026-12-18T16:12:47.4425696+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26rd81-0",
-            "text": "Melding om brann i et anneks inne på et tun. Ingen folk inne. Skal være fare for spredning til andre bygg. Nødetater på vei.\nDet forsøkes å slukke med brannslukkingsapparat på stedet.",
-            "createdOn": "2026-12-18T15:41:06.1450296+00:00",
-            "updatedOn": "2026-12-18T15:41:06.2732818+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26rd81-1",
-            "text": "Brannen skal være slukket av de på stedet.",
-            "createdOn": "2026-12-18T16:12:47.4425696+00:00",
-            "updatedOn": "2026-12-18T16:12:47.4425696+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26lsbf",
-        "district": "Sør-Øst Politidistrikt",
-        "districtId": 204,
-        "category": "Trafikk",
-        "municipality": "Skien",
-        "area": "Hoppestadvegen",
-        "createdOn": "2026-12-18T15:11:08.1058192+00:00",
-        "updatedOn": "2026-12-18T16:07:18.4701314+00:00",
-        "lastMessageOn": "2026-12-18T16:07:00.8129322+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26lsbf-0",
-            "text": "Trafikkulykke mellom to personbiler. Det er tre personer involvert. Samtlige er ute av bilene. Skadestedet er sikret, svært glatt på stedet. Airbager er ikke utløst. Ukjent personskade. Ambulansen, legebil og brannvesenet på vei til stedet.",
-            "createdOn": "2026-12-18T15:11:08.1056101+00:00",
-            "updatedOn": "2026-12-18T15:11:08.1515886+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26lsbf-1",
-            "text": "Helse og brannvesenet er på stedet. Fremstår som mindre alvorlig.",
-            "createdOn": "2026-12-18T15:14:22.0024848+00:00",
-            "updatedOn": "2026-12-18T15:14:22.0024848+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26lsbf-2",
-            "text": "Nødetater er ferdige på stedet.",
-            "createdOn": "2026-12-18T16:07:00.8129322+00:00",
-            "updatedOn": "2026-12-18T16:07:00.8129322+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
+    {
+      "title": "«Dune»-premiere avlyst i Kina - knyttes til Dalai Lama-uttalelse",
+      "link": "https://www.vg.no/rampelys/i/R1yaqJ/premiere-paa-dune-part-three-avlyst-i-kina?utm_medium=rss",
+      "pubDate": "Sat, 19 Dec 2026 10:57:26 GMT"
+    },
     {
       "title": "Elsker «gamle» Svinesund: – Det er dette som er harrytur!",
       "link": "https://www.vg.no/nyheter/i/z0gK61/svinesund-nordmenn-handler-for-15-millioner-kroner-om-dagen?utm_medium=rss",
@@ -3173,11 +3160,6 @@
       "title": "Tapte brutalt semifinaledrama: – Skikkelig kjipt",
       "link": "https://www.vg.no/sport/i/ezPkRl/norges-semifinalerekke-brutt?utm_medium=rss",
       "pubDate": "Fri, 18 Dec 2026 21:23:47 GMT"
-    },
-    {
-      "title": "Odd Nerdrum siktet for overgrep: Slik har fornærmede forklart seg",
-      "link": "https://www.vg.no/nyheter/i/mM1vd1/odd-nerdrum-siktet-for-seksuelle-overgrep-mot-ung-jente?utm_medium=rss",
-      "pubDate": "Fri, 18 Dec 2026 20:57:43 GMT"
     }
   ],
   "guardian": [
@@ -3285,15 +3267,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-19T10:35:53.710564+00:00"
+      "updated": "2026-12-19T11:07:17.993981+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-19T10:35:54.195696+00:00"
+      "updated": "2026-12-19T11:07:18.567708+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-19T10:35:54.293137+00:00"
+      "updated": "2026-12-19T11:07:18.718979+00:00"
     }
   }
 }
