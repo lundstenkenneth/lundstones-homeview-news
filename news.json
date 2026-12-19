@@ -2,6 +2,52 @@
   "police": {
     "messageThreads": [
       {
+        "id": "26kcv3",
+        "district": "Sør-Øst Politidistrikt",
+        "districtId": 204,
+        "category": "Redning",
+        "municipality": "Færder",
+        "area": "Tjeldeskjær",
+        "createdOn": "2026-12-19T22:46:46.9287397+00:00",
+        "updatedOn": "2026-12-19T22:48:16.076414+00:00",
+        "lastMessageOn": "2026-12-19T22:46:46.928483+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26kcv3-0",
+            "text": "Det er igangsatt en redningsaksjon på Tjeldekjær utenfor Borgheim, hvor en taxibåt har kjørt opp på en sandbank i tilknytning til Tjeldeskjær. Hele båten står på land, og det er totalt 9 personer involvert.",
+            "createdOn": "2026-12-19T22:46:46.928483+00:00",
+            "updatedOn": "2026-12-19T22:48:06.2730782+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Edited"
+          }
+        ]
+      },
+      {
+        "id": "2657vh",
+        "district": "Øst Politidistrikt",
+        "districtId": 202,
+        "category": "Trafikk",
+        "municipality": "Indre Østfold",
+        "area": "Mysen",
+        "createdOn": "2026-12-19T22:46:17.8704543+00:00",
+        "updatedOn": "2026-12-19T22:46:17.8704543+00:00",
+        "lastMessageOn": "2026-12-19T22:46:17.8702559+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "2657vh-0",
+            "text": "Ca kl. 23.30 stanset politiet en bil, hvor fører ga positivt utslag på spyttest. Fører fremstilt for legevakt for nødvendig prøvetaking.",
+            "createdOn": "2026-12-19T22:46:17.8702559+00:00",
+            "updatedOn": "2026-12-19T22:46:17.917879+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "26g1w9",
         "district": "Nordland Politidistrikt",
         "districtId": 210,
@@ -2974,88 +3020,6 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "26z0w1",
-        "district": "Nordland Politidistrikt",
-        "districtId": 210,
-        "category": "Trafikk",
-        "municipality": "Fauske",
-        "area": "Valnesfjord",
-        "createdOn": "2026-12-19T00:18:30.6503685+00:00",
-        "updatedOn": "2026-12-19T02:57:59.0130157+00:00",
-        "lastMessageOn": "2026-12-19T01:26:49.2548454+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26z0w1-0",
-            "text": "Politiet og ambulanse rykker ut til Valnesfjord etter melding om trafikkulykke på Kosmovassveien.\nEtt kjøretøy som har kjørt ut av veien, 2 personer i kjøretøyet.\nFører hevder seg uskadd og passasjer klager på smerter i nakken.",
-            "createdOn": "2026-12-19T00:18:30.6501597+00:00",
-            "updatedOn": "2026-12-19T00:18:30.6974731+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26z0w1-1",
-            "text": "Ingen mistanke om kjøring med promille.\nPassasjer tilses av ambulansepersonell på stedet.",
-            "createdOn": "2026-12-19T01:04:14.5751974+00:00",
-            "updatedOn": "2026-12-19T01:04:14.5751974+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26z0w1-2",
-            "text": "Patruljen oppretter sak på vtrl §3 og førerkortet til fører tas i beslag.",
-            "createdOn": "2026-12-19T01:06:53.1043915+00:00",
-            "updatedOn": "2026-12-19T01:06:53.1043915+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26z0w1-3",
-            "text": "Begge de involverte tas med til legevakt for videre sjekk.\nBilberger på stedet og starter berging av bilen.",
-            "createdOn": "2026-12-19T01:26:49.2548454+00:00",
-            "updatedOn": "2026-12-19T01:26:49.2548454+00:00",
-            "hasImage": true,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "260bvw",
-        "district": "Sør-Vest Politidistrikt",
-        "districtId": 206,
-        "category": "Ro og orden",
-        "municipality": "Stavanger",
-        "area": "Sentrum",
-        "createdOn": "2026-12-19T00:23:49.3095901+00:00",
-        "updatedOn": "2026-12-19T01:26:09.1154498+00:00",
-        "lastMessageOn": "2026-12-19T01:24:58.1136239+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "260bvw-0",
-            "text": "Politiet kontrollerte to personer utenfor et utested i sentrum. Under kontrollen ble det funnet en kniv på den ene mannen. Det oppsto deretter en konfrontasjon og politiet måtte bruke pepperspray og tazer for å få kontroll på en mann.",
-            "createdOn": "2026-12-19T00:23:49.309392+00:00",
-            "updatedOn": "2026-12-19T00:23:49.3567589+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "260bvw-1",
-            "text": "Det var to menn i 30 årene som ble kontrollert. Vedkommende som ble tazet og brukt pepperspray mot ble kjørt til legevakten for sjekk, han anmeldes for forulemping av off. tjeneste person og bortvist fra sentrum til kl. 0800. Den andre mannen som hadde kniv på seg anmeldes for bæring av kniv på offentlig sted og for å ha forulempet politiet, han ble kjørt i arrest.",
-            "createdOn": "2026-12-19T01:24:58.1136239+00:00",
-            "updatedOn": "2026-12-19T01:24:58.1136239+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
@@ -3267,15 +3231,16 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-19T22:34:19.823418+00:00"
+      "updated": "2026-12-19T23:03:10.090565+00:00"
     },
     "vg": {
-      "ok": true,
+      "ok": false,
+      "error": "HTTP Error 429: Too Many Requests",
       "updated": "2026-12-19T22:34:20.426305+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-19T22:34:20.649579+00:00"
+      "updated": "2026-12-19T23:03:10.254897+00:00"
     }
   }
 }
