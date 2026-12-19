@@ -2,31 +2,63 @@
   "police": {
     "messageThreads": [
       {
-        "id": "264762",
-        "district": "Trøndelag Politidistrikt",
-        "districtId": 209,
-        "category": "Trafikk",
-        "municipality": "Orkland",
-        "area": "Fannrem",
-        "createdOn": "2026-12-19T11:36:12.5657815+00:00",
-        "updatedOn": "2026-12-19T11:50:06.9966279+00:00",
-        "lastMessageOn": "2026-12-19T11:50:06.9966279+00:00",
+        "id": "26s46h",
+        "district": "Troms Politidistrikt",
+        "districtId": 211,
+        "category": "Redning",
+        "municipality": "Tromsø",
+        "area": "Sherpatrappa",
+        "createdOn": "2026-12-19T11:35:55.5344583+00:00",
+        "updatedOn": "2026-12-19T12:11:08.5816753+00:00",
+        "lastMessageOn": "2026-12-19T12:11:08.5816753+00:00",
         "isActive": true,
         "messages": [
           {
-            "id": "264762-0",
-            "text": "Vi rykker ut til Øyumvegen på Fannrem etter melding om frontkollisjon mellom to personbiler. Bilene sperrer vegbanen. Ikke meldt om personskade så langt, ikke utløst airbag.",
-            "createdOn": "2026-12-19T11:36:12.5655942+00:00",
-            "updatedOn": "2026-12-19T11:36:12.6138059+00:00",
+            "id": "26s46h-0",
+            "text": "Flere personer har skadet seg i Sherpatrappa. Det er send ambulanse, politi, helikopter og frivillige.\n\nDet er også kommet meldinger på at flere sliter med å komme seg opp og ned trappen. Tromsø kommune er varslet om forholdet.",
+            "createdOn": "2026-12-19T11:35:55.5342469+00:00",
+            "updatedOn": "2026-12-19T11:35:55.5818813+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
           },
           {
-            "id": "264762-1",
-            "text": "Patrulje er fremme på stedet. Ingen personskade på stedet. Ulykken har skjedd i lav hastighet. En av bilene har fått sleng og truffet den andre.",
-            "createdOn": "2026-12-19T11:50:06.9966279+00:00",
-            "updatedOn": "2026-12-19T11:50:06.9966279+00:00",
+            "id": "26s46h-1",
+            "text": "Det jobbes med å få en person ned fra Sherpatrappa. Skadeomfang er ikke kjent. \n\nDet er kommet rapport på at det er stor pågang av av personer som vil besøke fjellheisen i dag. På grunn av forholdet i Sherpatrappa frarådet politiet bruken av trappen.",
+            "createdOn": "2026-12-19T12:06:54.5261529+00:00",
+            "updatedOn": "2026-12-19T12:06:54.5261529+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26s46h-2",
+            "text": "Flere personer har blitt hjulpet ned av frivillig. I tillegg har en person som skadet seg blitt fraktet ned.",
+            "createdOn": "2026-12-19T12:11:08.5816753+00:00",
+            "updatedOn": "2026-12-19T12:11:08.5816753+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "267k5x",
+        "district": "Oslo Politidistrikt",
+        "districtId": 201,
+        "category": "Trafikk",
+        "municipality": "Oslo",
+        "area": "Lambertseterveien",
+        "createdOn": "2026-12-19T12:09:48.1114772+00:00",
+        "updatedOn": "2026-12-19T12:09:48.1114772+00:00",
+        "lastMessageOn": "2026-12-19T12:09:48.1112771+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "267k5x-0",
+            "text": "Nødetatene er i Lambertseterveien etter melding om en trafikkulykke hvor en bil har kjørt i en lyktestolpe. Det medfører noe trafikale utfordringer på stedet.\n\nVi er i dialog med fører av bilen. Vedkommende blir behandlet for et sår i hodet.",
+            "createdOn": "2026-12-19T12:09:48.1112771+00:00",
+            "updatedOn": "2026-12-19T12:09:48.2798901+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -50,29 +82,6 @@
             "text": "Nødetatene rykker ut til melding om kjedekollisjon på Nenset. Det er tre kjøretøy involvert. Det er en del materielle skader og det må påregnes kø forbi ulykkesstedet. Det er ikke meldt om alvorlig personskade.",
             "createdOn": "2026-12-19T11:49:13.5248444+00:00",
             "updatedOn": "2026-12-19T11:49:13.5723471+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26s46h",
-        "district": "Troms Politidistrikt",
-        "districtId": 211,
-        "category": "Redning",
-        "municipality": "Tromsø",
-        "area": "Sherpatrappa",
-        "createdOn": "2026-12-19T11:35:55.5344583+00:00",
-        "updatedOn": "2026-12-19T11:35:55.5344583+00:00",
-        "lastMessageOn": "2026-12-19T11:35:55.5342469+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26s46h-0",
-            "text": "Flere personer har skadet seg i Sherpatrappa. Det er send ambulanse, politi, helikopter og frivillige.\n\nDet er også kommet meldinger på at flere sliter med å komme seg opp og ned trappen. Tromsø kommune er varslet om forholdet.",
-            "createdOn": "2026-12-19T11:35:55.5342469+00:00",
-            "updatedOn": "2026-12-19T11:35:55.5818813+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -448,6 +457,56 @@
             "text": "Brannvesenet begynner å få kontroll på stedet.\nGjort funn av en død hund i huset.",
             "createdOn": "2026-12-18T18:55:27.1525559+00:00",
             "updatedOn": "2026-12-18T18:55:27.1525559+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "264762",
+        "district": "Trøndelag Politidistrikt",
+        "districtId": 209,
+        "category": "Trafikk",
+        "municipality": "Orkland",
+        "area": "Fannrem",
+        "createdOn": "2026-12-19T11:36:12.5657815+00:00",
+        "updatedOn": "2026-12-19T12:12:04.3278134+00:00",
+        "lastMessageOn": "2026-12-19T12:12:00.8089186+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "264762-0",
+            "text": "Vi rykker ut til Øyumvegen på Fannrem etter melding om frontkollisjon mellom to personbiler. Bilene sperrer vegbanen. Ikke meldt om personskade så langt, ikke utløst airbag.",
+            "createdOn": "2026-12-19T11:36:12.5655942+00:00",
+            "updatedOn": "2026-12-19T11:36:12.6138059+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "264762-1",
+            "text": "Patrulje er fremme på stedet. Ingen personskade på stedet. Ulykken har skjedd i lav hastighet. En av bilene har fått sleng og truffet den andre.",
+            "createdOn": "2026-12-19T11:50:06.9966279+00:00",
+            "updatedOn": "2026-12-19T11:50:06.9966279+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "264762-2",
+            "text": "En person i hver bil, en mann i 20-årene og en mann i 50 årene.",
+            "createdOn": "2026-12-19T12:11:34.5160506+00:00",
+            "updatedOn": "2026-12-19T12:11:34.5160506+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "264762-3",
+            "text": "Vi oppretter sak for brudd på vtfl.§ 3 hvor mannen i 20-årene er mistenkt.",
+            "createdOn": "2026-12-19T12:12:00.8089186+00:00",
+            "updatedOn": "2026-12-19T12:12:00.8089186+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -2988,47 +3047,6 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "26683v",
-        "district": "Trøndelag Politidistrikt",
-        "districtId": 209,
-        "category": "Trafikk",
-        "municipality": "Stjørdal",
-        "area": "E14 Stjørdal",
-        "createdOn": "2026-12-18T18:06:16.1679292+00:00",
-        "updatedOn": "2026-12-18T18:31:24.5245917+00:00",
-        "lastMessageOn": "2026-12-18T18:21:35.784816+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26683v-0",
-            "text": "Trafikkuhell på E14 i sentrum av Stjørdal. To biler der den ene har kjørt inn i siden på den andre. Ukjent skadeomfang. Politi og ambulanse på tur til stedet. Veien er sperret.",
-            "createdOn": "2026-12-18T18:06:16.1676959+00:00",
-            "updatedOn": "2026-12-18T18:06:16.2173906+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26683v-1",
-            "text": "Ambulanse på stedet melder at ingen er skadd. Uhellet skjedd i lav fart. Tre personer involvert.",
-            "createdOn": "2026-12-18T18:07:52.4444212+00:00",
-            "updatedOn": "2026-12-18T18:07:52.4444212+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26683v-2",
-            "text": "Veien er ryddet og åpen for fri ferdsel.",
-            "createdOn": "2026-12-18T18:21:35.784816+00:00",
-            "updatedOn": "2026-12-18T18:21:35.784816+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
@@ -3240,15 +3258,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-19T11:52:05.039794+00:00"
+      "updated": "2026-12-19T12:25:45.131742+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-19T11:52:05.389835+00:00"
+      "updated": "2026-12-19T12:25:45.630626+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-19T11:52:05.408589+00:00"
+      "updated": "2026-12-19T12:25:45.819221+00:00"
     }
   }
 }
