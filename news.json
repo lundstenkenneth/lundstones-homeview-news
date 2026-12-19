@@ -2,6 +2,70 @@
   "police": {
     "messageThreads": [
       {
+        "id": "26pjx9",
+        "district": "Oslo Politidistrikt",
+        "districtId": 201,
+        "category": "Ro og orden",
+        "municipality": "Oslo",
+        "area": "Valle Hovin",
+        "createdOn": "2026-12-19T20:01:51.2988605+00:00",
+        "updatedOn": "2026-12-19T20:06:58.9669188+00:00",
+        "lastMessageOn": "2026-12-19T20:06:58.9669188+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26pjx9-0",
+            "text": "Vi er i området Valle Hovin med flere ressurser etter melding om amper stemning og slagsmål mellom flere titalls ungdommer.  Det er ikke meldt om skadde.",
+            "createdOn": "2026-12-19T20:01:51.2986599+00:00",
+            "updatedOn": "2026-12-19T20:01:51.3448768+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26pjx9-2",
+            "text": "Det er ingen pågående slåssing i området nå. Vi er i kontakt med to fornærmede som har blitt usatt for kroppskrenkelser. De er ikke skadd.",
+            "createdOn": "2026-12-19T20:06:58.9669188+00:00",
+            "updatedOn": "2026-12-19T20:06:58.9669188+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "269fxq",
+        "district": "Agder Politidistrikt",
+        "districtId": 205,
+        "category": "Trafikk",
+        "municipality": "Kristiansand",
+        "area": "Sentrum",
+        "createdOn": "2026-12-19T19:57:21.6531813+00:00",
+        "updatedOn": "2026-12-19T20:00:10.1756273+00:00",
+        "lastMessageOn": "2026-12-19T20:00:10.1756273+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "269fxq-0",
+            "text": "Melding om trafikkulykke i Vestre Strand gate. En personbil og elektrisk sparkesyklist involvert. Det er ikke meldt om alvorlig personskade. Politi og ambulanse er på vei til stedet.",
+            "createdOn": "2026-12-19T19:57:21.6440633+00:00",
+            "updatedOn": "2026-12-19T19:57:21.7041678+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "269fxq-2",
+            "text": "Politiet er på stedet og i kontakt med partene. Sammenstøtet har skjedd i forbindelse med et lyskryss.",
+            "createdOn": "2026-12-19T20:00:10.1756273+00:00",
+            "updatedOn": "2026-12-19T20:00:10.1756273+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "26bz3h",
         "district": "Sør-Øst Politidistrikt",
         "districtId": 204,
@@ -157,29 +221,6 @@
         ]
       },
       {
-        "id": "26jzq1",
-        "district": "Oslo Politidistrikt",
-        "districtId": 201,
-        "category": "Trafikk",
-        "municipality": "Oslo",
-        "area": "Skullerud",
-        "createdOn": "2026-12-19T17:17:50.4164989+00:00",
-        "updatedOn": "2026-12-19T17:17:50.4164989+00:00",
-        "lastMessageOn": "2026-12-19T17:17:50.4162988+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26jzq1-0",
-            "text": "Nødetatene er på E6 utgående før Mortensrud etter et trafikkuhell mellom to biler. Det er store materielle skader, men ingen personskade. Hendelsen fører til kø på stedet.  Bergingsbil er rekvirert og på vei.",
-            "createdOn": "2026-12-19T17:17:50.4162988+00:00",
-            "updatedOn": "2026-12-19T17:17:50.4621386+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
         "id": "26b902",
         "district": "Trøndelag Politidistrikt",
         "districtId": 209,
@@ -263,52 +304,6 @@
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26m8hm",
-        "district": "Innlandet Politidistrikt",
-        "districtId": 203,
-        "category": "Trafikk",
-        "municipality": "Innlandet politidistrikt",
-        "area": "",
-        "createdOn": "2026-12-19T11:06:48.0476593+00:00",
-        "updatedOn": "2026-12-19T11:06:48.0476593+00:00",
-        "lastMessageOn": "2026-12-19T11:06:48.0474322+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26m8hm-0",
-            "text": "Det har i morgentimene og på formiddagen i dag vært flere meldinger om mindre trafikkuhell, utforkjøringer og biler som står fast. Patruljene på jobb melder om svært krevende kjøreforhold ute på veiene. Friksjonen er beskrevet som vekslende og vegbanen tidvis sporete og sørpete. Dette er gjeldende både for stamvegnettet og andre mindre sideveger. Politiet oppfordrer alle som ferdes ute på vegen i dag til å ta det med ro, og å kjøre etter forholdene.",
-            "createdOn": "2026-12-19T11:06:48.0474322+00:00",
-            "updatedOn": "2026-12-19T11:06:48.1546219+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "263tbp",
-        "district": "Innlandet Politidistrikt",
-        "districtId": 203,
-        "category": "Trafikk",
-        "municipality": "Rendalen",
-        "area": "Fv 2216 Hanestad",
-        "createdOn": "2026-12-19T09:53:30.0188701+00:00",
-        "updatedOn": "2026-12-19T09:53:30.0188701+00:00",
-        "lastMessageOn": "2026-12-19T09:53:30.0186663+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "263tbp-0",
-            "text": "Kl. 10.45: Melding om at et vogntog har sakset på Fv2216 ca \n2 kilometer nord for Hanestad, og at vegen er helt sperret. Trolig behov for tungberger på stedet. Tidsperspektivet er pr nå uvisst. Oppdateres.",
-            "createdOn": "2026-12-19T09:53:30.0186663+00:00",
-            "updatedOn": "2026-12-19T11:08:49.1756444+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Edited"
           }
         ]
       },
@@ -411,6 +406,29 @@
             "text": "Vi har vært på Oppegård etter at det har brent i en el-sparkesykkel på en veranda. Brannen var slukket før brannvesenet kom frem. Personer på stedet gjorde en god innsats og slukket brannen med et pulverapparat. Politiet oppretter sak.",
             "createdOn": "2026-12-19T18:15:11.0506394+00:00",
             "updatedOn": "2026-12-19T18:15:11.100281+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26jzq1",
+        "district": "Oslo Politidistrikt",
+        "districtId": 201,
+        "category": "Trafikk",
+        "municipality": "Oslo",
+        "area": "Skullerud",
+        "createdOn": "2026-12-19T17:17:50.4164989+00:00",
+        "updatedOn": "2026-12-19T19:46:03.4558225+00:00",
+        "lastMessageOn": "2026-12-19T17:17:50.4162988+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26jzq1-0",
+            "text": "Nødetatene er på E6 utgående før Mortensrud etter et trafikkuhell mellom to biler. Det er store materielle skader, men ingen personskade. Hendelsen fører til kø på stedet.  Bergingsbil er rekvirert og på vei.",
+            "createdOn": "2026-12-19T17:17:50.4162988+00:00",
+            "updatedOn": "2026-12-19T17:17:50.4621386+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -1387,6 +1405,29 @@
         ]
       },
       {
+        "id": "26m8hm",
+        "district": "Innlandet Politidistrikt",
+        "districtId": 203,
+        "category": "Trafikk",
+        "municipality": "Innlandet politidistrikt",
+        "area": "",
+        "createdOn": "2026-12-19T11:06:48.0476593+00:00",
+        "updatedOn": "2026-12-19T20:03:29.9432206+00:00",
+        "lastMessageOn": "2026-12-19T11:06:48.0474322+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26m8hm-0",
+            "text": "Det har i morgentimene og på formiddagen i dag vært flere meldinger om mindre trafikkuhell, utforkjøringer og biler som står fast. Patruljene på jobb melder om svært krevende kjøreforhold ute på veiene. Friksjonen er beskrevet som vekslende og vegbanen tidvis sporete og sørpete. Dette er gjeldende både for stamvegnettet og andre mindre sideveger. Politiet oppfordrer alle som ferdes ute på vegen i dag til å ta det med ro, og å kjøre etter forholdene.",
+            "createdOn": "2026-12-19T11:06:48.0474322+00:00",
+            "updatedOn": "2026-12-19T11:06:48.1546219+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "26mj8x",
         "district": "Sør-Øst Politidistrikt",
         "districtId": 204,
@@ -1516,6 +1557,29 @@
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "263tbp",
+        "district": "Innlandet Politidistrikt",
+        "districtId": 203,
+        "category": "Trafikk",
+        "municipality": "Rendalen",
+        "area": "Fv 2216 Hanestad",
+        "createdOn": "2026-12-19T09:53:30.0188701+00:00",
+        "updatedOn": "2026-12-19T20:03:26.4116583+00:00",
+        "lastMessageOn": "2026-12-19T09:53:30.0186663+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "263tbp-0",
+            "text": "Kl. 10.45: Melding om at et vogntog har sakset på Fv2216 ca \n2 kilometer nord for Hanestad, og at vegen er helt sperret. Trolig behov for tungberger på stedet. Tidsperspektivet er pr nå uvisst. Oppdateres.",
+            "createdOn": "2026-12-19T09:53:30.0186663+00:00",
+            "updatedOn": "2026-12-19T11:08:49.1756444+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Edited"
           }
         ]
       },
@@ -2920,57 +2984,16 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "26gst8",
-        "district": "Troms Politidistrikt",
-        "districtId": 211,
-        "category": "Ro og orden",
-        "municipality": "Harstad",
-        "area": "Sentrum",
-        "createdOn": "2026-12-19T00:41:28.1241079+00:00",
-        "updatedOn": "2026-12-19T00:41:37.014405+00:00",
-        "lastMessageOn": "2026-12-19T00:41:28.1239058+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26gst8-0",
-            "text": "To personer bortvist fra Harstad sentrum grunnet ordensforstyrrelser.",
-            "createdOn": "2026-12-19T00:41:28.1239058+00:00",
-            "updatedOn": "2026-12-19T00:41:28.1694924+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "263ntp",
-        "district": "Troms Politidistrikt",
-        "districtId": 211,
-        "category": "Ro og orden",
-        "municipality": "Tromsø",
-        "area": "Sentrum",
-        "createdOn": "2026-12-19T00:33:13.9100899+00:00",
-        "updatedOn": "2026-12-19T00:33:15.9358262+00:00",
-        "lastMessageOn": "2026-12-19T00:33:13.9098902+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "263ntp-0",
-            "text": "En godt beruset person i Tromsø sentrum oppførte seg aggressivt mot politiet. Innbragt til arrest.",
-            "createdOn": "2026-12-19T00:33:13.9098902+00:00",
-            "updatedOn": "2026-12-19T00:33:13.996193+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
+    {
+      "title": "Nusa-assist i etterlengtet triumf – Ryerson utvist for Dortmund",
+      "link": "https://www.vg.no/sport/i/4EzVEo/nusa-assist-i-etterlengtet-triumf-ryerson-utvist-for-dortmund?utm_medium=rss",
+      "pubDate": "Sat, 19 Dec 2026 19:32:53 GMT"
+    },
     {
       "title": "Cody Gakpo i praktslag da Liverpool vant: – Majestetisk",
       "link": "https://www.vg.no/sport/i/z0rkA5/liverpooltottenham-21-cody-gakpo-scorer-to-maal?utm_medium=rss",
@@ -3065,11 +3088,6 @@
       "title": "Fortsatt folk i Sherpatrappa – Røde Kors på vei opp igjen",
       "link": "https://www.vg.no/nyheter/i/0v4gz6/flere-personer-har-skadet-seg-opp-sherpatrappa-i-tromsoe?utm_medium=rss",
       "pubDate": "Sat, 19 Dec 2026 11:37:19 GMT"
-    },
-    {
-      "title": "Cleverley koblet til Rosenborg: Klubben med ny melding",
-      "link": "https://www.vg.no/sport/i/AR3JBE/rbk-koblede-cleverley-leder-ikke-plymouth-i-dag?utm_medium=rss",
-      "pubDate": "Sat, 19 Dec 2026 11:11:27 GMT"
     }
   ],
   "guardian": [
@@ -3177,15 +3195,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-19T19:37:23.175662+00:00"
+      "updated": "2026-12-19T20:07:32.063913+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-19T19:37:23.668127+00:00"
+      "updated": "2026-12-19T20:07:32.458473+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-19T19:37:23.689074+00:00"
+      "updated": "2026-12-19T20:07:32.543775+00:00"
     }
   }
 }
