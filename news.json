@@ -2,6 +2,88 @@
   "police": {
     "messageThreads": [
       {
+        "id": "26bz3h",
+        "district": "Sør-Øst Politidistrikt",
+        "districtId": 204,
+        "category": "Andre hendelser",
+        "municipality": "Larvik",
+        "area": "Tanumveien",
+        "createdOn": "2026-12-19T18:42:55.2764728+00:00",
+        "updatedOn": "2026-12-19T18:59:22.6593302+00:00",
+        "lastMessageOn": "2026-12-19T18:59:22.6593302+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26bz3h-0",
+            "text": "Kl. 19:28 - Melding om en tankbil i Tanumveien som skal fylle på en propantank privat adresse. Brannvesenet som er på stedet og informerer om at det er lekkasje fra overluftsventil som  ligger under bakkenivå. Patruljen på stedet evakuerer beboere på de nærmeste boligene.",
+            "createdOn": "2026-12-19T18:42:55.2762772+00:00",
+            "updatedOn": "2026-12-19T18:42:55.3747644+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26bz3h-1",
+            "text": "Brannvesenet mener lekkasjen er begrenset. Det skal ikke være fare for boliger i nærheten. Det er pr. nå en sikkerhetsavstand på 50 meter.",
+            "createdOn": "2026-12-19T18:51:42.647074+00:00",
+            "updatedOn": "2026-12-19T18:51:42.647074+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26bz3h-2",
+            "text": "Brannvesenet har tatt nye målinger på stedet som viser lavere konsentrasjon av gass. Det er besluttet at evakuerte kan returnere til egen bolig og at man kan bevege seg innenfor området.",
+            "createdOn": "2026-12-19T18:59:22.6593302+00:00",
+            "updatedOn": "2026-12-19T18:59:22.6593302+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26l7zh",
+        "district": "Møre og Romsdal Politidistrikt",
+        "districtId": 208,
+        "category": "Trafikk",
+        "municipality": "Kristiansund",
+        "area": "",
+        "createdOn": "2026-12-19T18:38:26.0796461+00:00",
+        "updatedOn": "2026-12-19T18:56:13.2570347+00:00",
+        "lastMessageOn": "2026-12-19T18:56:13.2570347+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26l7zh-0",
+            "text": "Nødetatene rykker ut til rundkjøringen ved Løkkemyra i Kristiansund etter melding om trafikkuhell. Skal være 2 biler og 3 personer involvert. Det er ikke meldt om personskader.  Oppdateres.",
+            "createdOn": "2026-12-19T18:38:26.0794362+00:00",
+            "updatedOn": "2026-12-19T18:38:26.1268174+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26l7zh-1",
+            "text": "Politiet er på stedet.  De involverte kjøretøyene står ikke i veibanen så trafikken går som normalt på stedet.",
+            "createdOn": "2026-12-19T18:43:07.6685691+00:00",
+            "updatedOn": "2026-12-19T18:43:07.6685691+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26l7zh-2",
+            "text": "Ulykken skal ha skjedd ved avkjøring til Alti Futura.  Fører på ene kjøretøyet fremstår å ha brutt vikeplikten.  Han mistenkes også for kjøring i påvirket tilstand.  Han blir tatt med for bevissikring på politistasjonen.  Det er også tatt beslag i førerkortet hans.",
+            "createdOn": "2026-12-19T18:56:13.2570347+00:00",
+            "updatedOn": "2026-12-19T18:56:13.2570347+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "26w095",
         "district": "Nordland Politidistrikt",
         "districtId": 210,
@@ -295,86 +377,22 @@
         ]
       },
       {
-        "id": "26knj2",
-        "district": "Finnmark Politidistrikt",
-        "districtId": 212,
-        "category": "Ro og orden",
-        "municipality": "Karasjok",
+        "id": "2673zx",
+        "district": "Øst Politidistrikt",
+        "districtId": 202,
+        "category": "Brann",
+        "municipality": "Nordre Follo",
         "area": "",
-        "createdOn": "2026-12-19T02:57:34.9389332+00:00",
-        "updatedOn": "2026-12-19T03:45:05.7202154+00:00",
-        "lastMessageOn": "2026-12-19T03:45:05.7202154+00:00",
-        "isActive": true,
+        "createdOn": "2026-12-19T18:15:11.0508323+00:00",
+        "updatedOn": "2026-12-19T18:54:12.2821777+00:00",
+        "lastMessageOn": "2026-12-19T18:15:11.0506394+00:00",
+        "isActive": false,
         "messages": [
           {
-            "id": "26knj2-0",
-            "text": " Det lå en person på bakken da Politiet kom til stedet i Karasjok sentrum. Han skal ha slått til en person forut, og sparket til en jente da patruljen ankom. Han er påsatt håndjern og satt i cellebilen.",
-            "createdOn": "2026-12-19T02:57:34.9386858+00:00",
-            "updatedOn": "2026-12-19T02:57:34.9854164+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26knj2-1",
-            "text": "Settes i arrest til han blir edru.",
-            "createdOn": "2026-12-19T03:45:05.7202154+00:00",
-            "updatedOn": "2026-12-19T03:45:05.7202154+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26qpqp",
-        "district": "Finnmark Politidistrikt",
-        "districtId": 212,
-        "category": "Ro og orden",
-        "municipality": "Alta",
-        "area": "",
-        "createdOn": "2026-12-19T01:42:01.5672681+00:00",
-        "updatedOn": "2026-12-19T02:10:56.4207925+00:00",
-        "lastMessageOn": "2026-12-19T02:10:56.4207925+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26qpqp-0",
-            "text": "En beruset og kverulerende person påtruffet etter melding om samme oppførsel mot ordensvakten på et av utestedene.  Bortvist fra sentrum.",
-            "createdOn": "2026-12-19T01:42:01.5670563+00:00",
-            "updatedOn": "2026-12-19T01:42:01.6143235+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26qpqp-1",
-            "text": "Personen tok ikke vare på sin sjanse og blir innsatt i arresten.  Der blir han til han blir edru.",
-            "createdOn": "2026-12-19T02:10:56.4207925+00:00",
-            "updatedOn": "2026-12-19T02:10:56.4207925+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26spgr",
-        "district": "Finnmark Politidistrikt",
-        "districtId": 212,
-        "category": "Ro og orden",
-        "municipality": "Alta",
-        "area": "",
-        "createdOn": "2026-12-19T01:46:41.7032273+00:00",
-        "updatedOn": "2026-12-19T01:46:41.7032273+00:00",
-        "lastMessageOn": "2026-12-19T01:46:41.7029111+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26spgr-0",
-            "text": "En overstadig beruset person har vært bortvist fra bysentrum frem til kl. 0800 etter ordensforstyrrelse.  Vedkommende dukket opp igjen og ble innbrakt og innsatt i arrest.  Der blir han frem til han blir edru.  Han anmeldes for å ha brutt pålegget han hadde fått. Sak opprettes.",
-            "createdOn": "2026-12-19T01:46:41.7029111+00:00",
-            "updatedOn": "2026-12-19T01:46:41.7493283+00:00",
+            "id": "2673zx-0",
+            "text": "Vi har vært på Oppegård etter at det har brent i en el-sparkesykkel på en veranda. Brannen var slukket før brannvesenet kom frem. Personer på stedet gjorde en god innsats og slukket brannen med et pulverapparat. Politiet oppretter sak.",
+            "createdOn": "2026-12-19T18:15:11.0506394+00:00",
+            "updatedOn": "2026-12-19T18:15:11.100281+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -1924,6 +1942,38 @@
         ]
       },
       {
+        "id": "26knj2",
+        "district": "Finnmark Politidistrikt",
+        "districtId": 212,
+        "category": "Ro og orden",
+        "municipality": "Karasjok",
+        "area": "",
+        "createdOn": "2026-12-19T02:57:34.9389332+00:00",
+        "updatedOn": "2026-12-19T18:38:31.1040522+00:00",
+        "lastMessageOn": "2026-12-19T03:45:05.7202154+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26knj2-0",
+            "text": " Det lå en person på bakken da Politiet kom til stedet i Karasjok sentrum. Han skal ha slått til en person forut, og sparket til en jente da patruljen ankom. Han er påsatt håndjern og satt i cellebilen.",
+            "createdOn": "2026-12-19T02:57:34.9386858+00:00",
+            "updatedOn": "2026-12-19T02:57:34.9854164+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26knj2-1",
+            "text": "Settes i arrest til han blir edru.",
+            "createdOn": "2026-12-19T03:45:05.7202154+00:00",
+            "updatedOn": "2026-12-19T03:45:05.7202154+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "26mhwt",
         "district": "Trøndelag Politidistrikt",
         "districtId": 209,
@@ -2300,6 +2350,38 @@
         ]
       },
       {
+        "id": "26qpqp",
+        "district": "Finnmark Politidistrikt",
+        "districtId": 212,
+        "category": "Ro og orden",
+        "municipality": "Alta",
+        "area": "",
+        "createdOn": "2026-12-19T01:42:01.5672681+00:00",
+        "updatedOn": "2026-12-19T18:38:33.4422175+00:00",
+        "lastMessageOn": "2026-12-19T02:10:56.4207925+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26qpqp-0",
+            "text": "En beruset og kverulerende person påtruffet etter melding om samme oppførsel mot ordensvakten på et av utestedene.  Bortvist fra sentrum.",
+            "createdOn": "2026-12-19T01:42:01.5670563+00:00",
+            "updatedOn": "2026-12-19T01:42:01.6143235+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26qpqp-1",
+            "text": "Personen tok ikke vare på sin sjanse og blir innsatt i arresten.  Der blir han til han blir edru.",
+            "createdOn": "2026-12-19T02:10:56.4207925+00:00",
+            "updatedOn": "2026-12-19T02:10:56.4207925+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "269qmp",
         "district": "Innlandet Politidistrikt",
         "districtId": 203,
@@ -2449,6 +2531,29 @@
             "text": "To personer som ble bortvist fra Tromsø sentrum tidligere i natt ble påtruffet på nytt. Begge blir anmeldt for brudd på politiets pålegg.",
             "createdOn": "2026-12-19T01:54:20.7924669+00:00",
             "updatedOn": "2026-12-19T01:54:20.8394009+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26spgr",
+        "district": "Finnmark Politidistrikt",
+        "districtId": 212,
+        "category": "Ro og orden",
+        "municipality": "Alta",
+        "area": "",
+        "createdOn": "2026-12-19T01:46:41.7032273+00:00",
+        "updatedOn": "2026-12-19T18:38:35.486041+00:00",
+        "lastMessageOn": "2026-12-19T01:46:41.7029111+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26spgr-0",
+            "text": "En overstadig beruset person har vært bortvist fra bysentrum frem til kl. 0800 etter ordensforstyrrelse.  Vedkommende dukket opp igjen og ble innbrakt og innsatt i arrest.  Der blir han frem til han blir edru.  Han anmeldes for å ha brutt pålegget han hadde fått. Sak opprettes.",
+            "createdOn": "2026-12-19T01:46:41.7029111+00:00",
+            "updatedOn": "2026-12-19T01:46:41.7493283+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -2843,89 +2948,31 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "26rkt1",
-        "district": "Nordland Politidistrikt",
-        "districtId": 210,
-        "category": "Skadeverk",
-        "municipality": "Dønna",
-        "area": "Herøy",
-        "createdOn": "2026-12-19T00:31:48.8256921+00:00",
-        "updatedOn": "2026-12-19T00:32:16.9740471+00:00",
-        "lastMessageOn": "2026-12-19T00:31:48.8254816+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26rkt1-0",
-            "text": "Politiet har vært på Herøy etter melding om skadeverk med hammer på en ytterdør. Beboere på stedet har blitt redde når en person slo på døra med en hammer.\nPolitiet har vært i kontakt med både fornærmede og gjerningspersonen.\nVanskelig å finne ut av hva som var årsaken til hendelsen, men ikke noen pågående situasjon.\nBegge parter fått et pålegg om å ikke oppsøke hverandre i natt og holde det rolig fram til kl 0800.",
-            "createdOn": "2026-12-19T00:31:48.8254816+00:00",
-            "updatedOn": "2026-12-19T00:31:48.874316+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26dgvg",
-        "district": "Agder Politidistrikt",
-        "districtId": 205,
-        "category": "Trafikk",
-        "municipality": "Evje og Hornnes",
-        "area": "Sentrum",
-        "createdOn": "2026-12-19T00:27:20.9858085+00:00",
-        "updatedOn": "2026-12-19T00:27:23.6715787+00:00",
-        "lastMessageOn": "2026-12-19T00:27:20.9856128+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26dgvg-0",
-            "text": "Ca kl 23:30 patrulje stanser bil på Evje hvor fører fremstår som påvirket. Fører fremstilt for lege hvor nødvendige prøver ble sikret. Sak opprettet.",
-            "createdOn": "2026-12-19T00:27:20.9856128+00:00",
-            "updatedOn": "2026-12-19T00:27:21.0457041+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26lzwg",
-        "district": "Vest Politidistrikt",
-        "districtId": 207,
-        "category": "Voldshendelse",
-        "municipality": "Bergen",
-        "area": "Strandgaten",
-        "createdOn": "2026-12-19T00:18:22.3199951+00:00",
-        "updatedOn": "2026-12-19T00:23:06.7320004+00:00",
-        "lastMessageOn": "2026-12-19T00:22:22.1460696+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26lzwg-0",
-            "text": "Kl 0115 meldt om slagsmål utenfor Burger King i Strandgaten.\nIkke meldt om personskade.\nPolitiet er på stedet og undersøker.",
-            "createdOn": "2026-12-19T00:18:22.3197636+00:00",
-            "updatedOn": "2026-12-19T00:18:22.5554857+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26lzwg-1",
-            "text": "De involverte hadde forlatt stedet før politiet kom frem. \nIngen personskade. \nVi har ikke kommet i kontakt med noen som er utsatt for vold og avslutter på stedet.",
-            "createdOn": "2026-12-19T00:22:22.1460696+00:00",
-            "updatedOn": "2026-12-19T00:22:22.1460696+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
+    {
+      "title": "Advarer mot billige julegaver: – Det er ikke bestemors feil",
+      "link": "https://www.vg.no/forbruker/i/oMA477/framtiden-i-vaare-hender-har-funnet-ulovlige-tungmetaller-i-julegaver?utm_medium=rss",
+      "pubDate": "Sat, 19 Dec 2026 18:46:03 GMT"
+    },
+    {
+      "title": "Gasslekkasje i Larvik – naboer evakueres",
+      "link": "https://www.vg.no/nyheter/i/PvyE45/gasslekkasje-i-tanumveien-naboer-evakueres?utm_medium=rss",
+      "pubDate": "Sat, 19 Dec 2026 18:43:40 GMT"
+    },
+    {
+      "title": "Kjæresteparet gjør feriene til maratonjakt",
+      "link": "https://www.vg.no/forbruker/i/M5gVJo/kjaeresteparet-gjoer-feriene-til-maratonjakt?utm_medium=rss",
+      "pubDate": "Sat, 19 Dec 2026 18:32:49 GMT"
+    },
+    {
+      "title": "Kong Charles om Spice Girls: – Kjente dem veldig godt",
+      "link": "https://www.vg.no/rampelys/i/AR3J6q/kong-charles-forteller-om-moetet-med-spice-girls?utm_medium=rss",
+      "pubDate": "Sat, 19 Dec 2026 18:16:43 GMT"
+    },
     {
       "title": "NYT: USA mener Russland sto bak eksplosjon i Serbia",
       "link": "https://www.vg.no/nyheter/i/7P5yKw/nyt-usa-mener-russiske-spioner-sto-bak-eksplosjon?utm_medium=rss",
@@ -3005,26 +3052,6 @@
       "title": "«Dune»-distributør beklager etter Kina-bråket",
       "link": "https://www.vg.no/rampelys/i/R1yaqJ/premiere-paa-dune-part-three-avlyst-i-kina?utm_medium=rss",
       "pubDate": "Sat, 19 Dec 2026 10:57:26 GMT"
-    },
-    {
-      "title": "Elsker «gamle» Svinesund: – Det er dette som er harrytur!",
-      "link": "https://www.vg.no/nyheter/i/z0gK61/svinesund-nordmenn-handler-for-15-millioner-kroner-om-dagen?utm_medium=rss",
-      "pubDate": "Sat, 19 Dec 2026 09:43:20 GMT"
-    },
-    {
-      "title": "Mehl til VG: – Motivert for å stå på for partiet",
-      "link": "https://www.vg.no/nyheter/i/3B6xqL/emilie-enger-mehl-om-mulig-lederkandidatur?utm_medium=rss",
-      "pubDate": "Sat, 19 Dec 2026 09:36:37 GMT"
-    },
-    {
-      "title": "Banker om dataangrep: Garanterer betaling i minst syv døgn",
-      "link": "https://www.vg.no/nyheter/i/0v4WnA/banker-under-dataangrep-garanterer-betaling-i-minst-syv-doegn?utm_medium=rss",
-      "pubDate": "Sat, 19 Dec 2026 09:00:13 GMT"
-    },
-    {
-      "title": "Fikk julegave fra KISS-legende: – Utrolig stas",
-      "link": "https://www.vg.no/rampelys/i/6PkVoL/gene-simmons-sendte-gave-til-stortingspresident-masud-gharahkhani?utm_medium=rss",
-      "pubDate": "Sat, 19 Dec 2026 08:27:47 GMT"
     }
   ],
   "guardian": [
@@ -3054,6 +3081,11 @@
       "pubDate": "Tue, 15 Dec 2026 05:00:12 GMT"
     },
     {
+      "title": "At least 12 dead in Ecuador after catastrophic rains fuelled by El Niño",
+      "link": "https://www.theguardian.com/world/2026/dec/19/many-dead-ecuador-catastrophic-rains-el-nino",
+      "pubDate": "Sat, 19 Dec 2026 18:33:08 GMT"
+    },
+    {
       "title": "Rio beaches’ zero-tolerance operation ’targeting Black and poor people’",
       "link": "https://www.theguardian.com/world/2026/dec/19/rio-beaches-zero-tolerance-operation-targeting-black-and-poor-people",
       "pubDate": "Sat, 19 Dec 2026 11:00:36 GMT"
@@ -3072,11 +3104,6 @@
       "title": "Canada’s top court cites racial profiling in forbidding arbitrary police stops",
       "link": "https://www.theguardian.com/world/2026/dec/18/canada-court-racial-profiling-police",
       "pubDate": "Fri, 18 Dec 2026 17:18:16 GMT"
-    },
-    {
-      "title": "ICC seeks arrest of two Venezuelan officials for crimes against humanity",
-      "link": "https://www.theguardian.com/world/2026/dec/17/icc-warrants-venezuela",
-      "pubDate": "Thu, 17 Dec 2026 19:21:42 GMT"
     },
     {
       "title": "Trump tells South Korean president US troops will be pulled unless trade deficit reduced",
@@ -3132,15 +3159,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-19T18:13:30.201900+00:00"
+      "updated": "2026-12-19T18:59:56.428202+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-19T18:13:30.676298+00:00"
+      "updated": "2026-12-19T18:59:56.935720+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-19T18:13:30.736756+00:00"
+      "updated": "2026-12-19T18:59:57.075729+00:00"
     }
   }
 }
