@@ -2,6 +2,52 @@
   "police": {
     "messageThreads": [
       {
+        "id": "26vl2x",
+        "district": "Øst Politidistrikt",
+        "districtId": 202,
+        "category": "Voldshendelse",
+        "municipality": "Nesodden",
+        "area": "",
+        "createdOn": "2026-12-19T14:23:59.0558498+00:00",
+        "updatedOn": "2026-12-19T14:23:59.0558498+00:00",
+        "lastMessageOn": "2026-12-19T14:23:59.05562+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26vl2x-0",
+            "text": "Vi er på en adresse på Bjørnemyr i forbindelse med en voldshendelse. To personer er involvert og vi jobber med å få oversikt over hva som har skjedd.",
+            "createdOn": "2026-12-19T14:23:59.05562+00:00",
+            "updatedOn": "2026-12-19T14:23:59.1033771+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26gh29",
+        "district": "Sør-Vest Politidistrikt",
+        "districtId": 206,
+        "category": "Ulykke",
+        "municipality": "Tysvær",
+        "area": "Nes",
+        "createdOn": "2026-12-19T14:05:25.2057534+00:00",
+        "updatedOn": "2026-12-19T14:05:25.2057534+00:00",
+        "lastMessageOn": "2026-12-19T14:05:25.2055563+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26gh29-0",
+            "text": "Politiet er på vei til et skogsområde langs Nesvegen etter melding om arbeidsulykke i forbindelse med felling av tre/vedlikehold. En person har fått et tre over seg og skadet foten. Pasienten er løs og luftambulansen vil snart lande i området. Pasient har vært besvisst hele tiden.",
+            "createdOn": "2026-12-19T14:05:25.2055563+00:00",
+            "updatedOn": "2026-12-19T14:05:25.2512521+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "26p490",
         "district": "Trøndelag Politidistrikt",
         "districtId": 209,
@@ -77,29 +123,6 @@
             "text": "Veien er ryddet og åpnet.\nSak opprettes og førerkort er tatt i beslag.",
             "createdOn": "2026-12-19T13:38:16.6483147+00:00",
             "updatedOn": "2026-12-19T13:38:16.6483147+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26d53h",
-        "district": "Agder Politidistrikt",
-        "districtId": 205,
-        "category": "Ro og orden",
-        "municipality": "Kristiansand",
-        "area": "Sentrum",
-        "createdOn": "2026-12-19T13:13:09.3492076+00:00",
-        "updatedOn": "2026-12-19T13:13:09.3492076+00:00",
-        "lastMessageOn": "2026-12-19T13:13:09.3490028+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26d53h-0",
-            "text": "Kl 13.32, politi og ambulanse rykket ut til melding om slagsmål mellom to personer. Politiet har kontroll på involverte personer. En person er kjørt med ambulansen til legevakta for videre sjekk.",
-            "createdOn": "2026-12-19T13:13:09.3490028+00:00",
-            "updatedOn": "2026-12-19T13:13:09.3971591+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -429,6 +452,38 @@
             "text": "Brannvesenet begynner å få kontroll på stedet.\nGjort funn av en død hund i huset.",
             "createdOn": "2026-12-18T18:55:27.1525559+00:00",
             "updatedOn": "2026-12-18T18:55:27.1525559+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26d53h",
+        "district": "Agder Politidistrikt",
+        "districtId": 205,
+        "category": "Ro og orden",
+        "municipality": "Kristiansand",
+        "area": "Sentrum",
+        "createdOn": "2026-12-19T13:13:09.3492076+00:00",
+        "updatedOn": "2026-12-19T14:21:50.5454453+00:00",
+        "lastMessageOn": "2026-12-19T14:21:44.9959104+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26d53h-0",
+            "text": "Kl 13.32, politi og ambulanse rykket ut til melding om slagsmål mellom to personer. Politiet har kontroll på involverte personer. En person er kjørt med ambulansen til legevakta for videre sjekk.",
+            "createdOn": "2026-12-19T13:13:09.3490028+00:00",
+            "updatedOn": "2026-12-19T13:13:09.3971591+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26d53h-2",
+            "text": "En person er besluttet pågrepet og politiet oppretter sak på forholdet.",
+            "createdOn": "2026-12-19T14:21:44.9959104+00:00",
+            "updatedOn": "2026-12-19T14:21:44.9959104+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -2857,93 +2912,16 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "265d0g",
-        "district": "Innlandet Politidistrikt",
-        "districtId": 203,
-        "category": "Trafikk",
-        "municipality": "Tynset",
-        "area": "Tynset Sentrum",
-        "createdOn": "2026-12-18T21:17:58.5925259+00:00",
-        "updatedOn": "2026-12-19T06:46:33.686328+00:00",
-        "lastMessageOn": "2026-12-18T21:17:58.592312+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "265d0g-0",
-            "text": "Kl.2026, politiet stanset en person som kjørte en crosser uten å gyldig førerkort. Fører blir anmeldt for forholdet.",
-            "createdOn": "2026-12-18T21:17:58.592312+00:00",
-            "updatedOn": "2026-12-18T21:17:58.6457794+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26np27",
-        "district": "Vest Politidistrikt",
-        "districtId": 207,
-        "category": "Brann",
-        "municipality": "Høyanger",
-        "area": "E39 - Lavikvegen",
-        "createdOn": "2026-12-18T18:48:46.1110563+00:00",
-        "updatedOn": "2026-12-18T21:09:14.7683832+00:00",
-        "lastMessageOn": "2026-12-18T21:08:38.7733218+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26np27-0",
-            "text": "Nødetatene på vei til stedet etter melding om brann i kjøretøy. Skal være på E39.",
-            "createdOn": "2026-12-18T18:48:46.1108437+00:00",
-            "updatedOn": "2026-12-18T18:48:46.1925945+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26np27-3",
-            "text": "Forholdet skal ha skjedd mellom Vadheim og Vadheimstunnelen. Veien er stengt i begge retninger.",
-            "createdOn": "2026-12-18T18:53:08.4964457+00:00",
-            "updatedOn": "2026-12-18T18:53:08.4964457+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26np27-8",
-            "text": "Bilberger er på på vei, men man må påregne at veien blir stengt en stund framover.",
-            "createdOn": "2026-12-18T19:24:44.2280186+00:00",
-            "updatedOn": "2026-12-18T19:24:44.2280186+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26np27-10",
-            "text": "Veien er fortsatt stengt.",
-            "createdOn": "2026-12-18T21:02:13.5403224+00:00",
-            "updatedOn": "2026-12-18T21:02:13.5403224+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26np27-11",
-            "text": "Veien er nå åpnet igjen.",
-            "createdOn": "2026-12-18T21:08:38.7733218+00:00",
-            "updatedOn": "2026-12-18T21:08:38.7733218+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
+    {
+      "title": "Brentford-keeperen så rødt – stortap mot Newcastle",
+      "link": "https://www.vg.no/sport/i/GPQ5Wl/brentford-keeperen-saa-roedt-stortap-mot-newcastle?utm_medium=rss",
+      "pubDate": "Sat, 19 Dec 2026 14:29:00 GMT"
+    },
     {
       "title": "Ruuds nye trener rådførte seg med Nadal: – Kjemien var god",
       "link": "https://www.vg.no/sport/i/9BExLr/ruuds-nye-trener-raadfoerte-seg-med-nadal-kjemien-var-god?utm_medium=rss",
@@ -2975,7 +2953,7 @@
       "pubDate": "Sat, 19 Dec 2026 11:11:27 GMT"
     },
     {
-      "title": "«Dune»-premiere avlyst i Kina - knyttes til Dalai Lama-uttalelse",
+      "title": "«Dune»-distributør beklager etter Kina-bråket",
       "link": "https://www.vg.no/rampelys/i/R1yaqJ/premiere-paa-dune-part-three-avlyst-i-kina?utm_medium=rss",
       "pubDate": "Sat, 19 Dec 2026 10:57:26 GMT"
     },
@@ -3038,11 +3016,6 @@
       "title": "Rihanna om skytingen: – Min sjel forlot kroppen",
       "link": "https://www.vg.no/rampelys/i/kM3KAj/tiltalt-spurte-chatgpt-foer-skuddene-mot-rihannas-hjem?utm_medium=rss",
       "pubDate": "Sat, 19 Dec 2026 01:19:45 GMT"
-    },
-    {
-      "title": "Også Kjersti Toppe gir seg i Sp-ledelsen",
-      "link": "https://www.vg.no/nyheter/i/1v7rgK/ogsaa-kjersti-toppe-gir-seg-i-sp-ledelsen?utm_medium=rss",
-      "pubDate": "Sat, 19 Dec 2026 00:28:46 GMT"
     }
   ],
   "guardian": [
@@ -3122,6 +3095,11 @@
       "pubDate": "Fri, 18 Dec 2026 11:00:06 GMT"
     },
     {
+      "title": "Joe and Lauren have jobs waiting in Australia. But thanks to visa go-slow, they’re stuck in immigration limbo",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/20/australia-uk-working-holiday-visa-rules-delays-processing-time-backpackers-albanese-labor-immigration",
+      "pubDate": "Sat, 19 Dec 2026 14:00:38 GMT"
+    },
+    {
       "title": "European Space Agency knocks back Australia’s bid to send Katherine Bennell-Pegg to space",
       "link": "https://www.theguardian.com/australia-news/2026/dec/19/australian-of-the-year-katherine-bennell-pegg-knocked-back-for-mission-to-international-space-station",
       "pubDate": "Sat, 19 Dec 2026 00:16:00 GMT"
@@ -3140,25 +3118,20 @@
       "title": "Victorian Liberal MP alleged to have groomed teenager sent on leave",
       "link": "https://www.theguardian.com/australia-news/2026/dec/18/victorian-liberal-mp-grooming-allegations-teenager-police-investigation-ntwnfb",
       "pubDate": "Fri, 18 Dec 2026 08:18:30 GMT"
-    },
-    {
-      "title": "Museum corrects colonial-era records to recognise Indigenous Australian collectors",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/18/museum-corrects-colonial-era-records-to-recognise-indigenous-australian-collectors",
-      "pubDate": "Fri, 18 Dec 2026 08:00:04 GMT"
     }
   ],
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-19T13:55:40.465412+00:00"
+      "updated": "2026-12-19T14:35:42.720791+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-19T13:55:41.108287+00:00"
+      "updated": "2026-12-19T14:35:43.117940+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-19T13:55:41.162460+00:00"
+      "updated": "2026-12-19T14:35:43.226450+00:00"
     }
   }
 }
