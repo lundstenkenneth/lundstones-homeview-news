@@ -2,6 +2,52 @@
   "police": {
     "messageThreads": [
       {
+        "id": "26l6jg",
+        "district": "Sør-Vest Politidistrikt",
+        "districtId": 206,
+        "category": "Brann",
+        "municipality": "Haugesund",
+        "area": "Svinholmen",
+        "createdOn": "2026-12-20T05:18:05.8293206+00:00",
+        "updatedOn": "2026-12-20T05:18:05.8293206+00:00",
+        "lastMessageOn": "2026-12-20T05:18:05.8291286+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26l6jg-0",
+            "text": "Kl. 0611 fikk politiet melding om brann i bygning på Svinholmen. Det er trolig brann i et lager. Nødetatene er på vei til stedet.",
+            "createdOn": "2026-12-20T05:18:05.8291286+00:00",
+            "updatedOn": "2026-12-20T05:18:05.8784974+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26wr7b",
+        "district": "Finnmark Politidistrikt",
+        "districtId": 212,
+        "category": "Ro og orden",
+        "municipality": "Alta",
+        "area": "Aronnes",
+        "createdOn": "2026-12-20T04:50:57.5769708+00:00",
+        "updatedOn": "2026-12-20T04:50:57.5769708+00:00",
+        "lastMessageOn": "2026-12-20T04:50:57.5767716+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26wr7b-0",
+            "text": "Melding om festbråk på privatadresse på Aronnes som forstyrer natteroen for nabolaget.  Patrulje til stedet og avsluttet festen.  Pålagt å holte det rolig til kl. 0800.",
+            "createdOn": "2026-12-20T04:50:57.5767716+00:00",
+            "updatedOn": "2026-12-20T04:50:57.6719221+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "26fb8z",
         "district": "Møre og Romsdal Politidistrikt",
         "districtId": 208,
@@ -9,8 +55,8 @@
         "municipality": "Sykkylven",
         "area": "",
         "createdOn": "2026-12-20T04:18:46.8708625+00:00",
-        "updatedOn": "2026-12-20T04:18:46.8708625+00:00",
-        "lastMessageOn": "2026-12-20T04:18:46.8706581+00:00",
+        "updatedOn": "2026-12-20T04:45:22.5030307+00:00",
+        "lastMessageOn": "2026-12-20T04:45:22.5030307+00:00",
         "isActive": true,
         "messages": [
           {
@@ -18,6 +64,15 @@
             "text": "Melding om trafikkulykke. Et kjøretøy har kjørt ut av veien og knekt en lyktestolpe. Kun fører i bilen. Veitrafikksentralen er varslet om dette og sender entreprenør. Nødetatene er på stedet og i kontakt med bilfører. Det er ikke meldt om personskade så langt. Saken oppdateres.",
             "createdOn": "2026-12-20T04:18:46.8706581+00:00",
             "updatedOn": "2026-12-20T04:18:46.9194096+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26fb8z-2",
+            "text": "Fører, kvinne i slutten av tenårene,  er påvirket av alkohol og fremstilles legevakt for en sjekk samt blodprøve.",
+            "createdOn": "2026-12-20T04:45:22.5030307+00:00",
+            "updatedOn": "2026-12-20T04:45:22.5030307+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -153,12 +208,12 @@
         "messages": [
           {
             "id": "26v9cz-0",
-            "text": "Klokken 0235 fikk politiet melding fra to menn i 20-åra som hadde blitt overfalt av fire personer. De ble fulgt etter og slått og sparket. Politiet tok kontakt med med de fornærmede og det er ukjent hjem disse personene er. Saken vil vil bli anmeldt og fulgt opp videre.",
+            "text": "Klokken 0235 fikk politiet melding fra to menn i 20-åra som hadde blitt overfalt av fire personer. De ble fulgt etter og slått og sparket. Politiet tok kontakt med med de fornærmede og det er ukjent hvem disse personene er. Saken vil vil bli anmeldt og fulgt opp videre.",
             "createdOn": "2026-12-20T03:12:13.1197017+00:00",
-            "updatedOn": "2026-12-20T03:12:13.1697106+00:00",
+            "updatedOn": "2026-12-20T05:20:00.7732471+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
-            "type": "Published"
+            "type": "Edited"
           }
         ]
       },
@@ -770,6 +825,29 @@
             "text": "Begge bilene fjernet av bergingsbil. Vegen åpnet for normal ferdsel. Vi er ferdig med våre undersøkelser og oppretter sak. Vi ønsker ikke si noe om hendelsesforløp enda, og det er for tidlig å uttale seg mer om kjønn, alder og  skadegrad på de innvolverte.",
             "createdOn": "2026-12-19T04:43:53.1184745+00:00",
             "updatedOn": "2026-12-19T04:43:53.1184745+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "267v7z",
+        "district": "Møre og Romsdal Politidistrikt",
+        "districtId": 208,
+        "category": "Trafikk",
+        "municipality": "Kristiansund",
+        "area": "",
+        "createdOn": "2026-12-20T05:16:06.9504124+00:00",
+        "updatedOn": "2026-12-20T05:16:09.7539734+00:00",
+        "lastMessageOn": "2026-12-20T05:16:06.950215+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "267v7z-0",
+            "text": "Mann i 20 årene stanset i bil. Fremstår påvirket av alkohol og narkotika. Fremstilles lege for utvidet prøve. Anmeldelse og beslag av førerkort.",
+            "createdOn": "2026-12-20T05:16:06.950215+00:00",
+            "updatedOn": "2026-12-20T05:16:06.9967595+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -2897,98 +2975,16 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "26k692",
-        "district": "Sør-Øst Politidistrikt",
-        "districtId": 204,
-        "category": "Brann",
-        "municipality": "Kragerø",
-        "area": "",
-        "createdOn": "2026-12-19T10:32:16.6944211+00:00",
-        "updatedOn": "2026-12-19T11:46:37.7391345+00:00",
-        "lastMessageOn": "2026-12-19T11:42:19.9607681+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26k692-0",
-            "text": "Politiet rykker ut til melding om branntilløp på et verksted i Dalaneveien. Det er kontroll på situasjonen og brannvesenet jobber med utlufting.",
-            "createdOn": "2026-12-19T10:32:16.6941857+00:00",
-            "updatedOn": "2026-12-19T10:32:16.7448928+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26k692-1",
-            "text": "Ambulansen har tilsett tre personer som har fått i seg litt røyk. Det er ikke behov for videre helseoppfølging. Det har brent litt i noe treverk.",
-            "createdOn": "2026-12-19T11:42:19.9607681+00:00",
-            "updatedOn": "2026-12-19T11:42:19.9607681+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26br72",
-        "district": "Møre og Romsdal Politidistrikt",
-        "districtId": 208,
-        "category": "Dyr",
-        "municipality": "Ulstein",
-        "area": "Thon Senteret",
-        "createdOn": "2026-12-19T11:20:33.6770475+00:00",
-        "updatedOn": "2026-12-19T11:37:41.2055702+00:00",
-        "lastMessageOn": "2026-12-19T11:37:39.2784649+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26br72-0",
-            "text": "Savner du hunden din i Ulsteinvik ?  En innringer har tatt hånd om en liten hund, pomeranian, lysebrun og kvit.  Ring inn hvis det er din hund eller du har info om hvem som er eier.",
-            "createdOn": "2026-12-19T11:20:33.6721468+00:00",
-            "updatedOn": "2026-12-19T11:20:33.738029+00:00",
-            "hasImage": true,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26br72-1",
-            "text": "Hund og eier gjenforent.",
-            "createdOn": "2026-12-19T11:37:39.2784649+00:00",
-            "updatedOn": "2026-12-19T11:37:39.2784649+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "261z79",
-        "district": "Agder Politidistrikt",
-        "districtId": 205,
-        "category": "Trafikk",
-        "municipality": "Arendal",
-        "area": "E18",
-        "createdOn": "2026-12-19T11:25:11.2899539+00:00",
-        "updatedOn": "2026-12-19T11:25:12.5794107+00:00",
-        "lastMessageOn": "2026-12-19T11:25:11.2897577+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "261z79-0",
-            "text": "UP har hatt laserkontroll på E18 Nedenes. 9 førere har fått forenklet forlegg for fart, og en fører har fått sitt førerkort beslaglagt grunnet fart. Høysete hastighet målt til 133 km/t i 90 sone.",
-            "createdOn": "2026-12-19T11:25:11.2897577+00:00",
-            "updatedOn": "2026-12-19T11:25:11.3390745+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
+    {
+      "title": "Mens vi venter på snøen – her står de på ski på Kreta",
+      "link": "https://www.vg.no/nyheter/i/1v7x2e/naa-er-det-skifoere-paa-kreta?utm_medium=rss",
+      "pubDate": "Sun, 20 Dec 2026 05:00:21 GMT"
+    },
     {
       "title": "I dag er det slutt: – Den smilende krigeren",
       "link": "https://www.vg.no/sport/i/vkOVXp/i-dag-er-det-slutt-for-stine-skogrand-den-smilende-krigeren?utm_medium=rss",
@@ -3083,11 +3079,6 @@
       "title": "Kong Charles om Spice Girls: – Kjente dem veldig godt",
       "link": "https://www.vg.no/rampelys/i/AR3J6q/kong-charles-forteller-om-moetet-med-spice-girls?utm_medium=rss",
       "pubDate": "Sat, 19 Dec 2026 18:16:43 GMT"
-    },
-    {
-      "title": "NYT: USA mener Russland sto bak eksplosjonen i Serbia",
-      "link": "https://www.vg.no/nyheter/i/7P5yKw/nyt-usa-mener-russiske-spioner-sto-bak-eksplosjon?utm_medium=rss",
-      "pubDate": "Sat, 19 Dec 2026 17:53:14 GMT"
     }
   ],
   "guardian": [
@@ -3195,15 +3186,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-20T04:42:48.288261+00:00"
+      "updated": "2026-12-20T05:21:06.898140+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-20T04:42:48.660110+00:00"
+      "updated": "2026-12-20T05:21:07.454510+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-20T04:42:48.684387+00:00"
+      "updated": "2026-12-20T05:21:07.509455+00:00"
     }
   }
 }
