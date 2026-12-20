@@ -34,75 +34,6 @@
         ]
       },
       {
-        "id": "26nwp0",
-        "district": "Møre og Romsdal Politidistrikt",
-        "districtId": 208,
-        "category": "Trafikk",
-        "municipality": "Ulstein",
-        "area": "",
-        "createdOn": "2026-12-20T13:22:52.3211531+00:00",
-        "updatedOn": "2026-12-20T13:22:52.3211531+00:00",
-        "lastMessageOn": "2026-12-20T13:22:52.3209594+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26nwp0-0",
-            "text": "I går rundt kl 1500 på Fløvegen skal en syklist ha blitt presset av veien av en personbil.  Syklisten ble skadet som følge av fallet han hadde når han havnet i grøfta.  Politiet ber vitner til uhellet melde seg til politiet på telefon 02800.",
-            "createdOn": "2026-12-20T13:22:52.3209594+00:00",
-            "updatedOn": "2026-12-20T13:22:52.3804217+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26knx4",
-        "district": "Møre og Romsdal Politidistrikt",
-        "districtId": 208,
-        "category": "Trafikk",
-        "municipality": "Volda",
-        "area": "Volda",
-        "createdOn": "2026-12-20T13:00:25.3406586+00:00",
-        "updatedOn": "2026-12-20T13:00:25.3406586+00:00",
-        "lastMessageOn": "2026-12-20T13:00:25.3404653+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26knx4-0",
-            "text": "Politiet har stanset en fører som er mistenkt for kjøring i beruset tilstand.  Sak opprettet.",
-            "createdOn": "2026-12-20T13:00:25.3404653+00:00",
-            "updatedOn": "2026-12-20T13:00:25.3885608+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26s4z4",
-        "district": "Møre og Romsdal Politidistrikt",
-        "districtId": 208,
-        "category": "Innbrudd",
-        "municipality": "Kristiansund",
-        "area": "Gomalandet",
-        "createdOn": "2026-12-20T12:28:03.3424556+00:00",
-        "updatedOn": "2026-12-20T12:28:03.3424556+00:00",
-        "lastMessageOn": "2026-12-20T12:28:03.342258+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26s4z4-0",
-            "text": "Politiet rykker ut etter melding om innbrudd og skadeverk ved videregående skole.",
-            "createdOn": "2026-12-20T12:28:03.342258+00:00",
-            "updatedOn": "2026-12-20T12:28:03.3886726+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
         "id": "26k234",
         "district": "Finnmark Politidistrikt",
         "districtId": 212,
@@ -1039,6 +970,29 @@
         ]
       },
       {
+        "id": "26nwp0",
+        "district": "Møre og Romsdal Politidistrikt",
+        "districtId": 208,
+        "category": "Trafikk",
+        "municipality": "Ulstein",
+        "area": "",
+        "createdOn": "2026-12-20T13:22:52.3211531+00:00",
+        "updatedOn": "2026-12-20T22:25:00.6991173+00:00",
+        "lastMessageOn": "2026-12-20T13:22:52.3209594+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26nwp0-0",
+            "text": "I går rundt kl 1500 på Fløvegen skal en syklist ha blitt presset av veien av en personbil.  Syklisten ble skadet som følge av fallet han hadde når han havnet i grøfta.  Politiet ber vitner til uhellet melde seg til politiet på telefon 02800.",
+            "createdOn": "2026-12-20T13:22:52.3209594+00:00",
+            "updatedOn": "2026-12-20T13:22:52.3804217+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "26w90b",
         "district": "Innlandet Politidistrikt",
         "districtId": 203,
@@ -1096,6 +1050,29 @@
             "text": "Politi og brannvesen på veg etter melding om røykutvikling fra leilighet.",
             "createdOn": "2026-12-20T13:01:55.4830953+00:00",
             "updatedOn": "2026-12-20T13:01:55.5307329+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26knx4",
+        "district": "Møre og Romsdal Politidistrikt",
+        "districtId": 208,
+        "category": "Trafikk",
+        "municipality": "Volda",
+        "area": "Volda",
+        "createdOn": "2026-12-20T13:00:25.3406586+00:00",
+        "updatedOn": "2026-12-20T22:24:46.2342079+00:00",
+        "lastMessageOn": "2026-12-20T13:00:25.3404653+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26knx4-0",
+            "text": "Politiet har stanset en fører som er mistenkt for kjøring i beruset tilstand.  Sak opprettet.",
+            "createdOn": "2026-12-20T13:00:25.3404653+00:00",
+            "updatedOn": "2026-12-20T13:00:25.3885608+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -1192,6 +1169,29 @@
             "text": "Berging er estimert til å ta tre til fire timer. Det skiltes omkjøring på stedet.",
             "createdOn": "2026-12-20T12:32:00.3412004+00:00",
             "updatedOn": "2026-12-20T12:32:00.3412004+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26s4z4",
+        "district": "Møre og Romsdal Politidistrikt",
+        "districtId": 208,
+        "category": "Innbrudd",
+        "municipality": "Kristiansund",
+        "area": "Gomalandet",
+        "createdOn": "2026-12-20T12:28:03.3424556+00:00",
+        "updatedOn": "2026-12-20T22:24:42.6625383+00:00",
+        "lastMessageOn": "2026-12-20T12:28:03.342258+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26s4z4-0",
+            "text": "Politiet rykker ut etter melding om innbrudd og skadeverk ved videregående skole.",
+            "createdOn": "2026-12-20T12:28:03.342258+00:00",
+            "updatedOn": "2026-12-20T12:28:03.3886726+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -2936,6 +2936,11 @@
   },
   "vg": [
     {
+      "title": "Real Madrid vant stort – men har en «umulig» oppgave",
+      "link": "https://www.vg.no/sport/i/r8WGj8/real-madrid-vant-stort-men-har-en-umulig-oppgave?utm_medium=rss",
+      "pubDate": "Sun, 20 Dec 2026 21:53:58 GMT"
+    },
+    {
       "title": "Aden Foyer (30) forlovet: – Lykkerus!",
       "link": "https://www.vg.no/rampelys/i/GPQnXl/cat-haave-og-aden-foyer-er-forlovet?utm_medium=rss",
       "pubDate": "Sun, 20 Dec 2026 20:29:27 GMT"
@@ -3029,11 +3034,6 @@
       "title": "Braathen-festen fortsetter: Sesongens sjette seier",
       "link": "https://www.vg.no/sport/i/JnEREj/braathen-festen-fortsetter-sesongens-sjette-seier?utm_medium=rss",
       "pubDate": "Sun, 20 Dec 2026 13:43:33 GMT"
-    },
-    {
-      "title": "Forsker om de voldsomme protestene i Israel: – Kan svekke Netanyahu",
-      "link": "https://www.vg.no/nyheter/i/GPQek9/israel-netanyahu-roper-tilhengerne-ut-i-gatene?utm_medium=rss",
-      "pubDate": "Sun, 20 Dec 2026 13:24:14 GMT"
     }
   ],
   "guardian": [
@@ -3141,15 +3141,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-20T21:49:14.250143+00:00"
+      "updated": "2026-12-20T22:25:13.676221+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-20T21:49:14.957142+00:00"
+      "updated": "2026-12-20T22:25:14.139417+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-20T21:49:15.018678+00:00"
+      "updated": "2026-12-20T22:25:14.236802+00:00"
     }
   }
 }
