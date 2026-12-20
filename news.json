@@ -2,6 +2,38 @@
   "police": {
     "messageThreads": [
       {
+        "id": "263tps",
+        "district": "Sør-Vest Politidistrikt",
+        "districtId": 206,
+        "category": "Brann",
+        "municipality": "Sandnes",
+        "area": "Håbet",
+        "createdOn": "2026-12-20T19:32:46.5664998+00:00",
+        "updatedOn": "2026-12-20T19:35:39.0146573+00:00",
+        "lastMessageOn": "2026-12-20T19:35:39.0146573+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "263tps-0",
+            "text": "Melding om flere detektorer som har gått i en bolig i Nissestien. Nødetatene rykker ut. Brann er på stedet nå og melder om røykutvikling, men ingen brann bekreftet.",
+            "createdOn": "2026-12-20T19:32:46.5663041+00:00",
+            "updatedOn": "2026-12-20T19:32:46.657415+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "263tps-1",
+            "text": "Det er nå bekreftet at det er røykutsalg fra peis. Ingen brann. Ikke behov for politi så vi avbryter utrykning.",
+            "createdOn": "2026-12-20T19:35:39.0146573+00:00",
+            "updatedOn": "2026-12-20T19:35:39.0146573+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "26sqq4",
         "district": "Øst Politidistrikt",
         "districtId": 202,
@@ -50,65 +82,6 @@
             "text": "Vi har pågrepet en mann som mistenkes for ranet. Han ble pågrepet ikke langt unna apoteket og var i besittelse av medisiner som vi mener stammer fra ranet.",
             "createdOn": "2026-12-20T17:55:25.8226756+00:00",
             "updatedOn": "2026-12-20T17:55:25.8226756+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "265r4r",
-        "district": "Sør-Vest Politidistrikt",
-        "districtId": 206,
-        "category": "Brann",
-        "municipality": "Haugesund",
-        "area": "Vidars Gate",
-        "createdOn": "2026-12-20T16:04:54.252581+00:00",
-        "updatedOn": "2026-12-20T17:07:47.171455+00:00",
-        "lastMessageOn": "2026-12-20T17:07:47.171455+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "265r4r-0",
-            "text": "Melding om røykutvikling fra en leilighet i en blokk. Nødetatene er på vei.",
-            "createdOn": "2026-12-20T16:04:54.2523727+00:00",
-            "updatedOn": "2026-12-20T16:04:54.3019419+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "265r4r-1",
-            "text": "Brannvesenet er på stedet og på vei inn til leiligheten som ligger i 4.etasje.",
-            "createdOn": "2026-12-20T16:07:45.2974149+00:00",
-            "updatedOn": "2026-12-20T16:07:45.2974149+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "265r4r-2",
-            "text": "Brannvesenet melder at de er fremme ved leiligheten. Andre nødetater er også fremme nå. Det søkes gjennom leiligheten.",
-            "createdOn": "2026-12-20T16:10:51.7545767+00:00",
-            "updatedOn": "2026-12-20T16:10:51.7545767+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "265r4r-3",
-            "text": "Brannvesenet melder at de har kontroll. Brann er slukket. En person skal ha fått i seg noe røyk. Det er kontroll.",
-            "createdOn": "2026-12-20T16:13:29.1094597+00:00",
-            "updatedOn": "2026-12-20T16:13:29.1094597+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "265r4r-4",
-            "text": "Utlufting av leiligheten er utført. Beboer som var i leiligheten er avhørt og det opprettes sak.",
-            "createdOn": "2026-12-20T17:07:47.171455+00:00",
-            "updatedOn": "2026-12-20T17:07:47.171455+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -301,6 +274,65 @@
             "text": "Vi er ferdig på stedet. Vi har tatt beslag i førerkortet til bilfører, sak opprettes.",
             "createdOn": "2026-12-20T18:17:58.0031758+00:00",
             "updatedOn": "2026-12-20T18:17:58.0031758+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "265r4r",
+        "district": "Sør-Vest Politidistrikt",
+        "districtId": 206,
+        "category": "Brann",
+        "municipality": "Haugesund",
+        "area": "Vidars Gate",
+        "createdOn": "2026-12-20T16:04:54.252581+00:00",
+        "updatedOn": "2026-12-20T19:30:30.7908545+00:00",
+        "lastMessageOn": "2026-12-20T17:07:47.171455+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "265r4r-0",
+            "text": "Melding om røykutvikling fra en leilighet i en blokk. Nødetatene er på vei.",
+            "createdOn": "2026-12-20T16:04:54.2523727+00:00",
+            "updatedOn": "2026-12-20T16:04:54.3019419+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "265r4r-1",
+            "text": "Brannvesenet er på stedet og på vei inn til leiligheten som ligger i 4.etasje.",
+            "createdOn": "2026-12-20T16:07:45.2974149+00:00",
+            "updatedOn": "2026-12-20T16:07:45.2974149+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "265r4r-2",
+            "text": "Brannvesenet melder at de er fremme ved leiligheten. Andre nødetater er også fremme nå. Det søkes gjennom leiligheten.",
+            "createdOn": "2026-12-20T16:10:51.7545767+00:00",
+            "updatedOn": "2026-12-20T16:10:51.7545767+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "265r4r-3",
+            "text": "Brannvesenet melder at de har kontroll. Brann er slukket. En person skal ha fått i seg noe røyk. Det er kontroll.",
+            "createdOn": "2026-12-20T16:13:29.1094597+00:00",
+            "updatedOn": "2026-12-20T16:13:29.1094597+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "265r4r-4",
+            "text": "Utlufting av leiligheten er utført. Beboer som var i leiligheten er avhørt og det opprettes sak.",
+            "createdOn": "2026-12-20T17:07:47.171455+00:00",
+            "updatedOn": "2026-12-20T17:07:47.171455+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -2889,52 +2921,21 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "264dr3",
-        "district": "Nordland Politidistrikt",
-        "districtId": 210,
-        "category": "Voldshendelse",
-        "municipality": "Rana",
-        "area": "Niveau",
-        "createdOn": "2026-12-19T23:55:28.0757062+00:00",
-        "updatedOn": "2026-12-20T00:10:58.7147711+00:00",
-        "lastMessageOn": "2026-12-20T00:09:58.0668016+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "264dr3-0",
-            "text": "Politiet har rykket ut til Niveau etter melding om slåsskamp på lekeplassen utenfor.\nEn person har kastet en annen i bakken.",
-            "createdOn": "2026-12-19T23:55:28.075481+00:00",
-            "updatedOn": "2026-12-19T23:55:28.137471+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "264dr3-1",
-            "text": "Politiet er på stredet og har kontroll på en person.",
-            "createdOn": "2026-12-19T23:56:23.514917+00:00",
-            "updatedOn": "2026-12-19T23:56:23.514917+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "264dr3-2",
-            "text": "En person anmeldes for ordensforstyrrelse og mulig vold. Personen blir med inn i drukkenskapsarresten pga beruselse.",
-            "createdOn": "2026-12-20T00:09:58.0668016+00:00",
-            "updatedOn": "2026-12-20T00:09:58.0668016+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
+    {
+      "title": "Person funnet med mulige knivstikk – politiet søker etter gjerningsperson",
+      "link": "https://www.vg.no/nyheter/i/M51p20/sandefjord-funn-av-person-som-fremstaar-knivstukket?utm_medium=rss",
+      "pubDate": "Sun, 20 Dec 2026 19:43:23 GMT"
+    },
+    {
+      "title": "Norsk EM-fiasko: Gjekstad varsler oppvask",
+      "link": "https://www.vg.no/sport/i/EbwLKG/norsk-em-fiasko-ole-gustav-gjekstad-varsler-oppvask?utm_medium=rss",
+      "pubDate": "Sun, 20 Dec 2026 19:24:22 GMT"
+    },
     {
       "title": "Frankrike tilbake på tronen: Smadret Tyskland",
       "link": "https://www.vg.no/sport/i/bkzaok/frankrike-vant-em-gullet-i-kvinnehaandball?utm_medium=rss",
@@ -3024,16 +3025,6 @@
       "title": "To biler truffet av hjul fra samme lastebil på E39 i Rogaland",
       "link": "https://www.vg.no/nyheter/i/Br3mAQ/to-biler-truffet-av-hjul-fra-samme-lastebil-paa-e39-i-rogaland?utm_medium=rss",
       "pubDate": "Sun, 20 Dec 2026 11:34:08 GMT"
-    },
-    {
-      "title": "Mariah Careys eksmann åpner opp om skilsmissen",
-      "link": "https://www.vg.no/rampelys/i/nLwMjm/nick-cannon-om-mariah-carey-det-var-min-skyld?utm_medium=rss",
-      "pubDate": "Sun, 20 Dec 2026 11:31:30 GMT"
-    },
-    {
-      "title": "Derfor velger Rosenborg Tom Cleverley: – Passer perfekt inn",
-      "link": "https://www.vg.no/sport/i/6Pkyx0/derfor-velger-rosenborg-tom-cleverley?utm_medium=rss",
-      "pubDate": "Sun, 20 Dec 2026 11:05:06 GMT"
     }
   ],
   "guardian": [
@@ -3113,14 +3104,14 @@
       "pubDate": "Fri, 18 Dec 2026 11:00:06 GMT"
     },
     {
+      "title": "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more",
+      "pubDate": "Sun, 20 Dec 2026 19:07:28 GMT"
+    },
+    {
       "title": "Guardian Essential poll: how Labor lost its mojo in 2026 in four charts",
       "link": "https://www.theguardian.com/australia-news/2026/dec/21/guardian-essential-poll-how-labor-lost-its-mojo-in-2026-in-four-charts",
       "pubDate": "Sun, 20 Dec 2026 14:00:10 GMT"
-    },
-    {
-      "title": "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more",
-      "pubDate": "Sun, 20 Dec 2026 05:14:36 GMT"
     },
     {
       "title": "Christmas flights cancelled as regional pilots battle Qantas over pay and conditions",
@@ -3141,15 +3132,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-20T19:20:27.755135+00:00"
+      "updated": "2026-12-20T19:54:43.263896+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-20T19:20:28.329347+00:00"
+      "updated": "2026-12-20T19:54:43.943202+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-20T19:20:28.385458+00:00"
+      "updated": "2026-12-20T19:54:44.111695+00:00"
     }
   }
 }
