@@ -250,29 +250,6 @@
         ]
       },
       {
-        "id": "2632dr",
-        "district": "Sør-Øst Politidistrikt",
-        "districtId": 204,
-        "category": "Ro og orden",
-        "municipality": "Kongsberg",
-        "area": "Storgata",
-        "createdOn": "2026-12-20T02:19:04.590544+00:00",
-        "updatedOn": "2026-12-20T02:19:04.590544+00:00",
-        "lastMessageOn": "2026-12-20T02:19:04.5903405+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "2632dr-0",
-            "text": "Politiet har anmeldt en mann i 20 årene for urinering på offentlig sted. Mannen ble observert urinerende oppover en bygningsvegg.",
-            "createdOn": "2026-12-20T02:19:04.5903405+00:00",
-            "updatedOn": "2026-12-20T02:19:04.6410619+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
         "id": "269lfq",
         "district": "Innlandet Politidistrikt",
         "districtId": 203,
@@ -565,52 +542,6 @@
             "text": "Klokken 0017 fikk politiet inn en melding om en rabiat ungdom. Da politiet kom til stedet fikk de kontroll på en gutt i tenårene. Det hele ble beskrevet som et ungdomsdrama og guttens foresatte ble kontaktet, som kom å hentet gutten. Det ble ikke noe flere tiltak fra politiets side.",
             "createdOn": "2026-12-19T23:59:00.5220644+00:00",
             "updatedOn": "2026-12-19T23:59:00.5690364+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26stj7",
-        "district": "Trøndelag Politidistrikt",
-        "districtId": 209,
-        "category": "Trafikk",
-        "municipality": "Orkland",
-        "area": "Fanrem",
-        "createdOn": "2026-12-19T23:22:53.9612399+00:00",
-        "updatedOn": "2026-12-19T23:22:53.9612399+00:00",
-        "lastMessageOn": "2026-12-19T23:22:53.9610391+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26stj7-0",
-            "text": "Klokken 2324 kontrollerte politiet en bilfører ved Best på Fannrem. Fører, en kvinne i 40-åra, blåste til over lovlig verdi. Hun blir tatt med til legevakt for blodprøvetaking.",
-            "createdOn": "2026-12-19T23:22:53.9610391+00:00",
-            "updatedOn": "2026-12-19T23:22:54.0096062+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26mptx",
-        "district": "Trøndelag Politidistrikt",
-        "districtId": 209,
-        "category": "Innbrudd",
-        "municipality": "Trondheim",
-        "area": "Munkvoll",
-        "createdOn": "2026-12-19T23:15:06.6686062+00:00",
-        "updatedOn": "2026-12-19T23:15:06.6686062+00:00",
-        "lastMessageOn": "2026-12-19T23:15:06.668407+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26mptx-0",
-            "text": "Klokken 2257 fikk politiet telefon fra en kvinner på Munkvoll som hadde tatt en innbruddstyv på fersken i boden. Tyven kom seg videre. Klokken 2312 fikk politiet inn en ny melding fra en kvinne i samme område som hadde funnet en skistav og en genser utenfor huset som ikke tilhørte henne. Klokken 2330 fikk politiet flere telefoner fra samme område - en ukjent mann som var inne i en garasje. \n\nPolitiet sendte flere patruljer til området og fikk kontroll på en mann i starten av 30-åra. Mannen, som er godt kjent av politiet, ble kjørt inn i arrest. Politiet oppretter sak.",
-            "createdOn": "2026-12-19T23:15:06.668407+00:00",
-            "updatedOn": "2026-12-19T23:15:06.7164037+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -995,6 +926,29 @@
             "text": "Politiet fikk melding om at en personbil hadde kjørt ned et trafikkskilt i sentrum.  Politiet har en mistenkt i saken.  Vedkommende fremstår beruset og fremstilles således for nødvendige prøvetaking.  Sak opprettes på forholdet.",
             "createdOn": "2026-12-20T02:27:58.9008478+00:00",
             "updatedOn": "2026-12-20T02:27:58.9485576+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "2632dr",
+        "district": "Sør-Øst Politidistrikt",
+        "districtId": 204,
+        "category": "Ro og orden",
+        "municipality": "Kongsberg",
+        "area": "Storgata",
+        "createdOn": "2026-12-20T02:19:04.590544+00:00",
+        "updatedOn": "2026-12-20T06:27:36.5858252+00:00",
+        "lastMessageOn": "2026-12-20T02:19:04.5903405+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "2632dr-0",
+            "text": "Politiet har anmeldt en mann i 20 årene for urinering på offentlig sted. Mannen ble observert urinerende oppover en bygningsvegg.",
+            "createdOn": "2026-12-20T02:19:04.5903405+00:00",
+            "updatedOn": "2026-12-20T02:19:04.6410619+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -1696,6 +1650,52 @@
             "text": "Molde fergekai. Vi er på stedet etter melding om mulig slosskamp. Flere løp fra stedet i det vi ankom. En person skal ha blitt skallet i ansiktet, vi oppretter voldssak. Mistenkte er kjent for politiet.",
             "createdOn": "2026-12-19T23:32:54.0302368+00:00",
             "updatedOn": "2026-12-19T23:32:54.0769587+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26stj7",
+        "district": "Trøndelag Politidistrikt",
+        "districtId": 209,
+        "category": "Trafikk",
+        "municipality": "Orkland",
+        "area": "Fanrem",
+        "createdOn": "2026-12-19T23:22:53.9612399+00:00",
+        "updatedOn": "2026-12-20T06:49:20.5593364+00:00",
+        "lastMessageOn": "2026-12-19T23:22:53.9610391+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26stj7-0",
+            "text": "Klokken 2324 kontrollerte politiet en bilfører ved Best på Fannrem. Fører, en kvinne i 40-åra, blåste til over lovlig verdi. Hun blir tatt med til legevakt for blodprøvetaking.",
+            "createdOn": "2026-12-19T23:22:53.9610391+00:00",
+            "updatedOn": "2026-12-19T23:22:54.0096062+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26mptx",
+        "district": "Trøndelag Politidistrikt",
+        "districtId": 209,
+        "category": "Innbrudd",
+        "municipality": "Trondheim",
+        "area": "Munkvoll",
+        "createdOn": "2026-12-19T23:15:06.6686062+00:00",
+        "updatedOn": "2026-12-20T06:49:18.5775013+00:00",
+        "lastMessageOn": "2026-12-19T23:15:06.668407+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26mptx-0",
+            "text": "Klokken 2257 fikk politiet telefon fra en kvinner på Munkvoll som hadde tatt en innbruddstyv på fersken i boden. Tyven kom seg videre. Klokken 2312 fikk politiet inn en ny melding fra en kvinne i samme område som hadde funnet en skistav og en genser utenfor huset som ikke tilhørte henne. Klokken 2330 fikk politiet flere telefoner fra samme område - en ukjent mann som var inne i en garasje. \n\nPolitiet sendte flere patruljer til området og fikk kontroll på en mann i starten av 30-åra. Mannen, som er godt kjent av politiet, ble kjørt inn i arrest. Politiet oppretter sak.",
+            "createdOn": "2026-12-19T23:15:06.668407+00:00",
+            "updatedOn": "2026-12-19T23:15:06.7164037+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -3056,6 +3056,11 @@
   ],
   "guardian": [
     {
+      "title": "Kenya’s Ogiek people accuse scientists of ‘robbery’ over study on self-medicating elephants",
+      "link": "https://www.theguardian.com/environment/2026/dec/20/indigenous-ogiek-minority-kenya-selfmedicating-elephants-research",
+      "pubDate": "Sun, 20 Dec 2026 06:00:59 GMT"
+    },
+    {
       "title": "Equatorial Guinea could send man deported by US back to Eritrea, UN warns",
       "link": "https://www.theguardian.com/us-news/2026/dec/18/equatorial-guinea-eritrea-us-deportation",
       "pubDate": "Fri, 18 Dec 2026 20:06:26 GMT"
@@ -3074,11 +3079,6 @@
       "title": "UK diplomats call for release of UN report on UAE’s role in Sudan civil war",
       "link": "https://www.theguardian.com/world/2026/dec/16/uk-diplomats-united-nations-report-uae-sudan-civil-war",
       "pubDate": "Wed, 16 Dec 2026 16:31:39 GMT"
-    },
-    {
-      "title": "Survivors struggle to find help as sexual violence surges in DRC, doctors report",
-      "link": "https://www.theguardian.com/global-development/2026/dec/15/survivors-struggle-to-find-help-as-sexual-violence-surges-in-drc-doctors-report",
-      "pubDate": "Tue, 15 Dec 2026 05:00:12 GMT"
     },
     {
       "title": "At least 12 dead in Ecuador after catastrophic rains fuelled by El Niño",
@@ -3159,15 +3159,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-20T05:55:28.068107+00:00"
+      "updated": "2026-12-20T06:52:32.198029+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-20T05:55:28.539198+00:00"
+      "updated": "2026-12-20T06:52:32.993485+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-20T05:55:28.652635+00:00"
+      "updated": "2026-12-20T06:52:33.081703+00:00"
     }
   }
 }
