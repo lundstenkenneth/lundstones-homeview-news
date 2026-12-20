@@ -2,22 +2,22 @@
   "police": {
     "messageThreads": [
       {
-        "id": "26njmc",
-        "district": "Sør-Vest Politidistrikt",
-        "districtId": 206,
-        "category": "Ro og orden",
-        "municipality": "Haugesund",
-        "area": "Sentrum",
-        "createdOn": "2026-12-20T22:36:48.3842654+00:00",
-        "updatedOn": "2026-12-20T22:36:48.3842654+00:00",
-        "lastMessageOn": "2026-12-20T22:36:48.3840682+00:00",
+        "id": "26crm4",
+        "district": "Sør-Øst Politidistrikt",
+        "districtId": 204,
+        "category": "Ulykke",
+        "municipality": "Tønsberg",
+        "area": "Slagenveien",
+        "createdOn": "2026-12-20T23:43:14.4634422+00:00",
+        "updatedOn": "2026-12-20T23:43:14.4634422+00:00",
+        "lastMessageOn": "2026-12-20T23:43:14.4632443+00:00",
         "isActive": true,
         "messages": [
           {
-            "id": "26njmc-0",
-            "text": "Kl. 2313 fikk politiet melding om en mann som oppførte seg skremmende ved å skrike og gå truende mot personer i sentrum. Politiet rykket ut til stedet og påtraff en mann som fremsto beruset og sint. Han forsøkte å sparke til politiet. Det er kontroll på mannen.",
-            "createdOn": "2026-12-20T22:36:48.3840682+00:00",
-            "updatedOn": "2026-12-20T22:36:48.4302535+00:00",
+            "id": "26crm4-0",
+            "text": "Nødetatene er på Slagenveien ved Frodeåstunnelen, hvor en personbil har kollidert i autovernet. Det er to personer involvert som tilses av helse.",
+            "createdOn": "2026-12-20T23:43:14.4632443+00:00",
+            "updatedOn": "2026-12-20T23:43:14.5148255+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -64,6 +64,38 @@
             "text": "Politiet anholdt en person i Hammerfest hvor det er mistanke om kjøring i påvirket tilstand og kjøring uten gyldig førerkort. Sak opprettes.",
             "createdOn": "2026-12-20T09:28:53.4341665+00:00",
             "updatedOn": "2026-12-20T09:28:53.4833414+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26njmc",
+        "district": "Sør-Vest Politidistrikt",
+        "districtId": 206,
+        "category": "Ro og orden",
+        "municipality": "Haugesund",
+        "area": "Sentrum",
+        "createdOn": "2026-12-20T22:36:48.3842654+00:00",
+        "updatedOn": "2026-12-20T23:19:18.5447975+00:00",
+        "lastMessageOn": "2026-12-20T23:19:15.3384333+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26njmc-0",
+            "text": "Kl. 2313 fikk politiet melding om en mann som oppførte seg skremmende ved å skrike og gå truende mot personer i sentrum. Politiet rykket ut til stedet og påtraff en mann som fremsto beruset og sint. Han forsøkte å sparke til politiet. Det er kontroll på mannen.",
+            "createdOn": "2026-12-20T22:36:48.3840682+00:00",
+            "updatedOn": "2026-12-20T22:36:48.4302535+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26njmc-2",
+            "text": "Mannen som er i 40 årene er sjekket ut av lege og kjøres i arrest. Han anmeldes for flere forhold. Ordensforstyrrelse, bæring av kniv på off. sted og vold/trusler mot politiet.",
+            "createdOn": "2026-12-20T23:19:15.3384333+00:00",
+            "updatedOn": "2026-12-20T23:19:15.3384333+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -2916,34 +2948,16 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "26rfn3",
-        "district": "Møre og Romsdal Politidistrikt",
-        "districtId": 208,
-        "category": "Ro og orden",
-        "municipality": "Ålesund",
-        "area": "Sentrum",
-        "createdOn": "2026-12-20T00:36:07.26879+00:00",
-        "updatedOn": "2026-12-20T00:36:56.6896854+00:00",
-        "lastMessageOn": "2026-12-20T00:36:07.268567+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26rfn3-0",
-            "text": "2 unge menn i slutten av tenårene, ene mindreårig, anholdt av politiet. Den mindreårige blir anmeldt for hindring av offentlig tjenestemann, forulemping av offentlig tjenestemann, og ikke etterkomme pålegg fra politiet. Verge varslet. \n\nDen andre blir anmeldt for å oppgi falsk id til politiet. Bortvist fra sentrum resten av natten.",
-            "createdOn": "2026-12-20T00:36:07.268567+00:00",
-            "updatedOn": "2026-12-20T00:36:07.3175268+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
+    {
+      "title": "Bombegruppe på vei - mistenkelig gjenstand i tunnel i Bergen",
+      "link": "https://www.vg.no/nyheter/i/pMp4a6/bombegruppe-paa-vei-mistenkelig-gjenstand-i-tunnel-i-bergen?utm_medium=rss",
+      "pubDate": "Sun, 20 Dec 2026 23:16:33 GMT"
+    },
     {
       "title": "KI-ekspert etter advarsel: Må temmes med «hjernekirurgi»",
       "link": "https://www.vg.no/nyheter/i/53nyLW/google-forsker-slutter-advarer-mot-ki-tsjernobyl?utm_medium=rss",
@@ -3038,11 +3052,6 @@
       "title": "Kunst-skandale: Nesten alt i Picasso-utstilling var falskt",
       "link": "https://www.vg.no/nyheter/i/aGWq3d/nesten-alt-i-picasso-utstilling-var-falskt?utm_medium=rss",
       "pubDate": "Sun, 20 Dec 2026 14:03:49 GMT"
-    },
-    {
-      "title": "Cor Dekker vant igjen i dart-VM – én seier unna mulig Littler-kamp",
-      "link": "https://www.vg.no/sport/i/JnERQb/dart-vm-cor-dekker-videre-i-vm-etter-aa-ha-slaatt-ian-white?utm_medium=rss",
-      "pubDate": "Sun, 20 Dec 2026 13:50:09 GMT"
     }
   ],
   "guardian": [
@@ -3072,6 +3081,11 @@
       "pubDate": "Wed, 16 Dec 2026 16:31:39 GMT"
     },
     {
+      "title": "Trump sued over renaming Lake Ontario ‘Lake America’ in a fit of pique",
+      "link": "https://www.theguardian.com/us-news/2026/dec/20/new-york-trump-lawsuit-lake-ontario-america-rename-order",
+      "pubDate": "Sun, 20 Dec 2026 23:07:02 GMT"
+    },
+    {
       "title": "How did a doctor banned from practicing medicine in Canada get licensed in Florida?",
       "link": "https://www.theguardian.com/us-news/2026/dec/20/canada-doctor-florida",
       "pubDate": "Sun, 20 Dec 2026 14:09:17 GMT"
@@ -3090,11 +3104,6 @@
       "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
       "link": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
       "pubDate": "Sat, 19 Dec 2026 06:49:56 GMT"
-    },
-    {
-      "title": "Geneviève Bujold, star of Anne of the Thousand Days and Coma, dies aged 84",
-      "link": "https://www.theguardian.com/film/2026/dec/18/genevieve-bujold-dead",
-      "pubDate": "Fri, 18 Dec 2026 20:48:02 GMT"
     },
     {
       "title": "Trump tells South Korean president US troops will be pulled unless trade deficit reduced",
@@ -3150,15 +3159,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-20T23:17:07.326048+00:00"
+      "updated": "2026-12-20T23:57:52.222450+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-20T23:17:07.897835+00:00"
+      "updated": "2026-12-20T23:57:52.703830+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-20T23:17:07.970526+00:00"
+      "updated": "2026-12-20T23:57:52.787205+00:00"
     }
   }
 }
