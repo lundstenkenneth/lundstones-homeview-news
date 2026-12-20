@@ -2,6 +2,52 @@
   "police": {
     "messageThreads": [
       {
+        "id": "26946r",
+        "district": "Sør-Vest Politidistrikt",
+        "districtId": 206,
+        "category": "Tyveri",
+        "municipality": "Stavanger",
+        "area": "Auglend",
+        "createdOn": "2026-12-20T05:38:17.8089003+00:00",
+        "updatedOn": "2026-12-20T05:38:17.8089003+00:00",
+        "lastMessageOn": "2026-12-20T05:38:17.8087059+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26946r-0",
+            "text": "Kl. 0628 fikk politiet melding fra en vekter som hadde funnet en dør som var brutt opp til en bedrift på Auglend, vekteren observerte også en mann like ved. Politiet er nå på stedet og har kontroll på en mann.",
+            "createdOn": "2026-12-20T05:38:17.8087059+00:00",
+            "updatedOn": "2026-12-20T05:38:17.8622533+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26164l",
+        "district": "Sør-Vest Politidistrikt",
+        "districtId": 206,
+        "category": "Tyveri",
+        "municipality": "Stavanger",
+        "area": "Kalhammeren",
+        "createdOn": "2026-12-20T05:35:04.0398334+00:00",
+        "updatedOn": "2026-12-20T05:35:04.0398334+00:00",
+        "lastMessageOn": "2026-12-20T05:35:04.0395634+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26164l-0",
+            "text": "Kl. 0606 fikk politiet melding om at det ble knust et vindu på en adresse. Politiet rykket ut til stedet og fikk kontroll på to personer. Politiet gjør undersøkelser på stedet.",
+            "createdOn": "2026-12-20T05:35:04.0395634+00:00",
+            "updatedOn": "2026-12-20T05:35:04.0893736+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "26l6jg",
         "district": "Sør-Vest Politidistrikt",
         "districtId": 206,
@@ -9,8 +55,8 @@
         "municipality": "Haugesund",
         "area": "Svinholmen",
         "createdOn": "2026-12-20T05:18:05.8293206+00:00",
-        "updatedOn": "2026-12-20T05:18:05.8293206+00:00",
-        "lastMessageOn": "2026-12-20T05:18:05.8291286+00:00",
+        "updatedOn": "2026-12-20T05:31:52.7837139+00:00",
+        "lastMessageOn": "2026-12-20T05:31:52.7837139+00:00",
         "isActive": true,
         "messages": [
           {
@@ -21,26 +67,12 @@
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26wr7b",
-        "district": "Finnmark Politidistrikt",
-        "districtId": 212,
-        "category": "Ro og orden",
-        "municipality": "Alta",
-        "area": "Aronnes",
-        "createdOn": "2026-12-20T04:50:57.5769708+00:00",
-        "updatedOn": "2026-12-20T04:50:57.5769708+00:00",
-        "lastMessageOn": "2026-12-20T04:50:57.5767716+00:00",
-        "isActive": true,
-        "messages": [
+          },
           {
-            "id": "26wr7b-0",
-            "text": "Melding om festbråk på privatadresse på Aronnes som forstyrer natteroen for nabolaget.  Patrulje til stedet og avsluttet festen.  Pålagt å holte det rolig til kl. 0800.",
-            "createdOn": "2026-12-20T04:50:57.5767716+00:00",
-            "updatedOn": "2026-12-20T04:50:57.6719221+00:00",
+            "id": "26l6jg-2",
+            "text": "Det er brann i en brakke. Brannvesenet begynner å få kontroll. Det kommer noen kraftige smell i fra bildekk som har tatt fyr.",
+            "createdOn": "2026-12-20T05:31:52.7837139+00:00",
+            "updatedOn": "2026-12-20T05:31:52.7837139+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -218,88 +250,6 @@
         ]
       },
       {
-        "id": "26z0lq",
-        "district": "Finnmark Politidistrikt",
-        "districtId": 212,
-        "category": "Ro og orden",
-        "municipality": "Hammerfest",
-        "area": "",
-        "createdOn": "2026-12-20T00:59:17.120977+00:00",
-        "updatedOn": "2026-12-20T02:32:28.7957371+00:00",
-        "lastMessageOn": "2026-12-20T02:32:28.7957371+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26z0lq-0",
-            "text": "Politiet kom over en overstadig beruset person som ikke kunne gjøre rede for seg.  Var unormalt blek rundt nebbet. Han er avlevert på legevakten for oppfølging.",
-            "createdOn": "2026-12-20T00:59:17.1207776+00:00",
-            "updatedOn": "2026-12-20T00:59:17.1901021+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26z0lq-1",
-            "text": "To bortvisninger fra Hammerfest sentrum.  Dette grunnet ordensforstyrrelse i beruset tilstand.  Bortvisningen gjelder frem til kl. 0800.",
-            "createdOn": "2026-12-20T01:10:00.6645894+00:00",
-            "updatedOn": "2026-12-20T01:10:00.6645894+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26z0lq-2",
-            "text": "Ny bortvisning i Hammerfest.  En mannsperson har vært ufin mot vakt på en av utestedene.  Han må holde seg borte frem til kl. 0800.",
-            "createdOn": "2026-12-20T01:15:36.2225634+00:00",
-            "updatedOn": "2026-12-20T01:15:36.2225634+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26z0lq-3",
-            "text": "Han som ble bortvist fra bysentrum kl. 0240 kom tilbake igjen og ble påtruffet kl 0303. Han ble gjort kjent med at han anmeldes for å ikke ha rettet seg etter pålegget han fikk.  Sak opprettes.",
-            "createdOn": "2026-12-20T02:12:57.4390601+00:00",
-            "updatedOn": "2026-12-20T02:12:57.4390601+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26z0lq-4",
-            "text": "En til av de bortviste vendte tilbake og han anmeldes også for å ha brutt pålegget om å holde seg borte fra bysentrum. Sak opprettes.",
-            "createdOn": "2026-12-20T02:32:28.7957371+00:00",
-            "updatedOn": "2026-12-20T02:32:28.7957371+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26g6db",
-        "district": "Finnmark Politidistrikt",
-        "districtId": 212,
-        "category": "Trafikk",
-        "municipality": "Kautokeino",
-        "area": "",
-        "createdOn": "2026-12-20T02:27:58.9010492+00:00",
-        "updatedOn": "2026-12-20T02:27:58.9010492+00:00",
-        "lastMessageOn": "2026-12-20T02:27:58.9008478+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26g6db-0",
-            "text": "Politiet fikk melding om at en personbil hadde kjørt ned et trafikkskilt i sentrum.  Politiet har en mistenkt i saken.  Vedkommende fremstår beruset og fremstilles således for nødvendige prøvetaking.  Sak opprettes på forholdet.",
-            "createdOn": "2026-12-20T02:27:58.9008478+00:00",
-            "updatedOn": "2026-12-20T02:27:58.9485576+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
         "id": "2632dr",
         "district": "Sør-Øst Politidistrikt",
         "districtId": 204,
@@ -362,65 +312,6 @@
             "text": "Nødetatene rykket ut til melding om brann i en privatbolig. Brannen raskt slokket, kun mindre, utvendige brannskader på fasade. Innsatsen er avsluttet på stedet, huset er beboelig.",
             "createdOn": "2026-12-20T01:56:23.2830822+00:00",
             "updatedOn": "2026-12-20T01:56:23.333567+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26kzl3",
-        "district": "Finnmark Politidistrikt",
-        "districtId": 212,
-        "category": "Ro og orden",
-        "municipality": "Alta",
-        "area": "",
-        "createdOn": "2026-12-20T00:56:19.7041344+00:00",
-        "updatedOn": "2026-12-20T01:49:58.3568063+00:00",
-        "lastMessageOn": "2026-12-20T01:49:58.3568063+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26kzl3-0",
-            "text": "Bortvist en beruset mannsperson som var kranglete i bysentrum. Bortvist fra bysentrum til kl. 0800.",
-            "createdOn": "2026-12-20T00:56:19.7039377+00:00",
-            "updatedOn": "2026-12-20T00:56:19.7528812+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26kzl3-1",
-            "text": "Ny bortvisning. Beruset mannsperson bortvist fra bysentrum grunnet beruselse og oppførsel. Bortvist til kl. 0800.",
-            "createdOn": "2026-12-20T01:03:11.7175744+00:00",
-            "updatedOn": "2026-12-20T01:03:11.7175744+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26kzl3-2",
-            "text": "Ny bortvisning.  Vedkommende kvinne var overstadig beruset og sendes hjem i form av bortvisning fra bysentrum frem til kl. 0800.",
-            "createdOn": "2026-12-20T01:17:12.0716951+00:00",
-            "updatedOn": "2026-12-20T01:17:12.0716951+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26kzl3-3",
-            "text": "Da kom en av de bortviste tilbake og ble konfrontert med at han var bortvist og hva han ikke forsto med dette.  Han er innbrakt og innsatt i arrest.  Der blir han til han er edru.  Vedkommende anmeldes. Sak opprettes.",
-            "createdOn": "2026-12-20T01:44:49.834774+00:00",
-            "updatedOn": "2026-12-20T01:44:49.834774+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26kzl3-4",
-            "text": "Politiet er kommet over en person som ble nektet inngang på utestedet og er kverulerende. \nVedkommende bortvist fra Alta sentrum frem til 08:00 i morgen.",
-            "createdOn": "2026-12-20T01:49:58.3568063+00:00",
-            "updatedOn": "2026-12-20T01:49:58.3568063+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -536,52 +427,6 @@
             "text": "Klokken 0057 fikk politiet melding fra en vekter på Solsiden som hadde lagt en mann i jern. Politiet dro til stedet og tok kontroll på en mann i 20-åra. Mannen hadde hoppet over et gjerde og kranglet med vakten. Han ble bortvist fra sentrum.",
             "createdOn": "2026-12-20T01:19:45.6731303+00:00",
             "updatedOn": "2026-12-20T01:19:45.7227287+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26bkjq",
-        "district": "Finnmark Politidistrikt",
-        "districtId": 212,
-        "category": "Ro og orden",
-        "municipality": "Karasjok",
-        "area": "",
-        "createdOn": "2026-12-20T01:12:53.4197221+00:00",
-        "updatedOn": "2026-12-20T01:12:53.4197221+00:00",
-        "lastMessageOn": "2026-12-20T01:12:53.4194842+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26bkjq-0",
-            "text": "To personer har sloss i sentrum. Begge beruset. Ingen ønsker å anmelde og ikke behov for legetilsyn. Skyldtes en krangel fra tidligere. Begge er bortvist fra Karasjok sentrum til kl 12.",
-            "createdOn": "2026-12-20T01:12:53.4194842+00:00",
-            "updatedOn": "2026-12-20T01:12:53.4684259+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "2684l9",
-        "district": "Finnmark Politidistrikt",
-        "districtId": 212,
-        "category": "Voldshendelse",
-        "municipality": "Hammerfest",
-        "area": "",
-        "createdOn": "2026-12-20T01:01:32.161724+00:00",
-        "updatedOn": "2026-12-20T01:01:32.161724+00:00",
-        "lastMessageOn": "2026-12-20T01:01:32.1615213+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "2684l9-0",
-            "text": "Politiet kom over en person som opplyste å være utsatt for vold rett forut.  Politiet har søkt etter antatte gjerningspersoner men ikke funnet dem.  Det opprettes sak på forholdet.",
-            "createdOn": "2026-12-20T01:01:32.1615213+00:00",
-            "updatedOn": "2026-12-20T01:01:32.2096637+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -832,6 +677,61 @@
         ]
       },
       {
+        "id": "26p76b",
+        "district": "Øst Politidistrikt",
+        "districtId": 202,
+        "category": "Ro og orden",
+        "municipality": "Indre Østfold",
+        "area": "Spydeberg",
+        "createdOn": "2026-12-20T05:46:36.3690693+00:00",
+        "updatedOn": "2026-12-20T05:46:53.174588+00:00",
+        "lastMessageOn": "2026-12-20T05:46:36.3688713+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26p76b-0",
+            "text": "Ca kl. 03.00: Politiet ble kontaktet av et serveringssted etter at en beruset gjest hadde skapt bråk og nektet å forlate stedet. En patrulje rykket ut og fikk kontroll på personen. Det viste seg at vedkommende hadde fått pålegg om bortvisning fra stedet dagen før, med en varighet på 48 timer. Personen ble kjørt til arresten og blir anmeldt for ordensforstyrrelse og brudd på politiets pålegg.",
+            "createdOn": "2026-12-20T05:46:36.3688713+00:00",
+            "updatedOn": "2026-12-20T05:46:36.4153823+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26wr7b",
+        "district": "Finnmark Politidistrikt",
+        "districtId": 212,
+        "category": "Ro og orden",
+        "municipality": "Alta",
+        "area": "Aronnes",
+        "createdOn": "2026-12-20T04:50:57.5769708+00:00",
+        "updatedOn": "2026-12-20T05:25:38.0690354+00:00",
+        "lastMessageOn": "2026-12-20T05:24:40.4762143+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26wr7b-0",
+            "text": "Melding om festbråk på privatadresse på Aronnes som forstyrer natteroen for nabolaget.  Patrulje til stedet og avsluttet festen.  Pålagt å holte det rolig til kl. 0800.",
+            "createdOn": "2026-12-20T04:50:57.5767716+00:00",
+            "updatedOn": "2026-12-20T04:50:57.6719221+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26wr7b-1",
+            "text": "Melding om festbråk på privatadresse på Kronstad som forstyrrer natteroen for nabolaget. Patruljen til stedet.  Folket var på tur ut av boligen da politiet kom. Det ordnet seg på denne adresse.",
+            "createdOn": "2026-12-20T05:24:40.4762143+00:00",
+            "updatedOn": "2026-12-20T05:24:40.4762143+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "267v7z",
         "district": "Møre og Romsdal Politidistrikt",
         "districtId": 208,
@@ -1020,6 +920,88 @@
         ]
       },
       {
+        "id": "26z0lq",
+        "district": "Finnmark Politidistrikt",
+        "districtId": 212,
+        "category": "Ro og orden",
+        "municipality": "Hammerfest",
+        "area": "",
+        "createdOn": "2026-12-20T00:59:17.120977+00:00",
+        "updatedOn": "2026-12-20T05:25:42.4336156+00:00",
+        "lastMessageOn": "2026-12-20T02:32:28.7957371+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26z0lq-0",
+            "text": "Politiet kom over en overstadig beruset person som ikke kunne gjøre rede for seg.  Var unormalt blek rundt nebbet. Han er avlevert på legevakten for oppfølging.",
+            "createdOn": "2026-12-20T00:59:17.1207776+00:00",
+            "updatedOn": "2026-12-20T00:59:17.1901021+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26z0lq-1",
+            "text": "To bortvisninger fra Hammerfest sentrum.  Dette grunnet ordensforstyrrelse i beruset tilstand.  Bortvisningen gjelder frem til kl. 0800.",
+            "createdOn": "2026-12-20T01:10:00.6645894+00:00",
+            "updatedOn": "2026-12-20T01:10:00.6645894+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26z0lq-2",
+            "text": "Ny bortvisning i Hammerfest.  En mannsperson har vært ufin mot vakt på en av utestedene.  Han må holde seg borte frem til kl. 0800.",
+            "createdOn": "2026-12-20T01:15:36.2225634+00:00",
+            "updatedOn": "2026-12-20T01:15:36.2225634+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26z0lq-3",
+            "text": "Han som ble bortvist fra bysentrum kl. 0240 kom tilbake igjen og ble påtruffet kl 0303. Han ble gjort kjent med at han anmeldes for å ikke ha rettet seg etter pålegget han fikk.  Sak opprettes.",
+            "createdOn": "2026-12-20T02:12:57.4390601+00:00",
+            "updatedOn": "2026-12-20T02:12:57.4390601+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26z0lq-4",
+            "text": "En til av de bortviste vendte tilbake og han anmeldes også for å ha brutt pålegget om å holde seg borte fra bysentrum. Sak opprettes.",
+            "createdOn": "2026-12-20T02:32:28.7957371+00:00",
+            "updatedOn": "2026-12-20T02:32:28.7957371+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26g6db",
+        "district": "Finnmark Politidistrikt",
+        "districtId": 212,
+        "category": "Trafikk",
+        "municipality": "Kautokeino",
+        "area": "",
+        "createdOn": "2026-12-20T02:27:58.9010492+00:00",
+        "updatedOn": "2026-12-20T05:25:47.3608049+00:00",
+        "lastMessageOn": "2026-12-20T02:27:58.9008478+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26g6db-0",
+            "text": "Politiet fikk melding om at en personbil hadde kjørt ned et trafikkskilt i sentrum.  Politiet har en mistenkt i saken.  Vedkommende fremstår beruset og fremstilles således for nødvendige prøvetaking.  Sak opprettes på forholdet.",
+            "createdOn": "2026-12-20T02:27:58.9008478+00:00",
+            "updatedOn": "2026-12-20T02:27:58.9485576+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "26dxfj",
         "district": "Øst Politidistrikt",
         "districtId": 202,
@@ -1059,6 +1041,65 @@
             "text": "Patruljen kom over en person som viste rumpen bak Park 22. Forsøkte å løpe fra patruljen. Innhentet og tatt kontroll på og bortvist han fra sentrum fram til kl 0800.",
             "createdOn": "2026-12-20T01:59:38.2181475+00:00",
             "updatedOn": "2026-12-20T01:59:38.2630576+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26kzl3",
+        "district": "Finnmark Politidistrikt",
+        "districtId": 212,
+        "category": "Ro og orden",
+        "municipality": "Alta",
+        "area": "",
+        "createdOn": "2026-12-20T00:56:19.7041344+00:00",
+        "updatedOn": "2026-12-20T05:25:50.47032+00:00",
+        "lastMessageOn": "2026-12-20T01:49:58.3568063+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26kzl3-0",
+            "text": "Bortvist en beruset mannsperson som var kranglete i bysentrum. Bortvist fra bysentrum til kl. 0800.",
+            "createdOn": "2026-12-20T00:56:19.7039377+00:00",
+            "updatedOn": "2026-12-20T00:56:19.7528812+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26kzl3-1",
+            "text": "Ny bortvisning. Beruset mannsperson bortvist fra bysentrum grunnet beruselse og oppførsel. Bortvist til kl. 0800.",
+            "createdOn": "2026-12-20T01:03:11.7175744+00:00",
+            "updatedOn": "2026-12-20T01:03:11.7175744+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26kzl3-2",
+            "text": "Ny bortvisning.  Vedkommende kvinne var overstadig beruset og sendes hjem i form av bortvisning fra bysentrum frem til kl. 0800.",
+            "createdOn": "2026-12-20T01:17:12.0716951+00:00",
+            "updatedOn": "2026-12-20T01:17:12.0716951+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26kzl3-3",
+            "text": "Da kom en av de bortviste tilbake og ble konfrontert med at han var bortvist og hva han ikke forsto med dette.  Han er innbrakt og innsatt i arrest.  Der blir han til han er edru.  Vedkommende anmeldes. Sak opprettes.",
+            "createdOn": "2026-12-20T01:44:49.834774+00:00",
+            "updatedOn": "2026-12-20T01:44:49.834774+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26kzl3-4",
+            "text": "Politiet er kommet over en person som ble nektet inngang på utestedet og er kverulerende. \nVedkommende bortvist fra Alta sentrum frem til 08:00 i morgen.",
+            "createdOn": "2026-12-20T01:49:58.3568063+00:00",
+            "updatedOn": "2026-12-20T01:49:58.3568063+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -1144,6 +1185,29 @@
         ]
       },
       {
+        "id": "26bkjq",
+        "district": "Finnmark Politidistrikt",
+        "districtId": 212,
+        "category": "Ro og orden",
+        "municipality": "Karasjok",
+        "area": "",
+        "createdOn": "2026-12-20T01:12:53.4197221+00:00",
+        "updatedOn": "2026-12-20T05:25:54.8385102+00:00",
+        "lastMessageOn": "2026-12-20T01:12:53.4194842+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26bkjq-0",
+            "text": "To personer har sloss i sentrum. Begge beruset. Ingen ønsker å anmelde og ikke behov for legetilsyn. Skyldtes en krangel fra tidligere. Begge er bortvist fra Karasjok sentrum til kl 12.",
+            "createdOn": "2026-12-20T01:12:53.4194842+00:00",
+            "updatedOn": "2026-12-20T01:12:53.4684259+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "26n7kz",
         "district": "Nordland Politidistrikt",
         "districtId": 210,
@@ -1160,6 +1224,29 @@
             "text": "En persone bortvist fra Narvik sentrum fram til kl 0800 pga beruselse og krangling med vektere på Malmen.",
             "createdOn": "2026-12-20T01:11:12.4453718+00:00",
             "updatedOn": "2026-12-20T01:11:12.4943763+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "2684l9",
+        "district": "Finnmark Politidistrikt",
+        "districtId": 212,
+        "category": "Voldshendelse",
+        "municipality": "Hammerfest",
+        "area": "",
+        "createdOn": "2026-12-20T01:01:32.161724+00:00",
+        "updatedOn": "2026-12-20T05:25:57.9875087+00:00",
+        "lastMessageOn": "2026-12-20T01:01:32.1615213+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "2684l9-0",
+            "text": "Politiet kom over en person som opplyste å være utsatt for vold rett forut.  Politiet har søkt etter antatte gjerningspersoner men ikke funnet dem.  Det opprettes sak på forholdet.",
+            "createdOn": "2026-12-20T01:01:32.1615213+00:00",
+            "updatedOn": "2026-12-20T01:01:32.2096637+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -2861,120 +2948,6 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "264762",
-        "district": "Trøndelag Politidistrikt",
-        "districtId": 209,
-        "category": "Trafikk",
-        "municipality": "Orkland",
-        "area": "Fannrem",
-        "createdOn": "2026-12-19T11:36:12.5657815+00:00",
-        "updatedOn": "2026-12-19T12:12:04.3278134+00:00",
-        "lastMessageOn": "2026-12-19T12:12:00.8089186+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "264762-0",
-            "text": "Vi rykker ut til Øyumvegen på Fannrem etter melding om frontkollisjon mellom to personbiler. Bilene sperrer vegbanen. Ikke meldt om personskade så langt, ikke utløst airbag.",
-            "createdOn": "2026-12-19T11:36:12.5655942+00:00",
-            "updatedOn": "2026-12-19T11:36:12.6138059+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "264762-1",
-            "text": "Patrulje er fremme på stedet. Ingen personskade på stedet. Ulykken har skjedd i lav hastighet. En av bilene har fått sleng og truffet den andre.",
-            "createdOn": "2026-12-19T11:50:06.9966279+00:00",
-            "updatedOn": "2026-12-19T11:50:06.9966279+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "264762-2",
-            "text": "En person i hver bil, en mann i 20-årene og en mann i 50 årene.",
-            "createdOn": "2026-12-19T12:11:34.5160506+00:00",
-            "updatedOn": "2026-12-19T12:11:34.5160506+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "264762-3",
-            "text": "Vi oppretter sak for brudd på vtfl.§ 3 hvor mannen i 20-årene er mistenkt.",
-            "createdOn": "2026-12-19T12:12:00.8089186+00:00",
-            "updatedOn": "2026-12-19T12:12:00.8089186+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26gxb8",
-        "district": "Sør-Øst Politidistrikt",
-        "districtId": 204,
-        "category": "Trafikk",
-        "municipality": "Flå",
-        "area": "Hallingdalsveien",
-        "createdOn": "2026-12-19T10:04:19.7858223+00:00",
-        "updatedOn": "2026-12-19T11:46:43.8533186+00:00",
-        "lastMessageOn": "2026-12-19T11:43:02.7188116+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26gxb8-0",
-            "text": "Nødetatene rykker ut etter melding om en utforkjøring på Hallingdalsveien, i nærheten av sandtaket på Gulsvik. En bil skal ha kjørt i et autovern. Begge personene er oppegående, men må undersøkes av ambulansepersonell. Det meldes at det er glatt på stedet.",
-            "createdOn": "2026-12-19T10:04:19.7856258+00:00",
-            "updatedOn": "2026-12-19T10:04:19.8498551+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26gxb8-1",
-            "text": "Partene fremstår uskadd. Det er svært glatt på strekningen, og dette antas å være årsaken til ulykken. ",
-            "createdOn": "2026-12-19T10:54:46.4646651+00:00",
-            "updatedOn": "2026-12-19T10:55:10.6314292+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Edited"
-          },
-          {
-            "id": "26gxb8-2",
-            "text": "Bilen blir flyttet ut av veibanen i påvente av bilberger. Politiet avslutter på stedet.",
-            "createdOn": "2026-12-19T11:43:02.7188116+00:00",
-            "updatedOn": "2026-12-19T11:43:02.7188116+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26jb5p",
-        "district": "Øst Politidistrikt",
-        "districtId": 202,
-        "category": "Tyveri",
-        "municipality": "Fredrikstad",
-        "area": "Hauge",
-        "createdOn": "2026-12-19T11:42:42.5326876+00:00",
-        "updatedOn": "2026-12-19T11:42:44.6625826+00:00",
-        "lastMessageOn": "2026-12-19T11:42:42.5324927+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26jb5p-0",
-            "text": "Butikken \"Gjenbruken\" har hatt innbrudd fra kontoret ila natten.. Uvisst hva som er borttatt. Butikken vil selv anmelde forholdet.",
-            "createdOn": "2026-12-19T11:42:42.5324927+00:00",
-            "updatedOn": "2026-12-19T11:42:42.604935+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
@@ -3158,6 +3131,11 @@
       "pubDate": "Fri, 18 Dec 2026 11:00:06 GMT"
     },
     {
+      "title": "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more",
+      "pubDate": "Sun, 20 Dec 2026 05:14:36 GMT"
+    },
+    {
       "title": "Christmas flights cancelled as regional pilots battle Qantas over pay and conditions",
       "link": "https://www.theguardian.com/business/2026/dec/20/qantaslink-regional-domestic-flights-cancelled-pilots-qantas-industrial-dispute",
       "pubDate": "Sun, 20 Dec 2026 03:19:54 GMT"
@@ -3173,11 +3151,6 @@
       "pubDate": "Sun, 20 Dec 2026 02:27:23 GMT"
     },
     {
-      "title": "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more",
-      "pubDate": "Sun, 20 Dec 2026 00:29:45 GMT"
-    },
-    {
       "title": "How far back in time do you have to go to find an Australia as hot as 2026? Ancient trees offer clues",
       "link": "https://www.theguardian.com/environment/2026/dec/20/tasmanias-ancient-pines-reveal-2000-years-of-summer-temperatures-and-a-dramatic-recent-rise",
       "pubDate": "Sat, 19 Dec 2026 23:43:01 GMT"
@@ -3186,15 +3159,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-20T05:21:06.898140+00:00"
+      "updated": "2026-12-20T05:55:28.068107+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-20T05:21:07.454510+00:00"
+      "updated": "2026-12-20T05:55:28.539198+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-20T05:21:07.509455+00:00"
+      "updated": "2026-12-20T05:55:28.652635+00:00"
     }
   }
 }
