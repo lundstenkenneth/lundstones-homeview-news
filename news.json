@@ -2,54 +2,22 @@
   "police": {
     "messageThreads": [
       {
-        "id": "26rd3f",
-        "district": "Øst Politidistrikt",
-        "districtId": 202,
-        "category": "Ro og orden",
-        "municipality": "Lillestrøm",
-        "area": "",
-        "createdOn": "2026-12-20T02:12:53.0558348+00:00",
-        "updatedOn": "2026-12-20T02:19:38.4051033+00:00",
-        "lastMessageOn": "2026-12-20T02:19:38.4051033+00:00",
+        "id": "26v9cz",
+        "district": "Trøndelag Politidistrikt",
+        "districtId": 209,
+        "category": "Voldshendelse",
+        "municipality": "Namsos",
+        "area": "Sentrum, Coop Prix",
+        "createdOn": "2026-12-20T03:12:13.1199832+00:00",
+        "updatedOn": "2026-12-20T03:12:13.1199832+00:00",
+        "lastMessageOn": "2026-12-20T03:12:13.1197017+00:00",
         "isActive": true,
         "messages": [
           {
-            "id": "26rd3f-0",
-            "text": "Patruljen rykker ut etter melding om slagsmål ved et serveringsted i sentrum. Opp mot 10 stykker som skal ha vært involvert. En person skal ha blitt sparket i hodet, men er på beina. Det er også kontroll på personen som sparket.",
-            "createdOn": "2026-12-20T02:12:53.0556071+00:00",
-            "updatedOn": "2026-12-20T02:12:53.1039604+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26rd3f-1",
-            "text": "Patruljene på stedet, ingen pågående slåsskamp nå, undersøker hva som har skjedd.",
-            "createdOn": "2026-12-20T02:19:38.4051033+00:00",
-            "updatedOn": "2026-12-20T02:19:38.4051033+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "2632dr",
-        "district": "Sør-Øst Politidistrikt",
-        "districtId": 204,
-        "category": "Ro og orden",
-        "municipality": "Kongsberg",
-        "area": "Storgata",
-        "createdOn": "2026-12-20T02:19:04.590544+00:00",
-        "updatedOn": "2026-12-20T02:19:04.590544+00:00",
-        "lastMessageOn": "2026-12-20T02:19:04.5903405+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "2632dr-0",
-            "text": "Politiet har anmeldt en mann i 20 årene for urinering på offentlig sted. Mannen ble observert urinerende oppover en bygningsvegg.",
-            "createdOn": "2026-12-20T02:19:04.5903405+00:00",
-            "updatedOn": "2026-12-20T02:19:04.6410619+00:00",
+            "id": "26v9cz-0",
+            "text": "Klokken 0235 fikk politiet melding fra to menn i 20-åra som hadde blitt overfalt av fire personer. De ble fulgt etter og slått og sparket. Politiet tok kontakt med med de fornærmede og det er ukjent hjem disse personene er. Saken vil vil bli anmeldt og fulgt opp videre.",
+            "createdOn": "2026-12-20T03:12:13.1197017+00:00",
+            "updatedOn": "2026-12-20T03:12:13.1697106+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -64,8 +32,8 @@
         "municipality": "Hammerfest",
         "area": "",
         "createdOn": "2026-12-20T00:59:17.120977+00:00",
-        "updatedOn": "2026-12-20T02:12:57.4390601+00:00",
-        "lastMessageOn": "2026-12-20T02:12:57.4390601+00:00",
+        "updatedOn": "2026-12-20T02:32:28.7957371+00:00",
+        "lastMessageOn": "2026-12-20T02:32:28.7957371+00:00",
         "isActive": true,
         "messages": [
           {
@@ -100,6 +68,61 @@
             "text": "Han som ble bortvist fra bysentrum kl. 0240 kom tilbake igjen og ble påtruffet kl 0303. Han ble gjort kjent med at han anmeldes for å ikke ha rettet seg etter pålegget han fikk.  Sak opprettes.",
             "createdOn": "2026-12-20T02:12:57.4390601+00:00",
             "updatedOn": "2026-12-20T02:12:57.4390601+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26z0lq-4",
+            "text": "En til av de bortviste vendte tilbake og han anmeldes også for å ha brutt pålegget om å holde seg borte fra bysentrum. Sak opprettes.",
+            "createdOn": "2026-12-20T02:32:28.7957371+00:00",
+            "updatedOn": "2026-12-20T02:32:28.7957371+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26g6db",
+        "district": "Finnmark Politidistrikt",
+        "districtId": 212,
+        "category": "Trafikk",
+        "municipality": "Kautokeino",
+        "area": "",
+        "createdOn": "2026-12-20T02:27:58.9010492+00:00",
+        "updatedOn": "2026-12-20T02:27:58.9010492+00:00",
+        "lastMessageOn": "2026-12-20T02:27:58.9008478+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26g6db-0",
+            "text": "Politiet fikk melding om at en personbil hadde kjørt ned et trafikkskilt i sentrum.  Politiet har en mistenkt i saken.  Vedkommende fremstår beruset og fremstilles således for nødvendige prøvetaking.  Sak opprettes på forholdet.",
+            "createdOn": "2026-12-20T02:27:58.9008478+00:00",
+            "updatedOn": "2026-12-20T02:27:58.9485576+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "2632dr",
+        "district": "Sør-Øst Politidistrikt",
+        "districtId": 204,
+        "category": "Ro og orden",
+        "municipality": "Kongsberg",
+        "area": "Storgata",
+        "createdOn": "2026-12-20T02:19:04.590544+00:00",
+        "updatedOn": "2026-12-20T02:19:04.590544+00:00",
+        "lastMessageOn": "2026-12-20T02:19:04.5903405+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "2632dr-0",
+            "text": "Politiet har anmeldt en mann i 20 årene for urinering på offentlig sted. Mannen ble observert urinerende oppover en bygningsvegg.",
+            "createdOn": "2026-12-20T02:19:04.5903405+00:00",
+            "updatedOn": "2026-12-20T02:19:04.6410619+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -696,6 +719,47 @@
             "text": "Begge bilene fjernet av bergingsbil. Vegen åpnet for normal ferdsel. Vi er ferdig med våre undersøkelser og oppretter sak. Vi ønsker ikke si noe om hendelsesforløp enda, og det er for tidlig å uttale seg mer om kjønn, alder og  skadegrad på de innvolverte.",
             "createdOn": "2026-12-19T04:43:53.1184745+00:00",
             "updatedOn": "2026-12-19T04:43:53.1184745+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26rd3f",
+        "district": "Øst Politidistrikt",
+        "districtId": 202,
+        "category": "Ro og orden",
+        "municipality": "Lillestrøm",
+        "area": "",
+        "createdOn": "2026-12-20T02:12:53.0558348+00:00",
+        "updatedOn": "2026-12-20T02:52:27.0564149+00:00",
+        "lastMessageOn": "2026-12-20T02:52:19.6324661+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26rd3f-0",
+            "text": "Patruljen rykker ut etter melding om slagsmål ved et serveringsted i sentrum. Opp mot 10 stykker som skal ha vært involvert. En person skal ha blitt sparket i hodet, men er på beina. Det er også kontroll på personen som sparket.",
+            "createdOn": "2026-12-20T02:12:53.0556071+00:00",
+            "updatedOn": "2026-12-20T02:12:53.1039604+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26rd3f-1",
+            "text": "Patruljene på stedet, ingen pågående slåsskamp nå, undersøker hva som har skjedd.",
+            "createdOn": "2026-12-20T02:19:38.4051033+00:00",
+            "updatedOn": "2026-12-20T02:19:38.4051033+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26rd3f-2",
+            "text": "Totalt seks personer er bortvist fra sentrum etter at det oppstod slagsmål mellom to grupperinger. Det er uenighet mellom partene om hva som var årsaken til slagsmålet. Fornærmede har ingen synlige skader og har ikke behov for videre helsehjelp.",
+            "createdOn": "2026-12-20T02:52:19.6324661+00:00",
+            "updatedOn": "2026-12-20T02:52:19.6324661+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -2965,57 +3029,21 @@
             "type": "Edited"
           }
         ]
-      },
-      {
-        "id": "26dlch",
-        "district": "Møre og Romsdal Politidistrikt",
-        "districtId": 208,
-        "category": "Voldshendelse",
-        "municipality": "Molde",
-        "area": "Sentrum",
-        "createdOn": "2026-12-19T09:29:58.8594931+00:00",
-        "updatedOn": "2026-12-19T20:25:29.5980624+00:00",
-        "lastMessageOn": "2026-12-19T09:29:58.8593036+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26dlch-0",
-            "text": "Politiet ønsker å komme i kontakt med noen hotellgjester ved et av byens hoteller som var i kontakt med en dame ifbm en voldshendelse med en kjæreste i natt.  Ring 02800 om du har info i saken.",
-            "createdOn": "2026-12-19T09:29:58.8593036+00:00",
-            "updatedOn": "2026-12-19T09:29:58.9057327+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "260hcx",
-        "district": "Sør-Vest Politidistrikt",
-        "districtId": 206,
-        "category": "Trafikk",
-        "municipality": "Sola",
-        "area": "",
-        "createdOn": "2026-12-19T09:27:08.1934269+00:00",
-        "updatedOn": "2026-12-19T09:28:42.8674699+00:00",
-        "lastMessageOn": "2026-12-19T09:27:08.1932178+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "260hcx-0",
-            "text": "Kl 0900 avholdt en politipatrulje fra UP trafikkontroll på Nesbuvegen på Sola. Det ble under kontrollen kontrollert 12 bilførere. En mannlig bilfører i 40 årene blåst til over lovlig verdi i politiets alkometer. Ble tatt med videre for ytterligere undersøkelser. Fører fikk førerkortet beslaglagt og blir anmeldt.",
-            "createdOn": "2026-12-19T09:27:08.1932178+00:00",
-            "updatedOn": "2026-12-19T09:27:08.2861779+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
+    {
+      "title": "Oklahoma saksøker USAs justisdepartement i Epstein-saken",
+      "link": "https://www.vg.no/nyheter/i/JnE3LJ/oklahoma-saksoeker-usas-justisdepartement-i-epstein-saken?utm_medium=rss",
+      "pubDate": "Sun, 20 Dec 2026 03:00:13 GMT"
+    },
+    {
+      "title": "Google-forsker slutter: Advarer mot «KI-Tsjernobyl»",
+      "link": "https://www.vg.no/nyheter/i/7P5yJ8/google-forsker-slutter-advarer-mot-ai-tsjernobyl?utm_medium=rss",
+      "pubDate": "Sun, 20 Dec 2026 02:50:51 GMT"
+    },
     {
       "title": "Emilie Kiser (27) har fått en datter",
       "link": "https://www.vg.no/rampelys/i/yz7Gyg/emilie-kiser-har-faatt-sitt-tredje-barn?utm_medium=rss",
@@ -3105,16 +3133,6 @@
       "title": "Nerdrums forsvarer: Kritisk til identifisering i pressen",
       "link": "https://www.vg.no/nyheter/i/9BEXv9/odd-nerdrum-siktet-for-seksuelle-overgrep?utm_medium=rss",
       "pubDate": "Sat, 19 Dec 2026 17:35:08 GMT"
-    },
-    {
-      "title": "Skaper reaksjoner: – Bisarr",
-      "link": "https://tv.vg.no/video/421811/skaper-reaksjoner-bisarr?utm_medium=rss",
-      "pubDate": "Sat, 19 Dec 2026 17:17:55 GMT"
-    },
-    {
-      "title": "Haaland-dobbel sikret sliteseier: – Blant de travleste månedene i livet mitt",
-      "link": "https://www.vg.no/sport/i/2v3baa/premier-league-manchester-city-hull-21?utm_medium=rss",
-      "pubDate": "Sat, 19 Dec 2026 16:59:10 GMT"
     }
   ],
   "guardian": [
@@ -3194,6 +3212,11 @@
       "pubDate": "Fri, 18 Dec 2026 11:00:06 GMT"
     },
     {
+      "title": "Australia’s summer of cyber-attacks: why there may be no end in sight for the hackpocalypse | Josh Taylor",
+      "link": "https://www.theguardian.com/technology/2026/dec/20/australias-summer-of-cyber-attacks-why-there-may-be-no-end-in-sight-for-the-hackpocalypse",
+      "pubDate": "Sun, 20 Dec 2026 02:27:23 GMT"
+    },
+    {
       "title": "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more",
       "link": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more",
       "pubDate": "Sun, 20 Dec 2026 00:29:45 GMT"
@@ -3212,25 +3235,20 @@
       "title": "NHS to trial ‘game-changing’ treatment for alcohol dependence",
       "link": "https://www.theguardian.com/society/2026/dec/19/nhs-to-trial-game-changing-treatment-for-alcohol-dependence",
       "pubDate": "Sat, 19 Dec 2026 15:00:40 GMT"
-    },
-    {
-      "title": "Joe and Lauren have jobs waiting in Australia. But thanks to visa go-slow, they’re stuck in immigration limbo",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/20/australia-uk-working-holiday-visa-rules-delays-processing-time-backpackers-albanese-labor-immigration",
-      "pubDate": "Sat, 19 Dec 2026 14:00:38 GMT"
     }
   ],
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-20T02:23:28.925859+00:00"
+      "updated": "2026-12-20T03:13:55.861028+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-20T02:23:29.309800+00:00"
+      "updated": "2026-12-20T03:13:56.379262+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-20T02:23:29.405021+00:00"
+      "updated": "2026-12-20T03:13:56.477028+00:00"
     }
   }
 }
