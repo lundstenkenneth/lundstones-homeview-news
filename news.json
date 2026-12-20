@@ -2,29 +2,6 @@
   "police": {
     "messageThreads": [
       {
-        "id": "26dmqk",
-        "district": "Oslo Politidistrikt",
-        "districtId": 201,
-        "category": "Trafikk",
-        "municipality": "Oslo",
-        "area": "Holmlia",
-        "createdOn": "2026-12-20T17:24:48.5534911+00:00",
-        "updatedOn": "2026-12-20T17:24:48.5534911+00:00",
-        "lastMessageOn": "2026-12-20T17:24:48.5532978+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26dmqk-0",
-            "text": "Nødetatene er på vei til Holmlia etter melding om påkjørsel av en fotgjenger på en parkeringsplass.",
-            "createdOn": "2026-12-20T17:24:48.5532978+00:00",
-            "updatedOn": "2026-12-20T17:24:48.600341+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
         "id": "261hq9",
         "district": "Oslo Politidistrikt",
         "districtId": 201,
@@ -32,8 +9,8 @@
         "municipality": "Oslo",
         "area": "Ullevål",
         "createdOn": "2026-12-20T17:15:34.1578379+00:00",
-        "updatedOn": "2026-12-20T17:15:34.1578379+00:00",
-        "lastMessageOn": "2026-12-20T17:15:34.1576428+00:00",
+        "updatedOn": "2026-12-20T17:55:25.8226756+00:00",
+        "lastMessageOn": "2026-12-20T17:55:25.8226756+00:00",
         "isActive": true,
         "messages": [
           {
@@ -41,6 +18,15 @@
             "text": "Politiet er på Ullevål etter at en mann har vært inne på et apotek og tilranet seg medisiner. Mannen truet ansatte med en skarp gjenstand som han la igjen på stedet før han forlot. Vi søker etter mannen med flere ressurser.",
             "createdOn": "2026-12-20T17:15:34.1576428+00:00",
             "updatedOn": "2026-12-20T17:15:34.2056434+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "261hq9-4",
+            "text": "Vi har pågrepet en mann som mistenkes for ranet. Han ble pågrepet ikke langt unna apoteket og var i besittelse av medisiner som vi mener stammer fra ranet.",
+            "createdOn": "2026-12-20T17:55:25.8226756+00:00",
+            "updatedOn": "2026-12-20T17:55:25.8226756+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -100,70 +86,6 @@
             "text": "Utlufting av leiligheten er utført. Beboer som var i leiligheten er avhørt og det opprettes sak.",
             "createdOn": "2026-12-20T17:07:47.171455+00:00",
             "updatedOn": "2026-12-20T17:07:47.171455+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26pdrc",
-        "district": "Trøndelag Politidistrikt",
-        "districtId": 209,
-        "category": "Brann",
-        "municipality": "Inderøy",
-        "area": "",
-        "createdOn": "2026-12-20T16:29:27.8294823+00:00",
-        "updatedOn": "2026-12-20T16:29:27.8294823+00:00",
-        "lastMessageOn": "2026-12-20T16:29:27.8292726+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26pdrc-0",
-            "text": "Brannvesenet er på adresse på Inderøy etter melding om branntilløp i en leilighet. Brannen er slukket av beboer. Mulig vedkommende i leiligheten har pustet inn litt røyk. Politiet på vei til stedet.",
-            "createdOn": "2026-12-20T16:29:27.8292726+00:00",
-            "updatedOn": "2026-12-20T16:29:27.9809394+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26l2rk",
-        "district": "Agder Politidistrikt",
-        "districtId": 205,
-        "category": "Trafikk",
-        "municipality": "Kristiansand",
-        "area": "Voie",
-        "createdOn": "2026-12-20T15:47:09.4771427+00:00",
-        "updatedOn": "2026-12-20T16:25:18.0937232+00:00",
-        "lastMessageOn": "2026-12-20T16:25:18.0937232+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26l2rk-0",
-            "text": "Melding om trafikkuhell på Vågsbygdveien ved Voie. To biler og to personer er involvert. Det er ikke meldt om alvorlig personskade. Begge kjøretøy står utenfor veibanen og trafikken går som normalt.",
-            "createdOn": "2026-12-20T15:47:09.4769449+00:00",
-            "updatedOn": "2026-12-20T15:47:09.5250903+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26l2rk-2",
-            "text": "Politiet er på stedet og i kontakt med de involverte. Det er snakk om påkjørsel bakfra.",
-            "createdOn": "2026-12-20T15:48:20.5733659+00:00",
-            "updatedOn": "2026-12-20T15:48:20.5733659+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26l2rk-3",
-            "text": "Involverte personer er sjekket ut av ambulansepersonell og fremstår uskadd. De ordner selv med skademelding og nødetatene avslutter på stedet.",
-            "createdOn": "2026-12-20T16:25:18.0937232+00:00",
-            "updatedOn": "2026-12-20T16:25:18.0937232+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -306,6 +228,111 @@
             "text": "Politiet anholdt en person i Hammerfest hvor det er mistanke om kjøring i påvirket tilstand og kjøring uten gyldig førerkort. Sak opprettes.",
             "createdOn": "2026-12-20T09:28:53.4341665+00:00",
             "updatedOn": "2026-12-20T09:28:53.4833414+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26dmqk",
+        "district": "Oslo Politidistrikt",
+        "districtId": 201,
+        "category": "Trafikk",
+        "municipality": "Oslo",
+        "area": "Holmlia",
+        "createdOn": "2026-12-20T17:24:48.5534911+00:00",
+        "updatedOn": "2026-12-20T18:18:18.1954428+00:00",
+        "lastMessageOn": "2026-12-20T18:17:58.0031758+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26dmqk-0",
+            "text": "Nødetatene er på vei til Holmlia etter melding om påkjørsel av en fotgjenger på en parkeringsplass.",
+            "createdOn": "2026-12-20T17:24:48.5532978+00:00",
+            "updatedOn": "2026-12-20T17:24:48.600341+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26dmqk-2",
+            "text": "Alle parter er på stedet. Fotgjengeren har brudd i ett ben og blir tilsett av ambulanse.",
+            "createdOn": "2026-12-20T17:38:43.4713165+00:00",
+            "updatedOn": "2026-12-20T17:38:43.4713165+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26dmqk-3",
+            "text": "Vi er ferdig på stedet. Vi har tatt beslag i førerkortet til bilfører, sak opprettes.",
+            "createdOn": "2026-12-20T18:17:58.0031758+00:00",
+            "updatedOn": "2026-12-20T18:17:58.0031758+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26pdrc",
+        "district": "Trøndelag Politidistrikt",
+        "districtId": 209,
+        "category": "Brann",
+        "municipality": "Inderøy",
+        "area": "",
+        "createdOn": "2026-12-20T16:29:27.8294823+00:00",
+        "updatedOn": "2026-12-20T17:38:25.7412646+00:00",
+        "lastMessageOn": "2026-12-20T16:29:27.8292726+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26pdrc-0",
+            "text": "Brannvesenet er på adresse på Inderøy etter melding om branntilløp i en leilighet. Brannen er slukket av beboer. Mulig vedkommende i leiligheten har pustet inn litt røyk. Politiet på vei til stedet.",
+            "createdOn": "2026-12-20T16:29:27.8292726+00:00",
+            "updatedOn": "2026-12-20T16:29:27.9809394+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26l2rk",
+        "district": "Agder Politidistrikt",
+        "districtId": 205,
+        "category": "Trafikk",
+        "municipality": "Kristiansand",
+        "area": "Voie",
+        "createdOn": "2026-12-20T15:47:09.4771427+00:00",
+        "updatedOn": "2026-12-20T17:37:58.4830374+00:00",
+        "lastMessageOn": "2026-12-20T16:25:18.0937232+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26l2rk-0",
+            "text": "Melding om trafikkuhell på Vågsbygdveien ved Voie. To biler og to personer er involvert. Det er ikke meldt om alvorlig personskade. Begge kjøretøy står utenfor veibanen og trafikken går som normalt.",
+            "createdOn": "2026-12-20T15:47:09.4769449+00:00",
+            "updatedOn": "2026-12-20T15:47:09.5250903+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26l2rk-2",
+            "text": "Politiet er på stedet og i kontakt med de involverte. Det er snakk om påkjørsel bakfra.",
+            "createdOn": "2026-12-20T15:48:20.5733659+00:00",
+            "updatedOn": "2026-12-20T15:48:20.5733659+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26l2rk-3",
+            "text": "Involverte personer er sjekket ut av ambulansepersonell og fremstår uskadd. De ordner selv med skademelding og nødetatene avslutter på stedet.",
+            "createdOn": "2026-12-20T16:25:18.0937232+00:00",
+            "updatedOn": "2026-12-20T16:25:18.0937232+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -3132,15 +3159,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-20T17:37:20.495792+00:00"
+      "updated": "2026-12-20T18:30:54.484543+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-20T17:37:21.014191+00:00"
+      "updated": "2026-12-20T18:30:55.185139+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-20T17:37:21.160319+00:00"
+      "updated": "2026-12-20T18:30:55.378965+00:00"
     }
   }
 }
