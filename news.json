@@ -2,6 +2,29 @@
   "police": {
     "messageThreads": [
       {
+        "id": "26k234",
+        "district": "Finnmark Politidistrikt",
+        "districtId": 212,
+        "category": "Trafikk",
+        "municipality": "Hammerfest",
+        "area": "",
+        "createdOn": "2026-12-20T09:28:53.4343663+00:00",
+        "updatedOn": "2026-12-20T09:28:53.4343663+00:00",
+        "lastMessageOn": "2026-12-20T09:28:53.4341665+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26k234-0",
+            "text": "Politiet anholdt en person i Hammerfest hvor det er mistanke om kjøring i påvirket tilstand og kjøring uten gyldig førerkort. Sak opprettes.",
+            "createdOn": "2026-12-20T09:28:53.4341665+00:00",
+            "updatedOn": "2026-12-20T09:28:53.4833414+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "2663kk",
         "district": "Trøndelag Politidistrikt",
         "districtId": 209,
@@ -9,8 +32,8 @@
         "municipality": "Orkland",
         "area": "Orkanger Sentrum",
         "createdOn": "2026-12-20T08:53:55.5051339+00:00",
-        "updatedOn": "2026-12-20T08:53:55.5051339+00:00",
-        "lastMessageOn": "2026-12-20T08:53:55.5049201+00:00",
+        "updatedOn": "2026-12-20T09:14:03.5881015+00:00",
+        "lastMessageOn": "2026-12-20T09:14:03.5881015+00:00",
         "isActive": true,
         "messages": [
           {
@@ -21,6 +44,15 @@
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
+          },
+          {
+            "id": "2663kk-2",
+            "text": "Gjerningspersoner har trolig fått tilgang på rett nøkkel til bedriften via en nøkkelboks på utsiden.",
+            "createdOn": "2026-12-20T09:14:03.5881015+00:00",
+            "updatedOn": "2026-12-20T09:14:13.0457578+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Edited"
           }
         ]
       },
@@ -272,6 +304,38 @@
         ]
       },
       {
+        "id": "26j5jt",
+        "district": "Troms Politidistrikt",
+        "districtId": 211,
+        "category": "Trafikk",
+        "municipality": "Senja",
+        "area": "Finnsnes Sentrum",
+        "createdOn": "2026-12-20T08:06:53.0211268+00:00",
+        "updatedOn": "2026-12-20T09:16:34.2267792+00:00",
+        "lastMessageOn": "2026-12-20T09:16:32.2285651+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26j5jt-0",
+            "text": "Politiet har gjennomført en promillekontroll ved Gisundbrua på Finnsnes. En dame i 30-årene blir anmeldt for promillekjøring. Damen er fremstilt på legevakt for sporsikring.",
+            "createdOn": "2026-12-20T08:06:53.0209101+00:00",
+            "updatedOn": "2026-12-20T08:18:09.4177666+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Edited"
+          },
+          {
+            "id": "26j5jt-1",
+            "text": "Politiet har tatt beslag i førerkort og avhør bilfører.",
+            "createdOn": "2026-12-20T09:16:32.2285651+00:00",
+            "updatedOn": "2026-12-20T09:16:32.2285651+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "269pq9",
         "district": "Innlandet Politidistrikt",
         "districtId": 203,
@@ -323,29 +387,6 @@
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26j5jt",
-        "district": "Troms Politidistrikt",
-        "districtId": 211,
-        "category": "Trafikk",
-        "municipality": "Senja",
-        "area": "Finnsnes Sentrum",
-        "createdOn": "2026-12-20T08:06:53.0211268+00:00",
-        "updatedOn": "2026-12-20T08:18:11.0425194+00:00",
-        "lastMessageOn": "2026-12-20T08:06:53.0209101+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26j5jt-0",
-            "text": "Politiet har gjennomført en promillekontroll ved Gisundbrua på Finnsnes. En dame i 30-årene blir anmeldt for promillekjøring. Damen er fremstilt på legevakt for sporsikring.",
-            "createdOn": "2026-12-20T08:06:53.0209101+00:00",
-            "updatedOn": "2026-12-20T08:18:09.4177666+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Edited"
           }
         ]
       },
@@ -2871,34 +2912,16 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "26r832",
-        "district": "Møre og Romsdal Politidistrikt",
-        "districtId": 208,
-        "category": "Trafikk",
-        "municipality": "Molde",
-        "area": "E39 - Hjelset",
-        "createdOn": "2026-12-19T13:34:33.0440751+00:00",
-        "updatedOn": "2026-12-19T13:34:47.8064549+00:00",
-        "lastMessageOn": "2026-12-19T13:34:33.0438649+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26r832-0",
-            "text": "UP har hatt laserkontroll i 80-sone langs E39.  Det ble utstedt 12 forenklede forelegg.  Høyeste fart ble målt til 114.",
-            "createdOn": "2026-12-19T13:34:33.0438649+00:00",
-            "updatedOn": "2026-12-19T13:34:33.176211+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
+    {
+      "title": "Slind brøt med akillessmerter: – Det er for tidlig",
+      "link": "https://www.vg.no/sport/i/Br3mpG/astrid-oeyre-slind-maatte-bryte-20-kilometeren-i-granaasen?utm_medium=rss",
+      "pubDate": "Sun, 20 Dec 2026 09:29:38 GMT"
+    },
     {
       "title": "Trump fikk over 100 kandidater godkjent før maktskiftet",
       "link": "https://www.vg.no/nyheter/i/AR3X1A/republikanerne-godkjenner-over-100-av-donald-trumps-kandidater?utm_medium=rss",
@@ -2993,11 +3016,6 @@
       "title": "Vant «Spillet»",
       "link": "https://www.vg.no/rampelys/i/r8W5om/vant-spillet?utm_medium=rss",
       "pubDate": "Sat, 19 Dec 2026 21:09:16 GMT"
-    },
-    {
-      "title": "Netanyahu ber demonstranter kjempe «i gatene og overalt»",
-      "link": "https://www.vg.no/nyheter/i/mM1e31/netanyahu-ber-demonstranter-kjempe-i-gatene-og-over-alt?utm_medium=rss",
-      "pubDate": "Sat, 19 Dec 2026 20:40:15 GMT"
     }
   ],
   "guardian": [
@@ -3105,15 +3123,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-20T09:13:06.987791+00:00"
+      "updated": "2026-12-20T09:54:21.468362+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-20T09:13:07.494127+00:00"
+      "updated": "2026-12-20T09:54:22.013270+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-20T09:13:07.569726+00:00"
+      "updated": "2026-12-20T09:54:22.065173+00:00"
     }
   }
 }
