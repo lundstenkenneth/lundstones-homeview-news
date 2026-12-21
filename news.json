@@ -2,45 +2,22 @@
   "police": {
     "messageThreads": [
       {
-        "id": "26dblh",
-        "district": "Vest Politidistrikt",
-        "districtId": 207,
-        "category": "Brann",
-        "municipality": "Øygarden",
-        "area": "Kolltveit",
-        "createdOn": "2026-12-21T20:55:58.0857711+00:00",
-        "updatedOn": "2026-12-21T20:55:58.0857711+00:00",
-        "lastMessageOn": "2026-12-21T20:55:58.0855667+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26dblh-0",
-            "text": "Melding om mulig brann i enebolig. Nødetatene er på vei.",
-            "createdOn": "2026-12-21T20:55:58.0855667+00:00",
-            "updatedOn": "2026-12-21T20:55:58.1363392+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26160d",
-        "district": "Sør-Øst Politidistrikt",
-        "districtId": 204,
+        "id": "26hndt",
+        "district": "Innlandet Politidistrikt",
+        "districtId": 203,
         "category": "Trafikk",
-        "municipality": "Lier",
-        "area": "Ringeriksveien/Lierbyen",
-        "createdOn": "2026-12-21T19:42:47.0129954+00:00",
-        "updatedOn": "2026-12-21T19:42:47.0129954+00:00",
-        "lastMessageOn": "2026-12-21T19:42:47.0127873+00:00",
+        "municipality": "Etnedal",
+        "area": "Bruflat",
+        "createdOn": "2026-12-21T21:20:42.6661056+00:00",
+        "updatedOn": "2026-12-21T21:20:42.6661056+00:00",
+        "lastMessageOn": "2026-12-21T21:20:42.6659087+00:00",
         "isActive": true,
         "messages": [
           {
-            "id": "26160d-0",
-            "text": "Kl. 20:08 - Politiet rykket ut etter melding om bilist som kjørte svært vinglete. Kl. 20:21 fikk vi kontroll på bil og fører, som blåser til over lovlig verdi. Fremstilles for nødvendig prøvetaking.",
-            "createdOn": "2026-12-21T19:42:47.0127873+00:00",
-            "updatedOn": "2026-12-21T19:42:47.0686116+00:00",
+            "id": "26hndt-0",
+            "text": "Patruljen stanset kjøretøy hvor fører anmeldes for ruspåvirket kjøring. Fremstilt lege for bevissikring. Sak opprettes.",
+            "createdOn": "2026-12-21T21:20:42.6659087+00:00",
+            "updatedOn": "2026-12-21T21:20:42.7133846+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -48,31 +25,22 @@
         ]
       },
       {
-        "id": "267q1v",
-        "district": "Trøndelag Politidistrikt",
-        "districtId": 209,
-        "category": "Ro og orden",
-        "municipality": "Trondheim",
-        "area": "Sentrum",
-        "createdOn": "2026-12-21T18:40:24.8364032+00:00",
-        "updatedOn": "2026-12-21T19:16:22.5070539+00:00",
-        "lastMessageOn": "2026-12-21T19:16:22.5070539+00:00",
+        "id": "26sf5m",
+        "district": "Sør-Vest Politidistrikt",
+        "districtId": 206,
+        "category": "Trafikk",
+        "municipality": "Stavanger",
+        "area": "",
+        "createdOn": "2026-12-21T21:13:23.4517091+00:00",
+        "updatedOn": "2026-12-21T21:13:23.4517091+00:00",
+        "lastMessageOn": "2026-12-21T21:13:23.4514849+00:00",
         "isActive": true,
         "messages": [
           {
-            "id": "267q1v-0",
-            "text": "Politiet har kontroll på to personer etter melding om mulig vold ved et utested.",
-            "createdOn": "2026-12-21T18:40:24.836149+00:00",
-            "updatedOn": "2026-12-21T18:40:24.8833421+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "267q1v-1",
-            "text": "En mann blir kjørt i arrest etter hendelsen. Han mistenkes for å ha utøvd vold mot en dame. Damen er ikke alvorlig skadd.",
-            "createdOn": "2026-12-21T19:16:22.5070539+00:00",
-            "updatedOn": "2026-12-21T19:16:22.5070539+00:00",
+            "id": "26sf5m-0",
+            "text": "Kl 2040 ble en bil stoppet for kontroll på Forusbeen av en patrulje fra UP. \nBilen var uregistrert og sjåføren hadde ikke gyldig førerkort. I tillegg mistenker patruljen sjåføren for å ha kjørt bilen i påvirket tilstand.\nSjåføren, en mann i slutten av tenårene, har avgitt blodprøve på legevakten og UP-patruljen oppretter sak.",
+            "createdOn": "2026-12-21T21:13:23.4514849+00:00",
+            "updatedOn": "2026-12-21T21:13:23.564036+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -144,6 +112,70 @@
         ]
       },
       {
+        "id": "26160d",
+        "district": "Sør-Øst Politidistrikt",
+        "districtId": 204,
+        "category": "Trafikk",
+        "municipality": "Lier",
+        "area": "Ringeriksveien/Lierbyen",
+        "createdOn": "2026-12-21T19:42:47.0129954+00:00",
+        "updatedOn": "2026-12-21T21:09:29.7842384+00:00",
+        "lastMessageOn": "2026-12-21T21:09:19.5243657+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26160d-0",
+            "text": "Kl. 20:08 - Politiet rykket ut etter melding om bilist som kjørte svært vinglete. Kl. 20:21 fikk vi kontroll på bil og fører, som blåser til over lovlig verdi. Fremstilles for nødvendig prøvetaking.",
+            "createdOn": "2026-12-21T19:42:47.0127873+00:00",
+            "updatedOn": "2026-12-21T19:42:47.0686116+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26160d-1",
+            "text": "Mistenkte, en mann i 40-årene innbringes da han vurderes som ute av stand til å ta vare på seg selv grunnet beruselse. Førerkortet hans er tatt i midlertidig beslag.",
+            "createdOn": "2026-12-21T21:09:19.5243657+00:00",
+            "updatedOn": "2026-12-21T21:09:19.5243657+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26dblh",
+        "district": "Vest Politidistrikt",
+        "districtId": 207,
+        "category": "Brann",
+        "municipality": "Øygarden",
+        "area": "Kolltveit",
+        "createdOn": "2026-12-21T20:55:58.0857711+00:00",
+        "updatedOn": "2026-12-21T21:08:25.4313865+00:00",
+        "lastMessageOn": "2026-12-21T21:07:47.4829767+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26dblh-0",
+            "text": "Melding om mulig brann i enebolig. Nødetatene er på vei.",
+            "createdOn": "2026-12-21T20:55:58.0855667+00:00",
+            "updatedOn": "2026-12-21T20:55:58.1363392+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26dblh-1",
+            "text": "Vært en mindre brann i husets 2. etg. Brannen er nå slukket.",
+            "createdOn": "2026-12-21T21:07:47.4829767+00:00",
+            "updatedOn": "2026-12-21T21:07:47.4829767+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "26b00s",
         "district": "Sør-Øst Politidistrikt",
         "districtId": 204,
@@ -201,6 +233,38 @@
             "text": "Kl 18.01: melding fra en person som sier at han og en til person er ranet i området Odden senteret. Flere personer involvert, som løp fra stedet. Fornærmede, som begge er i tenårene,  ble utsatt for vold, men de fremstår uskadet. Politiet har kontroll på involverte parter.  To menn i 20-årene og en jente i tenårene er pågrepet.",
             "createdOn": "2026-12-21T19:27:47.4422752+00:00",
             "updatedOn": "2026-12-21T19:27:47.557651+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "267q1v",
+        "district": "Trøndelag Politidistrikt",
+        "districtId": 209,
+        "category": "Ro og orden",
+        "municipality": "Trondheim",
+        "area": "Sentrum",
+        "createdOn": "2026-12-21T18:40:24.8364032+00:00",
+        "updatedOn": "2026-12-21T21:34:24.4491481+00:00",
+        "lastMessageOn": "2026-12-21T19:16:22.5070539+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "267q1v-0",
+            "text": "Politiet har kontroll på to personer etter melding om mulig vold ved et utested.",
+            "createdOn": "2026-12-21T18:40:24.836149+00:00",
+            "updatedOn": "2026-12-21T18:40:24.8833421+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "267q1v-1",
+            "text": "En mann blir kjørt i arrest etter hendelsen. Han mistenkes for å ha utøvd vold mot en dame. Damen er ikke alvorlig skadd.",
+            "createdOn": "2026-12-21T19:16:22.5070539+00:00",
+            "updatedOn": "2026-12-21T19:16:22.5070539+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -3415,84 +3479,16 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "26fx1z",
-        "district": "Innlandet Politidistrikt",
-        "districtId": 203,
-        "category": "Ulykke",
-        "municipality": "Lunner",
-        "area": "Rv4 Søndre avkjøring til Harestua",
-        "createdOn": "2026-12-20T11:16:07.7445934+00:00",
-        "updatedOn": "2026-12-20T12:21:07.4115161+00:00",
-        "lastMessageOn": "2026-12-20T12:20:54.0854999+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26fx1z-0",
-            "text": "Politiet er på vei til et trafikkuhell der en bil ikke har klart å stanse før rundkjøringen slik at bilen har kjørt over denne og stanset mot skogen på andre siden. Opplysninger fra stedet tilsier at det ikke skal være personskade.",
-            "createdOn": "2026-12-20T11:16:07.7443933+00:00",
-            "updatedOn": "2026-12-20T11:16:07.7912282+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26fx1z-2",
-            "text": "Politiet er ferdige på stedet. Har snakket med fører som er uskadd. Fører hadde mistet kontroll på kjøretøyet som følge av krevende kjøreforhold. Politiet oppretter sak.",
-            "createdOn": "2026-12-20T12:20:54.0854999+00:00",
-            "updatedOn": "2026-12-20T12:20:54.0854999+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26cl24",
-        "district": "Trøndelag Politidistrikt",
-        "districtId": 209,
-        "category": "Trafikk",
-        "municipality": "Meråker",
-        "area": "E14",
-        "createdOn": "2026-12-20T10:55:18.3929859+00:00",
-        "updatedOn": "2026-12-20T13:52:50.4257959+00:00",
-        "lastMessageOn": "2026-12-20T12:18:11.5720793+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26cl24-0",
-            "text": "Politi og brannvesen er på vei til et trafikkuhell på E14 Meråker, ca 600 meter før riksgrensa.  Pr nå tyder det på at én bil med kun fører har kjørt ut av veien.  \nDet er noe kødannelse på stedet.",
-            "createdOn": "2026-12-20T10:55:18.3927681+00:00",
-            "updatedOn": "2026-12-20T10:55:18.440044+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26cl24-1",
-            "text": "Ambulanse sendes også til stedet for å avklare om det er skade på person. Fartsgrensen på stedet er 80 km/t. Sideairbager er utløst.",
-            "createdOn": "2026-12-20T11:06:01.9039273+00:00",
-            "updatedOn": "2026-12-20T11:06:01.9039273+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26cl24-2",
-            "text": "Patrulje på stedet har vært i kontakt med fører. Opplyser å ha kjørt i lav hastighet. Havnet utenfor vegbanen etter å ha mistet veggrepet. Mindre materielle skader på kjøretøy. Fører er også selv uskadd.",
-            "createdOn": "2026-12-20T12:18:11.5720793+00:00",
-            "updatedOn": "2026-12-20T12:18:11.5720793+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
+    {
+      "title": "Grønland fryktet amerikansk aksjon: Forberedte seg på kidnapping",
+      "link": "https://www.vg.no/nyheter/i/j3zbmz/groenlands-ledere-hadde-plan-hvis-usa-tok-regjeringssjefen?utm_medium=rss",
+      "pubDate": "Mon, 21 Dec 2026 21:09:13 GMT"
+    },
     {
       "title": "Lege ved Ålesund sykehus forvekslet pasienter – gjennomgikk omfattende operasjon",
       "link": "https://www.vg.no/nyheter/i/vkOyVX/lege-ved-aalesund-sykehus-forvekslet-pasienter-gjennomgikk-omfattende-operasjon?utm_medium=rss",
@@ -3524,6 +3520,11 @@
       "pubDate": "Mon, 21 Dec 2026 18:21:40 GMT"
     },
     {
+      "title": "Trailer: Ikke lov å le på julaften",
+      "link": "https://tv.vg.no/video/421399/trailer-ikke-lov-a-le-pa-julaften?utm_medium=rss",
+      "pubDate": "Mon, 21 Dec 2026 18:14:23 GMT"
+    },
+    {
       "title": "Voldtektsanklager rystet TV-suksess – nå krever deltagerne svar",
       "link": "https://www.vg.no/rampelys/i/g30RJ1/gift-ved-foerste-blikk-skandalen-krever-uavhengig-gransking?utm_medium=rss",
       "pubDate": "Mon, 21 Dec 2026 17:38:59 GMT"
@@ -3534,7 +3535,7 @@
       "pubDate": "Mon, 21 Dec 2026 17:33:56 GMT"
     },
     {
-      "title": "Braathen tabbet seg ut - ingen norske på pallen",
+      "title": "Braathen tabbet seg ut: – Hva er det som skjer?",
       "link": "https://www.vg.no/sport/i/Lo1dl4/toeffe-forhold-i-alta-badia-to-nordmenn-paa-skuddhold?utm_medium=rss",
       "pubDate": "Mon, 21 Dec 2026 17:17:37 GMT"
     },
@@ -3582,16 +3583,6 @@
       "title": "Hareide om milliard-nei: – En verkebyll",
       "link": "https://www.vg.no/nyheter/i/7P50b4/rederiene-betalte-en-milliard-mer-enn-vedtatt?utm_medium=rss",
       "pubDate": "Mon, 21 Dec 2026 13:07:12 GMT"
-    },
-    {
-      "title": "Norsk artist tiltalt for grovt ran: «Jeg skyter deg i kneet»",
-      "link": "https://www.vg.no/nyheter/i/3B6Qmq/norsk-artist-tiltalt-for-grovt-ran-jeg-skyter-deg-i-kneet?utm_medium=rss",
-      "pubDate": "Mon, 21 Dec 2026 12:17:49 GMT"
-    },
-    {
-      "title": "Trondheim Spektrum varsler permittering av 33 ansatte",
-      "link": "https://www.vg.no/nyheter/i/qORXJ1/permitteringsvarsel-i-trondheim-spektrum?utm_medium=rss",
-      "pubDate": "Mon, 21 Dec 2026 11:35:29 GMT"
     }
   ],
   "guardian": [
@@ -3699,15 +3690,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-21T20:59:48.649484+00:00"
+      "updated": "2026-12-21T21:42:59.525824+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-21T20:59:49.105427+00:00"
+      "updated": "2026-12-21T21:43:00.108370+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-21T20:59:49.227632+00:00"
+      "updated": "2026-12-21T21:43:00.167923+00:00"
     }
   }
 }
