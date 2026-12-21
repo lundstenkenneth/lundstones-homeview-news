@@ -2,6 +2,134 @@
   "police": {
     "messageThreads": [
       {
+        "id": "26b00s",
+        "district": "Sør-Øst Politidistrikt",
+        "districtId": 204,
+        "category": "Trafikk",
+        "municipality": "Horten",
+        "area": "Holtdandalen",
+        "createdOn": "2026-12-21T19:24:56.3726982+00:00",
+        "updatedOn": "2026-12-21T19:24:56.3726982+00:00",
+        "lastMessageOn": "2026-12-21T19:24:56.3725015+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26b00s-0",
+            "text": "Kl. 20:21 Politiet rykker ut etter melding om trafikkulykke - én bil kjørt av veien. Oppdateres.",
+            "createdOn": "2026-12-21T19:24:56.3725015+00:00",
+            "updatedOn": "2026-12-21T19:24:56.4251483+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "267q1v",
+        "district": "Trøndelag Politidistrikt",
+        "districtId": 209,
+        "category": "Ro og orden",
+        "municipality": "Trondheim",
+        "area": "Sentrum",
+        "createdOn": "2026-12-21T18:40:24.8364032+00:00",
+        "updatedOn": "2026-12-21T19:16:22.5070539+00:00",
+        "lastMessageOn": "2026-12-21T19:16:22.5070539+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "267q1v-0",
+            "text": "Politiet har kontroll på to personer etter melding om mulig vold ved et utested.",
+            "createdOn": "2026-12-21T18:40:24.836149+00:00",
+            "updatedOn": "2026-12-21T18:40:24.8833421+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "267q1v-1",
+            "text": "En mann blir kjørt i arrest etter hendelsen. Han mistenkes for å ha utøvd vold mot en dame. Damen er ikke alvorlig skadd.",
+            "createdOn": "2026-12-21T19:16:22.5070539+00:00",
+            "updatedOn": "2026-12-21T19:16:22.5070539+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26x151",
+        "district": "Finnmark Politidistrikt",
+        "districtId": 212,
+        "category": "Trafikk",
+        "municipality": "Sør-Varanger",
+        "area": "",
+        "createdOn": "2026-12-21T19:10:10.8697146+00:00",
+        "updatedOn": "2026-12-21T19:10:10.8697146+00:00",
+        "lastMessageOn": "2026-12-21T19:10:10.8695257+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26x151-0",
+            "text": "Nødetatene rykket ut til langstrekka ved andrevatn i Kirkenes i forbindelse med mopedbil som har kjørt i grøfta. Det går bra med de involverte, og det var mindre materielle skader.",
+            "createdOn": "2026-12-21T19:10:10.8695257+00:00",
+            "updatedOn": "2026-12-21T19:10:10.9155911+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26t92l",
+        "district": "Oslo Politidistrikt",
+        "districtId": 201,
+        "category": "Trafikk",
+        "municipality": "Oslo",
+        "area": "E18 Lysaker",
+        "createdOn": "2026-12-21T17:42:21.2018072+00:00",
+        "updatedOn": "2026-12-21T19:02:35.2601335+00:00",
+        "lastMessageOn": "2026-12-21T19:02:35.2601335+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26t92l-0",
+            "text": "E18 utgående ved Lysaker: \n\nFlere kjøretøy involvert i trafikkulykke. Det er meldt om personskader, men uavklart omfang. Ingen personer skal være fastklemt. Trafikken på E18 går i høyre og midtre felt. Høyre felt er sperret.",
+            "createdOn": "2026-12-21T17:42:21.2016037+00:00",
+            "updatedOn": "2026-12-21T17:42:21.2497686+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26t92l-2",
+            "text": "Det er snakk om to biler involvert, med totalt syv personer til sammen. Disse undersøkes av ambulansepersonell. \n\nHøyre  kjørefelt er fortsatt sperret. Vi jobber med å få oversikt over hendelsesforløp.",
+            "createdOn": "2026-12-21T18:00:24.5212732+00:00",
+            "updatedOn": "2026-12-21T18:51:56.1646065+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Edited"
+          },
+          {
+            "id": "26t92l-3",
+            "text": "Flere av de involverte personene er lettere til moderat skadet. En person karakteriseres som alvorlig skadet. De kjøres til legevakt/sykehus for videre oppfølging av helsevesenet.",
+            "createdOn": "2026-12-21T18:54:02.5239984+00:00",
+            "updatedOn": "2026-12-21T18:54:02.5239984+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26t92l-4",
+            "text": "Veien er ryddet, og alle kjørefelt er åpnet opp for trafikk. \n\nVi oppretter sak på forholdet.",
+            "createdOn": "2026-12-21T19:02:35.2601335+00:00",
+            "updatedOn": "2026-12-21T19:02:35.2601335+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "265d25",
         "district": "Nordland Politidistrikt",
         "districtId": 210,
@@ -43,120 +171,6 @@
         ]
       },
       {
-        "id": "267q1v",
-        "district": "Trøndelag Politidistrikt",
-        "districtId": 209,
-        "category": "Ro og orden",
-        "municipality": "Trondheim",
-        "area": "Sentrum",
-        "createdOn": "2026-12-21T18:40:24.8364032+00:00",
-        "updatedOn": "2026-12-21T18:40:24.8364032+00:00",
-        "lastMessageOn": "2026-12-21T18:40:24.836149+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "267q1v-0",
-            "text": "Politiet har kontroll på to personer etter melding om mulig vold ved et utested.",
-            "createdOn": "2026-12-21T18:40:24.836149+00:00",
-            "updatedOn": "2026-12-21T18:40:24.8833421+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26t92l",
-        "district": "Oslo Politidistrikt",
-        "districtId": 201,
-        "category": "Trafikk",
-        "municipality": "Oslo",
-        "area": "E18 Lysaker",
-        "createdOn": "2026-12-21T17:42:21.2018072+00:00",
-        "updatedOn": "2026-12-21T18:00:24.5212732+00:00",
-        "lastMessageOn": "2026-12-21T18:00:24.5212732+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26t92l-0",
-            "text": "E18 utgående ved Lysaker: \n\nFlere kjøretøy involvert i trafikkulykke. Det er meldt om personskader, men uavklart omfang. Ingen personer skal være fastklemt. Trafikken på E18 går i høyre og midtre felt. Høyre felt er sperret.",
-            "createdOn": "2026-12-21T17:42:21.2016037+00:00",
-            "updatedOn": "2026-12-21T17:42:21.2497686+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26t92l-2",
-            "text": "Det er snakk om to biler involvert, med totalt syv personer til sammen. Disse undersøkes av ambulansepersonell. Ikke meldt om alvorlige personskader. \n\nHøyre  kjørefelt er fortsatt sperret. Vi jobber med å få oversikt over hendelsesforløp.",
-            "createdOn": "2026-12-21T18:00:24.5212732+00:00",
-            "updatedOn": "2026-12-21T18:00:24.5212732+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26kc55",
-        "district": "Sør-Øst Politidistrikt",
-        "districtId": 204,
-        "category": "Andre hendelser",
-        "municipality": "Drammen",
-        "area": "Gulskogen",
-        "createdOn": "2026-12-21T14:54:58.8536722+00:00",
-        "updatedOn": "2026-12-21T17:22:50.1457214+00:00",
-        "lastMessageOn": "2026-12-21T17:22:50.1457214+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26kc55-0",
-            "text": "Politiet er på Gulskogen med flere enheter i forbindelse med en hendelse hvor en eller flere personer har truet en eller flere andre. Oppdateres.",
-            "createdOn": "2026-12-21T14:54:58.8534459+00:00",
-            "updatedOn": "2026-12-21T14:54:58.9019046+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26kc55-1",
-            "text": "Vi søker etter to personer, der én av disse formentlig skal ha fremvist og/eller truet med et skytevåpen. De to er sist sett sammen utenfor Rema 1000 Gulskogen.",
-            "createdOn": "2026-12-21T15:16:30.583069+00:00",
-            "updatedOn": "2026-12-21T15:16:30.583069+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26kc55-2",
-            "text": "Vi har kontroll på én mann som passer beskrivelsen gitt til politiet. Han var i besittelse av en pistol-lignende gjenstand.",
-            "createdOn": "2026-12-21T15:30:38.8143874+00:00",
-            "updatedOn": "2026-12-21T15:30:38.8143874+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26kc55-3",
-            "text": "Politiet har kontroll på én mann i 20-årene og én mindreårig gutt, som vi mistenker for å ha vært involvert i hendelsene. Ut i fra hva vi vet per nå, fremstår det til å ha vært to separate hendelser hvor det er fremvist eller truet med en pistol-lignende gjenstand. Det jobbes nå videre med å få avklart hendelsesforløpet ytterligere.",
-            "createdOn": "2026-12-21T15:56:03.3323903+00:00",
-            "updatedOn": "2026-12-21T16:03:54.3956549+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Edited"
-          },
-          {
-            "id": "26kc55-5",
-            "text": "De to mistenkte er besluttet pågrepet, og er kjørt til arresten. Den operative innsatsen på stedet er avsluttet.",
-            "createdOn": "2026-12-21T17:22:50.1457214+00:00",
-            "updatedOn": "2026-12-21T17:22:50.1457214+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
         "id": "26bf8s",
         "district": "Innlandet Politidistrikt",
         "districtId": 203,
@@ -191,6 +205,93 @@
             "text": "Det aktuelle kjøretøyet er berget for en stund siden, men det oppstod et nytt uhell i køen som medførte ytterliggere forsinkelser. Også kjøretøyene fra dette uhellet er nå berget og vegen åpnes for normal trafikk.",
             "createdOn": "2026-12-21T14:45:01.3224559+00:00",
             "updatedOn": "2026-12-21T14:45:01.3224559+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26p30d",
+        "district": "Agder Politidistrikt",
+        "districtId": 205,
+        "category": "Voldshendelse",
+        "municipality": "Grimstad",
+        "area": "",
+        "createdOn": "2026-12-21T19:27:47.4424739+00:00",
+        "updatedOn": "2026-12-21T19:27:49.9190983+00:00",
+        "lastMessageOn": "2026-12-21T19:27:47.4422752+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26p30d-0",
+            "text": "Kl 18.01: melding fra en person som sier at han og en til person er ranet i området Odden senteret. Flere personer involvert, som løp fra stedet. Fornærmede, som begge er i tenårene,  ble utsatt for vold, men de fremstår uskadet. Politiet har kontroll på involverte parter.  To menn i 20-årene og en jente i tenårene er pågrepet.",
+            "createdOn": "2026-12-21T19:27:47.4422752+00:00",
+            "updatedOn": "2026-12-21T19:27:47.557651+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26np4s",
+        "district": "Trøndelag Politidistrikt",
+        "districtId": 209,
+        "category": "Trafikk",
+        "municipality": "Nærøysund",
+        "area": "Horvereid",
+        "createdOn": "2026-12-21T15:54:20.9729589+00:00",
+        "updatedOn": "2026-12-21T18:58:29.257238+00:00",
+        "lastMessageOn": "2026-12-21T18:58:24.449356+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26np4s-0",
+            "text": "Politiet rykker ut til et trafikkuhell på Horvereid. To biler skal ha kollidert. Det er ikke meldt om personskade.",
+            "createdOn": "2026-12-21T15:54:20.9727713+00:00",
+            "updatedOn": "2026-12-21T15:54:21.0734372+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26np4s-1",
+            "text": "Den ene bilen har hatt henger. Hengeren har truffet den andre bilen i front. Uhellet skjedde i lav hastighet.",
+            "createdOn": "2026-12-21T16:40:16.5029737+00:00",
+            "updatedOn": "2026-12-21T16:40:16.5029737+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26np4s-2",
+            "text": "Fører av bilen med henger har fått førerkortet beslaglagt.",
+            "createdOn": "2026-12-21T18:58:24.449356+00:00",
+            "updatedOn": "2026-12-21T18:58:24.449356+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26mt1l",
+        "district": "Møre og Romsdal Politidistrikt",
+        "districtId": 208,
+        "category": "Trafikk",
+        "municipality": "Smøla",
+        "area": "",
+        "createdOn": "2026-12-21T18:51:06.4791061+00:00",
+        "updatedOn": "2026-12-21T18:51:15.1515014+00:00",
+        "lastMessageOn": "2026-12-21T18:51:06.4788983+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26mt1l-0",
+            "text": "En person blir anmeldt for kjøring i påvirket tilstand. Førerkort beslaglagt.",
+            "createdOn": "2026-12-21T18:51:06.4788983+00:00",
+            "updatedOn": "2026-12-21T18:51:06.5277684+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -269,6 +370,65 @@
             "text": "Personen som hadde vært i vannet fremsto uskadd, men ble tatt med av ambulanse til Stavanger universitetessykehus.",
             "createdOn": "2026-12-21T17:36:36.8005858+00:00",
             "updatedOn": "2026-12-21T17:36:36.8005858+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26kc55",
+        "district": "Sør-Øst Politidistrikt",
+        "districtId": 204,
+        "category": "Andre hendelser",
+        "municipality": "Drammen",
+        "area": "Gulskogen",
+        "createdOn": "2026-12-21T14:54:58.8536722+00:00",
+        "updatedOn": "2026-12-21T19:21:47.0540449+00:00",
+        "lastMessageOn": "2026-12-21T17:22:50.1457214+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26kc55-0",
+            "text": "Politiet er på Gulskogen med flere enheter i forbindelse med en hendelse hvor en eller flere personer har truet en eller flere andre. Oppdateres.",
+            "createdOn": "2026-12-21T14:54:58.8534459+00:00",
+            "updatedOn": "2026-12-21T14:54:58.9019046+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26kc55-1",
+            "text": "Vi søker etter to personer, der én av disse formentlig skal ha fremvist og/eller truet med et skytevåpen. De to er sist sett sammen utenfor Rema 1000 Gulskogen.",
+            "createdOn": "2026-12-21T15:16:30.583069+00:00",
+            "updatedOn": "2026-12-21T15:16:30.583069+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26kc55-2",
+            "text": "Vi har kontroll på én mann som passer beskrivelsen gitt til politiet. Han var i besittelse av en pistol-lignende gjenstand.",
+            "createdOn": "2026-12-21T15:30:38.8143874+00:00",
+            "updatedOn": "2026-12-21T15:30:38.8143874+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26kc55-3",
+            "text": "Politiet har kontroll på én mann i 20-årene og én mindreårig gutt, som vi mistenker for å ha vært involvert i hendelsene. Ut i fra hva vi vet per nå, fremstår det til å ha vært to separate hendelser hvor det er fremvist eller truet med en pistol-lignende gjenstand. Det jobbes nå videre med å få avklart hendelsesforløpet ytterligere.",
+            "createdOn": "2026-12-21T15:56:03.3323903+00:00",
+            "updatedOn": "2026-12-21T16:03:54.3956549+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Edited"
+          },
+          {
+            "id": "26kc55-5",
+            "text": "De to mistenkte er besluttet pågrepet, og er kjørt til arresten. Den operative innsatsen på stedet er avsluttet.",
+            "createdOn": "2026-12-21T17:22:50.1457214+00:00",
+            "updatedOn": "2026-12-21T17:22:50.1457214+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -405,38 +565,6 @@
             "text": "Bilistens førerkort beslaglegges, og vi oppretter sak.",
             "createdOn": "2026-12-21T16:40:22.7850808+00:00",
             "updatedOn": "2026-12-21T16:40:22.7850808+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26np4s",
-        "district": "Trøndelag Politidistrikt",
-        "districtId": 209,
-        "category": "Trafikk",
-        "municipality": "Nærøysund",
-        "area": "Horvereid",
-        "createdOn": "2026-12-21T15:54:20.9729589+00:00",
-        "updatedOn": "2026-12-21T18:31:58.9521436+00:00",
-        "lastMessageOn": "2026-12-21T16:40:16.5029737+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26np4s-0",
-            "text": "Politiet rykker ut til et trafikkuhell på Horvereid. To biler skal ha kollidert. Det er ikke meldt om personskade.",
-            "createdOn": "2026-12-21T15:54:20.9727713+00:00",
-            "updatedOn": "2026-12-21T15:54:21.0734372+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26np4s-1",
-            "text": "Den ene bilen har hatt henger. Hengeren har truffet den andre bilen i front. Uhellet skjedde i lav hastighet.",
-            "createdOn": "2026-12-21T16:40:16.5029737+00:00",
-            "updatedOn": "2026-12-21T16:40:16.5029737+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -3360,130 +3488,21 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "26nd2z",
-        "district": "Øst Politidistrikt",
-        "districtId": 202,
-        "category": "Ulykke",
-        "municipality": "Frogn",
-        "area": "Frogntunnelen",
-        "createdOn": "2026-12-20T10:47:46.212234+00:00",
-        "updatedOn": "2026-12-20T14:14:02.0515877+00:00",
-        "lastMessageOn": "2026-12-20T12:01:32.5619117+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26nd2z-0",
-            "text": "E134 Frogntunnelen meldt om en personbil som har mistet tilhengeren som igjen har truffet en møtende lastebil. Det er ikke meldt om personskade. Nødetatene er på stedet.\nTrafikken er stengt i begge kjørefelt. Lastebilen trenger berging av tungberger. Oppdateres.",
-            "createdOn": "2026-12-20T10:47:46.2120326+00:00",
-            "updatedOn": "2026-12-20T10:47:46.2601252+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26nd2z-1",
-            "text": "Fører av lastebilen kjøres til sykehus.\nTungberger er forventet til stedet ca kl. 1240. Veien blir stengt i begge retninger inntil kjøretøyene er berget.",
-            "createdOn": "2026-12-20T11:07:00.4260336+00:00",
-            "updatedOn": "2026-12-20T11:07:00.4260336+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26nd2z-2",
-            "text": "Tungberger og lett berger er på stedet sammen med entreprenør fra VTS. Starter berging av kjøretøy. Er en del nedfall i veibanen etter ulykken, bla ved fra tilhengeren som veltet.\nPolitiet avslutter på stedet og oppretter sak.\nVeien blir fortsatt stengt i begge felt, inntil at kjøretøyene er berget og nedfall ryddet fra veibanen.",
-            "createdOn": "2026-12-20T12:01:32.5619117+00:00",
-            "updatedOn": "2026-12-20T12:01:32.5619117+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26h2k2",
-        "district": "Oslo Politidistrikt",
-        "districtId": 201,
-        "category": "Ro og orden",
-        "municipality": "Oslo",
-        "area": "Sentrum",
-        "createdOn": "2026-12-20T10:52:46.6247749+00:00",
-        "updatedOn": "2026-12-20T11:24:21.8655141+00:00",
-        "lastMessageOn": "2026-12-20T11:23:56.5866515+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26h2k2-0",
-            "text": "To personer sloss på en adresse i Dalsbergstien. Vi er på stedet og har fått kontroll på begge parter. Ingen er meldt skadet.",
-            "createdOn": "2026-12-20T10:52:46.6245246+00:00",
-            "updatedOn": "2026-12-20T10:52:46.6716051+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26h2k2-2",
-            "text": "De to som sloss og kranglet er nå bortvist fra adressen.",
-            "createdOn": "2026-12-20T11:23:56.5866515+00:00",
-            "updatedOn": "2026-12-20T11:23:56.5866515+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "264304",
-        "district": "Møre og Romsdal Politidistrikt",
-        "districtId": 208,
-        "category": "Trafikk",
-        "municipality": "Gjemnes",
-        "area": "Bergsøya",
-        "createdOn": "2026-12-20T11:18:15.3612222+00:00",
-        "updatedOn": "2026-12-20T11:30:00.6208083+00:00",
-        "lastMessageOn": "2026-12-20T11:18:15.3610243+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "264304-0",
-            "text": "UP har stanset en fører som er mistenkt for kjøring i alkoholpåvirket tilstand.  Sak opprettet og førerkortet er beslaglagt.",
-            "createdOn": "2026-12-20T11:18:15.3610243+00:00",
-            "updatedOn": "2026-12-20T11:18:15.4086053+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26t0km",
-        "district": "Troms Politidistrikt",
-        "districtId": 211,
-        "category": "Ro og orden",
-        "municipality": "Tromsø",
-        "area": "Sentrum",
-        "createdOn": "2026-12-20T11:17:37.2857516+00:00",
-        "updatedOn": "2026-12-20T12:55:22.2485215+00:00",
-        "lastMessageOn": "2026-12-20T11:17:37.2855396+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26t0km-0",
-            "text": "Politiet fikk melding kl. 1003 om en mann som førsøkte å ta seg inn på ulike busser på Prostneset. Mannen hadde også tatt tak i personer på stedet. Ingen personskader.\n\nPolitiet har kontroll på mann. Mannen blir fremstilt for helsevesenet. Politiet oppretter sak på ordensforstyrrelse.",
-            "createdOn": "2026-12-20T11:17:37.2855396+00:00",
-            "updatedOn": "2026-12-20T11:17:37.3381242+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
+    {
+      "title": "HamKam berget plassen i Eliteserien: – Enorm lettelse",
+      "link": "https://www.vg.no/sport/i/Vx1L6l/hamkam-berget-plassen-i-eliteserien-og-satte-ny-klubbrekord?utm_medium=rss",
+      "pubDate": "Mon, 21 Dec 2026 18:58:18 GMT"
+    },
+    {
+      "title": "Barn alvorlig skadet etter trafikkulykke på E18 i Oslo",
+      "link": "https://www.vg.no/nyheter/i/wd85RL/sju-personer-involvert-i-trafikkulykke-paa-e18?utm_medium=rss",
+      "pubDate": "Mon, 21 Dec 2026 18:55:49 GMT"
+    },
     {
       "title": "Tesla kan få grønt lys i Norge: – Bekymret",
       "link": "https://www.vg.no/nyheter/i/GPQxjV/tesla-kan-faa-groent-lys-i-norge-bekymret?utm_medium=rss",
@@ -3573,16 +3592,6 @@
       "title": "Erika Jayne og Tom Girardi kan med rette kalle seg single",
       "link": "https://www.vg.no/rampelys/i/0v4k8A/erika-jayne-og-tom-girardi-kan-med-rette-kalle-seg-single?utm_medium=rss",
       "pubDate": "Mon, 21 Dec 2026 11:08:22 GMT"
-    },
-    {
-      "title": "Norsk protest avvises: – Kan ikke bestrides",
-      "link": "https://www.vg.no/sport/i/Oy3qxO/norsk-protest-avvises?utm_medium=rss",
-      "pubDate": "Mon, 21 Dec 2026 10:55:09 GMT"
-    },
-    {
-      "title": "Marita (35) ble drept: Lagmanns­retten opprett­holder dom på 21 års forvaring",
-      "link": "https://www.vg.no/nyheter/i/AR3kz5/marita-lofshus-hagen-21-aar-forvaring-for-drapsmannen?utm_medium=rss",
-      "pubDate": "Mon, 21 Dec 2026 10:35:06 GMT"
     }
   ],
   "guardian": [
@@ -3690,15 +3699,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-21T18:51:00.846652+00:00"
+      "updated": "2026-12-21T19:32:54.884081+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-21T18:51:01.497265+00:00"
+      "updated": "2026-12-21T19:32:55.473178+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-21T18:51:01.548914+00:00"
+      "updated": "2026-12-21T19:32:55.594978+00:00"
     }
   }
 }
