@@ -2,177 +2,49 @@
   "police": {
     "messageThreads": [
       {
-        "id": "265vb5",
-        "district": "Nordland Politidistrikt",
-        "districtId": 210,
-        "category": "Trafikk",
-        "municipality": "Vågan",
-        "area": "E10 Ved Helle Flyplass",
-        "createdOn": "2026-12-21T11:17:45.6459994+00:00",
-        "updatedOn": "2026-12-21T11:23:00.7632996+00:00",
-        "lastMessageOn": "2026-12-21T11:23:00.7632996+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "265vb5-0",
-            "text": "Nødetatene rykker ut til melding om trafikkulykke i nærheten av Svolvær lufthavn.",
-            "createdOn": "2026-12-21T11:17:45.6458041+00:00",
-            "updatedOn": "2026-12-21T11:17:45.7331116+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "265vb5-2",
-            "text": "Det skal være snakk om en buss og en personbil som er involvert. Hendelsen skal ha skjedd ved avkjøringen til Svolvær lufthavn fra E10.",
-            "createdOn": "2026-12-21T11:23:00.7632996+00:00",
-            "updatedOn": "2026-12-21T11:23:00.7632996+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26c9c5",
-        "district": "Nordland Politidistrikt",
-        "districtId": 210,
-        "category": "Trafikk",
-        "municipality": "Vestvågøy",
-        "area": "Nappstraumtunnelen",
-        "createdOn": "2026-12-21T10:16:57.6692339+00:00",
-        "updatedOn": "2026-12-21T11:11:03.2102758+00:00",
-        "lastMessageOn": "2026-12-21T11:11:03.2102758+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26c9c5-0",
-            "text": "Nødetatene rykker ut til trafikkulykke i Nappstraumtunnelen. Det skal være snakk om to biler som har vært involvert.",
-            "createdOn": "2026-12-21T10:16:57.6690367+00:00",
-            "updatedOn": "2026-12-21T10:16:57.7171996+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26c9c5-2",
-            "text": "Det skal være snakk om en minibuss og en personbil som har vært involvert. Det er meldt om lettere skader på noen av personene i personbilen, mens de som var i minibussen framstår uskadd. Det jobbes videre på stedet og ingen trafikk slippes gjennom tunnelen akkurat nå.",
-            "createdOn": "2026-12-21T10:35:51.9976896+00:00",
-            "updatedOn": "2026-12-21T10:35:51.9976896+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26c9c5-3",
-            "text": "Ambulanse har sjekket ut personene som meldte om smerter, men ingen blir tatt med videre til lege. Bilberging er bestilt og veien vil være stengt inntil bilene er hentet.",
-            "createdOn": "2026-12-21T10:47:19.1244908+00:00",
-            "updatedOn": "2026-12-21T10:47:19.1244908+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26c9c5-4",
-            "text": "Bilde av den ene involverte bilen.",
-            "createdOn": "2026-12-21T11:11:03.2102758+00:00",
-            "updatedOn": "2026-12-21T11:11:03.2102758+00:00",
-            "hasImage": true,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26zxds",
-        "district": "Troms Politidistrikt",
-        "districtId": 211,
-        "category": "Trafikk",
-        "municipality": "Senja",
-        "area": "Fv862 Medfjordvatnan",
-        "createdOn": "2026-12-21T09:54:47.2051504+00:00",
-        "updatedOn": "2026-12-21T10:48:16.9608581+00:00",
-        "lastMessageOn": "2026-12-21T10:48:16.9608581+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26zxds-0",
-            "text": "Trafikkulykke på FV862 ved Medfjordvatnan. En bil med flere personer skal har rullet rundt. Det er uklart om flere biler er involvert. Nødetatene er på vei til stedet.",
-            "createdOn": "2026-12-21T09:54:47.2049466+00:00",
-            "updatedOn": "2026-12-21T09:54:47.2522538+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26zxds-2",
-            "text": "Brannvesenet er på stedet. Bilen ligger på siden. Alle personene er ute av bilen. Det var 4 personer i bilen.",
-            "createdOn": "2026-12-21T10:18:11.72432+00:00",
-            "updatedOn": "2026-12-21T10:18:11.72432+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26zxds-3",
-            "text": "Ingen av personene ble skadd i hendelsen.",
-            "createdOn": "2026-12-21T10:48:16.9608581+00:00",
-            "updatedOn": "2026-12-21T10:48:16.9608581+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26qfcs",
-        "district": "Øst Politidistrikt",
-        "districtId": 202,
-        "category": "Brann",
-        "municipality": "Lillestrøm",
-        "area": "Skedsmokorset",
-        "createdOn": "2026-12-21T10:26:27.2014035+00:00",
-        "updatedOn": "2026-12-21T10:26:27.2014035+00:00",
-        "lastMessageOn": "2026-12-21T10:26:27.2011809+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26qfcs-0",
-            "text": "Politiet og brannvesenet er på Skedsmovollen skole etter melding om et lite branntilløp i et klasserom. Ingen personskader eller større skader på bygningen. Gjenstanden som har brent er tatt ut og klasserommet luftes.",
-            "createdOn": "2026-12-21T10:26:27.2011809+00:00",
-            "updatedOn": "2026-12-21T10:26:27.2478491+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26vlfj",
-        "district": "Trøndelag Politidistrikt",
-        "districtId": 209,
+        "id": "267494",
+        "district": "Oslo Politidistrikt",
+        "districtId": 201,
         "category": "Ulykke",
-        "municipality": "Lierne",
-        "area": "",
-        "createdOn": "2026-12-21T09:02:35.426867+00:00",
-        "updatedOn": "2026-12-21T09:18:00.7080291+00:00",
-        "lastMessageOn": "2026-12-21T09:18:00.7080291+00:00",
+        "municipality": "Oslo",
+        "area": "Kringsjå",
+        "createdOn": "2026-12-21T11:36:49.032979+00:00",
+        "updatedOn": "2026-12-21T11:50:47.7728402+00:00",
+        "lastMessageOn": "2026-12-21T11:50:47.7728402+00:00",
         "isActive": true,
         "messages": [
           {
-            "id": "26vlfj-0",
-            "text": "Politiet mottok kl. 0931 melding om trafikkulykke med to biler involvert ved Sørli i Lierne. Nødetatene har rykket ut til stedet. Det er to personer involvert i hendelsen.",
-            "createdOn": "2026-12-21T09:02:35.4266733+00:00",
-            "updatedOn": "2026-12-21T09:02:35.4741852+00:00",
+            "id": "267494-0",
+            "text": "Nødetatene har rykket ut til Sognsvannsbekken på Kringsjå. En person skal ha gått igjennom isen. Politiet har dialog med vedk. som holder seg fast i et tre.",
+            "createdOn": "2026-12-21T11:36:49.0327748+00:00",
+            "updatedOn": "2026-12-21T11:36:49.2304952+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
           },
           {
-            "id": "26vlfj-1",
-            "text": "Begge bilførerne blir tatt med til legevakt. Begge bilene står utenfor veien. Trafikken går som normalt forbi stedet.",
-            "createdOn": "2026-12-21T09:18:00.7080291+00:00",
-            "updatedOn": "2026-12-21T09:18:00.7080291+00:00",
+            "id": "267494-2",
+            "text": "Politiet er fremme på stedet og har observasjon på aktuell person. Brannvesenet er også  på stedet med overflatedykkere.",
+            "createdOn": "2026-12-21T11:39:59.3581081+00:00",
+            "updatedOn": "2026-12-21T11:39:59.3581081+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "267494-3",
+            "text": "Personen er nå fraktet opp fra vannet og på land. Blir ivaretatt av helse på stedet. Det er også kontroll på en hund som personen hadde med seg.",
+            "createdOn": "2026-12-21T11:46:09.9951428+00:00",
+            "updatedOn": "2026-12-21T11:46:09.9951428+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "267494-4",
+            "text": "Personen fremstår uskadd, men nedkjølt.",
+            "createdOn": "2026-12-21T11:50:47.7728402+00:00",
+            "updatedOn": "2026-12-21T11:50:47.7728402+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -187,8 +59,8 @@
         "municipality": "Klepp",
         "area": "Jærvegen Ved Nr. 82",
         "createdOn": "2026-12-21T06:37:59.9423111+00:00",
-        "updatedOn": "2026-12-21T07:44:32.3458379+00:00",
-        "lastMessageOn": "2026-12-21T07:44:32.3458379+00:00",
+        "updatedOn": "2026-12-21T11:43:37.8227815+00:00",
+        "lastMessageOn": "2026-12-21T11:43:37.8227815+00:00",
         "isActive": true,
         "messages": [
           {
@@ -232,6 +104,229 @@
             "text": "Pasienten er flydd til SUS med luftambulanse, fremstår kritisk skadet. Politiets kriminalteknikere er på vei til stedet. Ulykkesgruppa fra Statens vegvesen rykker også ut. Det pågår politiarbeid på stedet. Veien vil være stengt i lang tid.",
             "createdOn": "2026-12-21T07:44:32.3458379+00:00",
             "updatedOn": "2026-12-21T07:44:32.3458379+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26sj5p-5",
+            "text": "Det er gjennomført(og pågår fremdeles) undersøkelser med politiarbeid på stedet. Det er tatt flere avhør og sikret spor. Førerkortet til fører av lastebil er beslaglagt. Det fremstår som han har vært uaktsom og kommet over i motsatt kjørebane. Sak opprettes.",
+            "createdOn": "2026-12-21T11:43:37.8227815+00:00",
+            "updatedOn": "2026-12-21T11:43:37.8227815+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26vlfj",
+        "district": "Trøndelag Politidistrikt",
+        "districtId": 209,
+        "category": "Ulykke",
+        "municipality": "Lierne",
+        "area": "",
+        "createdOn": "2026-12-21T09:02:35.426867+00:00",
+        "updatedOn": "2026-12-21T09:18:00.7080291+00:00",
+        "lastMessageOn": "2026-12-21T09:18:00.7080291+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26vlfj-0",
+            "text": "Politiet mottok kl. 0931 melding om trafikkulykke med to biler involvert ved Sørli i Lierne. Nødetatene har rykket ut til stedet. Det er to personer involvert i hendelsen.",
+            "createdOn": "2026-12-21T09:02:35.4266733+00:00",
+            "updatedOn": "2026-12-21T09:02:35.4741852+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26vlfj-1",
+            "text": "Begge bilførerne blir tatt med til legevakt. Begge bilene står utenfor veien. Trafikken går som normalt forbi stedet.",
+            "createdOn": "2026-12-21T09:18:00.7080291+00:00",
+            "updatedOn": "2026-12-21T09:18:00.7080291+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "265vb5",
+        "district": "Nordland Politidistrikt",
+        "districtId": 210,
+        "category": "Trafikk",
+        "municipality": "Vågan",
+        "area": "E10 Ved Helle Flyplass",
+        "createdOn": "2026-12-21T11:17:45.6459994+00:00",
+        "updatedOn": "2026-12-21T12:14:58.0957746+00:00",
+        "lastMessageOn": "2026-12-21T12:14:57.0374295+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "265vb5-0",
+            "text": "Nødetatene rykker ut til melding om trafikkulykke i nærheten av Svolvær lufthavn.",
+            "createdOn": "2026-12-21T11:17:45.6458041+00:00",
+            "updatedOn": "2026-12-21T11:17:45.7331116+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "265vb5-2",
+            "text": "Det skal være snakk om en buss og en personbil som er involvert. Hendelsen skal ha skjedd ved avkjøringen til Svolvær lufthavn fra E10.",
+            "createdOn": "2026-12-21T11:23:00.7632996+00:00",
+            "updatedOn": "2026-12-21T11:23:00.7632996+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "265vb5-3",
+            "text": "Politiet har fått personbilen av veien og det gjenstår litt kosting av nedfall fra kjøretøyene av veien før veien åpnes. Begge to som var i personbilen blir kjørt til legevakten for en sjekk, men det framstår ikke alvorlig.",
+            "createdOn": "2026-12-21T11:40:03.4087484+00:00",
+            "updatedOn": "2026-12-21T11:40:03.4087484+00:00",
+            "hasImage": true,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "265vb5-4",
+            "text": "Politiet har avsluttet på stedet og veien er åpen som normalt. Politiet oppretter sak og etterforsker videre lokalt.",
+            "createdOn": "2026-12-21T12:14:57.0374295+00:00",
+            "updatedOn": "2026-12-21T12:14:57.0374295+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26m78l",
+        "district": "Øst Politidistrikt",
+        "districtId": 202,
+        "category": "Innbrudd",
+        "municipality": "Lillestrøm",
+        "area": "Sørum",
+        "createdOn": "2026-12-21T11:52:40.7099368+00:00",
+        "updatedOn": "2026-12-21T11:52:46.1722478+00:00",
+        "lastMessageOn": "2026-12-21T11:52:40.7097314+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26m78l-0",
+            "text": "Politiet har vært på åstedsundersøkelse i forbindelse med innbrudd/tyveri far et byggeprosjekt i Olaf Scheas vei, Sørum. Det er stjålet diverse verktøy for ca kr 150 000. Tyveriet har skjedd i tidsrommet fredag ettermiddag og fram til i dag tidlig. Politiet oppretter sak.",
+            "createdOn": "2026-12-21T11:52:40.7097314+00:00",
+            "updatedOn": "2026-12-21T11:52:40.8266326+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26c9c5",
+        "district": "Nordland Politidistrikt",
+        "districtId": 210,
+        "category": "Trafikk",
+        "municipality": "Vestvågøy",
+        "area": "Nappstraumtunnelen",
+        "createdOn": "2026-12-21T10:16:57.6692339+00:00",
+        "updatedOn": "2026-12-21T12:16:13.5316226+00:00",
+        "lastMessageOn": "2026-12-21T11:42:30.2800011+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26c9c5-0",
+            "text": "Nødetatene rykker ut til trafikkulykke i Nappstraumtunnelen. Det skal være snakk om to biler som har vært involvert.",
+            "createdOn": "2026-12-21T10:16:57.6690367+00:00",
+            "updatedOn": "2026-12-21T10:16:57.7171996+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26c9c5-2",
+            "text": "Det skal være snakk om en minibuss og en personbil som har vært involvert. Det er meldt om lettere skader på noen av personene i personbilen, mens de som var i minibussen framstår uskadd. Det jobbes videre på stedet og ingen trafikk slippes gjennom tunnelen akkurat nå.",
+            "createdOn": "2026-12-21T10:35:51.9976896+00:00",
+            "updatedOn": "2026-12-21T10:35:51.9976896+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26c9c5-3",
+            "text": "Ambulanse har sjekket ut personene som meldte om smerter, men ingen blir tatt med videre til lege. Bilberging er bestilt og veien vil være stengt inntil bilene er hentet.",
+            "createdOn": "2026-12-21T10:47:19.1244908+00:00",
+            "updatedOn": "2026-12-21T10:47:19.1244908+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26c9c5-4",
+            "text": "Bilde av den ene involverte bilen.",
+            "createdOn": "2026-12-21T11:11:03.2102758+00:00",
+            "updatedOn": "2026-12-21T11:11:03.2102758+00:00",
+            "hasImage": true,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26c9c5-5",
+            "text": "Begge bilene er hentet av bilberger og trafikken går som normalt. Politiet fortsetter videre etterforskning med flere avhør.",
+            "createdOn": "2026-12-21T11:42:30.2800011+00:00",
+            "updatedOn": "2026-12-21T11:42:30.2800011+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26zxds",
+        "district": "Troms Politidistrikt",
+        "districtId": 211,
+        "category": "Trafikk",
+        "municipality": "Senja",
+        "area": "Fv862 Medfjordvatnan",
+        "createdOn": "2026-12-21T09:54:47.2051504+00:00",
+        "updatedOn": "2026-12-21T11:39:12.6945488+00:00",
+        "lastMessageOn": "2026-12-21T11:39:10.292+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26zxds-0",
+            "text": "Trafikkulykke på FV862 ved Medfjordvatnan. En bil med flere personer skal har rullet rundt. Det er uklart om flere biler er involvert. Nødetatene er på vei til stedet.",
+            "createdOn": "2026-12-21T09:54:47.2049466+00:00",
+            "updatedOn": "2026-12-21T09:54:47.2522538+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26zxds-2",
+            "text": "Brannvesenet er på stedet. Bilen ligger på siden. Alle personene er ute av bilen. Det var 4 personer i bilen.",
+            "createdOn": "2026-12-21T10:18:11.72432+00:00",
+            "updatedOn": "2026-12-21T10:18:11.72432+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26zxds-3",
+            "text": "Ingen av personene ble skadd i hendelsen.",
+            "createdOn": "2026-12-21T10:48:16.9608581+00:00",
+            "updatedOn": "2026-12-21T10:48:16.9608581+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26zxds-4",
+            "text": "Trafikken går som normalt på stedet. Det er bestilt bilberging.",
+            "createdOn": "2026-12-21T11:39:10.292+00:00",
+            "updatedOn": "2026-12-21T11:39:10.292+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -383,6 +478,29 @@
             "text": "Politiet fikk i natt melding om tyveri fra en bolig i Tromsdalen. \n\nPolitiet ransaket i dag en bolig i Tromsdalen og har funnet tyvegodset. Det ble også funnet annet tyvegods fra et tyveri tidligere i uka. Politiet oppretter sak og har vært i kontakt med siktede i saken. Siktede er avhørt.",
             "createdOn": "2026-12-21T10:27:50.2366669+00:00",
             "updatedOn": "2026-12-21T10:27:50.2830888+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26qfcs",
+        "district": "Øst Politidistrikt",
+        "districtId": 202,
+        "category": "Brann",
+        "municipality": "Lillestrøm",
+        "area": "Skedsmokorset",
+        "createdOn": "2026-12-21T10:26:27.2014035+00:00",
+        "updatedOn": "2026-12-21T11:47:45.6462756+00:00",
+        "lastMessageOn": "2026-12-21T10:26:27.2011809+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26qfcs-0",
+            "text": "Politiet og brannvesenet er på Skedsmovollen skole etter melding om et lite branntilløp i et klasserom. Ingen personskader eller større skader på bygningen. Gjenstanden som har brent er tatt ut og klasserommet luftes.",
+            "createdOn": "2026-12-21T10:26:27.2011809+00:00",
+            "updatedOn": "2026-12-21T10:26:27.2478491+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -3082,52 +3200,6 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "26269b",
-        "district": "Vest Politidistrikt",
-        "districtId": 207,
-        "category": "Ro og orden",
-        "municipality": "Bergen",
-        "area": "Kalfaret",
-        "createdOn": "2026-12-20T04:15:06.1457641+00:00",
-        "updatedOn": "2026-12-20T13:26:11.5460161+00:00",
-        "lastMessageOn": "2026-12-20T04:15:06.1455604+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26269b-0",
-            "text": "Kl 0208 meldt om hissig mann på buss som truet med å banke opp og drepe alle passasjerene. \nFremsto ruset. Politiet fikk kontroll på vedkommende idet han gikk av bussen ved Haukeland Sykehus.\nHan ble fremstilt for lege og innsatt i drukkenskapsarrest.",
-            "createdOn": "2026-12-20T04:15:06.1455604+00:00",
-            "updatedOn": "2026-12-20T04:15:06.1964172+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26c093",
-        "district": "Trøndelag Politidistrikt",
-        "districtId": 209,
-        "category": "Andre hendelser",
-        "municipality": "Trondheim",
-        "area": "Persaunet",
-        "createdOn": "2026-12-20T03:59:20.5156988+00:00",
-        "updatedOn": "2026-12-20T07:21:57.4465713+00:00",
-        "lastMessageOn": "2026-12-20T03:59:20.5154899+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26c093-0",
-            "text": "Klokken 0415 fikk politiet melding at noen forsøkte å ta seg inn i en bolig på Persaunet. Melder så ingen personer. Det ble etter hvert stille. En patrulje kom over en mann i området som kunne være aktuell person, men det er usikkert. Mannen ble fraktet hjem av politiet.",
-            "createdOn": "2026-12-20T03:59:20.5154899+00:00",
-            "updatedOn": "2026-12-20T03:59:20.5622334+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
@@ -3236,6 +3308,11 @@
   ],
   "guardian": [
     {
+      "title": "King of Egyptian pop Mohamed Mounir dies aged 72",
+      "link": "https://www.theguardian.com/world/2026/dec/21/mohamed-mounir-singer-king-of-egyptian-pop-dies",
+      "pubDate": "Mon, 21 Dec 2026 11:31:55 GMT"
+    },
+    {
       "title": "Storm Diane batters Spain with 20-metre waves",
       "link": "https://www.theguardian.com/environment/2026/dec/21/weather-storm-diane-spain-portugal-tanzania-floods",
       "pubDate": "Mon, 21 Dec 2026 09:28:17 GMT"
@@ -3254,11 +3331,6 @@
       "title": "Egypt to train new police force in Gaza after deal with Trump’s Board of Peace",
       "link": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump",
       "pubDate": "Thu, 17 Dec 2026 21:58:47 GMT"
-    },
-    {
-      "title": "Museveni’s son calls for repeal of Uganda’s draconian anti-gay laws",
-      "link": "https://www.theguardian.com/global-development/2026/dec/17/musevenis-son-calls-for-repeal-of-ugandas-draconian-anti-gay-laws",
-      "pubDate": "Thu, 17 Dec 2026 09:45:09 GMT"
     },
     {
       "title": "Escalating US threats against Cuba raise fears of surprise attack",
@@ -3339,15 +3411,16 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-21T11:24:07.142797+00:00"
+      "updated": "2026-12-21T12:21:07.524457+00:00"
     },
     "vg": {
-      "ok": true,
+      "ok": false,
+      "error": "HTTP Error 429: Too Many Requests",
       "updated": "2026-12-21T11:24:07.401388+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-21T11:24:07.412783+00:00"
+      "updated": "2026-12-21T12:21:07.770651+00:00"
     }
   }
 }
