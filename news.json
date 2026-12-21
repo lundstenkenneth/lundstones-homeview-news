@@ -2,29 +2,6 @@
   "police": {
     "messageThreads": [
       {
-        "id": "26hndt",
-        "district": "Innlandet Politidistrikt",
-        "districtId": 203,
-        "category": "Trafikk",
-        "municipality": "Etnedal",
-        "area": "Bruflat",
-        "createdOn": "2026-12-21T21:20:42.6661056+00:00",
-        "updatedOn": "2026-12-21T21:20:42.6661056+00:00",
-        "lastMessageOn": "2026-12-21T21:20:42.6659087+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26hndt-0",
-            "text": "Patruljen stanset kjøretøy hvor fører anmeldes for ruspåvirket kjøring. Fremstilt lege for bevissikring. Sak opprettes.",
-            "createdOn": "2026-12-21T21:20:42.6659087+00:00",
-            "updatedOn": "2026-12-21T21:20:42.7133846+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
         "id": "26sf5m",
         "district": "Sør-Vest Politidistrikt",
         "districtId": 206,
@@ -71,40 +48,22 @@
         ]
       },
       {
-        "id": "26bf8s",
+        "id": "26hndt",
         "district": "Innlandet Politidistrikt",
         "districtId": 203,
         "category": "Trafikk",
-        "municipality": "Gjøvik",
-        "area": "E6 Biri",
-        "createdOn": "2026-12-21T12:31:00.15405+00:00",
-        "updatedOn": "2026-12-21T14:45:01.3224559+00:00",
-        "lastMessageOn": "2026-12-21T14:45:01.3224559+00:00",
-        "isActive": true,
+        "municipality": "Etnedal",
+        "area": "Bruflat",
+        "createdOn": "2026-12-21T21:20:42.6661056+00:00",
+        "updatedOn": "2026-12-21T22:14:57.1666578+00:00",
+        "lastMessageOn": "2026-12-21T21:20:42.6659087+00:00",
+        "isActive": false,
         "messages": [
           {
-            "id": "26bf8s-0",
-            "text": "Kl. 13:20: trafikkulykke, et kjøretøy har kollidert med autovernet på E6 i nordgående kjørefelt. Nødetatene er på veg, ikke meldt om alvorlige personskader, men trafikken i nordgående kjørefelt står pr. nå. Oppdateres.",
-            "createdOn": "2026-12-21T12:31:00.1538497+00:00",
-            "updatedOn": "2026-12-21T12:31:00.2414642+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26bf8s-3",
-            "text": "Brannvesenet har fått dratt kjøretøyet ut til den ene siden i nordgående kjørefelt. Vi sluser trafikken nordover E6, bilberging er straks på stedet.",
-            "createdOn": "2026-12-21T13:26:45.9622591+00:00",
-            "updatedOn": "2026-12-21T13:26:45.9622591+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26bf8s-4",
-            "text": "Det aktuelle kjøretøyet er berget for en stund siden, men det oppstod et nytt uhell i køen som medførte ytterliggere forsinkelser. Også kjøretøyene fra dette uhellet er nå berget og vegen åpnes for normal trafikk.",
-            "createdOn": "2026-12-21T14:45:01.3224559+00:00",
-            "updatedOn": "2026-12-21T14:45:01.3224559+00:00",
+            "id": "26hndt-0",
+            "text": "Patruljen stanset kjøretøy hvor fører anmeldes for ruspåvirket kjøring. Fremstilt lege for bevissikring. Sak opprettes.",
+            "createdOn": "2026-12-21T21:20:42.6659087+00:00",
+            "updatedOn": "2026-12-21T21:20:42.7133846+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -998,6 +957,47 @@
             "text": "De aktuelle personene som har vært utsatt for røyk er sjekket ut av helsevesenet. Vi oppretter sak på forholdet.",
             "createdOn": "2026-12-21T15:16:24.4529453+00:00",
             "updatedOn": "2026-12-21T15:16:24.4529453+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26bf8s",
+        "district": "Innlandet Politidistrikt",
+        "districtId": 203,
+        "category": "Trafikk",
+        "municipality": "Gjøvik",
+        "area": "E6 Biri",
+        "createdOn": "2026-12-21T12:31:00.15405+00:00",
+        "updatedOn": "2026-12-21T22:14:40.8580592+00:00",
+        "lastMessageOn": "2026-12-21T14:45:01.3224559+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26bf8s-0",
+            "text": "Kl. 13:20: trafikkulykke, et kjøretøy har kollidert med autovernet på E6 i nordgående kjørefelt. Nødetatene er på veg, ikke meldt om alvorlige personskader, men trafikken i nordgående kjørefelt står pr. nå. Oppdateres.",
+            "createdOn": "2026-12-21T12:31:00.1538497+00:00",
+            "updatedOn": "2026-12-21T12:31:00.2414642+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26bf8s-3",
+            "text": "Brannvesenet har fått dratt kjøretøyet ut til den ene siden i nordgående kjørefelt. Vi sluser trafikken nordover E6, bilberging er straks på stedet.",
+            "createdOn": "2026-12-21T13:26:45.9622591+00:00",
+            "updatedOn": "2026-12-21T13:26:45.9622591+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26bf8s-4",
+            "text": "Det aktuelle kjøretøyet er berget for en stund siden, men det oppstod et nytt uhell i køen som medførte ytterliggere forsinkelser. Også kjøretøyene fra dette uhellet er nå berget og vegen åpnes for normal trafikk.",
+            "createdOn": "2026-12-21T14:45:01.3224559+00:00",
+            "updatedOn": "2026-12-21T14:45:01.3224559+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -3485,6 +3485,26 @@
   },
   "vg": [
     {
+      "title": "VAR-drama da Chelsea røk for Aston Villa",
+      "link": "https://www.vg.no/sport/i/z0rePb/var-drama-da-chelsea-roek-for-aston-villa?utm_medium=rss",
+      "pubDate": "Mon, 21 Dec 2026 21:59:05 GMT"
+    },
+    {
+      "title": "Kongressen strammer grepet om databrikker til Kina",
+      "link": "https://www.vg.no/nyheter/i/bkzdJA/kongressen-vedtar-strengere-eksportregler-for-databrikker-til-kina?utm_medium=rss",
+      "pubDate": "Mon, 21 Dec 2026 21:52:06 GMT"
+    },
+    {
+      "title": "Vil kurere kreftsyke med «blekemiddel»: - Dette er galskap",
+      "link": "https://www.vg.no/nyheter/i/kM3yMj/fda-aapner-for-kreftstudie-med-blekemiddel?utm_medium=rss",
+      "pubDate": "Mon, 21 Dec 2026 21:45:56 GMT"
+    },
+    {
+      "title": "Michael Jackson-boet slår tilbake mot Paris",
+      "link": "https://www.vg.no/rampelys/i/4EzOJ9/michael-jackson-boet-slaar-tilbake-mot-paris?utm_medium=rss",
+      "pubDate": "Mon, 21 Dec 2026 21:41:36 GMT"
+    },
+    {
       "title": "Grønland fryktet amerikansk aksjon: Forberedte seg på kidnapping",
       "link": "https://www.vg.no/nyheter/i/j3zbmz/groenlands-ledere-hadde-plan-hvis-usa-tok-regjeringssjefen?utm_medium=rss",
       "pubDate": "Mon, 21 Dec 2026 21:09:13 GMT"
@@ -3563,26 +3583,6 @@
       "title": "Dopet ned og voldtatt i 13 år: Eksmann dømt til livstidsstraff",
       "link": "https://www.vg.no/nyheter/i/7P5Q2K/straffeutmaaling-i-overgrepssaken-mot-joanne-young?utm_medium=rss",
       "pubDate": "Mon, 21 Dec 2026 14:53:23 GMT"
-    },
-    {
-      "title": "Helseminister Jan Christian Vestre har blitt far",
-      "link": "https://www.vg.no/nyheter/i/R1y8gW/helseminister-jan-christian-vestre-har-blitt-far?utm_medium=rss",
-      "pubDate": "Mon, 21 Dec 2026 14:32:15 GMT"
-    },
-    {
-      "title": "Braathen kjører fra verden: – Rask og lekende",
-      "link": "https://www.vg.no/sport/i/JnEMRR/lucas-pinheiro-braathen-representerer-ny-teknisk-retning-i-alpin?utm_medium=rss",
-      "pubDate": "Mon, 21 Dec 2026 14:22:09 GMT"
-    },
-    {
-      "title": "Jo Nesbø om ny Netflix-sesong: – Nå er jeg bare tent",
-      "link": "https://www.vg.no/rampelys/i/ezPX39/ny-sesong-av-harry-hole-paa-netflix-naa-er-jeg-bare-tent?utm_medium=rss",
-      "pubDate": "Mon, 21 Dec 2026 14:10:54 GMT"
-    },
-    {
-      "title": "Hareide om milliard-nei: – En verkebyll",
-      "link": "https://www.vg.no/nyheter/i/7P50b4/rederiene-betalte-en-milliard-mer-enn-vedtatt?utm_medium=rss",
-      "pubDate": "Mon, 21 Dec 2026 13:07:12 GMT"
     }
   ],
   "guardian": [
@@ -3662,6 +3662,11 @@
       "pubDate": "Fri, 18 Dec 2026 17:58:54 GMT"
     },
     {
+      "title": "Swans players foreshadow defamation against lawyers of women accusing them of sexual assault",
+      "link": "https://www.theguardian.com/sport/2026/dec/22/swans-players-foreshadow-defamation-against-lawyers-of-women-accusing-them-of-sexual-assault-ntwnfb",
+      "pubDate": "Mon, 21 Dec 2026 21:41:01 GMT"
+    },
+    {
       "title": "Sydney woman charged with domestic violence murder over death of one-year-old",
       "link": "https://www.theguardian.com/australia-news/2026/dec/22/sydney-woman-charged-with-dv-after-death-of-one-year-old-ntwnfb",
       "pubDate": "Mon, 21 Dec 2026 20:43:50 GMT"
@@ -3680,25 +3685,20 @@
       "title": "Mick Gatto denies fraud and weapons offences, saying ‘it’s over demerit points’",
       "link": "https://www.theguardian.com/australia-news/2026/dec/21/mick-gatto-charged-alleged-fraud-weapons-offences-victoria-police-ntwnfb",
       "pubDate": "Mon, 21 Dec 2026 08:42:47 GMT"
-    },
-    {
-      "title": "Catastrophic bushfire conditions for parts of Australia with temperatures set to climb past 40C",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/21/pre-christmas-heatwave-warnings-for-five-australian-states-with-temperatures-set-to-climb-past-40c",
-      "pubDate": "Mon, 21 Dec 2026 06:12:59 GMT"
     }
   ],
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-21T21:42:59.525824+00:00"
+      "updated": "2026-12-21T22:25:46.804547+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-21T21:43:00.108370+00:00"
+      "updated": "2026-12-21T22:25:47.163790+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-21T21:43:00.167923+00:00"
+      "updated": "2026-12-21T22:25:47.192086+00:00"
     }
   }
 }
