@@ -2,6 +2,29 @@
   "police": {
     "messageThreads": [
       {
+        "id": "26wgkc",
+        "district": "Sør-Øst Politidistrikt",
+        "districtId": 204,
+        "category": "Skadeverk",
+        "municipality": "Tønsberg",
+        "area": "Politistasjonen",
+        "createdOn": "2026-12-21T04:11:44.1980817+00:00",
+        "updatedOn": "2026-12-21T04:11:44.1980817+00:00",
+        "lastMessageOn": "2026-12-21T04:11:44.1978754+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26wgkc-0",
+            "text": "Kl. 03:45 Politiet har innbragt en mann i 20 årene som oppsøkte Tønsberg politistasjon og utøvde skadeverk på hovedinngangsdøren ved å sparke gjentatte ganger i glasset. Mannen er innsatt arrest og anmeldes for skadeverk.",
+            "createdOn": "2026-12-21T04:11:44.1978754+00:00",
+            "updatedOn": "2026-12-21T04:11:44.2476099+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "26jcks",
         "district": "Oslo Politidistrikt",
         "districtId": 201,
@@ -9,8 +32,8 @@
         "municipality": "Oslo",
         "area": "Youngstorget",
         "createdOn": "2026-12-21T03:14:15.8377477+00:00",
-        "updatedOn": "2026-12-21T03:16:41.4948227+00:00",
-        "lastMessageOn": "2026-12-21T03:16:41.4948227+00:00",
+        "updatedOn": "2026-12-21T04:01:46.4605205+00:00",
+        "lastMessageOn": "2026-12-21T04:01:46.4605205+00:00",
         "isActive": true,
         "messages": [
           {
@@ -30,67 +53,21 @@
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26t4kk",
-        "district": "Vest Politidistrikt",
-        "districtId": 207,
-        "category": "Trafikk",
-        "municipality": "Ullensvang",
-        "area": "Røldal",
-        "createdOn": "2026-12-21T02:24:43.008244+00:00",
-        "updatedOn": "2026-12-21T03:08:16.996966+00:00",
-        "lastMessageOn": "2026-12-21T03:08:16.996966+00:00",
-        "isActive": true,
-        "messages": [
+          },
           {
-            "id": "26t4kk-0",
-            "text": "Kl 0304 meldt om trafikkulykke på E134 Haukelivegen ved Austmannalia. Det er en lastebil som har kjørt delvis utfor veien og ikke mulig å komme forbi. Det er ikke meldt om personskade. Nødetatene rykker ut til stedet.",
-            "createdOn": "2026-12-21T02:24:43.0080465+00:00",
-            "updatedOn": "2026-12-21T02:24:43.055619+00:00",
+            "id": "26jcks-2",
+            "text": "De to som er utsatt for vold er ikke alvorlig skadet, og ivaretas av amb og på legevakta.",
+            "createdOn": "2026-12-21T03:59:16.0082193+00:00",
+            "updatedOn": "2026-12-21T03:59:16.0082193+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
           },
           {
-            "id": "26t4kk-1",
-            "text": "Politiet er fremme på stedet. Veien er stengt og det vil den bli i lang tid da det er krevende å få ryddet veien. Tungbilberger er varslet og på vei. Det er ingen personer som er skadet.",
-            "createdOn": "2026-12-21T03:08:16.996966+00:00",
-            "updatedOn": "2026-12-21T03:08:16.996966+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26qvls",
-        "district": "Øst Politidistrikt",
-        "districtId": 202,
-        "category": "Ulykke",
-        "municipality": "Ullensaker",
-        "area": "Jessheim",
-        "createdOn": "2026-12-21T00:08:30.2577054+00:00",
-        "updatedOn": "2026-12-21T00:13:38.823721+00:00",
-        "lastMessageOn": "2026-12-21T00:13:38.823721+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26qvls-0",
-            "text": "Kl. 00.55 mottok politiet melding om en trafikkulykke der en bil hadde kjørt inn i en garasje. Det skal ha vært én person i bilen. Nødetatene er på stedet.",
-            "createdOn": "2026-12-21T00:08:30.2575066+00:00",
-            "updatedOn": "2026-12-21T00:08:30.3061089+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26qvls-2",
-            "text": "Fører ute av bil, fremstår uskadd.",
-            "createdOn": "2026-12-21T00:13:38.823721+00:00",
-            "updatedOn": "2026-12-21T00:13:38.823721+00:00",
+            "id": "26jcks-3",
+            "text": "To av de tre personene blir pågrepet og kjørt inn til arrest. Sak opprettes.",
+            "createdOn": "2026-12-21T04:01:46.4605205+00:00",
+            "updatedOn": "2026-12-21T04:01:46.4605205+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -137,6 +114,47 @@
             "text": "Politiet anholdt en person i Hammerfest hvor det er mistanke om kjøring i påvirket tilstand og kjøring uten gyldig førerkort. Sak opprettes.",
             "createdOn": "2026-12-20T09:28:53.4341665+00:00",
             "updatedOn": "2026-12-20T09:28:53.4833414+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26t4kk",
+        "district": "Vest Politidistrikt",
+        "districtId": 207,
+        "category": "Trafikk",
+        "municipality": "Ullensvang",
+        "area": "Røldal",
+        "createdOn": "2026-12-21T02:24:43.008244+00:00",
+        "updatedOn": "2026-12-21T04:07:25.7326412+00:00",
+        "lastMessageOn": "2026-12-21T03:46:26.7674396+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26t4kk-0",
+            "text": "Kl 0304 meldt om trafikkulykke på E134 Haukelivegen ved Austmannalia. Det er en lastebil som har kjørt delvis utfor veien og ikke mulig å komme forbi. Det er ikke meldt om personskade. Nødetatene rykker ut til stedet.",
+            "createdOn": "2026-12-21T02:24:43.0080465+00:00",
+            "updatedOn": "2026-12-21T02:24:43.055619+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26t4kk-1",
+            "text": "Politiet er fremme på stedet. Veien er stengt og det vil den bli i lang tid da det er krevende å få ryddet veien. Tungbilberger er varslet og på vei. Det er ingen personer som er skadet.",
+            "createdOn": "2026-12-21T03:08:16.996966+00:00",
+            "updatedOn": "2026-12-21T03:08:16.996966+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26t4kk-4",
+            "text": "Bilberger er fremme på stedet og opprydning startet. Fører uskadd og ingen skade på 3.manns eiendom. Politiet oppretter ikke sak og har avsluttet på stedet.",
+            "createdOn": "2026-12-21T03:46:26.7674396+00:00",
+            "updatedOn": "2026-12-21T03:46:26.7674396+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -247,6 +265,38 @@
             "text": "En av våre politipatruljer ble oppmerksom på en bil som forsøkte å unndra seg kontroll ved å kjøre inn i en bakgård i nærheten av Carl Berners plass. Det var tre personer i bilen og politiet mistenker at fører og den ene passasjeren er påvirket av narkotika. Disse kjøres inn for ytterligere blodprøvetaking. Sak opprettes.",
             "createdOn": "2026-12-21T01:05:44.540175+00:00",
             "updatedOn": "2026-12-21T01:05:44.5903848+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26qvls",
+        "district": "Øst Politidistrikt",
+        "districtId": 202,
+        "category": "Ulykke",
+        "municipality": "Ullensaker",
+        "area": "Jessheim",
+        "createdOn": "2026-12-21T00:08:30.2577054+00:00",
+        "updatedOn": "2026-12-21T03:37:51.1186203+00:00",
+        "lastMessageOn": "2026-12-21T00:13:38.823721+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26qvls-0",
+            "text": "Kl. 00.55 mottok politiet melding om en trafikkulykke der en bil hadde kjørt inn i en garasje. Det skal ha vært én person i bilen. Nødetatene er på stedet.",
+            "createdOn": "2026-12-21T00:08:30.2575066+00:00",
+            "updatedOn": "2026-12-21T00:08:30.3061089+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26qvls-2",
+            "text": "Fører ute av bil, fremstår uskadd.",
+            "createdOn": "2026-12-21T00:13:38.823721+00:00",
+            "updatedOn": "2026-12-21T00:13:38.823721+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -2970,34 +3020,26 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "26cgk3",
-        "district": "Nordland Politidistrikt",
-        "districtId": 210,
-        "category": "Ro og orden",
-        "municipality": "Bodø",
-        "area": "",
-        "createdOn": "2026-12-20T01:14:40.9765708+00:00",
-        "updatedOn": "2026-12-20T01:57:10.5836542+00:00",
-        "lastMessageOn": "2026-12-20T01:14:40.9763623+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26cgk3-0",
-            "text": "En person bortvist fra Bodø sentrum fram til kl 0800 pga skadeverk på møbler utenfor Hundholmen.\nHundholmen vurderer anmeldelse over helgen.",
-            "createdOn": "2026-12-20T01:14:40.9763623+00:00",
-            "updatedOn": "2026-12-20T01:14:41.110134+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
+    {
+      "title": "To isbjørner skutt på Island",
+      "link": "https://www.vg.no/nyheter/i/vkOz4j/to-isbjoerner-skutt-paa-island?utm_medium=rss",
+      "pubDate": "Mon, 21 Dec 2026 04:06:10 GMT"
+    },
+    {
+      "title": "Her gikk det galt",
+      "link": "https://www.vg.no/nyheter/i/kM3yAv/her-gikk-det-galt?utm_medium=rss",
+      "pubDate": "Mon, 21 Dec 2026 03:54:40 GMT"
+    },
+    {
+      "title": "Hollywood-stjernen snakket ikke på seks uker",
+      "link": "https://www.vg.no/rampelys/i/7P544v/aaron-taylor-johnson-levde-i-taushet?utm_medium=rss",
+      "pubDate": "Mon, 21 Dec 2026 03:37:19 GMT"
+    },
     {
       "title": "Full mann tisset ved bagasjebånd på Oslo lufthavn",
       "link": "https://www.vg.no/nyheter/i/0v4X5E/full-mann-tisset-ved-bagasjebaand-paa-oslo-lufthavn?utm_medium=rss",
@@ -3082,21 +3124,6 @@
       "title": "Frankrike tilbake på tronen: Smadret Tyskland",
       "link": "https://www.vg.no/sport/i/bkzaok/frankrike-vant-em-gullet-i-kvinnehaandball?utm_medium=rss",
       "pubDate": "Sun, 20 Dec 2026 18:36:12 GMT"
-    },
-    {
-      "title": "Marerittsesongen fortsetter for Manchester United: – Vondt å se på",
-      "link": "https://www.vg.no/sport/i/KLpel7/premier-league-manchester-united-tapte-23-mot-arsenal?utm_medium=rss",
-      "pubDate": "Sun, 20 Dec 2026 18:24:28 GMT"
-    },
-    {
-      "title": "Kraftig nordlys over hele landet i kveld",
-      "link": "https://www.vg.no/rampelys/i/Pvyeab/kraftig-nordlys-over-hele-landet-i-kveld?utm_medium=rss",
-      "pubDate": "Sun, 20 Dec 2026 17:12:38 GMT"
-    },
-    {
-      "title": "Raser mot dommerne etter bronsetapet: – Vi er i totalt sjokk alle sammen",
-      "link": "https://www.vg.no/sport/i/9BEG8d/raser-mot-dommerne-etter-bronsetapet-vi-er-i-totalt-sjokk-alle-sammen?utm_medium=rss",
-      "pubDate": "Sun, 20 Dec 2026 17:08:47 GMT"
     }
   ],
   "guardian": [
@@ -3176,14 +3203,14 @@
       "pubDate": "Fri, 18 Dec 2026 11:17:06 GMT"
     },
     {
+      "title": "Thousands protest against Victorian Coalition’s plan to tear up Australia’s first treaty with Indigenous people",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/21/treaty-rally-protest-melbourne-victoria-ntwnfb",
+      "pubDate": "Mon, 21 Dec 2026 04:07:50 GMT"
+    },
+    {
       "title": "Mick Gatto charged with fraud and weapons offences",
       "link": "https://www.theguardian.com/australia-news/2026/dec/21/mick-gatto-charged-alleged-fraud-weapons-offences-victoria-police-ntwnfb",
       "pubDate": "Mon, 21 Dec 2026 02:38:07 GMT"
-    },
-    {
-      "title": "Thousands protest against Victorian Coalition’s plan to tear up Australia’s first treaty with Indigenous people",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/21/treaty-rally-protest-melbourne-victoria-ntwnfb",
-      "pubDate": "Mon, 21 Dec 2026 01:18:53 GMT"
     },
     {
       "title": "Pre-Christmas heatwave warnings for five Australian states, with temperatures set to climb past 40C",
@@ -3204,15 +3231,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-21T03:29:43.654972+00:00"
+      "updated": "2026-12-21T04:35:21.614558+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-21T03:29:44.101385+00:00"
+      "updated": "2026-12-21T04:35:22.143768+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-21T03:29:44.246462+00:00"
+      "updated": "2026-12-21T04:35:22.167852+00:00"
     }
   }
 }
