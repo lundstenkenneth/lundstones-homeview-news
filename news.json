@@ -25,6 +25,52 @@
         ]
       },
       {
+        "id": "26kz54",
+        "district": "Sør-Øst Politidistrikt",
+        "districtId": 204,
+        "category": "Trafikk",
+        "municipality": "Lier",
+        "area": "E18",
+        "createdOn": "2026-12-21T23:30:26.847017+00:00",
+        "updatedOn": "2026-12-21T23:33:20.6064178+00:00",
+        "lastMessageOn": "2026-12-21T23:30:26.8468167+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26kz54-0",
+            "text": "22:30 Melding om bil som kjørte vinglete med ujevn hastighet. Den tok av fra E18 og patruljen fikk kontroll på bil og fører i Drammen. Dreier seg om en mann i 30-åra. Mistanke om ruskjøring og fremstilt for blodprøve. Sak opprettes.",
+            "createdOn": "2026-12-21T23:30:26.8468167+00:00",
+            "updatedOn": "2026-12-21T23:30:26.8950699+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "266vl0",
+        "district": "Møre og Romsdal Politidistrikt",
+        "districtId": 208,
+        "category": "Trafikk",
+        "municipality": "Molde",
+        "area": "Årødalen",
+        "createdOn": "2026-12-21T23:17:12.8858456+00:00",
+        "updatedOn": "2026-12-21T23:17:20.1324446+00:00",
+        "lastMessageOn": "2026-12-21T23:17:12.885639+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "266vl0-0",
+            "text": "Politiet rykket ut ifbm. melding om promillekjøring.  Sak opprettet og beslag av førerkort.",
+            "createdOn": "2026-12-21T23:17:12.885639+00:00",
+            "updatedOn": "2026-12-21T23:17:12.9755948+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "26vrzm",
         "district": "Vest Politidistrikt",
         "districtId": 207,
@@ -3424,61 +3470,6 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "269qrd",
-        "district": "Innlandet Politidistrikt",
-        "districtId": 203,
-        "category": "Trafikk",
-        "municipality": "Lillehammer",
-        "area": "Vingrom",
-        "createdOn": "2026-12-20T12:21:13.8294105+00:00",
-        "updatedOn": "2026-12-20T12:35:41.0341521+00:00",
-        "lastMessageOn": "2026-12-20T12:32:00.3412004+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "269qrd-0",
-            "text": "Melding om et vogntog som har sakset på Torpavegen i bakken opp fra Vingrom. Vegen skal være fullstendig sperret på stedet. Oppdateres.",
-            "createdOn": "2026-12-20T12:21:13.8291943+00:00",
-            "updatedOn": "2026-12-20T12:21:13.87736+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "269qrd-1",
-            "text": "Berging er estimert til å ta tre til fire timer. Det skiltes omkjøring på stedet.",
-            "createdOn": "2026-12-20T12:32:00.3412004+00:00",
-            "updatedOn": "2026-12-20T12:32:00.3412004+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26s4z4",
-        "district": "Møre og Romsdal Politidistrikt",
-        "districtId": 208,
-        "category": "Innbrudd",
-        "municipality": "Kristiansund",
-        "area": "Gomalandet",
-        "createdOn": "2026-12-20T12:28:03.3424556+00:00",
-        "updatedOn": "2026-12-20T22:24:42.6625383+00:00",
-        "lastMessageOn": "2026-12-20T12:28:03.342258+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26s4z4-0",
-            "text": "Politiet rykker ut etter melding om innbrudd og skadeverk ved videregående skole.",
-            "createdOn": "2026-12-20T12:28:03.342258+00:00",
-            "updatedOn": "2026-12-20T12:28:03.3886726+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
@@ -3690,15 +3681,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-21T23:12:59.274953+00:00"
+      "updated": "2026-12-21T23:53:45.309146+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-21T23:12:59.681977+00:00"
+      "updated": "2026-12-21T23:53:45.887069+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-21T23:12:59.736921+00:00"
+      "updated": "2026-12-21T23:53:45.972306+00:00"
     }
   }
 }
