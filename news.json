@@ -2,6 +2,38 @@
   "police": {
     "messageThreads": [
       {
+        "id": "26jcks",
+        "district": "Oslo Politidistrikt",
+        "districtId": 201,
+        "category": "Voldshendelse",
+        "municipality": "Oslo",
+        "area": "Youngstorget",
+        "createdOn": "2026-12-21T03:14:15.8377477+00:00",
+        "updatedOn": "2026-12-21T03:16:41.4948227+00:00",
+        "lastMessageOn": "2026-12-21T03:16:41.4948227+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26jcks-0",
+            "text": "Politiet har rykket ut til Youngstorget etter en voldshendelse. To personer er slått og amb er på vei for en helsesjekk. Politiet er i området i søk etter involverte.",
+            "createdOn": "2026-12-21T03:14:15.8375442+00:00",
+            "updatedOn": "2026-12-21T03:14:15.8842967+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26jcks-1",
+            "text": "Vi har kontroll på 3 personer som knyttes til hendelsen.",
+            "createdOn": "2026-12-21T03:16:41.4948227+00:00",
+            "updatedOn": "2026-12-21T03:16:41.4948227+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "26t4kk",
         "district": "Vest Politidistrikt",
         "districtId": 207,
@@ -9,8 +41,8 @@
         "municipality": "Ullensvang",
         "area": "Røldal",
         "createdOn": "2026-12-21T02:24:43.008244+00:00",
-        "updatedOn": "2026-12-21T02:24:43.008244+00:00",
-        "lastMessageOn": "2026-12-21T02:24:43.0080465+00:00",
+        "updatedOn": "2026-12-21T03:08:16.996966+00:00",
+        "lastMessageOn": "2026-12-21T03:08:16.996966+00:00",
         "isActive": true,
         "messages": [
           {
@@ -18,6 +50,15 @@
             "text": "Kl 0304 meldt om trafikkulykke på E134 Haukelivegen ved Austmannalia. Det er en lastebil som har kjørt delvis utfor veien og ikke mulig å komme forbi. Det er ikke meldt om personskade. Nødetatene rykker ut til stedet.",
             "createdOn": "2026-12-21T02:24:43.0080465+00:00",
             "updatedOn": "2026-12-21T02:24:43.055619+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26t4kk-1",
+            "text": "Politiet er fremme på stedet. Veien er stengt og det vil den bli i lang tid da det er krevende å få ryddet veien. Tungbilberger er varslet og på vei. Det er ingen personer som er skadet.",
+            "createdOn": "2026-12-21T03:08:16.996966+00:00",
+            "updatedOn": "2026-12-21T03:08:16.996966+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -96,6 +137,29 @@
             "text": "Politiet anholdt en person i Hammerfest hvor det er mistanke om kjøring i påvirket tilstand og kjøring uten gyldig førerkort. Sak opprettes.",
             "createdOn": "2026-12-20T09:28:53.4341665+00:00",
             "updatedOn": "2026-12-20T09:28:53.4833414+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "2647k5",
+        "district": "Agder Politidistrikt",
+        "districtId": 205,
+        "category": "Ro og orden",
+        "municipality": "Arendal",
+        "area": "Sentrum",
+        "createdOn": "2026-12-21T02:44:24.1336654+00:00",
+        "updatedOn": "2026-12-21T02:44:26.0013741+00:00",
+        "lastMessageOn": "2026-12-21T02:44:24.1334663+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "2647k5-0",
+            "text": "Kl 03:03 Melding fra et serveringssted om en person som slåss med de ansatte. Politiet dro til stedet og tok kontroll på en mann i 20 årene. Han hadde skallet til en ansatt på stedet. Han ble kjørt arrest. Anmeldes for kroppskrenkelse og forulemping av politiet. Fornærmede som ble skallet til, ble truffet i munnpartiet og oppsøker helse selv, ved behov.",
+            "createdOn": "2026-12-21T02:44:24.1334663+00:00",
+            "updatedOn": "2026-12-21T02:44:24.1791544+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -2929,57 +2993,16 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "26bkjq",
-        "district": "Finnmark Politidistrikt",
-        "districtId": 212,
-        "category": "Ro og orden",
-        "municipality": "Karasjok",
-        "area": "",
-        "createdOn": "2026-12-20T01:12:53.4197221+00:00",
-        "updatedOn": "2026-12-20T05:25:54.8385102+00:00",
-        "lastMessageOn": "2026-12-20T01:12:53.4194842+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26bkjq-0",
-            "text": "To personer har sloss i sentrum. Begge beruset. Ingen ønsker å anmelde og ikke behov for legetilsyn. Skyldtes en krangel fra tidligere. Begge er bortvist fra Karasjok sentrum til kl 12.",
-            "createdOn": "2026-12-20T01:12:53.4194842+00:00",
-            "updatedOn": "2026-12-20T01:12:53.4684259+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26n7kz",
-        "district": "Nordland Politidistrikt",
-        "districtId": 210,
-        "category": "Ro og orden",
-        "municipality": "Narvik",
-        "area": "",
-        "createdOn": "2026-12-20T01:11:12.4455666+00:00",
-        "updatedOn": "2026-12-20T01:57:14.127761+00:00",
-        "lastMessageOn": "2026-12-20T01:11:12.4453718+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26n7kz-0",
-            "text": "En persone bortvist fra Narvik sentrum fram til kl 0800 pga beruselse og krangling med vektere på Malmen.",
-            "createdOn": "2026-12-20T01:11:12.4453718+00:00",
-            "updatedOn": "2026-12-20T01:11:12.4943763+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
+    {
+      "title": "Full mann tisset ved bagasjebånd på Oslo lufthavn",
+      "link": "https://www.vg.no/nyheter/i/0v4X5E/full-mann-tisset-ved-bagasjebaand-paa-oslo-lufthavn?utm_medium=rss",
+      "pubDate": "Mon, 21 Dec 2026 02:33:40 GMT"
+    },
     {
       "title": "Norges ukjente krigsagenter måtte leve i skam",
       "link": "https://www.vg.no/nyheter/i/pMLAEo/boken-om-xu-europas-mest-effektive-spioner?utm_medium=rss",
@@ -3074,11 +3097,6 @@
       "title": "Raser mot dommerne etter bronsetapet: – Vi er i totalt sjokk alle sammen",
       "link": "https://www.vg.no/sport/i/9BEG8d/raser-mot-dommerne-etter-bronsetapet-vi-er-i-totalt-sjokk-alle-sammen?utm_medium=rss",
       "pubDate": "Sun, 20 Dec 2026 17:08:47 GMT"
-    },
-    {
-      "title": "Timothée Chalamet advarer mot KI: – Vi vil ikke dø, for faen",
-      "link": "https://www.vg.no/rampelys/i/xJ4wM8/timothee-chalamet-30-advarer-om-kunstig-intelligens?utm_medium=rss",
-      "pubDate": "Sun, 20 Dec 2026 16:56:36 GMT"
     }
   ],
   "guardian": [
@@ -3158,6 +3176,11 @@
       "pubDate": "Fri, 18 Dec 2026 11:17:06 GMT"
     },
     {
+      "title": "Mick Gatto charged with fraud and weapons offences",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/21/mick-gatto-charged-alleged-fraud-weapons-offences-victoria-police-ntwnfb",
+      "pubDate": "Mon, 21 Dec 2026 02:38:07 GMT"
+    },
+    {
       "title": "Thousands protest against Victorian Coalition’s plan to tear up Australia’s first treaty with Indigenous people",
       "link": "https://www.theguardian.com/australia-news/2026/dec/21/treaty-rally-protest-melbourne-victoria-ntwnfb",
       "pubDate": "Mon, 21 Dec 2026 01:18:53 GMT"
@@ -3176,25 +3199,20 @@
       "title": "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more",
       "link": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more",
       "pubDate": "Sun, 20 Dec 2026 19:07:28 GMT"
-    },
-    {
-      "title": "Guardian Essential poll: how Labor lost its mojo in 2026 in four charts",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/21/guardian-essential-poll-how-labor-lost-its-mojo-in-2026-in-four-charts",
-      "pubDate": "Sun, 20 Dec 2026 14:00:10 GMT"
     }
   ],
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-21T02:36:29.901010+00:00"
+      "updated": "2026-12-21T03:29:43.654972+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-21T02:36:30.691154+00:00"
+      "updated": "2026-12-21T03:29:44.101385+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-21T02:36:30.820766+00:00"
+      "updated": "2026-12-21T03:29:44.246462+00:00"
     }
   }
 }
