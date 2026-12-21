@@ -2,6 +2,61 @@
   "police": {
     "messageThreads": [
       {
+        "id": "26sw75",
+        "district": "Møre og Romsdal Politidistrikt",
+        "districtId": 208,
+        "category": "Trafikk",
+        "municipality": "Kristiansund",
+        "area": "Rensvik",
+        "createdOn": "2026-12-21T14:19:41.2593393+00:00",
+        "updatedOn": "2026-12-21T14:19:41.2593393+00:00",
+        "lastMessageOn": "2026-12-21T14:19:41.2591281+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26sw75-0",
+            "text": "Melding om trafikkulykke i Rensvikkrysset mellom to biler. Nødetater rykker ut.",
+            "createdOn": "2026-12-21T14:19:41.2591281+00:00",
+            "updatedOn": "2026-12-21T14:19:41.3082122+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26dr7l",
+        "district": "Nordland Politidistrikt",
+        "districtId": 210,
+        "category": "Trafikk",
+        "municipality": "Rana",
+        "area": "Søndre Gate",
+        "createdOn": "2026-12-21T13:52:38.2859962+00:00",
+        "updatedOn": "2026-12-21T14:05:35.7471379+00:00",
+        "lastMessageOn": "2026-12-21T14:05:35.7471379+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26dr7l-0",
+            "text": "Politiet rykker ut etter melding om trafikkuhell. En henger skal formentlig ha mistet 2 dekk under kjøring. Dekkene skal ha forårsaket materielle skader på 2 andre biler.  Ikke meldt om personskader.",
+            "createdOn": "2026-12-21T13:52:38.2857586+00:00",
+            "updatedOn": "2026-12-21T13:52:38.3801873+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26dr7l-1",
+            "text": "Vi er på stedet og har kontroll. Det er mindre materielle skader, og ingen personskade.",
+            "createdOn": "2026-12-21T14:05:35.7471379+00:00",
+            "updatedOn": "2026-12-21T14:05:35.7471379+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "26bf8s",
         "district": "Innlandet Politidistrikt",
         "districtId": 203,
@@ -34,22 +89,31 @@
         ]
       },
       {
-        "id": "26pk7c",
-        "district": "Innlandet Politidistrikt",
-        "districtId": 203,
-        "category": "Trafikk",
-        "municipality": "Tynset",
-        "area": "Aumveien",
-        "createdOn": "2026-12-21T13:05:47.2291703+00:00",
-        "updatedOn": "2026-12-21T13:24:14.8677092+00:00",
-        "lastMessageOn": "2026-12-21T13:24:14.8677092+00:00",
+        "id": "26vlfj",
+        "district": "Trøndelag Politidistrikt",
+        "districtId": 209,
+        "category": "Ulykke",
+        "municipality": "Lierne",
+        "area": "",
+        "createdOn": "2026-12-21T09:02:35.426867+00:00",
+        "updatedOn": "2026-12-21T09:18:00.7080291+00:00",
+        "lastMessageOn": "2026-12-21T09:18:00.7080291+00:00",
         "isActive": true,
         "messages": [
           {
-            "id": "26pk7c-0",
-            "text": "kl: 1349 Trafikkulykke mellom to biler, en bil har kjørt inn i bakenden på den andre. Fremstår ikke som noen er alvorlig skadet. Nødetatene er på tur til stedet.",
-            "createdOn": "2026-12-21T13:05:47.2289612+00:00",
-            "updatedOn": "2026-12-21T13:05:47.3261475+00:00",
+            "id": "26vlfj-0",
+            "text": "Politiet mottok kl. 0931 melding om trafikkulykke med to biler involvert ved Sørli i Lierne. Nødetatene har rykket ut til stedet. Det er to personer involvert i hendelsen.",
+            "createdOn": "2026-12-21T09:02:35.4266733+00:00",
+            "updatedOn": "2026-12-21T09:02:35.4741852+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26vlfj-1",
+            "text": "Begge bilførerne blir tatt med til legevakt. Begge bilene står utenfor veien. Trafikken går som normalt forbi stedet.",
+            "createdOn": "2026-12-21T09:18:00.7080291+00:00",
+            "updatedOn": "2026-12-21T09:18:00.7080291+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -57,22 +121,22 @@
         ]
       },
       {
-        "id": "261n7p",
-        "district": "Øst Politidistrikt",
-        "districtId": 202,
+        "id": "2636s0",
+        "district": "Sør-Øst Politidistrikt",
+        "districtId": 204,
         "category": "Trafikk",
-        "municipality": "Lillestrøm",
-        "area": "Strømmen",
-        "createdOn": "2026-12-21T13:09:17.2028096+00:00",
-        "updatedOn": "2026-12-21T13:09:17.2028096+00:00",
-        "lastMessageOn": "2026-12-21T13:09:17.2025894+00:00",
-        "isActive": true,
+        "municipality": "Drammen",
+        "area": "Strømsø",
+        "createdOn": "2026-12-21T14:22:56.8028647+00:00",
+        "updatedOn": "2026-12-21T14:23:00.086724+00:00",
+        "lastMessageOn": "2026-12-21T14:22:56.8026722+00:00",
+        "isActive": false,
         "messages": [
           {
-            "id": "261n7p-0",
-            "text": "Vi undersøker et mindre trafikkuhell i Strømsveien / Stasjonsveien. Ei tenåringsjente er påført skrubbsår etter å ha blitt truffet av en bil. Vi nøster i hva som har skjedd.",
-            "createdOn": "2026-12-21T13:09:17.2025894+00:00",
-            "updatedOn": "2026-12-21T13:09:17.3180385+00:00",
+            "id": "2636s0-0",
+            "text": "Kl. 13:47 UP stanset en bil for kontroll. Fører, en mann i 30-årene mistenkes for ruspåvirket kjøring. Han har heller ikke gyldig førerkort. Anmeldes for begge forhold.",
+            "createdOn": "2026-12-21T14:22:56.8026722+00:00",
+            "updatedOn": "2026-12-21T14:22:56.8564808+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -87,9 +151,9 @@
         "municipality": "Klepp",
         "area": "Jærvegen Ved Nr. 82",
         "createdOn": "2026-12-21T06:37:59.9423111+00:00",
-        "updatedOn": "2026-12-21T11:43:37.8227815+00:00",
-        "lastMessageOn": "2026-12-21T11:43:37.8227815+00:00",
-        "isActive": true,
+        "updatedOn": "2026-12-21T14:23:02.3738237+00:00",
+        "lastMessageOn": "2026-12-21T14:16:47.0944615+00:00",
+        "isActive": false,
         "messages": [
           {
             "id": "26sj5p-0",
@@ -144,35 +208,135 @@
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
+          },
+          {
+            "id": "26sj5p-8",
+            "text": "Veien er åpnet for trafikk.",
+            "createdOn": "2026-12-21T14:16:47.0944615+00:00",
+            "updatedOn": "2026-12-21T14:16:47.0944615+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
           }
         ]
       },
       {
-        "id": "26vlfj",
-        "district": "Trøndelag Politidistrikt",
-        "districtId": 209,
-        "category": "Ulykke",
-        "municipality": "Lierne",
-        "area": "",
-        "createdOn": "2026-12-21T09:02:35.426867+00:00",
-        "updatedOn": "2026-12-21T09:18:00.7080291+00:00",
-        "lastMessageOn": "2026-12-21T09:18:00.7080291+00:00",
-        "isActive": true,
+        "id": "26pk7c",
+        "district": "Innlandet Politidistrikt",
+        "districtId": 203,
+        "category": "Trafikk",
+        "municipality": "Tynset",
+        "area": "Aumveien",
+        "createdOn": "2026-12-21T13:05:47.2291703+00:00",
+        "updatedOn": "2026-12-21T13:40:12.3041651+00:00",
+        "lastMessageOn": "2026-12-21T13:40:08.0917448+00:00",
+        "isActive": false,
         "messages": [
           {
-            "id": "26vlfj-0",
-            "text": "Politiet mottok kl. 0931 melding om trafikkulykke med to biler involvert ved Sørli i Lierne. Nødetatene har rykket ut til stedet. Det er to personer involvert i hendelsen.",
-            "createdOn": "2026-12-21T09:02:35.4266733+00:00",
-            "updatedOn": "2026-12-21T09:02:35.4741852+00:00",
+            "id": "26pk7c-0",
+            "text": "kl: 1349 Trafikkulykke mellom to biler, en bil har kjørt inn i bakenden på den andre. Fremstår ikke som noen er alvorlig skadet. Nødetatene er på tur til stedet.",
+            "createdOn": "2026-12-21T13:05:47.2289612+00:00",
+            "updatedOn": "2026-12-21T13:05:47.3261475+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
           },
           {
-            "id": "26vlfj-1",
-            "text": "Begge bilførerne blir tatt med til legevakt. Begge bilene står utenfor veien. Trafikken går som normalt forbi stedet.",
-            "createdOn": "2026-12-21T09:18:00.7080291+00:00",
-            "updatedOn": "2026-12-21T09:18:00.7080291+00:00",
+            "id": "26pk7c-2",
+            "text": "Ingen personer er skadet. Veien er ryddet og trafikken går som normalt. Politiet opprettet sak.",
+            "createdOn": "2026-12-21T13:40:08.0917448+00:00",
+            "updatedOn": "2026-12-21T13:40:08.0917448+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26c9c5",
+        "district": "Nordland Politidistrikt",
+        "districtId": 210,
+        "category": "Trafikk",
+        "municipality": "Vestvågøy",
+        "area": "Nappstraumtunnelen",
+        "createdOn": "2026-12-21T10:16:57.6692339+00:00",
+        "updatedOn": "2026-12-21T13:35:13.7592154+00:00",
+        "lastMessageOn": "2026-12-21T13:35:13.7592154+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26c9c5-0",
+            "text": "Nødetatene rykker ut til trafikkulykke i Nappstraumtunnelen. Det skal være snakk om to biler som har vært involvert.",
+            "createdOn": "2026-12-21T10:16:57.6690367+00:00",
+            "updatedOn": "2026-12-21T10:16:57.7171996+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26c9c5-2",
+            "text": "Det skal være snakk om en minibuss og en personbil som har vært involvert. Det er meldt om lettere skader på noen av personene i personbilen, mens de som var i minibussen framstår uskadd. Det jobbes videre på stedet og ingen trafikk slippes gjennom tunnelen akkurat nå.",
+            "createdOn": "2026-12-21T10:35:51.9976896+00:00",
+            "updatedOn": "2026-12-21T10:35:51.9976896+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26c9c5-3",
+            "text": "Ambulanse har sjekket ut personene som meldte om smerter, men ingen blir tatt med videre til lege. Bilberging er bestilt og veien vil være stengt inntil bilene er hentet.",
+            "createdOn": "2026-12-21T10:47:19.1244908+00:00",
+            "updatedOn": "2026-12-21T10:47:19.1244908+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26c9c5-4",
+            "text": "Bilde av den ene involverte bilen.",
+            "createdOn": "2026-12-21T11:11:03.2102758+00:00",
+            "updatedOn": "2026-12-21T11:11:03.2102758+00:00",
+            "hasImage": true,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26c9c5-5",
+            "text": "Begge bilene er hentet av bilberger og trafikken går som normalt. Politiet fortsetter videre etterforskning med flere avhør.",
+            "createdOn": "2026-12-21T11:42:30.2800011+00:00",
+            "updatedOn": "2026-12-21T11:42:30.2800011+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26c9c5-6",
+            "text": "Veien åpnet igjen. Totalt  26 personer i bussen med fører. Ingen personskader på noen i bussen. Fremstår som fører av personbilen har brutt vikeplikten. Førerkortet tatt i beslag og sak er opprettet.",
+            "createdOn": "2026-12-21T13:35:13.7592154+00:00",
+            "updatedOn": "2026-12-21T13:35:13.7592154+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "261n7p",
+        "district": "Øst Politidistrikt",
+        "districtId": 202,
+        "category": "Trafikk",
+        "municipality": "Lillestrøm",
+        "area": "Strømmen",
+        "createdOn": "2026-12-21T13:09:17.2028096+00:00",
+        "updatedOn": "2026-12-21T14:14:29.6029891+00:00",
+        "lastMessageOn": "2026-12-21T13:09:17.2025894+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "261n7p-0",
+            "text": "Vi undersøker et mindre trafikkuhell i Strømsveien / Stasjonsveien. Ei tenåringsjente er påført skrubbsår etter å ha blitt truffet av en bil. Vi nøster i hva som har skjedd.",
+            "createdOn": "2026-12-21T13:09:17.2025894+00:00",
+            "updatedOn": "2026-12-21T13:09:17.3180385+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -364,65 +528,6 @@
             "text": "Personen fremstår uskadd, men nedkjølt.",
             "createdOn": "2026-12-21T11:50:47.7728402+00:00",
             "updatedOn": "2026-12-21T11:50:47.7728402+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26c9c5",
-        "district": "Nordland Politidistrikt",
-        "districtId": 210,
-        "category": "Trafikk",
-        "municipality": "Vestvågøy",
-        "area": "Nappstraumtunnelen",
-        "createdOn": "2026-12-21T10:16:57.6692339+00:00",
-        "updatedOn": "2026-12-21T12:16:13.5316226+00:00",
-        "lastMessageOn": "2026-12-21T11:42:30.2800011+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26c9c5-0",
-            "text": "Nødetatene rykker ut til trafikkulykke i Nappstraumtunnelen. Det skal være snakk om to biler som har vært involvert.",
-            "createdOn": "2026-12-21T10:16:57.6690367+00:00",
-            "updatedOn": "2026-12-21T10:16:57.7171996+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26c9c5-2",
-            "text": "Det skal være snakk om en minibuss og en personbil som har vært involvert. Det er meldt om lettere skader på noen av personene i personbilen, mens de som var i minibussen framstår uskadd. Det jobbes videre på stedet og ingen trafikk slippes gjennom tunnelen akkurat nå.",
-            "createdOn": "2026-12-21T10:35:51.9976896+00:00",
-            "updatedOn": "2026-12-21T10:35:51.9976896+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26c9c5-3",
-            "text": "Ambulanse har sjekket ut personene som meldte om smerter, men ingen blir tatt med videre til lege. Bilberging er bestilt og veien vil være stengt inntil bilene er hentet.",
-            "createdOn": "2026-12-21T10:47:19.1244908+00:00",
-            "updatedOn": "2026-12-21T10:47:19.1244908+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26c9c5-4",
-            "text": "Bilde av den ene involverte bilen.",
-            "createdOn": "2026-12-21T11:11:03.2102758+00:00",
-            "updatedOn": "2026-12-21T11:11:03.2102758+00:00",
-            "hasImage": true,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26c9c5-5",
-            "text": "Begge bilene er hentet av bilberger og trafikken går som normalt. Politiet fortsetter videre etterforskning med flere avhør.",
-            "createdOn": "2026-12-21T11:42:30.2800011+00:00",
-            "updatedOn": "2026-12-21T11:42:30.2800011+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -3149,98 +3254,21 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "26l6jg",
-        "district": "Sør-Vest Politidistrikt",
-        "districtId": 206,
-        "category": "Brann",
-        "municipality": "Haugesund",
-        "area": "Svinholmen",
-        "createdOn": "2026-12-20T05:18:05.8293206+00:00",
-        "updatedOn": "2026-12-20T16:03:41.0205777+00:00",
-        "lastMessageOn": "2026-12-20T05:31:52.7837139+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26l6jg-0",
-            "text": "Kl. 0611 fikk politiet melding om brann i bygning på Svinholmen. Det er trolig brann i et lager. Nødetatene er på vei til stedet.",
-            "createdOn": "2026-12-20T05:18:05.8291286+00:00",
-            "updatedOn": "2026-12-20T05:18:05.8784974+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26l6jg-2",
-            "text": "Det er brann i en brakke. Brannvesenet begynner å få kontroll. Det kommer noen kraftige smell i fra bildekk som har tatt fyr.",
-            "createdOn": "2026-12-20T05:31:52.7837139+00:00",
-            "updatedOn": "2026-12-20T05:31:52.7837139+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26wr7b",
-        "district": "Finnmark Politidistrikt",
-        "districtId": 212,
-        "category": "Ro og orden",
-        "municipality": "Alta",
-        "area": "Aronnes",
-        "createdOn": "2026-12-20T04:50:57.5769708+00:00",
-        "updatedOn": "2026-12-20T05:25:38.0690354+00:00",
-        "lastMessageOn": "2026-12-20T05:24:40.4762143+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26wr7b-0",
-            "text": "Melding om festbråk på privatadresse på Aronnes som forstyrer natteroen for nabolaget.  Patrulje til stedet og avsluttet festen.  Pålagt å holte det rolig til kl. 0800.",
-            "createdOn": "2026-12-20T04:50:57.5767716+00:00",
-            "updatedOn": "2026-12-20T04:50:57.6719221+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26wr7b-1",
-            "text": "Melding om festbråk på privatadresse på Kronstad som forstyrrer natteroen for nabolaget. Patruljen til stedet.  Folket var på tur ut av boligen da politiet kom. Det ordnet seg på denne adresse.",
-            "createdOn": "2026-12-20T05:24:40.4762143+00:00",
-            "updatedOn": "2026-12-20T05:24:40.4762143+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "267v7z",
-        "district": "Møre og Romsdal Politidistrikt",
-        "districtId": 208,
-        "category": "Trafikk",
-        "municipality": "Kristiansund",
-        "area": "",
-        "createdOn": "2026-12-20T05:16:06.9504124+00:00",
-        "updatedOn": "2026-12-20T05:16:09.7539734+00:00",
-        "lastMessageOn": "2026-12-20T05:16:06.950215+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "267v7z-0",
-            "text": "Mann i 20 årene stanset i bil. Fremstår påvirket av alkohol og narkotika. Fremstilles lege for utvidet prøve. Anmeldelse og beslag av førerkort.",
-            "createdOn": "2026-12-20T05:16:06.950215+00:00",
-            "updatedOn": "2026-12-20T05:16:06.9967595+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
+    {
+      "title": "Braathen kjører fra verden: – Rask og lekende",
+      "link": "https://www.vg.no/sport/i/JnEMRR/lucas-pinheiro-braathen-representerer-ny-teknisk-retning-i-alpin?utm_medium=rss",
+      "pubDate": "Mon, 21 Dec 2026 14:22:09 GMT"
+    },
+    {
+      "title": "Jo Nesbø om ny Netflix-sesong: – Nå er jeg bare tent",
+      "link": "https://www.vg.no/rampelys/i/ezPX39/ny-sesong-av-harry-hole-paa-netflix-naa-er-jeg-bare-tent?utm_medium=rss",
+      "pubDate": "Mon, 21 Dec 2026 14:10:54 GMT"
+    },
     {
       "title": "Hareide om milliard-nei: – En verkebyll",
       "link": "https://www.vg.no/nyheter/i/7P50b4/rederiene-betalte-en-milliard-mer-enn-vedtatt?utm_medium=rss",
@@ -3330,16 +3358,6 @@
       "title": "The Four Seasons-frontmann Frankie Valli er død",
       "link": "https://www.vg.no/rampelys/i/j3zbQL/the-four-seasons-frontmann-frankie-valli-er-doed?utm_medium=rss",
       "pubDate": "Mon, 21 Dec 2026 06:29:28 GMT"
-    },
-    {
-      "title": "Kongen om Høiby-pågripelsen: – Tanken var at vi kunne være behjelpelige",
-      "link": "https://www.vg.no/rampelys/i/9BEMEw/vil-ikke-si-hvordan-han-fikk-vite-om-hoeiby-saken?utm_medium=rss",
-      "pubDate": "Mon, 21 Dec 2026 06:11:06 GMT"
-    },
-    {
-      "title": "Lance Henriksen er død",
-      "link": "https://www.vg.no/rampelys/i/Qrxqxq/lance-henriksen-er-doed?utm_medium=rss",
-      "pubDate": "Mon, 21 Dec 2026 05:54:43 GMT"
     }
   ],
   "guardian": [
@@ -3419,6 +3437,16 @@
       "pubDate": "Fri, 18 Dec 2026 17:58:54 GMT"
     },
     {
+      "title": "Australia’s third major summer heatwave brings catastrophic bushfire conditions not seen since black summer of 2019-20",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/22/australia-weather-fire-ban-summer-heatwave-bushfires",
+      "pubDate": "Mon, 21 Dec 2026 14:00:39 GMT"
+    },
+    {
+      "title": "The six bills Jess Wilson wants passed in Victoria before Christmas",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/22/jess-wilson-victoria-parliament-new-legislation-crime-law-order-tax",
+      "pubDate": "Mon, 21 Dec 2026 14:00:38 GMT"
+    },
+    {
       "title": "Mick Gatto denies fraud and weapons offences, saying ‘it’s over demerit points’",
       "link": "https://www.theguardian.com/australia-news/2026/dec/21/mick-gatto-charged-alleged-fraud-weapons-offences-victoria-police-ntwnfb",
       "pubDate": "Mon, 21 Dec 2026 08:42:47 GMT"
@@ -3432,30 +3460,20 @@
       "title": "Blaring YouTube shorts and conversations on loudspeaker: Australians are fed up with poor public transport etiquette",
       "link": "https://www.theguardian.com/australia-news/2026/dec/21/blaring-youtube-shorts-and-conversations-on-loudspeaker-australians-are-fed-up-with-poor-public-transport-etiquette",
       "pubDate": "Mon, 21 Dec 2026 06:02:24 GMT"
-    },
-    {
-      "title": "What’s the latest on the Woolworths cyber-attack and how is Coles coping with pre-Christmas demand?",
-      "link": "https://www.theguardian.com/technology/2026/dec/18/woolworths-cyber-attack-hack-coles-supermarkets-online-shopping-update-latest",
-      "pubDate": "Mon, 21 Dec 2026 05:45:55 GMT"
-    },
-    {
-      "title": "Thousands protest against Victorian Coalition’s plan to tear up Australia’s first treaty with Indigenous people",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/21/treaty-rally-protest-melbourne-victoria-ntwnfb",
-      "pubDate": "Mon, 21 Dec 2026 04:07:50 GMT"
     }
   ],
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-21T13:30:37.100229+00:00"
+      "updated": "2026-12-21T14:26:13.900709+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-21T13:30:37.503796+00:00"
+      "updated": "2026-12-21T14:26:14.551318+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-21T13:30:37.581251+00:00"
+      "updated": "2026-12-21T14:26:14.679111+00:00"
     }
   }
 }
