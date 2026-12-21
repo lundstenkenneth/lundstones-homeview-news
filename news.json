@@ -2,45 +2,22 @@
   "police": {
     "messageThreads": [
       {
-        "id": "26pj46",
-        "district": "Oslo Politidistrikt",
-        "districtId": 201,
-        "category": "Ro og orden",
-        "municipality": "Oslo",
-        "area": "Oslo Sentrum",
-        "createdOn": "2026-12-21T01:17:57.5314583+00:00",
-        "updatedOn": "2026-12-21T01:17:57.5314583+00:00",
-        "lastMessageOn": "2026-12-21T01:17:57.531257+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26pj46-0",
-            "text": "Politiet har rykket ut med flere enheter til et utested i Oslo sentrum etter melding om at opp mot 35 russ skulle slåss på utsiden. Da politiet ankom var det ikke slåssing, og flere av de aktuelle hadde forlatt stedet. Opplysninger fra folk på stedet gjør at vi undersøker om dette kan ha sammenheng med slagsmål mellom russ i Sandvika i går.",
-            "createdOn": "2026-12-21T01:17:57.531257+00:00",
-            "updatedOn": "2026-12-21T01:17:57.5782476+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "262zlc",
-        "district": "Oslo Politidistrikt",
-        "districtId": 201,
+        "id": "26t4kk",
+        "district": "Vest Politidistrikt",
+        "districtId": 207,
         "category": "Trafikk",
-        "municipality": "Oslo",
-        "area": "Carl Berner",
-        "createdOn": "2026-12-21T01:05:44.5403695+00:00",
-        "updatedOn": "2026-12-21T01:05:44.5403695+00:00",
-        "lastMessageOn": "2026-12-21T01:05:44.540175+00:00",
+        "municipality": "Ullensvang",
+        "area": "Røldal",
+        "createdOn": "2026-12-21T02:24:43.008244+00:00",
+        "updatedOn": "2026-12-21T02:24:43.008244+00:00",
+        "lastMessageOn": "2026-12-21T02:24:43.0080465+00:00",
         "isActive": true,
         "messages": [
           {
-            "id": "262zlc-0",
-            "text": "En av våre politipatruljer ble oppmerksom på en bil som forsøkte å unndra seg kontroll ved å kjøre inn i en bakgård i nærheten av Carl Berners plass. Det var tre personer i bilen og politiet mistenker at fører og den ene passasjeren er påvirket av narkotika. Disse kjøres inn for ytterligere blodprøvetaking. Sak opprettes.",
-            "createdOn": "2026-12-21T01:05:44.540175+00:00",
-            "updatedOn": "2026-12-21T01:05:44.5903848+00:00",
+            "id": "26t4kk-0",
+            "text": "Kl 0304 meldt om trafikkulykke på E134 Haukelivegen ved Austmannalia. Det er en lastebil som har kjørt delvis utfor veien og ikke mulig å komme forbi. Det er ikke meldt om personskade. Nødetatene rykker ut til stedet.",
+            "createdOn": "2026-12-21T02:24:43.0080465+00:00",
+            "updatedOn": "2026-12-21T02:24:43.055619+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -73,29 +50,6 @@
             "text": "Fører ute av bil, fremstår uskadd.",
             "createdOn": "2026-12-21T00:13:38.823721+00:00",
             "updatedOn": "2026-12-21T00:13:38.823721+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26crm4",
-        "district": "Sør-Øst Politidistrikt",
-        "districtId": 204,
-        "category": "Ulykke",
-        "municipality": "Tønsberg",
-        "area": "Slagenveien",
-        "createdOn": "2026-12-20T23:43:14.4634422+00:00",
-        "updatedOn": "2026-12-20T23:43:14.4634422+00:00",
-        "lastMessageOn": "2026-12-20T23:43:14.4632443+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26crm4-0",
-            "text": "Nødetatene er på Slagenveien ved Frodeåstunnelen, hvor en personbil har kollidert i autovernet. Det er to personer involvert som tilses av helse.",
-            "createdOn": "2026-12-20T23:43:14.4632443+00:00",
-            "updatedOn": "2026-12-20T23:43:14.5148255+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -142,6 +96,93 @@
             "text": "Politiet anholdt en person i Hammerfest hvor det er mistanke om kjøring i påvirket tilstand og kjøring uten gyldig førerkort. Sak opprettes.",
             "createdOn": "2026-12-20T09:28:53.4341665+00:00",
             "updatedOn": "2026-12-20T09:28:53.4833414+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26pj46",
+        "district": "Oslo Politidistrikt",
+        "districtId": 201,
+        "category": "Ro og orden",
+        "municipality": "Oslo",
+        "area": "Oslo Sentrum",
+        "createdOn": "2026-12-21T01:17:57.5314583+00:00",
+        "updatedOn": "2026-12-21T01:43:27.5310202+00:00",
+        "lastMessageOn": "2026-12-21T01:43:09.7993116+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26pj46-0",
+            "text": "Politiet har rykket ut med flere enheter til et utested i Oslo sentrum etter melding om at opp mot 35 russ skulle slåss på utsiden. Da politiet ankom var det ikke slåssing, og flere av de aktuelle hadde forlatt stedet. Opplysninger fra folk på stedet gjør at vi undersøker om dette kan ha sammenheng med slagsmål mellom russ i Sandvika i går.",
+            "createdOn": "2026-12-21T01:17:57.531257+00:00",
+            "updatedOn": "2026-12-21T01:17:57.5782476+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26pj46-1",
+            "text": "Politiet har vært i området over tid, og det er stille og rolig. Ingen nye tildragelser.",
+            "createdOn": "2026-12-21T01:43:09.7993116+00:00",
+            "updatedOn": "2026-12-21T01:43:09.7993116+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26crm4",
+        "district": "Sør-Øst Politidistrikt",
+        "districtId": 204,
+        "category": "Ulykke",
+        "municipality": "Tønsberg",
+        "area": "Slagenveien",
+        "createdOn": "2026-12-20T23:43:14.4634422+00:00",
+        "updatedOn": "2026-12-21T01:31:51.1912039+00:00",
+        "lastMessageOn": "2026-12-21T01:31:15.1383001+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26crm4-0",
+            "text": "Nødetatene er på Slagenveien ved Frodeåstunnelen, hvor en personbil har kollidert i autovernet. Det er to personer involvert som tilses av helse.",
+            "createdOn": "2026-12-20T23:43:14.4632443+00:00",
+            "updatedOn": "2026-12-20T23:43:14.5148255+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26crm4-1",
+            "text": "Fører av bilen av er en mann i 20 årene som fikk førerkortet beslaglagt. Det er ikke mistanke om rus. Politiet oppretter sak.",
+            "createdOn": "2026-12-21T01:31:15.1383001+00:00",
+            "updatedOn": "2026-12-21T01:31:44.5242597+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Edited"
+          }
+        ]
+      },
+      {
+        "id": "262zlc",
+        "district": "Oslo Politidistrikt",
+        "districtId": 201,
+        "category": "Trafikk",
+        "municipality": "Oslo",
+        "area": "Carl Berner",
+        "createdOn": "2026-12-21T01:05:44.5403695+00:00",
+        "updatedOn": "2026-12-21T01:44:57.5217251+00:00",
+        "lastMessageOn": "2026-12-21T01:05:44.540175+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "262zlc-0",
+            "text": "En av våre politipatruljer ble oppmerksom på en bil som forsøkte å unndra seg kontroll ved å kjøre inn i en bakgård i nærheten av Carl Berners plass. Det var tre personer i bilen og politiet mistenker at fører og den ene passasjeren er påvirket av narkotika. Disse kjøres inn for ytterligere blodprøvetaking. Sak opprettes.",
+            "createdOn": "2026-12-21T01:05:44.540175+00:00",
+            "updatedOn": "2026-12-21T01:05:44.5903848+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -2934,34 +2975,26 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "2684l9",
-        "district": "Finnmark Politidistrikt",
-        "districtId": 212,
-        "category": "Voldshendelse",
-        "municipality": "Hammerfest",
-        "area": "",
-        "createdOn": "2026-12-20T01:01:32.161724+00:00",
-        "updatedOn": "2026-12-20T05:25:57.9875087+00:00",
-        "lastMessageOn": "2026-12-20T01:01:32.1615213+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "2684l9-0",
-            "text": "Politiet kom over en person som opplyste å være utsatt for vold rett forut.  Politiet har søkt etter antatte gjerningspersoner men ikke funnet dem.  Det opprettes sak på forholdet.",
-            "createdOn": "2026-12-20T01:01:32.1615213+00:00",
-            "updatedOn": "2026-12-20T01:01:32.2096637+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
+    {
+      "title": "Norges ukjente krigsagenter måtte leve i skam",
+      "link": "https://www.vg.no/nyheter/i/pMLAEo/boken-om-xu-europas-mest-effektive-spioner?utm_medium=rss",
+      "pubDate": "Mon, 21 Dec 2026 02:32:05 GMT"
+    },
+    {
+      "title": "Dundret rett inn i garasjen",
+      "link": "https://www.vg.no/nyheter/i/0v4X16/bil-kjoerte-gjennom-hage-og-inn-i-garasje-jessheim?utm_medium=rss",
+      "pubDate": "Mon, 21 Dec 2026 01:51:19 GMT"
+    },
+    {
+      "title": "To skip i brann i Hormuzstredet",
+      "link": "https://www.vg.no/nyheter/i/JnERa8/to-skip-i-brann-i-hormuzstredet?utm_medium=rss",
+      "pubDate": "Mon, 21 Dec 2026 01:23:29 GMT"
+    },
     {
       "title": "William forsvant som treåring – nå er konklusjonen klar",
       "link": "https://www.vg.no/nyheter/i/qOR7vo/forsvant-som-treaaring-kan-faa-nye-svar-etter-tolv-aar?utm_medium=rss",
@@ -3046,21 +3079,6 @@
       "title": "Timothée Chalamet advarer mot KI: – Vi vil ikke dø, for faen",
       "link": "https://www.vg.no/rampelys/i/xJ4wM8/timothee-chalamet-30-advarer-om-kunstig-intelligens?utm_medium=rss",
       "pubDate": "Sun, 20 Dec 2026 16:56:36 GMT"
-    },
-    {
-      "title": "Marius Lindvik i storform før Hoppuka – tok sin andre strake seier i Engelberg",
-      "link": "https://www.vg.no/sport/i/kM3yKv/marius-lindvik-i-storform-foer-hoppuka-tok-sin-andre-strake-seier-i-engelberg?utm_medium=rss",
-      "pubDate": "Sun, 20 Dec 2026 16:48:03 GMT"
-    },
-    {
-      "title": "Norge varsler protest: – Det er nesten litt morsomt",
-      "link": "https://www.vg.no/sport/i/Br3vjg/reistad-satte-rekord-norge-tapte-bronsen-etter-kjempedrama?utm_medium=rss",
-      "pubDate": "Sun, 20 Dec 2026 16:16:09 GMT"
-    },
-    {
-      "title": "Trafikkaos på hålkeføre ved Sjusjøen - 20 biler står fast",
-      "link": "https://www.vg.no/nyheter/i/oM68kV/trafikkaos-paa-haalkefoere-ved-sjusjoeen-20-biler-staar-fast?utm_medium=rss",
-      "pubDate": "Sun, 20 Dec 2026 15:28:52 GMT"
     }
   ],
   "guardian": [
@@ -3168,15 +3186,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-21T01:28:56.731831+00:00"
+      "updated": "2026-12-21T02:36:29.901010+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-21T01:28:57.102376+00:00"
+      "updated": "2026-12-21T02:36:30.691154+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-21T01:28:57.117078+00:00"
+      "updated": "2026-12-21T02:36:30.820766+00:00"
     }
   }
 }
