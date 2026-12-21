@@ -2,6 +2,29 @@
   "police": {
     "messageThreads": [
       {
+        "id": "26dblh",
+        "district": "Vest Politidistrikt",
+        "districtId": 207,
+        "category": "Brann",
+        "municipality": "Øygarden",
+        "area": "Kolltveit",
+        "createdOn": "2026-12-21T20:55:58.0857711+00:00",
+        "updatedOn": "2026-12-21T20:55:58.0857711+00:00",
+        "lastMessageOn": "2026-12-21T20:55:58.0855667+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26dblh-0",
+            "text": "Melding om mulig brann i enebolig. Nødetatene er på vei.",
+            "createdOn": "2026-12-21T20:55:58.0855667+00:00",
+            "updatedOn": "2026-12-21T20:55:58.1363392+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "26160d",
         "district": "Sør-Øst Politidistrikt",
         "districtId": 204,
@@ -73,56 +96,6 @@
             "text": "Nødetatene rykket ut til langstrekka ved andrevatn i Kirkenes i forbindelse med mopedbil som har kjørt i grøfta. Det går bra med de involverte, og det var mindre materielle skader.",
             "createdOn": "2026-12-21T19:10:10.8695257+00:00",
             "updatedOn": "2026-12-21T19:10:10.9155911+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26t92l",
-        "district": "Oslo Politidistrikt",
-        "districtId": 201,
-        "category": "Trafikk",
-        "municipality": "Oslo",
-        "area": "E18 Lysaker",
-        "createdOn": "2026-12-21T17:42:21.2018072+00:00",
-        "updatedOn": "2026-12-21T19:02:35.2601335+00:00",
-        "lastMessageOn": "2026-12-21T19:02:35.2601335+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26t92l-0",
-            "text": "E18 utgående ved Lysaker: \n\nFlere kjøretøy involvert i trafikkulykke. Det er meldt om personskader, men uavklart omfang. Ingen personer skal være fastklemt. Trafikken på E18 går i høyre og midtre felt. Høyre felt er sperret.",
-            "createdOn": "2026-12-21T17:42:21.2016037+00:00",
-            "updatedOn": "2026-12-21T17:42:21.2497686+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26t92l-2",
-            "text": "Det er snakk om to biler involvert, med totalt syv personer til sammen. Disse undersøkes av ambulansepersonell. \n\nHøyre  kjørefelt er fortsatt sperret. Vi jobber med å få oversikt over hendelsesforløp.",
-            "createdOn": "2026-12-21T18:00:24.5212732+00:00",
-            "updatedOn": "2026-12-21T18:51:56.1646065+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Edited"
-          },
-          {
-            "id": "26t92l-3",
-            "text": "Flere av de involverte personene er lettere til moderat skadet. En person karakteriseres som alvorlig skadet. De kjøres til legevakt/sykehus for videre oppfølging hos helsevesenet.",
-            "createdOn": "2026-12-21T18:54:02.5239984+00:00",
-            "updatedOn": "2026-12-21T19:35:30.3941411+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Edited"
-          },
-          {
-            "id": "26t92l-4",
-            "text": "Veien er ryddet, og alle kjørefelt er åpnet opp for trafikk. \n\nVi oppretter sak på forholdet.",
-            "createdOn": "2026-12-21T19:02:35.2601335+00:00",
-            "updatedOn": "2026-12-21T19:02:35.2601335+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -228,6 +201,56 @@
             "text": "Kl 18.01: melding fra en person som sier at han og en til person er ranet i området Odden senteret. Flere personer involvert, som løp fra stedet. Fornærmede, som begge er i tenårene,  ble utsatt for vold, men de fremstår uskadet. Politiet har kontroll på involverte parter.  To menn i 20-årene og en jente i tenårene er pågrepet.",
             "createdOn": "2026-12-21T19:27:47.4422752+00:00",
             "updatedOn": "2026-12-21T19:27:47.557651+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26t92l",
+        "district": "Oslo Politidistrikt",
+        "districtId": 201,
+        "category": "Trafikk",
+        "municipality": "Oslo",
+        "area": "E18 Lysaker",
+        "createdOn": "2026-12-21T17:42:21.2018072+00:00",
+        "updatedOn": "2026-12-21T20:26:33.0520809+00:00",
+        "lastMessageOn": "2026-12-21T19:02:35.2601335+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26t92l-0",
+            "text": "E18 utgående ved Lysaker: \n\nFlere kjøretøy involvert i trafikkulykke. Det er meldt om personskader, men uavklart omfang. Ingen personer skal være fastklemt. Trafikken på E18 går i høyre og midtre felt. Høyre felt er sperret.",
+            "createdOn": "2026-12-21T17:42:21.2016037+00:00",
+            "updatedOn": "2026-12-21T17:42:21.2497686+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26t92l-2",
+            "text": "Det er snakk om to biler involvert, med totalt syv personer til sammen. Disse undersøkes av ambulansepersonell. \n\nHøyre  kjørefelt er fortsatt sperret. Vi jobber med å få oversikt over hendelsesforløp.",
+            "createdOn": "2026-12-21T18:00:24.5212732+00:00",
+            "updatedOn": "2026-12-21T18:51:56.1646065+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Edited"
+          },
+          {
+            "id": "26t92l-3",
+            "text": "Flere av de involverte personene er lettere til moderat skadet. En person karakteriseres som alvorlig skadet. De kjøres til legevakt/sykehus for videre oppfølging hos helsevesenet.",
+            "createdOn": "2026-12-21T18:54:02.5239984+00:00",
+            "updatedOn": "2026-12-21T19:35:30.3941411+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Edited"
+          },
+          {
+            "id": "26t92l-4",
+            "text": "Veien er ryddet, og alle kjørefelt er åpnet opp for trafikk. \n\nVi oppretter sak på forholdet.",
+            "createdOn": "2026-12-21T19:02:35.2601335+00:00",
+            "updatedOn": "2026-12-21T19:02:35.2601335+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -3465,34 +3488,16 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "26ljk5",
-        "district": "Sør-Øst Politidistrikt",
-        "districtId": 204,
-        "category": "Ro og orden",
-        "municipality": "Tønsberg",
-        "area": "Sykehuset",
-        "createdOn": "2026-12-20T12:16:49.8367694+00:00",
-        "updatedOn": "2026-12-20T12:23:00.712606+00:00",
-        "lastMessageOn": "2026-12-20T12:16:49.8365733+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26ljk5-0",
-            "text": "Politiet fikk 12:52 melding om en person som ikke rettet seg etter beskjeder fra vektere på sykehuset. Mannen i 40-årene ble etter hvert bortvist fra sykehusområdet.",
-            "createdOn": "2026-12-20T12:16:49.8365733+00:00",
-            "updatedOn": "2026-12-20T12:16:49.8855043+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
+    {
+      "title": "Lege ved Ålesund sykehus forvekslet pasienter – gjennomgikk omfattende operasjon",
+      "link": "https://www.vg.no/nyheter/i/vkOyVX/lege-ved-aalesund-sykehus-forvekslet-pasienter-gjennomgikk-omfattende-operasjon?utm_medium=rss",
+      "pubDate": "Mon, 21 Dec 2026 20:23:44 GMT"
+    },
     {
       "title": "«Bonusfamilien»-stjerne om rykte: – Det var så teit",
       "link": "https://www.vg.no/rampelys/i/53nW0O/skuespiller-marianne-morck-om-ryktet-det-var-saa-tamt?utm_medium=rss",
@@ -3529,7 +3534,7 @@
       "pubDate": "Mon, 21 Dec 2026 17:33:56 GMT"
     },
     {
-      "title": "Braathen jakter sin fjerde strake seier – to nordmenn på skuddhold",
+      "title": "Braathen tabbet seg ut - ingen norske på pallen",
       "link": "https://www.vg.no/sport/i/Lo1dl4/toeffe-forhold-i-alta-badia-to-nordmenn-paa-skuddhold?utm_medium=rss",
       "pubDate": "Mon, 21 Dec 2026 17:17:37 GMT"
     },
@@ -3587,11 +3592,6 @@
       "title": "Trondheim Spektrum varsler permittering av 33 ansatte",
       "link": "https://www.vg.no/nyheter/i/qORXJ1/permitteringsvarsel-i-trondheim-spektrum?utm_medium=rss",
       "pubDate": "Mon, 21 Dec 2026 11:35:29 GMT"
-    },
-    {
-      "title": "Skjult porno-reklame på TikTok: – Forsøk på å gjøre barn til noe som kan selges",
-      "link": "https://www.vg.no/nyheter/i/1vn9gB/tiktok-videoer-kan-romme-skjult-markedsfoering-av-seksuelt-innhold?utm_medium=rss",
-      "pubDate": "Mon, 21 Dec 2026 11:34:16 GMT"
     }
   ],
   "guardian": [
@@ -3671,6 +3671,11 @@
       "pubDate": "Fri, 18 Dec 2026 17:58:54 GMT"
     },
     {
+      "title": "Sydney woman charged with domestic violence murder over death of one-year-old",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/22/sydney-woman-charged-with-dv-after-death-of-one-year-old-ntwnfb",
+      "pubDate": "Mon, 21 Dec 2026 20:43:50 GMT"
+    },
+    {
       "title": "Australia’s third major summer heatwave brings catastrophic bushfire conditions not seen since black summer of 2019-20",
       "link": "https://www.theguardian.com/australia-news/2026/dec/22/australia-weather-fire-ban-summer-heatwave-bushfires",
       "pubDate": "Mon, 21 Dec 2026 14:00:39 GMT"
@@ -3689,25 +3694,20 @@
       "title": "Catastrophic bushfire conditions for parts of Australia with temperatures set to climb past 40C",
       "link": "https://www.theguardian.com/australia-news/2026/dec/21/pre-christmas-heatwave-warnings-for-five-australian-states-with-temperatures-set-to-climb-past-40c",
       "pubDate": "Mon, 21 Dec 2026 06:12:59 GMT"
-    },
-    {
-      "title": "Blaring YouTube shorts and conversations on loudspeaker: Australians are fed up with poor public transport etiquette",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/21/blaring-youtube-shorts-and-conversations-on-loudspeaker-australians-are-fed-up-with-poor-public-transport-etiquette",
-      "pubDate": "Mon, 21 Dec 2026 06:02:24 GMT"
     }
   ],
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-21T20:15:35.052334+00:00"
+      "updated": "2026-12-21T20:59:48.649484+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-21T20:15:35.534666+00:00"
+      "updated": "2026-12-21T20:59:49.105427+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-21T20:15:35.610309+00:00"
+      "updated": "2026-12-21T20:59:49.227632+00:00"
     }
   }
 }
