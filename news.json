@@ -2,6 +2,61 @@
   "police": {
     "messageThreads": [
       {
+        "id": "26sj5p",
+        "district": "Sør-Vest Politidistrikt",
+        "districtId": 206,
+        "category": "Trafikk",
+        "municipality": "Klepp",
+        "area": "Jærvegen Ved Nr. 82",
+        "createdOn": "2026-12-21T06:37:59.9423111+00:00",
+        "updatedOn": "2026-12-21T06:46:35.3412817+00:00",
+        "lastMessageOn": "2026-12-21T06:46:35.3412817+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26sj5p-0",
+            "text": "Melding om trafikkulykke mellom lastebil og personbil. Nødetatene på vei til stedet.",
+            "createdOn": "2026-12-21T06:37:59.9421154+00:00",
+            "updatedOn": "2026-12-21T06:37:59.9925769+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26sj5p-1",
+            "text": "Trafikken står i begge retninger. To personer involvert, en person er fastklemt.",
+            "createdOn": "2026-12-21T06:46:35.3412817+00:00",
+            "updatedOn": "2026-12-21T06:46:35.3412817+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26bwhs",
+        "district": "Øst Politidistrikt",
+        "districtId": 202,
+        "category": "Ulykke",
+        "municipality": "Nittedal",
+        "area": "Skytta",
+        "createdOn": "2026-12-21T06:45:03.7114267+00:00",
+        "updatedOn": "2026-12-21T06:45:03.7114267+00:00",
+        "lastMessageOn": "2026-12-21T06:45:03.7112252+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26bwhs-0",
+            "text": "Nødetatene rykker ut til trafikkulykke i Brennaveien, Skytta. 2 biler involvert.",
+            "createdOn": "2026-12-21T06:45:03.7112252+00:00",
+            "updatedOn": "2026-12-21T06:45:03.7661003+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "26mpjk",
         "district": "Sør-Vest Politidistrikt",
         "districtId": 206,
@@ -9,9 +64,9 @@
         "municipality": "Stavanger",
         "area": "E39 Motorveien",
         "createdOn": "2026-12-21T05:25:15.1454915+00:00",
-        "updatedOn": "2026-12-21T05:29:51.1370481+00:00",
-        "lastMessageOn": "2026-12-21T05:29:51.1370481+00:00",
-        "isActive": true,
+        "updatedOn": "2026-12-21T06:23:18.7306487+00:00",
+        "lastMessageOn": "2026-12-21T06:23:18.7306487+00:00",
+        "isActive": false,
         "messages": [
           {
             "id": "26mpjk-0",
@@ -30,6 +85,15 @@
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
+          },
+          {
+            "id": "26mpjk-2",
+            "text": "Kl 0654: bilen er fjernet.",
+            "createdOn": "2026-12-21T06:23:18.7306487+00:00",
+            "updatedOn": "2026-12-21T06:23:18.7306487+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
           }
         ]
       },
@@ -41,38 +105,15 @@
         "municipality": "Tønsberg",
         "area": "Politistasjonen",
         "createdOn": "2026-12-21T04:11:44.1980817+00:00",
-        "updatedOn": "2026-12-21T04:11:44.1980817+00:00",
+        "updatedOn": "2026-12-21T05:53:22.9560699+00:00",
         "lastMessageOn": "2026-12-21T04:11:44.1978754+00:00",
-        "isActive": true,
+        "isActive": false,
         "messages": [
           {
             "id": "26wgkc-0",
             "text": "Kl. 03:45 Politiet har innbragt en mann i 20 årene som oppsøkte Tønsberg politistasjon og utøvde skadeverk på hovedinngangsdøren ved å sparke gjentatte ganger i glasset. Mannen er innsatt arrest og anmeldes for skadeverk.",
             "createdOn": "2026-12-21T04:11:44.1978754+00:00",
             "updatedOn": "2026-12-21T04:11:44.2476099+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26k234",
-        "district": "Finnmark Politidistrikt",
-        "districtId": 212,
-        "category": "Trafikk",
-        "municipality": "Hammerfest",
-        "area": "",
-        "createdOn": "2026-12-20T09:28:53.4343663+00:00",
-        "updatedOn": "2026-12-20T09:28:53.4343663+00:00",
-        "lastMessageOn": "2026-12-20T09:28:53.4341665+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26k234-0",
-            "text": "Politiet anholdt en person i Hammerfest hvor det er mistanke om kjøring i påvirket tilstand og kjøring uten gyldig førerkort. Sak opprettes.",
-            "createdOn": "2026-12-20T09:28:53.4341665+00:00",
-            "updatedOn": "2026-12-20T09:28:53.4833414+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -1949,6 +1990,29 @@
         ]
       },
       {
+        "id": "26k234",
+        "district": "Finnmark Politidistrikt",
+        "districtId": 212,
+        "category": "Trafikk",
+        "municipality": "Hammerfest",
+        "area": "",
+        "createdOn": "2026-12-20T09:28:53.4343663+00:00",
+        "updatedOn": "2026-12-21T06:10:32.2097042+00:00",
+        "lastMessageOn": "2026-12-20T09:28:53.4341665+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26k234-0",
+            "text": "Politiet anholdt en person i Hammerfest hvor det er mistanke om kjøring i påvirket tilstand og kjøring uten gyldig førerkort. Sak opprettes.",
+            "createdOn": "2026-12-20T09:28:53.4341665+00:00",
+            "updatedOn": "2026-12-20T09:28:53.4833414+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "26j5jt",
         "district": "Troms Politidistrikt",
         "districtId": 211,
@@ -2983,57 +3047,36 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "26twjj",
-        "district": "Trøndelag Politidistrikt",
-        "districtId": 209,
-        "category": "Ro og orden",
-        "municipality": "Trondheim",
-        "area": "Sentrum",
-        "createdOn": "2026-12-20T01:30:29.676396+00:00",
-        "updatedOn": "2026-12-20T07:21:18.0307563+00:00",
-        "lastMessageOn": "2026-12-20T01:30:29.6761483+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26twjj-0",
-            "text": "Klokken 0109 tok politiet kontroll på en mann i 30-åra som var voldelig utenfor et utested i Trondheim. Politiet satte håndjern på mannen, som også spyttet på fornærmede. Mannen ble kjørt inn i arrest og blir anmeldt for vold og hatefulle ytringer.",
-            "createdOn": "2026-12-20T01:30:29.6761483+00:00",
-            "updatedOn": "2026-12-20T01:30:29.759425+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26frjz",
-        "district": "Innlandet Politidistrikt",
-        "districtId": 203,
-        "category": "Ro og orden",
-        "municipality": "Hamar",
-        "area": "Sentrum",
-        "createdOn": "2026-12-20T01:27:26.8287302+00:00",
-        "updatedOn": "2026-12-20T08:46:11.5279116+00:00",
-        "lastMessageOn": "2026-12-20T01:27:26.8285374+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26frjz-0",
-            "text": "Politiet ble tilkalt til et utested hvor de hadde en gjest som i beruset tilstand forstyrret ro og orden. Gjesten var verbalt utagerende. Hun ble bortvist fra stedet, men etterkom ikke pålegget som ble gitt og er nå innbrakt sentralarresten. Hun anmeldes for ordensforstyrrelse.",
-            "createdOn": "2026-12-20T01:27:26.8285374+00:00",
-            "updatedOn": "2026-12-20T01:27:26.8757231+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
+    {
+      "title": "Senja kan innføre turist­skatt",
+      "link": "https://www.vg.no/nyheter/i/M51qn0/senja-kommune-kan-kreve-turistskatt?utm_medium=rss",
+      "pubDate": "Mon, 21 Dec 2026 06:39:46 GMT"
+    },
+    {
+      "title": "The Four Seasons-frontmann Frankie Valli er død",
+      "link": "https://www.vg.no/nyheter/i/j3zbQL/the-four-seasons-frontmann-frankie-valli-er-doed?utm_medium=rss",
+      "pubDate": "Mon, 21 Dec 2026 06:29:28 GMT"
+    },
+    {
+      "title": "Kongen om Høiby-pågripelsen: – Tanken var at vi kunne være behjelpelige",
+      "link": "https://www.vg.no/rampelys/i/9BEMEw/vil-ikke-si-hvordan-han-fikk-vite-om-hoeiby-saken?utm_medium=rss",
+      "pubDate": "Mon, 21 Dec 2026 06:11:06 GMT"
+    },
+    {
+      "title": "Lance Henriksen er død",
+      "link": "https://www.vg.no/rampelys/i/Qrxqxq/lance-henriksen-er-doed?utm_medium=rss",
+      "pubDate": "Mon, 21 Dec 2026 05:54:43 GMT"
+    },
+    {
+      "title": "Løpeekspert avliver populær 180-regel",
+      "link": "https://www.vg.no/forbruker/i/kvVeKj/180-steg-i-minuttet-er-det-virkelig-optimalt-for-loepere?utm_medium=rss",
+      "pubDate": "Mon, 21 Dec 2026 05:48:18 GMT"
+    },
     {
       "title": "Barnehage­ansatt: - Pushvarsel for hvert bleieskift",
       "link": "https://www.vg.no/forbruker/i/JnE6o7/barnehageansatt-reagerer-paa-oekt-bruk-av-apper-og-pushvarsler?utm_medium=rss",
@@ -3108,31 +3151,6 @@
       "title": "Real Madrid vant stort – men har en «umulig» oppgave",
       "link": "https://www.vg.no/sport/i/r8WGj8/real-madrid-vant-stort-men-har-en-umulig-oppgave?utm_medium=rss",
       "pubDate": "Sun, 20 Dec 2026 21:53:58 GMT"
-    },
-    {
-      "title": "Aden Foyer (30) forlovet: – Lykkerus!",
-      "link": "https://www.vg.no/rampelys/i/GPQnXl/cat-haave-og-aden-foyer-er-forlovet?utm_medium=rss",
-      "pubDate": "Sun, 20 Dec 2026 20:29:27 GMT"
-    },
-    {
-      "title": "Én drept etter Hizbollah-demonstrasjon i Beirut",
-      "link": "https://www.vg.no/nyheter/i/7P54wo/en-drept-etter-hizbollah-demonstrasjon-i-beirut?utm_medium=rss",
-      "pubDate": "Sun, 20 Dec 2026 20:24:29 GMT"
-    },
-    {
-      "title": "Skuespillerdatter Lola Sheen: Trodde ikke hun ville bli 19 år",
-      "link": "https://www.vg.no/rampelys/i/mM1yzE/lola-sheen-trodde-ikke-hun-ville-bli-19?utm_medium=rss",
-      "pubDate": "Sun, 20 Dec 2026 20:11:25 GMT"
-    },
-    {
-      "title": "Premier League-klubben Ipswich i formkrise – sparker manageren",
-      "link": "https://www.vg.no/sport/i/0v4XlA/premier-league-klubben-ipswich-i-formkrise-sparker-manageren?utm_medium=rss",
-      "pubDate": "Sun, 20 Dec 2026 20:02:25 GMT"
-    },
-    {
-      "title": "Mann funnet skadet i hage – politiet mistenker knivstikking",
-      "link": "https://www.vg.no/nyheter/i/M51p20/sandefjord-funn-av-person-som-fremstaar-knivstukket?utm_medium=rss",
-      "pubDate": "Sun, 20 Dec 2026 19:43:23 GMT"
     }
   ],
   "guardian": [
@@ -3187,6 +3205,11 @@
       "pubDate": "Sat, 19 Dec 2026 11:00:36 GMT"
     },
     {
+      "title": "China confirms first Mers virus cases since 2015, including one death",
+      "link": "https://www.theguardian.com/world/2026/dec/21/china-confirms-mers-virus-cases-one-death",
+      "pubDate": "Mon, 21 Dec 2026 05:58:56 GMT"
+    },
+    {
       "title": "US Senate passes export-control bill amid Nvidia concerns",
       "link": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia",
       "pubDate": "Mon, 21 Dec 2026 00:19:42 GMT"
@@ -3207,14 +3230,19 @@
       "pubDate": "Fri, 18 Dec 2026 17:58:54 GMT"
     },
     {
-      "title": "Record rainfall in Florida and snowfall in China after earthquake cause chaos",
-      "link": "https://www.theguardian.com/news/2026/dec/18/record-rainfall-florida-snow-china-chaos-earthquake",
-      "pubDate": "Fri, 18 Dec 2026 11:17:06 GMT"
+      "title": "Catastrophic bushfire conditions for parts of Australia with temperatures set to climb past 40C",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/21/pre-christmas-heatwave-warnings-for-five-australian-states-with-temperatures-set-to-climb-past-40c",
+      "pubDate": "Mon, 21 Dec 2026 06:12:59 GMT"
+    },
+    {
+      "title": "Blaring YouTube shorts and conversations on loudspeaker: Australians are fed up with poor public transport etiquette",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/21/blaring-youtube-shorts-and-conversations-on-loudspeaker-australians-are-fed-up-with-poor-public-transport-etiquette",
+      "pubDate": "Mon, 21 Dec 2026 06:02:24 GMT"
     },
     {
       "title": "What’s the latest on the Woolworths cyber-attack and how is Coles coping with pre-Christmas demand?",
       "link": "https://www.theguardian.com/technology/2026/dec/18/woolworths-cyber-attack-hack-coles-supermarkets-online-shopping-update-latest",
-      "pubDate": "Mon, 21 Dec 2026 05:01:25 GMT"
+      "pubDate": "Mon, 21 Dec 2026 05:45:55 GMT"
     },
     {
       "title": "Thousands protest against Victorian Coalition’s plan to tear up Australia’s first treaty with Indigenous people",
@@ -3225,30 +3253,20 @@
       "title": "Mick Gatto charged with fraud and weapons offences",
       "link": "https://www.theguardian.com/australia-news/2026/dec/21/mick-gatto-charged-alleged-fraud-weapons-offences-victoria-police-ntwnfb",
       "pubDate": "Mon, 21 Dec 2026 02:38:07 GMT"
-    },
-    {
-      "title": "Pre-Christmas heatwave warnings for five Australian states, with temperatures set to climb past 40C",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/21/pre-christmas-heatwave-warnings-for-five-australian-states-with-temperatures-set-to-climb-past-40c",
-      "pubDate": "Mon, 21 Dec 2026 00:09:06 GMT"
-    },
-    {
-      "title": "William Tyrrell inquest: coroner delivers open finding over three-year-old’s 2014 disappearance",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/21/william-tyrrell-inquest-coroner-open-finding-ntwnfb",
-      "pubDate": "Sun, 20 Dec 2026 23:31:20 GMT"
     }
   ],
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-21T05:38:19.177074+00:00"
+      "updated": "2026-12-21T06:47:17.738760+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-21T05:38:19.794513+00:00"
+      "updated": "2026-12-21T06:47:18.424846+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-21T05:38:19.928066+00:00"
+      "updated": "2026-12-21T06:47:18.600367+00:00"
     }
   }
 }
