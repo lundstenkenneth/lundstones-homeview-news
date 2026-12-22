@@ -148,6 +148,29 @@
         ]
       },
       {
+        "id": "26gh50",
+        "district": "Sør-Øst Politidistrikt",
+        "districtId": 204,
+        "category": "Trafikk",
+        "municipality": "Holmestrand",
+        "area": "Gamle Sørlandske",
+        "createdOn": "2026-12-22T22:15:43.3625956+00:00",
+        "updatedOn": "2026-12-22T22:18:18.4853927+00:00",
+        "lastMessageOn": "2026-12-22T22:15:43.3623993+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26gh50-0",
+            "text": "22:50 UP har hatt fartskontroll i 70-sonen i Sande. Resultat: fire forenklede forelegg.",
+            "createdOn": "2026-12-22T22:15:43.3623993+00:00",
+            "updatedOn": "2026-12-22T22:15:43.4170419+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "26s486",
         "district": "Oslo Politidistrikt",
         "districtId": 201,
@@ -3267,34 +3290,21 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "26q3s2",
-        "district": "Øst Politidistrikt",
-        "districtId": 202,
-        "category": "Trafikk",
-        "municipality": "Indre Østfold",
-        "area": "Håkon Håkonssons Vei",
-        "createdOn": "2026-12-21T16:28:25.2153765+00:00",
-        "updatedOn": "2026-12-21T17:28:00.1164613+00:00",
-        "lastMessageOn": "2026-12-21T16:28:25.2151663+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26q3s2-0",
-            "text": "Politiet har fått melding om en bil som har kjørt av veien. Nødetatene er på vei til stedet. Ut fra foreløpige opplysninger fremstår hendelsen ikke som alvorlig.",
-            "createdOn": "2026-12-21T16:28:25.2151663+00:00",
-            "updatedOn": "2026-12-21T16:28:25.2619685+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
+    {
+      "title": "Russland angriper Ukrainas «hjerte av stål»: – Tusenvis av jobber vil forsvinne",
+      "link": "https://www.vg.no/nyheter/i/wd8p6n/russland-angriper-ukrainas-hjerte-av-staal?utm_medium=rss",
+      "pubDate": "Tue, 22 Dec 2026 22:18:45 GMT"
+    },
+    {
+      "title": "Brennhet Isaksen senket Inter i supercupfinalen",
+      "link": "https://www.vg.no/sport/i/Vx12kp/danske-senket-inter-i-supercupfinalen?utm_medium=rss",
+      "pubDate": "Tue, 22 Dec 2026 22:13:24 GMT"
+    },
     {
       "title": "Trump og Eisenkot møtes for første gang",
       "link": "https://www.vg.no/nyheter/i/wd8p6P/eisenkot-moeter-trump-i-florida?utm_medium=rss",
@@ -3384,16 +3394,6 @@
       "title": "Mammablogger Ruby Franke slipper ikke ut",
       "link": "https://www.vg.no/rampelys/i/dJmakJ/mammablogger-ruby-franke-slipper-ikke-ut?utm_medium=rss",
       "pubDate": "Tue, 22 Dec 2026 11:36:14 GMT"
-    },
-    {
-      "title": "Hoppuka 2026/27: Program og starttider",
-      "link": "https://www.vg.no/sport/i/GPQXXB/hoppuka-2026-2027-program?utm_medium=rss",
-      "pubDate": "Tue, 22 Dec 2026 11:18:46 GMT"
-    },
-    {
-      "title": "Advarer mot KI-kasinoer: – Det kommer en bølge",
-      "link": "https://www.vg.no/sport/i/0v4kW6/advarer-mot-ki-kasinoer-det-kommer-en-boelge?utm_medium=rss",
-      "pubDate": "Tue, 22 Dec 2026 11:14:56 GMT"
     }
   ],
   "guardian": [
@@ -3501,15 +3501,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-22T22:15:36.657034+00:00"
+      "updated": "2026-12-22T22:54:37.044607+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-22T22:15:36.903406+00:00"
+      "updated": "2026-12-22T22:54:37.625575+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-22T22:15:36.925578+00:00"
+      "updated": "2026-12-22T22:54:37.788513+00:00"
     }
   }
 }
