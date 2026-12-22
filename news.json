@@ -2,22 +2,77 @@
   "police": {
     "messageThreads": [
       {
-        "id": "266dqm",
-        "district": "Sør-Øst Politidistrikt",
-        "districtId": 204,
-        "category": "Innbrudd",
-        "municipality": "Tønsberg",
-        "area": "Mytteriet",
-        "createdOn": "2026-12-22T08:27:18.2977042+00:00",
-        "updatedOn": "2026-12-22T08:27:18.2977042+00:00",
-        "lastMessageOn": "2026-12-22T08:27:18.2975062+00:00",
+        "id": "269qpd",
+        "district": "Oslo Politidistrikt",
+        "districtId": 201,
+        "category": "Brann",
+        "municipality": "Oslo",
+        "area": "Aker Brygge",
+        "createdOn": "2026-12-22T09:27:41.9350342+00:00",
+        "updatedOn": "2026-12-22T09:32:50.0887533+00:00",
+        "lastMessageOn": "2026-12-22T09:32:50.0887533+00:00",
         "isActive": true,
         "messages": [
           {
-            "id": "266dqm-0",
-            "text": "Klokken 0830:\n\nPolitiet blir varslet av en tilfeldig forbipasserende om et mulig innbrudd på Mytteriet. Melder så en person klatre inn et knust vindu på stedet.\n\nRask og god respons fra politipatruljen gjorde at en person ble pågrepet på stedet og besluttet innsatt i arrest.\n\nDet blir opprettet sak og patruljen avhører innehaver av Mytteriet.",
-            "createdOn": "2026-12-22T08:27:18.2975062+00:00",
-            "updatedOn": "2026-12-22T08:27:18.3445424+00:00",
+            "id": "269qpd-0",
+            "text": "Politi og brannvesen er på Aker brygge etter melding om at det skal brenne i en blomsterkasse på en balkong i en boligblokk.",
+            "createdOn": "2026-12-22T09:27:41.934809+00:00",
+            "updatedOn": "2026-12-22T09:27:41.9807095+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "269qpd-2",
+            "text": "Brannvesenet har startet slukking. Det fremstår udramatisk og det er ikke behov for evakuering av bygget.",
+            "createdOn": "2026-12-22T09:32:50.0887533+00:00",
+            "updatedOn": "2026-12-22T09:32:50.0887533+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26zmqt",
+        "district": "Innlandet Politidistrikt",
+        "districtId": 203,
+        "category": "Trafikk",
+        "municipality": "Kongsvinger",
+        "area": "Rv. 2 Sigernessjøen",
+        "createdOn": "2026-12-22T08:52:23.3845315+00:00",
+        "updatedOn": "2026-12-22T08:52:23.3845315+00:00",
+        "lastMessageOn": "2026-12-22T08:52:23.3843354+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26zmqt-0",
+            "text": "Kl. 09:45; nødetatene varslet om en kollisjon mellom to kjøretøy i Arko-vegen/rv. 2 i sørenden av Signernessjøen ved avkj. Sjøstrand camping. Oppdateres.",
+            "createdOn": "2026-12-22T08:52:23.3843354+00:00",
+            "updatedOn": "2026-12-22T08:52:23.4312801+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26kjq6",
+        "district": "Trøndelag Politidistrikt",
+        "districtId": 209,
+        "category": "Trafikk",
+        "municipality": "Trondheim",
+        "area": "Kattemsdalen",
+        "createdOn": "2026-12-22T08:39:53.112129+00:00",
+        "updatedOn": "2026-12-22T08:39:53.112129+00:00",
+        "lastMessageOn": "2026-12-22T08:39:53.1118365+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26kjq6-0",
+            "text": "Utrykningspolitiet stanset kl. 0925 en bil i Kattemsdalen langs Heimdalsveien hvor fører ikke innehar gyldig førerkort samt at han mistenkes for ruskjøring. Fører av bilen er en mann i 20 årene. Fører fremstilles for bevissikring. Politiet oppretter sak på forholdet.",
+            "createdOn": "2026-12-22T08:39:53.1118365+00:00",
+            "updatedOn": "2026-12-22T08:39:53.1587686+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -66,6 +121,29 @@
         ]
       },
       {
+        "id": "266dqm",
+        "district": "Sør-Øst Politidistrikt",
+        "districtId": 204,
+        "category": "Innbrudd",
+        "municipality": "Tønsberg",
+        "area": "Mytteriet",
+        "createdOn": "2026-12-22T08:27:18.2977042+00:00",
+        "updatedOn": "2026-12-22T08:44:00.0875638+00:00",
+        "lastMessageOn": "2026-12-22T08:27:18.2975062+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "266dqm-0",
+            "text": "Klokken 0830:\n\nPolitiet blir varslet av en tilfeldig forbipasserende om et mulig innbrudd på Mytteriet. Melder så en person klatre inn et knust vindu på stedet.\n\nRask og god respons fra politipatruljen gjorde at en person ble pågrepet på stedet og besluttet innsatt i arrest.\n\nDet blir opprettet sak og patruljen avhører innehaver av Mytteriet.",
+            "createdOn": "2026-12-22T08:27:18.2975062+00:00",
+            "updatedOn": "2026-12-22T08:27:18.3445424+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "26h6rd",
         "district": "Sør-Øst Politidistrikt",
         "districtId": 204,
@@ -73,9 +151,9 @@
         "municipality": "Sandefjord",
         "area": "Vestre Rød",
         "createdOn": "2026-12-22T07:29:02.2770118+00:00",
-        "updatedOn": "2026-12-22T08:13:27.9802311+00:00",
+        "updatedOn": "2026-12-22T08:43:56.2944707+00:00",
         "lastMessageOn": "2026-12-22T08:13:27.9802311+00:00",
-        "isActive": true,
+        "isActive": false,
         "messages": [
           {
             "id": "26h6rd-0",
@@ -3284,134 +3362,21 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "265r4r",
-        "district": "Sør-Vest Politidistrikt",
-        "districtId": 206,
-        "category": "Brann",
-        "municipality": "Haugesund",
-        "area": "Vidars Gate",
-        "createdOn": "2026-12-20T16:04:54.252581+00:00",
-        "updatedOn": "2026-12-20T19:30:30.7908545+00:00",
-        "lastMessageOn": "2026-12-20T17:07:47.171455+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "265r4r-0",
-            "text": "Melding om røykutvikling fra en leilighet i en blokk. Nødetatene er på vei.",
-            "createdOn": "2026-12-20T16:04:54.2523727+00:00",
-            "updatedOn": "2026-12-20T16:04:54.3019419+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "265r4r-1",
-            "text": "Brannvesenet er på stedet og på vei inn til leiligheten som ligger i 4.etasje.",
-            "createdOn": "2026-12-20T16:07:45.2974149+00:00",
-            "updatedOn": "2026-12-20T16:07:45.2974149+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "265r4r-2",
-            "text": "Brannvesenet melder at de er fremme ved leiligheten. Andre nødetater er også fremme nå. Det søkes gjennom leiligheten.",
-            "createdOn": "2026-12-20T16:10:51.7545767+00:00",
-            "updatedOn": "2026-12-20T16:10:51.7545767+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "265r4r-3",
-            "text": "Brannvesenet melder at de har kontroll. Brann er slukket. En person skal ha fått i seg noe røyk. Det er kontroll.",
-            "createdOn": "2026-12-20T16:13:29.1094597+00:00",
-            "updatedOn": "2026-12-20T16:13:29.1094597+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "265r4r-4",
-            "text": "Utlufting av leiligheten er utført. Beboer som var i leiligheten er avhørt og det opprettes sak.",
-            "createdOn": "2026-12-20T17:07:47.171455+00:00",
-            "updatedOn": "2026-12-20T17:07:47.171455+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26pdrc",
-        "district": "Trøndelag Politidistrikt",
-        "districtId": 209,
-        "category": "Brann",
-        "municipality": "Inderøy",
-        "area": "",
-        "createdOn": "2026-12-20T16:29:27.8294823+00:00",
-        "updatedOn": "2026-12-20T17:38:25.7412646+00:00",
-        "lastMessageOn": "2026-12-20T16:29:27.8292726+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26pdrc-0",
-            "text": "Brannvesenet er på adresse på Inderøy etter melding om branntilløp i en leilighet. Brannen er slukket av beboer. Mulig vedkommende i leiligheten har pustet inn litt røyk. Politiet på vei til stedet.",
-            "createdOn": "2026-12-20T16:29:27.8292726+00:00",
-            "updatedOn": "2026-12-20T16:29:27.9809394+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26l2rk",
-        "district": "Agder Politidistrikt",
-        "districtId": 205,
-        "category": "Trafikk",
-        "municipality": "Kristiansand",
-        "area": "Voie",
-        "createdOn": "2026-12-20T15:47:09.4771427+00:00",
-        "updatedOn": "2026-12-20T17:37:58.4830374+00:00",
-        "lastMessageOn": "2026-12-20T16:25:18.0937232+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26l2rk-0",
-            "text": "Melding om trafikkuhell på Vågsbygdveien ved Voie. To biler og to personer er involvert. Det er ikke meldt om alvorlig personskade. Begge kjøretøy står utenfor veibanen og trafikken går som normalt.",
-            "createdOn": "2026-12-20T15:47:09.4769449+00:00",
-            "updatedOn": "2026-12-20T15:47:09.5250903+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26l2rk-2",
-            "text": "Politiet er på stedet og i kontakt med de involverte. Det er snakk om påkjørsel bakfra.",
-            "createdOn": "2026-12-20T15:48:20.5733659+00:00",
-            "updatedOn": "2026-12-20T15:48:20.5733659+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26l2rk-3",
-            "text": "Involverte personer er sjekket ut av ambulansepersonell og fremstår uskadd. De ordner selv med skademelding og nødetatene avslutter på stedet.",
-            "createdOn": "2026-12-20T16:25:18.0937232+00:00",
-            "updatedOn": "2026-12-20T16:25:18.0937232+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
+    {
+      "title": "Kjøper prakt­kvartal – kan bli «Trump-museum»",
+      "link": "https://www.vg.no/nyheter/i/j3zxdn/trumps-stiftelse-faar-kjoepe-roede-kors-kvartal-paa-billigsalg?utm_medium=rss",
+      "pubDate": "Tue, 22 Dec 2026 09:04:35 GMT"
+    },
+    {
+      "title": "Foreldre frykter følgene av lesekrisen",
+      "link": "https://www.vg.no/nyheter/i/GPaVRq/leseferdigheter-foreldre-redd-for-lesekrisen?utm_medium=rss",
+      "pubDate": "Tue, 22 Dec 2026 08:52:22 GMT"
+    },
     {
       "title": "Daniel Radcliffe om Potter-retur: – Vil ikke",
       "link": "https://www.vg.no/rampelys/i/wd8kro/daniel-radcliffe-om-potter-retur-vil-ikke?utm_medium=rss",
@@ -3501,16 +3466,6 @@
       "title": "Lege ved Ålesund sykehus forvekslet pasienter – gjennomgikk omfattende operasjon",
       "link": "https://www.vg.no/nyheter/i/vkOyVX/lege-ved-aalesund-sykehus-forvekslet-pasienter-gjennomgikk-omfattende-operasjon?utm_medium=rss",
       "pubDate": "Mon, 21 Dec 2026 20:23:44 GMT"
-    },
-    {
-      "title": "«Bonusfamilien»-stjerne om rykte: – Det var så teit",
-      "link": "https://www.vg.no/rampelys/i/53nW0O/skuespiller-marianne-morck-om-ryktet-det-var-saa-tamt?utm_medium=rss",
-      "pubDate": "Mon, 21 Dec 2026 20:00:34 GMT"
-    },
-    {
-      "title": "Du trenger egentlig bare én ting",
-      "link": "https://www.vg.no/nyheter/i/GPapqx/slik-pynter-de-til-jul-i-jesu-foedeby-betlehem?utm_medium=rss",
-      "pubDate": "Mon, 21 Dec 2026 19:57:13 GMT"
     }
   ],
   "guardian": [
@@ -3618,15 +3573,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-22T08:39:15.732900+00:00"
+      "updated": "2026-12-22T09:35:32.627599+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-22T08:39:16.178397+00:00"
+      "updated": "2026-12-22T09:35:32.970250+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-22T08:39:16.301894+00:00"
+      "updated": "2026-12-22T09:35:33.018107+00:00"
     }
   }
 }
