@@ -2,22 +2,22 @@
   "police": {
     "messageThreads": [
       {
-        "id": "265w66",
-        "district": "Øst Politidistrikt",
-        "districtId": 202,
-        "category": "Brann",
-        "municipality": "Aurskog-Høland",
-        "area": "Løken",
-        "createdOn": "2026-12-22T02:48:48.754769+00:00",
-        "updatedOn": "2026-12-22T02:48:48.754769+00:00",
-        "lastMessageOn": "2026-12-22T02:48:48.7544642+00:00",
+        "id": "26mdtl",
+        "district": "Vest Politidistrikt",
+        "districtId": 207,
+        "category": "Trafikk",
+        "municipality": "Bergen",
+        "area": "Straume",
+        "createdOn": "2026-12-22T03:49:47.4558928+00:00",
+        "updatedOn": "2026-12-22T03:49:47.4558928+00:00",
+        "lastMessageOn": "2026-12-22T03:49:47.4495495+00:00",
         "isActive": true,
         "messages": [
           {
-            "id": "265w66-0",
-            "text": "Nødetatene er i Ulveveien hvor det er røykutvikling fra en garasje. Foreløpig ikke observert åpne flammer. Beboere i tilhørende hus er bortreist.",
-            "createdOn": "2026-12-22T02:48:48.7544642+00:00",
-            "updatedOn": "2026-12-22T02:48:48.8009359+00:00",
+            "id": "26mdtl-0",
+            "text": "Kl 0224 kom politiet over en bil ved Straume bro. Fører var en mann i 20-årene. Han hadde ikke førerkort og fremstod påvirket. Ble tatt med til legevakten og blodprøve sikret. Sak opprettes.",
+            "createdOn": "2026-12-22T03:49:47.4495495+00:00",
+            "updatedOn": "2026-12-22T03:49:47.5049931+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -25,22 +25,45 @@
         ]
       },
       {
-        "id": "26gsw5",
+        "id": "2678vk",
         "district": "Vest Politidistrikt",
         "districtId": 207,
         "category": "Ro og orden",
         "municipality": "Bergen",
-        "area": "Torget",
-        "createdOn": "2026-12-22T02:22:28.1636998+00:00",
-        "updatedOn": "2026-12-22T02:22:28.1636998+00:00",
-        "lastMessageOn": "2026-12-22T02:22:28.1635009+00:00",
+        "area": "Nygårdshøyden",
+        "createdOn": "2026-12-22T03:14:17.5630179+00:00",
+        "updatedOn": "2026-12-22T03:14:17.5630179+00:00",
+        "lastMessageOn": "2026-12-22T03:14:17.5628219+00:00",
         "isActive": true,
         "messages": [
           {
-            "id": "26gsw5-0",
-            "text": "Kl 0310 meldt om amper stemning utenfor Felix. Stedet er stengt, men det stod 10-12 personer på utsiden og kranglet. De ropte, skrek og skubbet på hverandre. Politiet rykket ut og de involverte gikk hvert til sitt. Ingen som fremstod skadet. En mann i 20-årene ble bortvist.",
-            "createdOn": "2026-12-22T02:22:28.1635009+00:00",
-            "updatedOn": "2026-12-22T02:22:28.2114938+00:00",
+            "id": "2678vk-0",
+            "text": "Kl 0355 ble politiet kontaktet av 3 kvinner som ble forfulgt av en mann. Politiet er på stedet og har kontroll på den mistenkte. Vi er i kontakt med de 3 kvinnene og undersøker omstendighetene nærmere.",
+            "createdOn": "2026-12-22T03:14:17.5628219+00:00",
+            "updatedOn": "2026-12-22T03:14:17.6115025+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26x5vd",
+        "district": "Vest Politidistrikt",
+        "districtId": 207,
+        "category": "Trafikk",
+        "municipality": "Stryn",
+        "area": "Blaksæter",
+        "createdOn": "2026-12-22T03:11:58.2039883+00:00",
+        "updatedOn": "2026-12-22T03:11:58.2039883+00:00",
+        "lastMessageOn": "2026-12-22T03:11:58.2037107+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26x5vd-0",
+            "text": "Kl 0348 meldt om trafikkuhell ved Blakset. En bil er funnet kollisjonsskadet i en grøft. Airbag er utløst og det er materielle skader. Bilen er forlatt, ingen ved bilen. Politiet har rykket ut til stedet.",
+            "createdOn": "2026-12-22T03:11:58.2037107+00:00",
+            "updatedOn": "2026-12-22T03:11:58.2533962+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -71,6 +94,70 @@
         ]
       },
       {
+        "id": "265w66",
+        "district": "Øst Politidistrikt",
+        "districtId": 202,
+        "category": "Brann",
+        "municipality": "Aurskog-Høland",
+        "area": "Løken",
+        "createdOn": "2026-12-22T02:48:48.754769+00:00",
+        "updatedOn": "2026-12-22T03:44:09.017382+00:00",
+        "lastMessageOn": "2026-12-22T03:44:07.4661447+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "265w66-0",
+            "text": "Nødetatene er i Ulveveien hvor det er røykutvikling fra en garasje. Foreløpig ikke observert åpne flammer. Beboere i tilhørende hus er bortreist.",
+            "createdOn": "2026-12-22T02:48:48.7544642+00:00",
+            "updatedOn": "2026-12-22T02:48:48.8009359+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "265w66-1",
+            "text": "Brannvesenet har kontroll på stedet. Har vært røykutvikling i taket. Brannvesenet vil bli på stedet for observasjon og ev. etterslukking.",
+            "createdOn": "2026-12-22T03:27:59.1919136+00:00",
+            "updatedOn": "2026-12-22T03:27:59.1919136+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "265w66-2",
+            "text": "Politiet er ferdige på stedet, og oppretter sak.",
+            "createdOn": "2026-12-22T03:44:07.4661447+00:00",
+            "updatedOn": "2026-12-22T03:44:07.4661447+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26j2vt",
+        "district": "Øst Politidistrikt",
+        "districtId": 202,
+        "category": "Ulykke",
+        "municipality": "Nannestad",
+        "area": "",
+        "createdOn": "2026-12-22T02:57:34.9281187+00:00",
+        "updatedOn": "2026-12-22T02:57:40.2336783+00:00",
+        "lastMessageOn": "2026-12-22T02:57:34.9279225+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26j2vt-0",
+            "text": "Kl. 0145 meldt om utforkjøring med personbil på Vestre Hurdalsveg ved nr 219. Ingen personer i bilen. Det er store materielle skader på bilen, men ikke tegn til at noen er skadet. Det er fotspor i snøen rundt bilen. Politiet har ikke kommet i kontakt med bileier. Det er søkt etter personer i området rundt bilen uten funn.\nBilen er nå berget, og veien åpen for normal trafikk.",
+            "createdOn": "2026-12-22T02:57:34.9279225+00:00",
+            "updatedOn": "2026-12-22T02:57:34.9767258+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "26twwl",
         "district": "Troms Politidistrikt",
         "districtId": 211,
@@ -87,6 +174,29 @@
             "text": "En bilfører i 30-årene anmeldes for å ha kjørt bil i alkoholpåvirket tilstand. Han ble stanset og kontrollert av en patrulje i sentrum. Førerkortet beslaglegges og sak opprettes.",
             "createdOn": "2026-12-22T02:26:47.8274069+00:00",
             "updatedOn": "2026-12-22T02:26:47.8737082+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26gsw5",
+        "district": "Vest Politidistrikt",
+        "districtId": 207,
+        "category": "Ro og orden",
+        "municipality": "Bergen",
+        "area": "Torget",
+        "createdOn": "2026-12-22T02:22:28.1636998+00:00",
+        "updatedOn": "2026-12-22T03:02:08.3028675+00:00",
+        "lastMessageOn": "2026-12-22T02:22:28.1635009+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26gsw5-0",
+            "text": "Kl 0310 meldt om amper stemning utenfor Felix. Stedet er stengt, men det stod 10-12 personer på utsiden og kranglet. De ropte, skrek og skubbet på hverandre. Politiet rykket ut og de involverte gikk hvert til sitt. Ingen som fremstod skadet. En mann i 20-årene ble bortvist.",
+            "createdOn": "2026-12-22T02:22:28.1635009+00:00",
+            "updatedOn": "2026-12-22T02:22:28.2114938+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -124,18 +234,18 @@
         "municipality": "Molde",
         "area": "",
         "createdOn": "2026-12-22T01:02:23.1031541+00:00",
-        "updatedOn": "2026-12-22T02:18:37.3631726+00:00",
+        "updatedOn": "2026-12-22T03:16:05.1563622+00:00",
         "lastMessageOn": "2026-12-22T01:02:23.1029592+00:00",
         "isActive": false,
         "messages": [
           {
             "id": "26cxll-0",
-            "text": "Politiet rykket ut ifbm melding om en person som hadde oppsøkt en adresse og opptrådt truende ovenfor beboere.  Sak opprettet for ordensforstyrrelse og kjøring uten gyldig førerkort, samt kjøring i ruset tilstand.",
+            "text": "Politiet rykket ut ifbm melding om en person som hadde oppsøkt en adresse og opptrådt truende ovenfor beboere.  Sak opprettes.",
             "createdOn": "2026-12-22T01:02:23.1029592+00:00",
-            "updatedOn": "2026-12-22T01:02:23.1501852+00:00",
+            "updatedOn": "2026-12-22T03:10:31.0215386+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
-            "type": "Published"
+            "type": "Edited"
           }
         ]
       },
@@ -3279,130 +3389,16 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "26m488",
-        "district": "Trøndelag Politidistrikt",
-        "districtId": 209,
-        "category": "Voldshendelse",
-        "municipality": "Trondheim",
-        "area": "Lade",
-        "createdOn": "2026-12-20T12:20:06.4322114+00:00",
-        "updatedOn": "2026-12-20T13:53:50.8919076+00:00",
-        "lastMessageOn": "2026-12-20T13:52:40.86302+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26m488-0",
-            "text": "Vi rykker ut til Lade etter melding om uavklart trusselsituasjon mellom flere personer. En person hevder seg utsatt for trusler med slagvåpen.",
-            "createdOn": "2026-12-20T12:20:06.4320128+00:00",
-            "updatedOn": "2026-12-20T12:20:06.4801021+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26m488-1",
-            "text": "Politiet har kontroll på trusselsituasjonen, og ingen av de involverte fremstår som skadde.",
-            "createdOn": "2026-12-20T12:22:34.4843914+00:00",
-            "updatedOn": "2026-12-20T12:23:59.9578977+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Edited"
-          },
-          {
-            "id": "26m488-3",
-            "text": "Vi har så langt kartlagt at fire personer er involvert i hendelsen. En person er pågrepet. Politiet jobber med å få kartlagt bakgrunn for hendelsen og hendelsesforløpet.",
-            "createdOn": "2026-12-20T12:39:48.0861339+00:00",
-            "updatedOn": "2026-12-20T12:39:48.0861339+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26m488-5",
-            "text": "Involverte parter blir avhørt. Fortsatt noe uklart hendelsesforløp. Gjort funn av slagvåpen og en øks som kan settes i forbindelse med saken. Sak blir opprettet på forholdet.",
-            "createdOn": "2026-12-20T13:52:40.86302+00:00",
-            "updatedOn": "2026-12-20T13:52:40.86302+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "262cvc",
-        "district": "Innlandet Politidistrikt",
-        "districtId": 203,
-        "category": "Trafikk",
-        "municipality": "Øyer",
-        "area": "Hundersætervegen",
-        "createdOn": "2026-12-20T13:49:52.1090434+00:00",
-        "updatedOn": "2026-12-20T13:49:58.5389734+00:00",
-        "lastMessageOn": "2026-12-20T13:49:52.1088322+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "262cvc-0",
-            "text": "Kl 10:00: Politiet stanset en bilist med promille. Bilisten er avhørt, bevis er sikret, og sak er opprettet.",
-            "createdOn": "2026-12-20T13:49:52.1088322+00:00",
-            "updatedOn": "2026-12-20T13:49:52.1542559+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26q8vr",
-        "district": "Innlandet Politidistrikt",
-        "districtId": 203,
-        "category": "Redning",
-        "municipality": "Ringebu",
-        "area": "Øksendalen",
-        "createdOn": "2026-12-20T13:46:00.6910104+00:00",
-        "updatedOn": "2026-12-20T14:16:03.4641481+00:00",
-        "lastMessageOn": "2026-12-20T13:46:00.6908137+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26q8vr-0",
-            "text": "Politiet har vært inne på fjellet og hentet ut en turgåer som hadde gått seg bort i tåka på vei inn til Jammerdalsbu. Grunnet vær- og lysforhold ble det vanskelig å finne frem på snaufjellet. Vedkommende er ikke skadet eller har på annen måte behov for helsetilsyn. Turgåeren er en utenlandsk turist i 20-årene.",
-            "createdOn": "2026-12-20T13:46:00.6908137+00:00",
-            "updatedOn": "2026-12-20T13:46:00.7368919+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26c5v4",
-        "district": "Møre og Romsdal Politidistrikt",
-        "districtId": 208,
-        "category": "Trafikk",
-        "municipality": "Kristiansund",
-        "area": "",
-        "createdOn": "2026-12-20T13:40:34.4241517+00:00",
-        "updatedOn": "2026-12-20T13:40:56.3009771+00:00",
-        "lastMessageOn": "2026-12-20T13:40:34.4239586+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26c5v4-0",
-            "text": "Politiet har vært på et lite trafikkuhell på Nordmørsvegen på ved Løkkemyra.  Det var en bil med fører involvert. Bilen skal ha havnet i grøfta.  Sjåfør ble tatt med legevakta for en sjekk.  Fører blir anmeldt for forholdet.",
-            "createdOn": "2026-12-20T13:40:34.4239586+00:00",
-            "updatedOn": "2026-12-20T13:40:34.4701791+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
+    {
+      "title": "Kvinne ville drepe kona – ble dømt til døden",
+      "link": "https://www.vg.no/nyheter/i/2v3XwG/doemt-til-doeden-for-bestillingsdrap-paa-kona?utm_medium=rss",
+      "pubDate": "Tue, 22 Dec 2026 03:01:00 GMT"
+    },
     {
       "title": "Kjendispastor var utro: – Jeg løy til Gud",
       "link": "https://www.vg.no/rampelys/i/AR3q0z/kjendispastor-carl-lentz-var-utro-jeg-loey-til-gud?utm_medium=rss",
@@ -3497,11 +3493,6 @@
       "title": "Braathen tabbet seg ut: – Hva er det som skjer?",
       "link": "https://www.vg.no/sport/i/Lo1dl4/toeffe-forhold-i-alta-badia-to-nordmenn-paa-skuddhold?utm_medium=rss",
       "pubDate": "Mon, 21 Dec 2026 17:17:37 GMT"
-    },
-    {
-      "title": "Formel 1-yndlingen hyllet av pave og statsminister",
-      "link": "https://www.vg.no/sport/i/Oy30Q1/formel-1-yndlingen-hyllet-av-pave-og-statsminister?utm_medium=rss",
-      "pubDate": "Mon, 21 Dec 2026 16:45:56 GMT"
     }
   ],
   "guardian": [
@@ -3581,6 +3572,11 @@
       "pubDate": "Fri, 18 Dec 2026 17:58:54 GMT"
     },
     {
+      "title": "Emergency bushfire warnings near Ballarat as power cut for 11,000 in South Australia amid catastrophic conditions",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/22/australia-weather-fire-ban-summer-heatwave-bushfires",
+      "pubDate": "Tue, 22 Dec 2026 03:29:38 GMT"
+    },
+    {
       "title": "Sydney Swans players foreshadow defamation action against sexual assault accusers and their lawyers",
       "link": "https://www.theguardian.com/sport/2026/dec/22/swans-players-foreshadow-defamation-against-lawyers-of-women-accusing-them-of-sexual-assault-ntwnfb",
       "pubDate": "Tue, 22 Dec 2026 02:35:45 GMT"
@@ -3591,14 +3587,9 @@
       "pubDate": "Tue, 22 Dec 2026 01:52:46 GMT"
     },
     {
-      "title": "Sydney woman charged with domestic violence murder over death of one-year-old",
+      "title": "Sydney mother charged with murder of her one-year-old son allegedly waited 11 hours to take him to hospital",
       "link": "https://www.theguardian.com/australia-news/2026/dec/22/sydney-woman-charged-with-dv-after-death-of-one-year-old-ntwnfb",
       "pubDate": "Mon, 21 Dec 2026 20:43:50 GMT"
-    },
-    {
-      "title": "Power cut for 11,000 in SA as state battles catastrophic bushfire conditions while Melbourne forecast to hit 41C",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/22/australia-weather-fire-ban-summer-heatwave-bushfires",
-      "pubDate": "Mon, 21 Dec 2026 14:00:39 GMT"
     },
     {
       "title": "Mick Gatto denies fraud and weapons offences, saying ‘it’s over demerit points’",
@@ -3609,15 +3600,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-22T02:54:32.681968+00:00"
+      "updated": "2026-12-22T03:51:42.828589+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-22T02:54:33.164882+00:00"
+      "updated": "2026-12-22T03:51:43.425647+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-22T02:54:33.323368+00:00"
+      "updated": "2026-12-22T03:51:43.511874+00:00"
     }
   }
 }
