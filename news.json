@@ -2,31 +2,141 @@
   "police": {
     "messageThreads": [
       {
-        "id": "2653c6",
-        "district": "Oslo Politidistrikt",
-        "districtId": 201,
-        "category": "Brann",
-        "municipality": "Asker",
-        "area": "Asker Sentrum",
-        "createdOn": "2026-12-22T15:39:17.6310153+00:00",
-        "updatedOn": "2026-12-22T15:45:38.8712153+00:00",
-        "lastMessageOn": "2026-12-22T15:45:38.8712153+00:00",
+        "id": "26mb64",
+        "district": "Finnmark Politidistrikt",
+        "districtId": 212,
+        "category": "Trafikk",
+        "municipality": "Hammerfest",
+        "area": "Storvannet",
+        "createdOn": "2026-12-22T16:32:07.6846201+00:00",
+        "updatedOn": "2026-12-22T16:32:07.6846201+00:00",
+        "lastMessageOn": "2026-12-22T16:32:07.6844097+00:00",
         "isActive": true,
         "messages": [
           {
-            "id": "2653c6-0",
-            "text": "Nødetatene er på vei til et garasjeanlegg hvor det er meldt om røyk.",
-            "createdOn": "2026-12-22T15:39:17.6308236+00:00",
-            "updatedOn": "2026-12-22T15:39:17.6801342+00:00",
+            "id": "26mb64-0",
+            "text": "Politiet dirigerer trafikk på nordsiden av Storvannet, ifm. at en personbil trillet ut på isen. Brannvesenet hjelper bergingsbil slik at man får dratt opp bilen på en trygg måte. Ingen personer var i bilen da den trillet ut på isen.",
+            "createdOn": "2026-12-22T16:32:07.6844097+00:00",
+            "updatedOn": "2026-12-22T16:32:07.7323152+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26mjbm",
+        "district": "Sør-Vest Politidistrikt",
+        "districtId": 206,
+        "category": "Trafikk",
+        "municipality": "Haugesund",
+        "area": "",
+        "createdOn": "2026-12-22T16:15:01.6938733+00:00",
+        "updatedOn": "2026-12-22T16:22:46.3791023+00:00",
+        "lastMessageOn": "2026-12-22T16:22:46.3791023+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26mjbm-0",
+            "text": "Melding om trafikkulykke i rundkjøringen Karmsundgata / Storasundgata.\nTo biler involvert. Personer som er involvert er oppegående og ute av bil.\nNødetatene er på vei til stedet.",
+            "createdOn": "2026-12-22T16:15:01.6936692+00:00",
+            "updatedOn": "2026-12-22T16:15:01.7518673+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
           },
           {
-            "id": "2653c6-2",
-            "text": "Brannvesenet er på stedet og røyken kommer fra kutting av betong. Ingen dramatikk men blir litt trafikale problemer en liten stund.",
-            "createdOn": "2026-12-22T15:45:38.8712153+00:00",
-            "updatedOn": "2026-12-22T15:45:38.8712153+00:00",
+            "id": "26mjbm-1",
+            "text": "Det er mye trafikk og kø på stedet.",
+            "createdOn": "2026-12-22T16:22:46.3791023+00:00",
+            "updatedOn": "2026-12-22T16:22:46.3791023+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26j6ct",
+        "district": "Sør-Øst Politidistrikt",
+        "districtId": 204,
+        "category": "Trafikk",
+        "municipality": "Lier",
+        "area": "E18",
+        "createdOn": "2026-12-22T16:03:43.3842316+00:00",
+        "updatedOn": "2026-12-22T16:18:56.6296974+00:00",
+        "lastMessageOn": "2026-12-22T16:18:56.6296974+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26j6ct-0",
+            "text": "Melding om trafikkuhell på E18 Lierbakkene, sørgående retning. En ambulanse har kjørt inn i bakenden på et annet kjøretøy. Hendelsen har skjedd i lav hastighet. Det er ikke meldt om personskade. Politiet bistår med trafikkregulerende tiltak.",
+            "createdOn": "2026-12-22T16:03:43.384019+00:00",
+            "updatedOn": "2026-12-22T16:03:43.4778586+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26j6ct-1",
+            "text": "Det er trafikale problemer på stedet. Ett kjørefelt er stengt inntil videre.",
+            "createdOn": "2026-12-22T16:18:56.6296974+00:00",
+            "updatedOn": "2026-12-22T16:18:56.6296974+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26xbcf",
+        "district": "Innlandet Politidistrikt",
+        "districtId": 203,
+        "category": "Trafikk",
+        "municipality": "Ringsaker",
+        "area": "Bjønnåsvegen",
+        "createdOn": "2026-12-22T16:05:07.1092265+00:00",
+        "updatedOn": "2026-12-22T16:16:18.1470388+00:00",
+        "lastMessageOn": "2026-12-22T16:16:18.1470388+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26xbcf-0",
+            "text": "Kl. 16.39: Nødetatene har rykket ut til melding om en trafikkulykke på Bjønnåsvegen litt nord for Kvilheim sag. Det skal være en lastebil som har veltet. Føreren av lastebilen skal være oppegående. Oppdateres.",
+            "createdOn": "2026-12-22T16:05:07.1090065+00:00",
+            "updatedOn": "2026-12-22T16:05:07.2009172+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26xbcf-1",
+            "text": "Kl.17.11: Nødetatene jobber på stedet. Det er en tømmerbil som har veltet. Ligger utenfor vegen. Helsepersonell ser til føreren. Formentlig ikke snakk om noe alvorlig personskade.",
+            "createdOn": "2026-12-22T16:16:18.1470388+00:00",
+            "updatedOn": "2026-12-22T16:16:18.1470388+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "267fc0",
+        "district": "Troms Politidistrikt",
+        "districtId": 211,
+        "category": "Trafikk",
+        "municipality": "Målselv",
+        "area": "",
+        "createdOn": "2026-12-22T16:05:16.3727106+00:00",
+        "updatedOn": "2026-12-22T16:05:16.3727106+00:00",
+        "lastMessageOn": "2026-12-22T16:05:16.3725092+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "267fc0-0",
+            "text": "Nødetatene rykker ut til trafikkuhell på Målsnesveien ved Lillengmyra. En bil, med en person, har kjørt av veien og havnet på taket i en bekk. Ikke alvorlig personskade.",
+            "createdOn": "2026-12-22T16:05:16.3725092+00:00",
+            "updatedOn": "2026-12-22T16:05:16.4689357+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -59,29 +169,6 @@
             "text": "Skal formentlig ikke være noen hjemme i huset hvor det brenner. Ingen spredningsfare nå.",
             "createdOn": "2026-12-22T15:39:11.6004783+00:00",
             "updatedOn": "2026-12-22T15:39:11.6004783+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26t0dm",
-        "district": "Vest Politidistrikt",
-        "districtId": 207,
-        "category": "Trafikk",
-        "municipality": "Bergen",
-        "area": "Fyllingsdalen",
-        "createdOn": "2026-12-22T15:39:06.1889023+00:00",
-        "updatedOn": "2026-12-22T15:39:06.1889023+00:00",
-        "lastMessageOn": "2026-12-22T15:39:06.1887037+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26t0dm-0",
-            "text": "En person på sparkesykkel er påkjørt av en personbil. Bilen har stukket fra stedet. Politi og helse er er på vei.",
-            "createdOn": "2026-12-22T15:39:06.1887037+00:00",
-            "updatedOn": "2026-12-22T15:39:06.2371388+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -251,6 +338,70 @@
             "text": "Politi er sammen med frivillige i Kvænangsbotn i Kvænangen i forbindelse med søk etter en savnet person. Det er pårørende som har meldt han savnet. Beskrivelse av den savnede: Mann 54 år, ca 174cm høy, dongeribukse og en mørk vinterjakke. Dersom noen skulle ha informasjon, kan politiet kontaktes på 02800.",
             "createdOn": "2026-12-22T10:37:40.292963+00:00",
             "updatedOn": "2026-12-22T10:37:40.292963+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26t0dm",
+        "district": "Vest Politidistrikt",
+        "districtId": 207,
+        "category": "Trafikk",
+        "municipality": "Bergen",
+        "area": "Fyllingsdalen",
+        "createdOn": "2026-12-22T15:39:06.1889023+00:00",
+        "updatedOn": "2026-12-22T15:57:01.3941823+00:00",
+        "lastMessageOn": "2026-12-22T15:57:00.3528389+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26t0dm-0",
+            "text": "En person på sparkesykkel er påkjørt av en personbil. Bilen har stukket fra stedet. Politi og helse er er på vei.",
+            "createdOn": "2026-12-22T15:39:06.1887037+00:00",
+            "updatedOn": "2026-12-22T15:39:06.2371388+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26t0dm-2",
+            "text": "Trafikken går som normalt. Politi og helse avslutter på stedet.",
+            "createdOn": "2026-12-22T15:57:00.3528389+00:00",
+            "updatedOn": "2026-12-22T15:57:00.3528389+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "2653c6",
+        "district": "Oslo Politidistrikt",
+        "districtId": 201,
+        "category": "Brann",
+        "municipality": "Asker",
+        "area": "Asker Sentrum",
+        "createdOn": "2026-12-22T15:39:17.6310153+00:00",
+        "updatedOn": "2026-12-22T16:32:32.7748553+00:00",
+        "lastMessageOn": "2026-12-22T15:45:38.8712153+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "2653c6-0",
+            "text": "Nødetatene er på vei til et garasjeanlegg hvor det er meldt om røyk.",
+            "createdOn": "2026-12-22T15:39:17.6308236+00:00",
+            "updatedOn": "2026-12-22T15:39:17.6801342+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "2653c6-2",
+            "text": "Brannvesenet er på stedet og røyken kommer fra kutting av betong. Ingen dramatikk men blir litt trafikale problemer en liten stund.",
+            "createdOn": "2026-12-22T15:45:38.8712153+00:00",
+            "updatedOn": "2026-12-22T15:45:38.8712153+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -3247,164 +3398,18 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "266cl5",
-        "district": "Innlandet Politidistrikt",
-        "districtId": 203,
-        "category": "Trafikk",
-        "municipality": "Lom",
-        "area": "Rv. 15 Garmo",
-        "createdOn": "2026-12-21T10:13:22.3508103+00:00",
-        "updatedOn": "2026-12-21T11:01:35.5389268+00:00",
-        "lastMessageOn": "2026-12-21T11:00:28.5394669+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "266cl5-0",
-            "text": "Kl. 11:08; en personbil har kjørt av rv. 15. Ambulanse er på stedet - ikke meldt om alvorlige personskader. Politiet er på veg, ikke meldt om trafikale utfordringer pr. nå. Oppdateres.",
-            "createdOn": "2026-12-21T10:13:22.3506149+00:00",
-            "updatedOn": "2026-12-21T10:13:22.3984182+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "266cl5-2",
-            "text": "Politiet og ambulanse ferdig på stedet. Bilen er påsatt et politibånd og blir berget på et senere tidspunkt.",
-            "createdOn": "2026-12-21T11:00:28.5394669+00:00",
-            "updatedOn": "2026-12-21T11:00:28.5394669+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26tqbl",
-        "district": "Agder Politidistrikt",
-        "districtId": 205,
-        "category": "Trafikk",
-        "municipality": "Kristiansand",
-        "area": "Krossen / Suldalen",
-        "createdOn": "2026-12-21T10:58:17.9635997+00:00",
-        "updatedOn": "2026-12-21T10:58:20.6070618+00:00",
-        "lastMessageOn": "2026-12-21T10:58:17.9633943+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26tqbl-0",
-            "text": "UP har avholdt trafikkontroll ved Krossen / Suldalen. 125 førere ble kontrollert. Ingen reaksjoner.",
-            "createdOn": "2026-12-21T10:58:17.9633943+00:00",
-            "updatedOn": "2026-12-21T10:58:18.0099251+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26fmbm",
-        "district": "Møre og Romsdal Politidistrikt",
-        "districtId": 208,
-        "category": "Trafikk",
-        "municipality": "Ålesund",
-        "area": "Lerstad",
-        "createdOn": "2026-12-21T10:57:12.5757731+00:00",
-        "updatedOn": "2026-12-21T10:57:15.5243502+00:00",
-        "lastMessageOn": "2026-12-21T10:57:12.5755709+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26fmbm-0",
-            "text": "Utrykningspolitiet har avholdt trafikkontroll på Lerstad i Ålesund. Det ble utferdiget 5 forenklede forelegg for bruk av mobiltelefon under kjøring.",
-            "createdOn": "2026-12-21T10:57:12.5755709+00:00",
-            "updatedOn": "2026-12-21T10:57:12.6265539+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "268dcx",
-        "district": "Sør-Vest Politidistrikt",
-        "districtId": 206,
-        "category": "Ulykke",
-        "municipality": "Sola",
-        "area": "Risavika Havnering",
-        "createdOn": "2026-12-21T10:03:30.3592834+00:00",
-        "updatedOn": "2026-12-21T10:54:56.5223767+00:00",
-        "lastMessageOn": "2026-12-21T10:54:55.3799258+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "268dcx-0",
-            "text": "Nødetatene har rykket ut til melding om arbeidsulykke, en person er skadet i foten.",
-            "createdOn": "2026-12-21T10:03:30.3590847+00:00",
-            "updatedOn": "2026-12-21T10:03:30.4089911+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "268dcx-1",
-            "text": "Nødetatene på stedet og i kontakt med den skadde.",
-            "createdOn": "2026-12-21T10:13:13.8906208+00:00",
-            "updatedOn": "2026-12-21T10:13:13.8906208+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "268dcx-2",
-            "text": "Den skadde er fraktet til SUS av ambulanse.",
-            "createdOn": "2026-12-21T10:27:20.3501527+00:00",
-            "updatedOn": "2026-12-21T10:27:20.3501527+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "268dcx-3",
-            "text": "Politiet er ferdig på stedet. Det har blitt utført arbeid med en rørtrommel fra en gravemaskin. Det har oppstått ett spenn i denne trommelen og et rør har slått inn i gravemaskinen og truffet arbeideren/den skadde. Sak opprettes.",
-            "createdOn": "2026-12-21T10:54:55.3799258+00:00",
-            "updatedOn": "2026-12-21T10:54:55.3799258+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "262jbc",
-        "district": "Troms Politidistrikt",
-        "districtId": 211,
-        "category": "Tyveri",
-        "municipality": "Tromsø",
-        "area": "Tromsdalen",
-        "createdOn": "2026-12-21T10:27:50.2370875+00:00",
-        "updatedOn": "2026-12-21T10:47:42.3630548+00:00",
-        "lastMessageOn": "2026-12-21T10:27:50.2366669+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "262jbc-0",
-            "text": "Politiet fikk i natt melding om tyveri fra en bolig i Tromsdalen. \n\nPolitiet ransaket i dag en bolig i Tromsdalen og har funnet tyvegodset. Det ble også funnet annet tyvegods fra et tyveri tidligere i uka. Politiet oppretter sak og har vært i kontakt med siktede i saken. Siktede er avhørt.",
-            "createdOn": "2026-12-21T10:27:50.2366669+00:00",
-            "updatedOn": "2026-12-21T10:27:50.2830888+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
     {
-      "title": "Reuters: Diego Maradonas lege dømt til ti år i fengsel",
+      "title": "Julegavene dukket aldri opp: Fikk samme beskjed ni ganger",
+      "link": "https://www.vg.no/nyheter/i/KLpXK4/julegavene-dukket-aldri-opp-fikk-samme-melding-fra-helthjem-ni-ganger?utm_medium=rss",
+      "pubDate": "Tue, 22 Dec 2026 15:57:44 GMT"
+    },
+    {
+      "title": "Diego Maradonas lege dømt til ti år i fengsel",
       "link": "https://www.vg.no/sport/i/mM1EJl/leopoldo-luque-doemt-for-diego-maradonas-doed?utm_medium=rss",
       "pubDate": "Tue, 22 Dec 2026 15:31:32 GMT"
     },
@@ -3497,11 +3502,6 @@
       "title": "Kjøper prakt­kvartal – kan bli «Trump-museum»",
       "link": "https://www.vg.no/nyheter/i/j3zxdn/trumps-stiftelse-faar-kjoepe-roede-kors-kvartal-paa-billigsalg?utm_medium=rss",
       "pubDate": "Tue, 22 Dec 2026 09:04:35 GMT"
-    },
-    {
-      "title": "Foreldre frykter følgene av lesekrisen",
-      "link": "https://www.vg.no/nyheter/i/GPaVRq/leseferdigheter-foreldre-redd-for-lesekrisen?utm_medium=rss",
-      "pubDate": "Tue, 22 Dec 2026 08:52:22 GMT"
     }
   ],
   "guardian": [
@@ -3531,6 +3531,11 @@
       "pubDate": "Fri, 18 Dec 2026 20:06:26 GMT"
     },
     {
+      "title": "Six members of Diego Maradona’s medical team convicted over footballer’s death",
+      "link": "https://www.theguardian.com/football/2026/dec/22/six-members-diego-maradona-medical-team-convicted-death",
+      "pubDate": "Tue, 22 Dec 2026 15:57:53 GMT"
+    },
+    {
       "title": "Britain may veto Argentina joining trade deal over ‘economic warfare’ against Falklands",
       "link": "https://www.theguardian.com/uk-news/2026/dec/22/britain-may-veto-argentina-joining-trade-deal-over-economic-warfare-against-falklands",
       "pubDate": "Tue, 22 Dec 2026 15:00:06 GMT"
@@ -3549,11 +3554,6 @@
       "title": "Escalating US threats against Cuba raise fears of surprise attack",
       "link": "https://www.theguardian.com/world/2026/dec/21/us-cuba-threats-attack-trump",
       "pubDate": "Mon, 21 Dec 2026 10:00:31 GMT"
-    },
-    {
-      "title": "Trump sued over renaming Lake Ontario ‘Lake America’ in a fit of pique",
-      "link": "https://www.theguardian.com/us-news/2026/dec/20/new-york-trump-lawsuit-lake-ontario-america-rename-order",
-      "pubDate": "Sun, 20 Dec 2026 23:07:02 GMT"
     },
     {
       "title": "Burnham urged to act after jailed Hong Kong media tycoon reportedly taken to hospital",
@@ -3609,15 +3609,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-22T15:51:16.998400+00:00"
+      "updated": "2026-12-22T16:35:36.434398+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-22T15:51:17.539772+00:00"
+      "updated": "2026-12-22T16:35:36.915743+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-22T15:51:17.609771+00:00"
+      "updated": "2026-12-22T16:35:37.124362+00:00"
     }
   }
 }
