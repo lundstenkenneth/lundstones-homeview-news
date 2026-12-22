@@ -2,6 +2,79 @@
   "police": {
     "messageThreads": [
       {
+        "id": "26ht6s",
+        "district": "Sør-Øst Politidistrikt",
+        "districtId": 204,
+        "category": "Trafikk",
+        "municipality": "Nesbyen",
+        "area": "Rv7",
+        "createdOn": "2026-12-22T04:50:52.3652848+00:00",
+        "updatedOn": "2026-12-22T06:20:45.7253554+00:00",
+        "lastMessageOn": "2026-12-22T06:20:45.7253554+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26ht6s-0",
+            "text": "05:44 Nødetatene er på vei etter melding om vogntog som har veltet ved Bromma. Uavklart skadeomfang. Trafikken går forbi ulykkesstedet.",
+            "createdOn": "2026-12-22T04:50:52.3650565+00:00",
+            "updatedOn": "2026-12-22T04:50:52.4124065+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26ht6s-1",
+            "text": "Ambulanse er fremme og er i kontakt med sjåføren. Han er oppegående, men har smerter i ryggen.",
+            "createdOn": "2026-12-22T05:03:09.5400393+00:00",
+            "updatedOn": "2026-12-22T05:03:09.5400393+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26ht6s-2",
+            "text": "Sjåføren blir ivaretatt av ambulansepersonell. Politiet undersøker hendelsesforløpet. Bilberger er varslet og på vei.",
+            "createdOn": "2026-12-22T05:34:47.6447065+00:00",
+            "updatedOn": "2026-12-22T05:34:47.6447065+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26ht6s-3",
+            "text": "Klokken 0715:\n\nNødetatene er i ferd med å avslutte arbeidet på stedet.\n\nDet vil ta noe tid før lastebilen blir berget grunnet lang kjørevei for bilberger.\n\nLastebilen ligger ikke til hinder for normal trafikk.\n\nDet blir opprettet sak, det er ikke tatt stilling til førerkortbeslag.",
+            "createdOn": "2026-12-22T06:20:45.7253554+00:00",
+            "updatedOn": "2026-12-22T06:20:45.7253554+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "261ts2",
+        "district": "Møre og Romsdal Politidistrikt",
+        "districtId": 208,
+        "category": "Ro og orden",
+        "municipality": "Molde",
+        "area": "Sentrum",
+        "createdOn": "2026-12-22T06:11:40.4045001+00:00",
+        "updatedOn": "2026-12-22T06:11:45.8433486+00:00",
+        "lastMessageOn": "2026-12-22T06:11:40.4043023+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "261ts2-0",
+            "text": "Politiet har tatt hånd om en person som fremsto skremmende/plagsom ovenfor personer i sentrum.  Innbragt etter politiloven § 9.",
+            "createdOn": "2026-12-22T06:11:40.4043023+00:00",
+            "updatedOn": "2026-12-22T06:11:40.4509716+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "26ppsd",
         "district": "Sør-Øst Politidistrikt",
         "districtId": 204,
@@ -9,9 +82,9 @@
         "municipality": "Drammen",
         "area": "",
         "createdOn": "2026-12-22T05:09:36.8919751+00:00",
-        "updatedOn": "2026-12-22T05:21:41.1602968+00:00",
-        "lastMessageOn": "2026-12-22T05:21:41.1602968+00:00",
-        "isActive": true,
+        "updatedOn": "2026-12-22T05:52:18.180468+00:00",
+        "lastMessageOn": "2026-12-22T05:43:25.6551786+00:00",
+        "isActive": false,
         "messages": [
           {
             "id": "26ppsd-0",
@@ -39,35 +112,12 @@
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26ht6s",
-        "district": "Sør-Øst Politidistrikt",
-        "districtId": 204,
-        "category": "Trafikk",
-        "municipality": "Nesbyen",
-        "area": "Rv7",
-        "createdOn": "2026-12-22T04:50:52.3652848+00:00",
-        "updatedOn": "2026-12-22T05:03:09.5400393+00:00",
-        "lastMessageOn": "2026-12-22T05:03:09.5400393+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26ht6s-0",
-            "text": "05:44 Nødetatene er på vei etter melding om vogntog som har veltet ved Bromma. Uavklart skadeomfang. Trafikken går forbi ulykkesstedet.",
-            "createdOn": "2026-12-22T04:50:52.3650565+00:00",
-            "updatedOn": "2026-12-22T04:50:52.4124065+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
           },
           {
-            "id": "26ht6s-1",
-            "text": "Ambulanse er fremme og er i kontakt med sjåføren. Han er oppegående, men har smerter i ryggen.",
-            "createdOn": "2026-12-22T05:03:09.5400393+00:00",
-            "updatedOn": "2026-12-22T05:03:09.5400393+00:00",
+            "id": "26ppsd-3",
+            "text": "Nødetatene har avsluttet på stedet.",
+            "createdOn": "2026-12-22T05:43:25.6551786+00:00",
+            "updatedOn": "2026-12-22T05:43:25.6551786+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -3339,74 +3389,6 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "2637zr",
-        "district": "Trøndelag Politidistrikt",
-        "districtId": 209,
-        "category": "Ulykke",
-        "municipality": "Indre Fosen",
-        "area": "Rissa",
-        "createdOn": "2026-12-20T12:45:33.1939059+00:00",
-        "updatedOn": "2026-12-20T16:26:26.4307023+00:00",
-        "lastMessageOn": "2026-12-20T15:06:55.0109618+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "2637zr-0",
-            "text": "Vi rykker ut til Rissa i Indre Fosen etter melding om mulig ulykke i vann på stedet, nødetater og SAR-Queen er på veg.",
-            "createdOn": "2026-12-20T12:45:33.1937032+00:00",
-            "updatedOn": "2026-12-20T12:45:33.2496867+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "2637zr-2",
-            "text": "Skal være snakk om en mulig dykkerulykke.",
-            "createdOn": "2026-12-20T12:52:38.4270827+00:00",
-            "updatedOn": "2026-12-20T12:52:38.4270827+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "2637zr-3",
-            "text": "To dykkere involvert, ingen flere skal være i vannet. En av dykkerne mottar helsehjelp på stedet.",
-            "createdOn": "2026-12-20T13:04:15.0971607+00:00",
-            "updatedOn": "2026-12-20T13:04:15.0971607+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "2637zr-4",
-            "text": "En involvert person blir fraktet bort fra stedet med luftambulanse.",
-            "createdOn": "2026-12-20T13:18:19.8712689+00:00",
-            "updatedOn": "2026-12-20T13:18:19.8712689+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "2637zr-6",
-            "text": "Ulykken kan betegnes som alvorlig. Politiet er på stedet og gjennomfører innledende etterforskning i hensikt å få kartlagt omstendigheter rundt ulykken og hendelsesforløpet.",
-            "createdOn": "2026-12-20T13:49:27.489944+00:00",
-            "updatedOn": "2026-12-20T13:49:27.489944+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "2637zr-7",
-            "text": "Politiet må dessverre meddele at en mann i 50-årene er bekreftet omkommet etter en dykkerulykke i Rissa. Pårørende er varslet og blir ivaretatt av helse/kriseteam.",
-            "createdOn": "2026-12-20T15:06:55.0109618+00:00",
-            "updatedOn": "2026-12-20T15:06:55.0109618+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
@@ -3590,6 +3572,16 @@
       "pubDate": "Fri, 18 Dec 2026 17:58:54 GMT"
     },
     {
+      "title": "The six bills Jess Wilson wants passed in Victoria before Christmas",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/22/jess-wilson-victoria-parliament-new-legislation-crime-law-order-tax",
+      "pubDate": "Tue, 22 Dec 2026 06:10:55 GMT"
+    },
+    {
+      "title": "Emergency bushfire warning near Ballarat as fire flares again on Flinders Island amid catastrophic conditions",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/22/australia-weather-fire-ban-summer-heatwave-bushfires",
+      "pubDate": "Tue, 22 Dec 2026 06:07:11 GMT"
+    },
+    {
       "title": "One Nation tells members of $16m war chest ahead of next federal election",
       "link": "https://www.theguardian.com/australia-news/2026/dec/22/one-nation-16m-war-chest-federal-election-report-ntwnfb",
       "pubDate": "Tue, 22 Dec 2026 04:54:35 GMT"
@@ -3603,30 +3595,21 @@
       "title": "Man who died after being tasered and shot with ‘less-lethal’ rounds was subject to ‘excessive’ force by Victoria police, coroner finds",
       "link": "https://www.theguardian.com/australia-news/2026/dec/22/mark-jason-smith-coroner-inquest-finding-victoria-police-excessive-force-ntwnfb",
       "pubDate": "Tue, 22 Dec 2026 04:02:50 GMT"
-    },
-    {
-      "title": "Emergency bushfire warnings near Ballarat as power cut for 11,000 in South Australia amid catastrophic conditions",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/22/australia-weather-fire-ban-summer-heatwave-bushfires",
-      "pubDate": "Tue, 22 Dec 2026 03:29:38 GMT"
-    },
-    {
-      "title": "Sydney Swans players foreshadow defamation action against sexual assault accusers and their lawyers",
-      "link": "https://www.theguardian.com/sport/2026/dec/22/swans-players-foreshadow-defamation-against-lawyers-of-women-accusing-them-of-sexual-assault-ntwnfb",
-      "pubDate": "Tue, 22 Dec 2026 02:35:45 GMT"
     }
   ],
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-22T05:34:19.112918+00:00"
+      "updated": "2026-12-22T06:25:04.830585+00:00"
     },
     "vg": {
-      "ok": true,
+      "ok": false,
+      "error": "HTTP Error 429: Too Many Requests",
       "updated": "2026-12-22T05:34:19.676450+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-22T05:34:19.725644+00:00"
+      "updated": "2026-12-22T06:25:05.015327+00:00"
     }
   }
 }
