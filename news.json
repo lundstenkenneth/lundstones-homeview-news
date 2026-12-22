@@ -9,8 +9,8 @@
         "municipality": "Stavanger",
         "area": "",
         "createdOn": "2026-12-22T20:51:18.6990958+00:00",
-        "updatedOn": "2026-12-22T20:51:51.2699746+00:00",
-        "lastMessageOn": "2026-12-22T20:51:51.2699746+00:00",
+        "updatedOn": "2026-12-22T21:52:21.1554092+00:00",
+        "lastMessageOn": "2026-12-22T21:52:21.1554092+00:00",
         "isActive": true,
         "messages": [
           {
@@ -28,6 +28,15 @@
             "createdOn": "2026-12-22T20:51:51.2699746+00:00",
             "updatedOn": "2026-12-22T20:51:51.2699746+00:00",
             "hasImage": true,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "262c5f-2",
+            "text": "Vi har i samråd med HRS, besluttet å kalle ut frivillige organisasjoner til å bistå oss i letingen etter den savnede. Dersom noen observerer ham, ønsker vi at politiet blir varslet på tlf. 02800, eller nødtelefonen 112 dersom man ikke kommer gjennom på vanlig linje.",
+            "createdOn": "2026-12-22T21:52:21.1554092+00:00",
+            "updatedOn": "2026-12-22T21:52:21.1554092+00:00",
+            "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
           }
@@ -132,6 +141,38 @@
             "text": "Patruljene på stedet melder at det er trafikale utfordringer på stedet. Bilberging er bestilt og er på vei. Det meldes om sterkt motlys på toppen av Oktstadbakken når man kjører Sørover.",
             "createdOn": "2026-12-22T10:55:04.4537802+00:00",
             "updatedOn": "2026-12-22T10:55:04.4537802+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26s486",
+        "district": "Oslo Politidistrikt",
+        "districtId": 201,
+        "category": "Andre hendelser",
+        "municipality": "Asker",
+        "area": "E134",
+        "createdOn": "2026-12-22T17:51:10.3795556+00:00",
+        "updatedOn": "2026-12-22T21:27:13.5655376+00:00",
+        "lastMessageOn": "2026-12-22T21:27:11.8916176+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26s486-0",
+            "text": "I rundkjøringen mellom Merraskott-tunnelen og Oslofjordtunnelen har en lastebil mistet en anleggstank med diesel. Det er blitt hull i denne tanken og en del diesel har rent ut. \n\nBrannvesenet jobber med å pumpe opp diesel fra tanken til en ny tank. Tanken er på ca 800-900 liter. \n\nKjøretøyet hvor tanken satt på er ikke på stedet og har trolig ikke merket at den har falt av. Hvis noen savner denne tanken så ring politiet på 02800.\n\nVi oppretter sak på forholdet.",
+            "createdOn": "2026-12-22T17:51:10.3793555+00:00",
+            "updatedOn": "2026-12-22T17:51:10.4284411+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26s486-2",
+            "text": "Politiet er i kontakt med bedriften som har mistet tanken. \n\nEtterforskning følger opp saken.",
+            "createdOn": "2026-12-22T21:27:11.8916176+00:00",
+            "updatedOn": "2026-12-22T21:27:11.8916176+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -616,29 +657,6 @@
             "text": "En person tas med til legevakta for sjekk. En bil har krasjet i en annen under forbikjøring. Det var større materielle skader, og politiet oppretter anmeldelse.",
             "createdOn": "2026-12-22T18:28:46.9967517+00:00",
             "updatedOn": "2026-12-22T18:28:46.9967517+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26s486",
-        "district": "Oslo Politidistrikt",
-        "districtId": 201,
-        "category": "Andre hendelser",
-        "municipality": "Asker",
-        "area": "E134",
-        "createdOn": "2026-12-22T17:51:10.3795556+00:00",
-        "updatedOn": "2026-12-22T17:51:22.8564852+00:00",
-        "lastMessageOn": "2026-12-22T17:51:10.3793555+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26s486-0",
-            "text": "I rundkjøringen mellom Merraskott-tunnelen og Oslofjordtunnelen har en lastebil mistet en anleggstank med diesel. Det er blitt hull i denne tanken og en del diesel har rent ut. \n\nBrannvesenet jobber med å pumpe opp diesel fra tanken til en ny tank. Tanken er på ca 800-900 liter. \n\nKjøretøyet hvor tanken satt på er ikke på stedet og har trolig ikke merket at den har falt av. Hvis noen savner denne tanken så ring politiet på 02800.\n\nVi oppretter sak på forholdet.",
-            "createdOn": "2026-12-22T17:51:10.3793555+00:00",
-            "updatedOn": "2026-12-22T17:51:10.4284411+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -3278,6 +3296,11 @@
   },
   "vg": [
     {
+      "title": "Trump og Eisenkot møtes for første gang",
+      "link": "https://www.vg.no/nyheter/i/wd8p6P/eisenkot-moeter-trump-i-florida?utm_medium=rss",
+      "pubDate": "Tue, 22 Dec 2026 21:46:19 GMT"
+    },
+    {
       "title": "Denne kongen nekter å svare om julegaver",
       "link": "https://www.vg.no/rampelys/i/z0r7eO/hva-gir-kongene-av-norge-sverige-og-danmark-i-julegave?utm_medium=rss",
       "pubDate": "Tue, 22 Dec 2026 20:12:17 GMT"
@@ -3371,11 +3394,6 @@
       "title": "Advarer mot KI-kasinoer: – Det kommer en bølge",
       "link": "https://www.vg.no/sport/i/0v4kW6/advarer-mot-ki-kasinoer-det-kommer-en-boelge?utm_medium=rss",
       "pubDate": "Tue, 22 Dec 2026 11:14:56 GMT"
-    },
-    {
-      "title": "Norge-plan blokkert: Slår alarm",
-      "link": "https://www.vg.no/nyheter/i/R1yX3O/osse-i-dyp-krise-maktkampen-kan-kaste-organisasjonen-ut-i-krise?utm_medium=rss",
-      "pubDate": "Tue, 22 Dec 2026 11:09:31 GMT"
     }
   ],
   "guardian": [
@@ -3457,7 +3475,7 @@
     {
       "title": "Cool change brings some relief as Australia’s Christmas Day weather forecast comes into focus",
       "link": "https://www.theguardian.com/australia-news/2026/dec/23/australia-heatwave-cool-change-christmas-day-weather",
-      "pubDate": "Tue, 22 Dec 2026 19:59:35 GMT"
+      "pubDate": "Tue, 22 Dec 2026 21:41:13 GMT"
     },
     {
       "title": "Emergency bushfire warning near Ballarat as bushwalkers rescued from Tasman national park",
@@ -3483,15 +3501,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-22T21:22:53.559193+00:00"
+      "updated": "2026-12-22T22:15:36.657034+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-22T21:22:54.160822+00:00"
+      "updated": "2026-12-22T22:15:36.903406+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-22T21:22:54.244140+00:00"
+      "updated": "2026-12-22T22:15:36.925578+00:00"
     }
   }
 }
