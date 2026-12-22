@@ -2,6 +2,93 @@
   "police": {
     "messageThreads": [
       {
+        "id": "2653c6",
+        "district": "Oslo Politidistrikt",
+        "districtId": 201,
+        "category": "Brann",
+        "municipality": "Asker",
+        "area": "Asker Sentrum",
+        "createdOn": "2026-12-22T15:39:17.6310153+00:00",
+        "updatedOn": "2026-12-22T15:45:38.8712153+00:00",
+        "lastMessageOn": "2026-12-22T15:45:38.8712153+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "2653c6-0",
+            "text": "Nødetatene er på vei til et garasjeanlegg hvor det er meldt om røyk.",
+            "createdOn": "2026-12-22T15:39:17.6308236+00:00",
+            "updatedOn": "2026-12-22T15:39:17.6801342+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "2653c6-2",
+            "text": "Brannvesenet er på stedet og røyken kommer fra kutting av betong. Ingen dramatikk men blir litt trafikale problemer en liten stund.",
+            "createdOn": "2026-12-22T15:45:38.8712153+00:00",
+            "updatedOn": "2026-12-22T15:45:38.8712153+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26gxd0",
+        "district": "Nordland Politidistrikt",
+        "districtId": 210,
+        "category": "Brann",
+        "municipality": "Sømna",
+        "area": "Kleivenveien",
+        "createdOn": "2026-12-22T15:23:13.7533757+00:00",
+        "updatedOn": "2026-12-22T15:39:11.6004783+00:00",
+        "lastMessageOn": "2026-12-22T15:39:11.6004783+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26gxd0-0",
+            "text": "Nødetatene rykker ut etter melding om brann i skorstein, som formentlig har sprett seg til kledningen i bygget.",
+            "createdOn": "2026-12-22T15:23:13.7531807+00:00",
+            "updatedOn": "2026-12-22T15:23:13.8002893+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26gxd0-1",
+            "text": "Skal formentlig ikke være noen hjemme i huset hvor det brenner. Ingen spredningsfare nå.",
+            "createdOn": "2026-12-22T15:39:11.6004783+00:00",
+            "updatedOn": "2026-12-22T15:39:11.6004783+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26t0dm",
+        "district": "Vest Politidistrikt",
+        "districtId": 207,
+        "category": "Trafikk",
+        "municipality": "Bergen",
+        "area": "Fyllingsdalen",
+        "createdOn": "2026-12-22T15:39:06.1889023+00:00",
+        "updatedOn": "2026-12-22T15:39:06.1889023+00:00",
+        "lastMessageOn": "2026-12-22T15:39:06.1887037+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26t0dm-0",
+            "text": "En person på sparkesykkel er påkjørt av en personbil. Bilen har stukket fra stedet. Politi og helse er er på vei.",
+            "createdOn": "2026-12-22T15:39:06.1887037+00:00",
+            "updatedOn": "2026-12-22T15:39:06.2371388+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "26cmf6",
         "district": "Innlandet Politidistrikt",
         "districtId": 203,
@@ -77,61 +164,6 @@
             "text": "To personer involvert. Begge er i 50 åra. En kvinne og en mann. Partene skriver selv skademelding. Politiet oppretter ikke sak, og er ferdig på stedet.",
             "createdOn": "2026-12-22T14:23:14.127908+00:00",
             "updatedOn": "2026-12-22T14:23:14.127908+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26l2h6",
-        "district": "Nordland Politidistrikt",
-        "districtId": 210,
-        "category": "Trafikk",
-        "municipality": "Bodø",
-        "area": "Øyjorda, Tverlandsveien",
-        "createdOn": "2026-12-22T13:36:36.486004+00:00",
-        "updatedOn": "2026-12-22T14:11:54.2933892+00:00",
-        "lastMessageOn": "2026-12-22T14:11:54.2933892+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26l2h6-0",
-            "text": "Politiet rykker ut til Øyjorda etter melding om en utforkjøring. Melder inn til politiet var fører selv og vedkommende meldte seg uskadd. Politiet har kjører ut for å gjøre noen undersøkelser.",
-            "createdOn": "2026-12-22T13:36:36.4857981+00:00",
-            "updatedOn": "2026-12-22T13:36:36.5608499+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26l2h6-2",
-            "text": "Politiet er på stedet. Snakk om materielle skader på bilen. Bilen har ikke krysset motsatt kjørebane. Ikke mistanke om ruspåvirket kjøring. Trafikken går forbi skadestedet. Bilberger er varslet.  Fremstår som trafikkuhell uten personskade. Politiet oppretter ikke sak.",
-            "createdOn": "2026-12-22T14:11:54.2933892+00:00",
-            "updatedOn": "2026-12-22T14:11:54.2933892+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26ndg0",
-        "district": "Sør-Øst Politidistrikt",
-        "districtId": 204,
-        "category": "Brann",
-        "municipality": "Drammen",
-        "area": "Nøstodden",
-        "createdOn": "2026-12-22T14:06:23.0366216+00:00",
-        "updatedOn": "2026-12-22T14:06:23.0366216+00:00",
-        "lastMessageOn": "2026-12-22T14:06:23.0364191+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26ndg0-0",
-            "text": "Nødetatene er på stedet etter melding om ulmebrann i en møbelsnekkerbedrift. Det har ulmet i et sponavsug. Brannvesenet har kontroll på stedet, men det er fremdeles en del røyk. Det var, i en kort periode, spredningsfare til bygningsmassen.",
-            "createdOn": "2026-12-22T14:06:23.0364191+00:00",
-            "updatedOn": "2026-12-22T14:06:23.0846152+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -226,6 +258,61 @@
         ]
       },
       {
+        "id": "262tdf",
+        "district": "Sør-Vest Politidistrikt",
+        "districtId": 206,
+        "category": "Trafikk",
+        "municipality": "Sveio",
+        "area": "",
+        "createdOn": "2026-12-22T15:09:02.5967508+00:00",
+        "updatedOn": "2026-12-22T15:09:32.6582073+00:00",
+        "lastMessageOn": "2026-12-22T15:09:02.5965396+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "262tdf-0",
+            "text": "Kl 1500 fikk politiet inn melding om at en bil kjørte ut av veien og havnet i grøfta. Hendelsen skjedde på E39, Tittelsnesvegen, like nord for Hope.\nSjåføren, en mann i 80 årene, var uskadd og erkjente at han hadde sovnet og kjørt ut av veien.\nPolitiet har beslaglagt mannens førerkort og oppretter sak.",
+            "createdOn": "2026-12-22T15:09:02.5965396+00:00",
+            "updatedOn": "2026-12-22T15:09:02.6979179+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26ndg0",
+        "district": "Sør-Øst Politidistrikt",
+        "districtId": 204,
+        "category": "Brann",
+        "municipality": "Drammen",
+        "area": "Nøstodden",
+        "createdOn": "2026-12-22T14:06:23.0366216+00:00",
+        "updatedOn": "2026-12-22T14:54:08.6648839+00:00",
+        "lastMessageOn": "2026-12-22T14:53:31.8975402+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26ndg0-0",
+            "text": "Nødetatene er på stedet etter melding om ulmebrann i en møbelsnekkerbedrift. Det har ulmet i et sponavsug. Brannvesenet har kontroll på stedet, men det er fremdeles en del røyk. Det var, i en kort periode, spredningsfare til bygningsmassen.",
+            "createdOn": "2026-12-22T14:06:23.0364191+00:00",
+            "updatedOn": "2026-12-22T14:06:23.0846152+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26ndg0-2",
+            "text": "Det har ikke vært åpne flammer, kun ulming og røykutvikling. Det fremstår som at årsaken til hendelsen er at et filter på en sag har antent og deretter smeltet. \n\nIngen personer er skadet ifm. hendelsen. Politiet har reist fra stedet, og oppretter sak.",
+            "createdOn": "2026-12-22T14:53:31.8975402+00:00",
+            "updatedOn": "2026-12-22T14:53:31.8975402+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "260hfm",
         "district": "Vest Politidistrikt",
         "districtId": 207,
@@ -251,6 +338,38 @@
             "text": "Nødetatene avslutter på staden. Politiet oppretter sak på forholdet. Ingen førerkort beslag.",
             "createdOn": "2026-12-22T14:43:16.2344458+00:00",
             "updatedOn": "2026-12-22T14:43:16.2344458+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26l2h6",
+        "district": "Nordland Politidistrikt",
+        "districtId": 210,
+        "category": "Trafikk",
+        "municipality": "Bodø",
+        "area": "Øyjorda, Tverlandsveien",
+        "createdOn": "2026-12-22T13:36:36.486004+00:00",
+        "updatedOn": "2026-12-22T15:37:10.0094065+00:00",
+        "lastMessageOn": "2026-12-22T14:11:54.2933892+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26l2h6-0",
+            "text": "Politiet rykker ut til Øyjorda etter melding om en utforkjøring. Melder inn til politiet var fører selv og vedkommende meldte seg uskadd. Politiet har kjører ut for å gjøre noen undersøkelser.",
+            "createdOn": "2026-12-22T13:36:36.4857981+00:00",
+            "updatedOn": "2026-12-22T13:36:36.5608499+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26l2h6-2",
+            "text": "Politiet er på stedet. Snakk om materielle skader på bilen. Bilen har ikke krysset motsatt kjørebane. Ikke mistanke om ruspåvirket kjøring. Trafikken går forbi skadestedet. Bilberger er varslet.  Fremstår som trafikkuhell uten personskade. Politiet oppretter ikke sak.",
+            "createdOn": "2026-12-22T14:11:54.2933892+00:00",
+            "updatedOn": "2026-12-22T14:11:54.2933892+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -3279,112 +3398,26 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "26qfcs",
-        "district": "Øst Politidistrikt",
-        "districtId": 202,
-        "category": "Brann",
-        "municipality": "Lillestrøm",
-        "area": "Skedsmokorset",
-        "createdOn": "2026-12-21T10:26:27.2014035+00:00",
-        "updatedOn": "2026-12-21T11:47:45.6462756+00:00",
-        "lastMessageOn": "2026-12-21T10:26:27.2011809+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26qfcs-0",
-            "text": "Politiet og brannvesenet er på Skedsmovollen skole etter melding om et lite branntilløp i et klasserom. Ingen personskader eller større skader på bygningen. Gjenstanden som har brent er tatt ut og klasserommet luftes.",
-            "createdOn": "2026-12-21T10:26:27.2011809+00:00",
-            "updatedOn": "2026-12-21T10:26:27.2478491+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26n3d2",
-        "district": "Oslo Politidistrikt",
-        "districtId": 201,
-        "category": "Tyveri",
-        "municipality": "Oslo",
-        "area": "",
-        "createdOn": "2026-12-21T10:05:03.9640691+00:00",
-        "updatedOn": "2026-12-21T11:13:54.1031113+00:00",
-        "lastMessageOn": "2026-12-21T10:05:03.9638738+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26n3d2-0",
-            "text": "Politiet mottok i formiddag melding om to varebiler som hadde blitt stjålet i løpet av natta. Basert på tips rykket politiet ut til sist observerte sted og fant en av varebilene parkert. Kort tid etterpå fant politiet ved søk i området også den andre varebilen.",
-            "createdOn": "2026-12-21T10:05:03.9638738+00:00",
-            "updatedOn": "2026-12-21T10:05:04.0112398+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26hhgc",
-        "district": "Troms Politidistrikt",
-        "districtId": 211,
-        "category": "Trafikk",
-        "municipality": "Tromsø",
-        "area": "Tromsøysundtunellen.",
-        "createdOn": "2026-12-21T09:02:00.8641609+00:00",
-        "updatedOn": "2026-12-21T09:51:24.2651421+00:00",
-        "lastMessageOn": "2026-12-21T09:51:22.9947936+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26hhgc-0",
-            "text": "Kjøretøystans i Tromsøysundtunellen fra fastlandet til Tromsøya. Politiet er på stedet. Trafikken går i ett felt.",
-            "createdOn": "2026-12-21T09:02:00.8639472+00:00",
-            "updatedOn": "2026-12-21T09:03:33.859408+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Edited"
-          },
-          {
-            "id": "26hhgc-1",
-            "text": "Bilen er fjernet og begge kjørefelt er åpne.",
-            "createdOn": "2026-12-21T09:51:22.9947936+00:00",
-            "updatedOn": "2026-12-21T09:51:22.9947936+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26ktf5",
-        "district": "Sør-Øst Politidistrikt",
-        "districtId": 204,
-        "category": "Ro og orden",
-        "municipality": "Skien",
-        "area": "Sentrum",
-        "createdOn": "2026-12-21T09:46:13.6838941+00:00",
-        "updatedOn": "2026-12-21T09:46:15.1891751+00:00",
-        "lastMessageOn": "2026-12-21T09:46:13.6836095+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26ktf5-0",
-            "text": "09:20 Patruljen var tilkalt til en adresse pga en mann som var kranglete. Han ble forsøkt bortvist. Dette gikk ikke, og han var tilbake kort tid etter. Han hadde da også gjort litt skadeverk på en bil. Han ble tatt med til arresten og sak opprettet.",
-            "createdOn": "2026-12-21T09:46:13.6836095+00:00",
-            "updatedOn": "2026-12-21T09:46:13.7595754+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
+    {
+      "title": "Reuters: Diego Maradonas lege dømt til ti år i fengsel",
+      "link": "https://www.vg.no/sport/i/mM1EJl/leopoldo-luque-doemt-for-diego-maradonas-doed?utm_medium=rss",
+      "pubDate": "Tue, 22 Dec 2026 15:31:32 GMT"
+    },
+    {
+      "title": "Barnehagestreiken: NHO Geneo kaller fagforeningene inn til samtaler i romjulen",
+      "link": "https://www.vg.no/nyheter/i/kM3Pn6/barnehagestreiken-nho-geneo-kaller-fagforeningene-inn-til-samtaler-i-romjulen?utm_medium=rss",
+      "pubDate": "Tue, 22 Dec 2026 15:03:54 GMT"
+    },
+    {
+      "title": "Omfattende Xbox-trøbbel: Årsaken er ukjent",
+      "link": "https://www.vg.no/nyheter/i/2v3w7q/store-problemer-med-xbox-live?utm_medium=rss",
+      "pubDate": "Tue, 22 Dec 2026 14:50:32 GMT"
+    },
     {
       "title": "Risikerer fem år i russisk fengsel: – Nervene mine er på bristepunktet",
       "link": "https://www.vg.no/nyheter/i/53nkyE/trodde-han-skulle-faa-bot-risikerer-fem-aar-i-russisk-fengsel?utm_medium=rss",
@@ -3469,21 +3502,6 @@
       "title": "Foreldre frykter følgene av lesekrisen",
       "link": "https://www.vg.no/nyheter/i/GPaVRq/leseferdigheter-foreldre-redd-for-lesekrisen?utm_medium=rss",
       "pubDate": "Tue, 22 Dec 2026 08:52:22 GMT"
-    },
-    {
-      "title": "Daniel Radcliffe om Potter-retur: – Vil ikke",
-      "link": "https://www.vg.no/rampelys/i/wd8kro/daniel-radcliffe-om-potter-retur-vil-ikke?utm_medium=rss",
-      "pubDate": "Tue, 22 Dec 2026 08:24:05 GMT"
-    },
-    {
-      "title": "Julefoto uten dronning Mette-Marit",
-      "link": "https://www.vg.no/rampelys/i/nLwlaQ/en-annerledes-jul-for-kongefamilien?utm_medium=rss",
-      "pubDate": "Tue, 22 Dec 2026 06:13:35 GMT"
-    },
-    {
-      "title": "Tirsdag 22. desember: Dette har skjedd i natt",
-      "link": "https://www.vg.no/nyheter/i/xJ4y1B/tirsdag-22-desember-dette-har-skjedd-i-natt?utm_medium=rss",
-      "pubDate": "Tue, 22 Dec 2026 05:27:36 GMT"
     }
   ],
   "guardian": [
@@ -3513,6 +3531,11 @@
       "pubDate": "Fri, 18 Dec 2026 20:06:26 GMT"
     },
     {
+      "title": "Britain may veto Argentina joining trade deal over ‘economic warfare’ against Falklands",
+      "link": "https://www.theguardian.com/uk-news/2026/dec/22/britain-may-veto-argentina-joining-trade-deal-over-economic-warfare-against-falklands",
+      "pubDate": "Tue, 22 Dec 2026 15:00:06 GMT"
+    },
+    {
       "title": "Ex-US ambassador who was spy for Cuba agrees to be stripped of citizenship",
       "link": "https://www.theguardian.com/us-news/2026/dec/22/victor-manuel-rocha-ambassador-cuba-spy-citizenship",
       "pubDate": "Tue, 22 Dec 2026 14:18:33 GMT"
@@ -3531,11 +3554,6 @@
       "title": "Trump sued over renaming Lake Ontario ‘Lake America’ in a fit of pique",
       "link": "https://www.theguardian.com/us-news/2026/dec/20/new-york-trump-lawsuit-lake-ontario-america-rename-order",
       "pubDate": "Sun, 20 Dec 2026 23:07:02 GMT"
-    },
-    {
-      "title": "How did a doctor banned from practicing medicine in Canada get licensed in Florida?",
-      "link": "https://www.theguardian.com/us-news/2026/dec/20/canada-doctor-florida",
-      "pubDate": "Sun, 20 Dec 2026 14:09:17 GMT"
     },
     {
       "title": "Burnham urged to act after jailed Hong Kong media tycoon reportedly taken to hospital",
@@ -3563,6 +3581,11 @@
       "pubDate": "Sat, 19 Dec 2026 01:17:07 GMT"
     },
     {
+      "title": "Emergency bushfire warning near Ballarat as bushwalkers rescued from Tasman national park",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/22/australia-weather-fire-ban-summer-heatwave-bushfires",
+      "pubDate": "Tue, 22 Dec 2026 15:19:34 GMT"
+    },
+    {
       "title": "Mobile alarms, security upgrades and de-escalation training: life for MPs after Helen Haines’ alleged attack",
       "link": "https://www.theguardian.com/australia-news/2026/dec/23/safety-for-politicians-parliament-helen-haines-alleged-attack-ntwnfb",
       "pubDate": "Tue, 22 Dec 2026 13:01:04 GMT"
@@ -3578,11 +3601,6 @@
       "pubDate": "Tue, 22 Dec 2026 11:29:52 GMT"
     },
     {
-      "title": "Emergency bushfire warning near Ballarat as fire flares again on Flinders Island and bushwalkers rescued",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/22/australia-weather-fire-ban-summer-heatwave-bushfires",
-      "pubDate": "Tue, 22 Dec 2026 10:19:12 GMT"
-    },
-    {
       "title": "Hack involving Queensland Health affects 30,000 people as cyber-attacks in Australia surge 70% in a year",
       "link": "https://www.theguardian.com/technology/2026/dec/22/australia-cyber-attacks-national-cabinet-protect-yourself-online-albanese-warns",
       "pubDate": "Tue, 22 Dec 2026 07:12:12 GMT"
@@ -3591,15 +3609,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-22T14:53:42.276463+00:00"
+      "updated": "2026-12-22T15:51:16.998400+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-22T14:53:42.758125+00:00"
+      "updated": "2026-12-22T15:51:17.539772+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-22T14:53:42.797709+00:00"
+      "updated": "2026-12-22T15:51:17.609771+00:00"
     }
   }
 }
