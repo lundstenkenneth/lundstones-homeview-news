@@ -2,6 +2,79 @@
   "police": {
     "messageThreads": [
       {
+        "id": "26ppsd",
+        "district": "Sør-Øst Politidistrikt",
+        "districtId": 204,
+        "category": "Redning",
+        "municipality": "Drammen",
+        "area": "",
+        "createdOn": "2026-12-22T05:09:36.8919751+00:00",
+        "updatedOn": "2026-12-22T05:21:41.1602968+00:00",
+        "lastMessageOn": "2026-12-22T05:21:41.1602968+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26ppsd-0",
+            "text": "05:57 Nødetatene er på stedet etter melding om person i vannet ved Holmenbrua.",
+            "createdOn": "2026-12-22T05:09:36.8917525+00:00",
+            "updatedOn": "2026-12-22T05:09:36.9380302+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26ppsd-1",
+            "text": "Redningsdykkere har fått vedkommende på land og han ivaretas av helsepersonell. Uavklart foranledning og ukjent skadeomfang.",
+            "createdOn": "2026-12-22T05:13:50.4384593+00:00",
+            "updatedOn": "2026-12-22T05:13:50.4384593+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26ppsd-2",
+            "text": "Dreier seg om en mann i 40-åra. Han er kald, men puster og er delvis bevisst. Kjøres lokalt sykehus for videre behandling.",
+            "createdOn": "2026-12-22T05:21:41.1602968+00:00",
+            "updatedOn": "2026-12-22T05:21:41.1602968+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26ht6s",
+        "district": "Sør-Øst Politidistrikt",
+        "districtId": 204,
+        "category": "Trafikk",
+        "municipality": "Nesbyen",
+        "area": "Rv7",
+        "createdOn": "2026-12-22T04:50:52.3652848+00:00",
+        "updatedOn": "2026-12-22T05:03:09.5400393+00:00",
+        "lastMessageOn": "2026-12-22T05:03:09.5400393+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26ht6s-0",
+            "text": "05:44 Nødetatene er på vei etter melding om vogntog som har veltet ved Bromma. Uavklart skadeomfang. Trafikken går forbi ulykkesstedet.",
+            "createdOn": "2026-12-22T04:50:52.3650565+00:00",
+            "updatedOn": "2026-12-22T04:50:52.4124065+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26ht6s-1",
+            "text": "Ambulanse er fremme og er i kontakt med sjåføren. Han er oppegående, men har smerter i ryggen.",
+            "createdOn": "2026-12-22T05:03:09.5400393+00:00",
+            "updatedOn": "2026-12-22T05:03:09.5400393+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "26x5vd",
         "district": "Vest Politidistrikt",
         "districtId": 207,
@@ -9,9 +82,9 @@
         "municipality": "Stryn",
         "area": "Blaksæter",
         "createdOn": "2026-12-22T03:11:58.2039883+00:00",
-        "updatedOn": "2026-12-22T04:29:39.4850371+00:00",
+        "updatedOn": "2026-12-22T05:24:36.6212833+00:00",
         "lastMessageOn": "2026-12-22T04:29:39.4850371+00:00",
-        "isActive": true,
+        "isActive": false,
         "messages": [
           {
             "id": "26x5vd-0",
@@ -3334,93 +3407,21 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "26d0zk",
-        "district": "Innlandet Politidistrikt",
-        "districtId": 203,
-        "category": "Ulykke",
-        "municipality": "Nord-Fron",
-        "area": "E6 Nord For Vinstra",
-        "createdOn": "2026-12-20T12:25:59.6164288+00:00",
-        "updatedOn": "2026-12-20T14:08:18.8022403+00:00",
-        "lastMessageOn": "2026-12-20T14:08:15.7216429+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26d0zk-0",
-            "text": "Nødetatene er på vei til en trafikkulykke på E6 nord for Vinstra. En bil skal ha truffet midtrabatten. Det er ikke meldt om personskader. Oppdateres.",
-            "createdOn": "2026-12-20T12:25:59.6161425+00:00",
-            "updatedOn": "2026-12-20T12:25:59.664212+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26d0zk-2",
-            "text": "Veitrafikksentralen har stengt vegen med bom for å la nødetatene få sikrere arbeidsforhold der ulykken har skjedd.",
-            "createdOn": "2026-12-20T12:40:20.2635877+00:00",
-            "updatedOn": "2026-12-20T12:40:20.2635877+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26d0zk-3",
-            "text": "De involverte er uskadd og blir fraktet vekk fra stedet, men vegen forblir stengt til berging er utført.",
-            "createdOn": "2026-12-20T13:05:00.3459678+00:00",
-            "updatedOn": "2026-12-20T13:05:00.3459678+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26d0zk-4",
-            "text": "Fører er avhørt, og politiet har tatt beslag i førers førerkort. Bilen er berget, og vegen er åpen for normal trafikk igjen. Det har blitt noen skader på midtdeler på stedet. Entreprenør har gjort noen tiltak, og følger opp dette.",
-            "createdOn": "2026-12-20T14:08:15.7216429+00:00",
-            "updatedOn": "2026-12-20T14:08:15.7216429+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26hbzb",
-        "district": "Troms Politidistrikt",
-        "districtId": 211,
-        "category": "Redning",
-        "municipality": "Tromsø",
-        "area": "Kvaløysletta",
-        "createdOn": "2026-12-20T12:57:29.9894078+00:00",
-        "updatedOn": "2026-12-20T14:07:55.0251294+00:00",
-        "lastMessageOn": "2026-12-20T14:07:53.475343+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26hbzb-0",
-            "text": "Politiet med drone og luftambulanse er på Kvaløysletta. De sjekket ut et område i Svarhammardalen om noen har falt ned en skrent. \n\nPolitiet fikk melding om at det var sett lys i området som ble borte.",
-            "createdOn": "2026-12-20T12:57:29.9891809+00:00",
-            "updatedOn": "2026-12-20T12:57:30.0363806+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26hbzb-1",
-            "text": "Redningshelikopter Tromsø har søkt i området uten resultat. Alle ressurser avslutter.",
-            "createdOn": "2026-12-20T14:07:53.475343+00:00",
-            "updatedOn": "2026-12-20T14:07:53.475343+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
+    {
+      "title": "Brukte ulovlig KI på pasienter: - Legger oss flate",
+      "link": "https://www.vg.no/nyheter/i/JnJjnj/brukte-ulovlig-ki-paa-pasienter-legger-oss-flate?utm_medium=rss",
+      "pubDate": "Tue, 22 Dec 2026 04:54:07 GMT"
+    },
+    {
+      "title": "United jakter redningsmenn: – Helt jævlig å se på",
+      "link": "https://www.vg.no/sport/i/M51JwB/uniteds-redningsplan-kan-hente-flere-stjerner?utm_medium=rss",
+      "pubDate": "Tue, 22 Dec 2026 04:39:43 GMT"
+    },
     {
       "title": "Neymar fortsetter i Santos: – Magi på banen",
       "link": "https://www.vg.no/sport/i/1v782Q/neymar-fortsetter-i-santos-magi-paa-banen?utm_medium=rss",
@@ -3510,19 +3511,14 @@
       "title": "Tesla kan få grønt lys i Norge: – Bekymret",
       "link": "https://www.vg.no/nyheter/i/GPQxjV/tesla-kan-faa-groent-lys-i-norge-bekymret?utm_medium=rss",
       "pubDate": "Mon, 21 Dec 2026 18:21:40 GMT"
-    },
-    {
-      "title": "Trailer: Ikke lov å le på julaften",
-      "link": "https://tv.vg.no/video/421399/trailer-ikke-lov-a-le-pa-julaften?utm_medium=rss",
-      "pubDate": "Mon, 21 Dec 2026 18:14:23 GMT"
-    },
-    {
-      "title": "Voldtektsanklager rystet TV-suksess – nå krever deltagerne svar",
-      "link": "https://www.vg.no/rampelys/i/g30RJ1/gift-ved-foerste-blikk-skandalen-krever-uavhengig-gransking?utm_medium=rss",
-      "pubDate": "Mon, 21 Dec 2026 17:38:59 GMT"
     }
   ],
   "guardian": [
+    {
+      "title": "Ethiopian refugees fleeing fighting told to leave school shelters in Kenya",
+      "link": "https://www.theguardian.com/world/2026/dec/22/ethiopian-refugees-told-to-leave-school-shelters-in-kenya-after-fleeing-fighting",
+      "pubDate": "Tue, 22 Dec 2026 05:00:56 GMT"
+    },
     {
       "title": "King of Egyptian pop Mohamed Mounir dies aged 72",
       "link": "https://www.theguardian.com/world/2026/dec/21/mohamed-mounir-singer-king-of-egyptian-pop-dies",
@@ -3542,11 +3538,6 @@
       "title": "Equatorial Guinea could send man deported by US back to Eritrea, UN warns",
       "link": "https://www.theguardian.com/us-news/2026/dec/18/equatorial-guinea-eritrea-us-deportation",
       "pubDate": "Fri, 18 Dec 2026 20:06:26 GMT"
-    },
-    {
-      "title": "Egypt to train new police force in Gaza after deal with Trump’s Board of Peace",
-      "link": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump",
-      "pubDate": "Thu, 17 Dec 2026 21:58:47 GMT"
     },
     {
       "title": "Anglo American mine’s toxic spill into Chilean river creates environmental crisis",
@@ -3599,6 +3590,11 @@
       "pubDate": "Fri, 18 Dec 2026 17:58:54 GMT"
     },
     {
+      "title": "One Nation tells members of $16m war chest ahead of next federal election",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/22/one-nation-16m-war-chest-federal-election-report-ntwnfb",
+      "pubDate": "Tue, 22 Dec 2026 04:54:35 GMT"
+    },
+    {
       "title": "NSW politicians ‘routinely exaggerate’ youth crime for political gain, damning cross-party report finds",
       "link": "https://www.theguardian.com/australia-news/2026/dec/22/nsw-chris-minns-youth-crime-bail-laws-justice-reforms-inquiry-political-media-ntwnfb",
       "pubDate": "Tue, 22 Dec 2026 04:20:53 GMT"
@@ -3617,25 +3613,20 @@
       "title": "Sydney Swans players foreshadow defamation action against sexual assault accusers and their lawyers",
       "link": "https://www.theguardian.com/sport/2026/dec/22/swans-players-foreshadow-defamation-against-lawyers-of-women-accusing-them-of-sexual-assault-ntwnfb",
       "pubDate": "Tue, 22 Dec 2026 02:35:45 GMT"
-    },
-    {
-      "title": "The six bills Jess Wilson wants passed in Victoria before Christmas",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/22/jess-wilson-victoria-parliament-new-legislation-crime-law-order-tax",
-      "pubDate": "Tue, 22 Dec 2026 01:52:46 GMT"
     }
   ],
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-22T04:38:52.313598+00:00"
+      "updated": "2026-12-22T05:34:19.112918+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-22T04:38:52.921060+00:00"
+      "updated": "2026-12-22T05:34:19.676450+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-22T04:38:53.032841+00:00"
+      "updated": "2026-12-22T05:34:19.725644+00:00"
     }
   }
 }
