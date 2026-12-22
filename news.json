@@ -2,6 +2,29 @@
   "police": {
     "messageThreads": [
       {
+        "id": "26cxll",
+        "district": "Møre og Romsdal Politidistrikt",
+        "districtId": 208,
+        "category": "Ro og orden",
+        "municipality": "Molde",
+        "area": "",
+        "createdOn": "2026-12-22T01:02:23.1031541+00:00",
+        "updatedOn": "2026-12-22T01:24:08.8840608+00:00",
+        "lastMessageOn": "2026-12-22T01:02:23.1029592+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26cxll-0",
+            "text": "Politiet rykket ut ifbm melding om en person som hadde oppsøkt en adresse og opptrådt truende ovenfor beboere.  Sak opprettet for ordensforstyrrelse og kjøring uten gyldig førerkort, samt kjøring i ruset tilstand.",
+            "createdOn": "2026-12-22T01:02:23.1029592+00:00",
+            "updatedOn": "2026-12-22T01:02:23.1501852+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "26n7zg",
         "district": "Sør-Øst Politidistrikt",
         "districtId": 204,
@@ -9,9 +32,9 @@
         "municipality": "Tønsberg",
         "area": "E18",
         "createdOn": "2026-12-22T00:55:37.8307631+00:00",
-        "updatedOn": "2026-12-22T00:55:37.8307631+00:00",
+        "updatedOn": "2026-12-22T01:06:29.7462414+00:00",
         "lastMessageOn": "2026-12-22T00:55:37.830564+00:00",
-        "isActive": true,
+        "isActive": false,
         "messages": [
           {
             "id": "26n7zg-0",
@@ -3429,34 +3452,21 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "26zrwr",
-        "district": "Vest Politidistrikt",
-        "districtId": 207,
-        "category": "Brann",
-        "municipality": "Bergen",
-        "area": "Gravdal",
-        "createdOn": "2026-12-20T13:01:55.4833061+00:00",
-        "updatedOn": "2026-12-20T17:06:11.5207495+00:00",
-        "lastMessageOn": "2026-12-20T13:01:55.4830953+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26zrwr-0",
-            "text": "Politi og brannvesen på veg etter melding om røykutvikling fra leilighet.",
-            "createdOn": "2026-12-20T13:01:55.4830953+00:00",
-            "updatedOn": "2026-12-20T13:01:55.5307329+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
+    {
+      "title": "Politiet stoppet full manns jakt på løkringer i Oslo",
+      "link": "https://www.vg.no/nyheter/i/PvywlX/politiet-stoppet-full-manns-jakt-paa-loekringer-i-oslo?utm_medium=rss",
+      "pubDate": "Tue, 22 Dec 2026 01:48:13 GMT"
+    },
+    {
+      "title": "Forbyr senatorer å ha sex med ansatte",
+      "link": "https://www.vg.no/nyheter/i/kM31VA/forbyr-senatorer-aa-ha-sex-med-ansatte?utm_medium=rss",
+      "pubDate": "Tue, 22 Dec 2026 00:58:28 GMT"
+    },
     {
       "title": "«Jerngeneralen» kan utfordre Zelenskyj: – Et potensielt alternativ",
       "link": "https://www.vg.no/nyheter/i/lMzLO9/jerngeneralen-kan-utfordre-zelenskyj-et-potensielt-alternativ?utm_medium=rss",
@@ -3546,16 +3556,6 @@
       "title": "NRK fjernet «Familien Nerdrum»: - Terskelen er svært høy",
       "link": "https://www.vg.no/rampelys/i/qORX3g/nrk-fjernet-familien-nerdrum-etter-henvendelse?utm_medium=rss",
       "pubDate": "Mon, 21 Dec 2026 16:25:28 GMT"
-    },
-    {
-      "title": "Røabadet åpner til jul",
-      "link": "https://www.vg.no/nyheter/i/kM31aB/roeabadet-aapner-til-jul?utm_medium=rss",
-      "pubDate": "Mon, 21 Dec 2026 16:08:25 GMT"
-    },
-    {
-      "title": "Nye hormonregler: – Vil nok skuffe mange",
-      "link": "https://www.vg.no/forbruker/i/8P67z1/nye-hormonregler-vil-nok-skuffe-mange?utm_medium=rss",
-      "pubDate": "Mon, 21 Dec 2026 15:43:47 GMT"
     }
   ],
   "guardian": [
@@ -3635,7 +3635,7 @@
       "pubDate": "Fri, 18 Dec 2026 17:58:54 GMT"
     },
     {
-      "title": "Sydney Swans players foreshadow defamation against lawyers of women accusing them of sexual assault",
+      "title": "Sydney Swans players foreshadow defamation action against lawyers of women accusing them of sexual assault",
       "link": "https://www.theguardian.com/sport/2026/dec/22/swans-players-foreshadow-defamation-against-lawyers-of-women-accusing-them-of-sexual-assault-ntwnfb",
       "pubDate": "Mon, 21 Dec 2026 21:41:01 GMT"
     },
@@ -3663,15 +3663,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-22T00:59:33.311131+00:00"
+      "updated": "2026-12-22T02:02:06.741895+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-22T00:59:33.869661+00:00"
+      "updated": "2026-12-22T02:02:07.345031+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-22T00:59:33.923733+00:00"
+      "updated": "2026-12-22T02:02:07.549296+00:00"
     }
   }
 }
