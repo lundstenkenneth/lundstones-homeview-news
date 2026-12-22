@@ -2,22 +2,40 @@
   "police": {
     "messageThreads": [
       {
-        "id": "26mdtl",
+        "id": "26x5vd",
         "district": "Vest Politidistrikt",
         "districtId": 207,
         "category": "Trafikk",
-        "municipality": "Bergen",
-        "area": "Straume",
-        "createdOn": "2026-12-22T03:49:47.4558928+00:00",
-        "updatedOn": "2026-12-22T03:49:47.4558928+00:00",
-        "lastMessageOn": "2026-12-22T03:49:47.4495495+00:00",
+        "municipality": "Stryn",
+        "area": "Blaksæter",
+        "createdOn": "2026-12-22T03:11:58.2039883+00:00",
+        "updatedOn": "2026-12-22T04:29:39.4850371+00:00",
+        "lastMessageOn": "2026-12-22T04:29:39.4850371+00:00",
         "isActive": true,
         "messages": [
           {
-            "id": "26mdtl-0",
-            "text": "Kl 0224 kom politiet over en bil ved Straume bro. Fører var en mann i 20-årene. Han hadde ikke førerkort og fremstod påvirket. Ble tatt med til legevakten og blodprøve sikret. Sak opprettes.",
-            "createdOn": "2026-12-22T03:49:47.4495495+00:00",
-            "updatedOn": "2026-12-22T03:49:47.5049931+00:00",
+            "id": "26x5vd-0",
+            "text": "Kl 0348 meldt om trafikkuhell ved Blakset. En bil er funnet kollisjonsskadet i en grøft. Airbag er utløst og det er materielle skader. Bilen er forlatt, ingen ved bilen. Politiet har rykket ut til stedet.",
+            "createdOn": "2026-12-22T03:11:58.2037107+00:00",
+            "updatedOn": "2026-12-22T03:11:58.2533962+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26x5vd-1",
+            "text": "Politiet er på stedet og i kontakt med 3 personer som har vært i bilen. Kontroll på fører. Bilberger er rekvirert og på vei.",
+            "createdOn": "2026-12-22T03:54:45.3815556+00:00",
+            "updatedOn": "2026-12-22T03:54:45.3815556+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26x5vd-2",
+            "text": "Bilberger er på stedet.",
+            "createdOn": "2026-12-22T04:29:39.4850371+00:00",
+            "updatedOn": "2026-12-22T04:29:39.4850371+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -32,9 +50,9 @@
         "municipality": "Bergen",
         "area": "Nygårdshøyden",
         "createdOn": "2026-12-22T03:14:17.5630179+00:00",
-        "updatedOn": "2026-12-22T03:14:17.5630179+00:00",
-        "lastMessageOn": "2026-12-22T03:14:17.5628219+00:00",
-        "isActive": true,
+        "updatedOn": "2026-12-22T04:18:57.8987386+00:00",
+        "lastMessageOn": "2026-12-22T03:53:25.2395115+00:00",
+        "isActive": false,
         "messages": [
           {
             "id": "2678vk-0",
@@ -44,26 +62,12 @@
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26x5vd",
-        "district": "Vest Politidistrikt",
-        "districtId": 207,
-        "category": "Trafikk",
-        "municipality": "Stryn",
-        "area": "Blaksæter",
-        "createdOn": "2026-12-22T03:11:58.2039883+00:00",
-        "updatedOn": "2026-12-22T03:11:58.2039883+00:00",
-        "lastMessageOn": "2026-12-22T03:11:58.2037107+00:00",
-        "isActive": true,
-        "messages": [
+          },
           {
-            "id": "26x5vd-0",
-            "text": "Kl 0348 meldt om trafikkuhell ved Blakset. En bil er funnet kollisjonsskadet i en grøft. Airbag er utløst og det er materielle skader. Bilen er forlatt, ingen ved bilen. Politiet har rykket ut til stedet.",
-            "createdOn": "2026-12-22T03:11:58.2037107+00:00",
-            "updatedOn": "2026-12-22T03:11:58.2533962+00:00",
+            "id": "2678vk-1",
+            "text": "Mistenkte var en svært beruset mann i 20-årene. Han ble innbrakt til drukkenskapsarresten og sak opprettes.",
+            "createdOn": "2026-12-22T03:53:25.2395115+00:00",
+            "updatedOn": "2026-12-22T03:53:25.2395115+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -71,22 +75,22 @@
         ]
       },
       {
-        "id": "262nwd",
+        "id": "26mdtl",
         "district": "Vest Politidistrikt",
         "districtId": 207,
-        "category": "Ro og orden",
-        "municipality": "Kinn",
-        "area": "Florø",
-        "createdOn": "2026-12-22T02:19:38.5226523+00:00",
-        "updatedOn": "2026-12-22T02:19:38.5226523+00:00",
-        "lastMessageOn": "2026-12-22T02:19:38.5224574+00:00",
-        "isActive": true,
+        "category": "Trafikk",
+        "municipality": "Bergen",
+        "area": "Straume",
+        "createdOn": "2026-12-22T03:49:47.4558928+00:00",
+        "updatedOn": "2026-12-22T03:53:43.1750576+00:00",
+        "lastMessageOn": "2026-12-22T03:49:47.4495495+00:00",
+        "isActive": false,
         "messages": [
           {
-            "id": "262nwd-0",
-            "text": "Kl 0120 meldt om voldshendelse i Florø. Politiet rykket ut og har kontroll på mistenkte. Han blir kjørt til drukkenskapsarresten.",
-            "createdOn": "2026-12-22T02:19:38.5224574+00:00",
-            "updatedOn": "2026-12-22T02:19:38.5822873+00:00",
+            "id": "26mdtl-0",
+            "text": "Kl 0224 kom politiet over en bil ved Straume bro. Fører var en mann i 20-årene. Han hadde ikke førerkort og fremstod påvirket. Ble tatt med til legevakten og blodprøve sikret. Sak opprettes.",
+            "createdOn": "2026-12-22T03:49:47.4495495+00:00",
+            "updatedOn": "2026-12-22T03:49:47.5049931+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -197,6 +201,29 @@
             "text": "Kl 0310 meldt om amper stemning utenfor Felix. Stedet er stengt, men det stod 10-12 personer på utsiden og kranglet. De ropte, skrek og skubbet på hverandre. Politiet rykket ut og de involverte gikk hvert til sitt. Ingen som fremstod skadet. En mann i 20-årene ble bortvist.",
             "createdOn": "2026-12-22T02:22:28.1635009+00:00",
             "updatedOn": "2026-12-22T02:22:28.2114938+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "262nwd",
+        "district": "Vest Politidistrikt",
+        "districtId": 207,
+        "category": "Ro og orden",
+        "municipality": "Kinn",
+        "area": "Florø",
+        "createdOn": "2026-12-22T02:19:38.5226523+00:00",
+        "updatedOn": "2026-12-22T03:53:47.7359263+00:00",
+        "lastMessageOn": "2026-12-22T02:19:38.5224574+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "262nwd-0",
+            "text": "Kl 0120 meldt om voldshendelse i Florø. Politiet rykket ut og har kontroll på mistenkte. Han blir kjørt til drukkenskapsarresten.",
+            "createdOn": "2026-12-22T02:19:38.5224574+00:00",
+            "updatedOn": "2026-12-22T02:19:38.5822873+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -3395,6 +3422,16 @@
   },
   "vg": [
     {
+      "title": "Neymar fortsetter i Santos: – Magi på banen",
+      "link": "https://www.vg.no/sport/i/1v782Q/neymar-fortsetter-i-santos-magi-paa-banen?utm_medium=rss",
+      "pubDate": "Tue, 22 Dec 2026 04:13:04 GMT"
+    },
+    {
+      "title": "Journalist døde i fengsel i Aserbajdsjan",
+      "link": "https://www.vg.no/nyheter/i/AR3WOx/journalist-doede-i-fengsel-i-aserbajdsjan?utm_medium=rss",
+      "pubDate": "Tue, 22 Dec 2026 03:54:10 GMT"
+    },
+    {
       "title": "Kvinne ville drepe kona – ble dømt til døden",
       "link": "https://www.vg.no/nyheter/i/2v3XwG/doemt-til-doeden-for-bestillingsdrap-paa-kona?utm_medium=rss",
       "pubDate": "Tue, 22 Dec 2026 03:01:00 GMT"
@@ -3483,16 +3520,6 @@
       "title": "Voldtektsanklager rystet TV-suksess – nå krever deltagerne svar",
       "link": "https://www.vg.no/rampelys/i/g30RJ1/gift-ved-foerste-blikk-skandalen-krever-uavhengig-gransking?utm_medium=rss",
       "pubDate": "Mon, 21 Dec 2026 17:38:59 GMT"
-    },
-    {
-      "title": "Siktede om Valdres-dødsfall: Falt i trappen",
-      "link": "https://www.vg.no/nyheter/i/Oy3Pkw/elisabeth-egge-42-doede-paa-legevakten-samboeren-sier-hun-falt-i-trapp?utm_medium=rss",
-      "pubDate": "Mon, 21 Dec 2026 17:33:56 GMT"
-    },
-    {
-      "title": "Braathen tabbet seg ut: – Hva er det som skjer?",
-      "link": "https://www.vg.no/sport/i/Lo1dl4/toeffe-forhold-i-alta-badia-to-nordmenn-paa-skuddhold?utm_medium=rss",
-      "pubDate": "Mon, 21 Dec 2026 17:17:37 GMT"
     }
   ],
   "guardian": [
@@ -3572,6 +3599,16 @@
       "pubDate": "Fri, 18 Dec 2026 17:58:54 GMT"
     },
     {
+      "title": "NSW politicians ‘routinely exaggerate’ youth crime for political gain, damning cross-party report finds",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/22/nsw-chris-minns-youth-crime-bail-laws-justice-reforms-inquiry-political-media-ntwnfb",
+      "pubDate": "Tue, 22 Dec 2026 04:20:53 GMT"
+    },
+    {
+      "title": "Man who died after being tasered and shot with ‘less-lethal’ rounds was subject to ‘excessive’ force by Victoria police, coroner finds",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/22/mark-jason-smith-coroner-inquest-finding-victoria-police-excessive-force-ntwnfb",
+      "pubDate": "Tue, 22 Dec 2026 04:02:50 GMT"
+    },
+    {
       "title": "Emergency bushfire warnings near Ballarat as power cut for 11,000 in South Australia amid catastrophic conditions",
       "link": "https://www.theguardian.com/australia-news/2026/dec/22/australia-weather-fire-ban-summer-heatwave-bushfires",
       "pubDate": "Tue, 22 Dec 2026 03:29:38 GMT"
@@ -3585,30 +3622,20 @@
       "title": "The six bills Jess Wilson wants passed in Victoria before Christmas",
       "link": "https://www.theguardian.com/australia-news/2026/dec/22/jess-wilson-victoria-parliament-new-legislation-crime-law-order-tax",
       "pubDate": "Tue, 22 Dec 2026 01:52:46 GMT"
-    },
-    {
-      "title": "Sydney mother charged with murder of her one-year-old son allegedly waited 11 hours to take him to hospital",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/22/sydney-woman-charged-with-dv-after-death-of-one-year-old-ntwnfb",
-      "pubDate": "Mon, 21 Dec 2026 20:43:50 GMT"
-    },
-    {
-      "title": "Mick Gatto denies fraud and weapons offences, saying ‘it’s over demerit points’",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/21/mick-gatto-charged-alleged-fraud-weapons-offences-victoria-police-ntwnfb",
-      "pubDate": "Mon, 21 Dec 2026 08:42:47 GMT"
     }
   ],
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-22T03:51:42.828589+00:00"
+      "updated": "2026-12-22T04:38:52.313598+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-22T03:51:43.425647+00:00"
+      "updated": "2026-12-22T04:38:52.921060+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-22T03:51:43.511874+00:00"
+      "updated": "2026-12-22T04:38:53.032841+00:00"
     }
   }
 }
