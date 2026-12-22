@@ -2,22 +2,68 @@
   "police": {
     "messageThreads": [
       {
-        "id": "26sf5m",
-        "district": "Sør-Vest Politidistrikt",
-        "districtId": 206,
+        "id": "26n7zg",
+        "district": "Sør-Øst Politidistrikt",
+        "districtId": 204,
         "category": "Trafikk",
-        "municipality": "Stavanger",
-        "area": "",
-        "createdOn": "2026-12-21T21:13:23.4517091+00:00",
-        "updatedOn": "2026-12-21T21:13:23.4517091+00:00",
-        "lastMessageOn": "2026-12-21T21:13:23.4514849+00:00",
+        "municipality": "Tønsberg",
+        "area": "E18",
+        "createdOn": "2026-12-22T00:55:37.8307631+00:00",
+        "updatedOn": "2026-12-22T00:55:37.8307631+00:00",
+        "lastMessageOn": "2026-12-22T00:55:37.830564+00:00",
         "isActive": true,
         "messages": [
           {
-            "id": "26sf5m-0",
-            "text": "Kl 2040 ble en bil stoppet for kontroll på Forusbeen av en patrulje fra UP. \nBilen var uregistrert og sjåføren hadde ikke gyldig førerkort. I tillegg mistenker patruljen sjåføren for å ha kjørt bilen i påvirket tilstand.\nSjåføren, en mann i slutten av tenårene, har avgitt blodprøve på legevakten og UP-patruljen oppretter sak.",
-            "createdOn": "2026-12-21T21:13:23.4514849+00:00",
-            "updatedOn": "2026-12-21T21:13:23.564036+00:00",
+            "id": "26n7zg-0",
+            "text": "01:15 Melding om en bil som hadde en aggressiv kjørestil sydover på E18. Patruljen fikk stanset bilen ved Gulli, dreide seg om en pickup som var registrert som lett lastebil. Fører var en mann i 40-åra. Han hadde ikke førerkort for lett lastebil og blir anmeldt.",
+            "createdOn": "2026-12-22T00:55:37.830564+00:00",
+            "updatedOn": "2026-12-22T00:55:37.8766801+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "2684zd",
+        "district": "Oslo Politidistrikt",
+        "districtId": 201,
+        "category": "Innbrudd",
+        "municipality": "Oslo",
+        "area": "Sannergata",
+        "createdOn": "2026-12-22T00:35:42.1229558+00:00",
+        "updatedOn": "2026-12-22T00:36:05.3774651+00:00",
+        "lastMessageOn": "2026-12-22T00:35:42.122761+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "2684zd-0",
+            "text": "Politiet fikk melding om innbrudd i en restaurant på stedet. Patruljen ankom stedet og fant en svært beruset herremann som forsøkte å bestille løkringer på en iPad. Uvisst hvordan han hadde kommet seg inn, men ingen tegn til skade på dør eller vinduer. For de som lurer - det ble ingen løkringer på mannen i natt!",
+            "createdOn": "2026-12-22T00:35:42.122761+00:00",
+            "updatedOn": "2026-12-22T00:35:42.2798364+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26z1zt",
+        "district": "Oslo Politidistrikt",
+        "districtId": 201,
+        "category": "Ro og orden",
+        "municipality": "Oslo politidistrikt",
+        "area": "",
+        "createdOn": "2026-12-22T00:09:30.779426+00:00",
+        "updatedOn": "2026-12-22T00:10:12.4941992+00:00",
+        "lastMessageOn": "2026-12-22T00:09:30.7792098+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26z1zt-0",
+            "text": "Politiet rykket ut til Billingstad etter melding om en mann som lusket rundt i hager og oppførte seg mistenkelig. Patruljen fikk kontroll på rett mann som ble besluttet pågrepet. Han var i besittelse av noe verktøy og hadde ingen fornuftig forklaring på hva han gjorde i området.",
+            "createdOn": "2026-12-22T00:09:30.7792098+00:00",
+            "updatedOn": "2026-12-22T00:09:30.8280445+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -110,6 +156,29 @@
             "text": "Patruljen stanset kjøretøy hvor fører anmeldes for ruspåvirket kjøring. Fremstilt lege for bevissikring. Sak opprettes.",
             "createdOn": "2026-12-21T21:20:42.6659087+00:00",
             "updatedOn": "2026-12-21T21:20:42.7133846+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26sf5m",
+        "district": "Sør-Vest Politidistrikt",
+        "districtId": 206,
+        "category": "Trafikk",
+        "municipality": "Stavanger",
+        "area": "",
+        "createdOn": "2026-12-21T21:13:23.4517091+00:00",
+        "updatedOn": "2026-12-22T00:23:14.4078967+00:00",
+        "lastMessageOn": "2026-12-21T21:13:23.4514849+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26sf5m-0",
+            "text": "Kl 2040 ble en bil stoppet for kontroll på Forusbeen av en patrulje fra UP. \nBilen var uregistrert og sjåføren hadde ikke gyldig førerkort. I tillegg mistenker patruljen sjåføren for å ha kjørt bilen i påvirket tilstand.\nSjåføren, en mann i slutten av tenårene, har avgitt blodprøve på legevakten og UP-patruljen oppretter sak.",
+            "createdOn": "2026-12-21T21:13:23.4514849+00:00",
+            "updatedOn": "2026-12-21T21:13:23.564036+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -3383,98 +3452,16 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "26knx4",
-        "district": "Møre og Romsdal Politidistrikt",
-        "districtId": 208,
-        "category": "Trafikk",
-        "municipality": "Volda",
-        "area": "Volda",
-        "createdOn": "2026-12-20T13:00:25.3406586+00:00",
-        "updatedOn": "2026-12-20T22:24:46.2342079+00:00",
-        "lastMessageOn": "2026-12-20T13:00:25.3404653+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26knx4-0",
-            "text": "Politiet har stanset en fører som er mistenkt for kjøring i beruset tilstand.  Sak opprettet.",
-            "createdOn": "2026-12-20T13:00:25.3404653+00:00",
-            "updatedOn": "2026-12-20T13:00:25.3885608+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "267fz1",
-        "district": "Sør-Øst Politidistrikt",
-        "districtId": 204,
-        "category": "Trafikk",
-        "municipality": "Rollag",
-        "area": "Veggli",
-        "createdOn": "2026-12-20T12:10:56.0258274+00:00",
-        "updatedOn": "2026-12-20T12:55:36.6033064+00:00",
-        "lastMessageOn": "2026-12-20T12:55:33.7221174+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "267fz1-0",
-            "text": "Nødetatene har rykket ut etter melding om en trafikkulykke på Numedalsvegen. En bil skal ha kjørt ut. Det er ikke meldt om alvorlig personskade. Det skal ikke være trafikale problemer.",
-            "createdOn": "2026-12-20T12:10:56.0256029+00:00",
-            "updatedOn": "2026-12-20T12:10:56.0764451+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "267fz1-2",
-            "text": "De involverte er kjørt til sykehus.",
-            "createdOn": "2026-12-20T12:55:33.7221174+00:00",
-            "updatedOn": "2026-12-20T12:55:33.7221174+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "261zmg",
-        "district": "Sør-Øst Politidistrikt",
-        "districtId": 204,
-        "category": "Trafikk",
-        "municipality": "Flesberg",
-        "area": "Lyngdal",
-        "createdOn": "2026-12-20T12:24:55.608707+00:00",
-        "updatedOn": "2026-12-20T12:59:36.7344461+00:00",
-        "lastMessageOn": "2026-12-20T12:48:32.8399824+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "261zmg-0",
-            "text": "Nødetatene har rykket ut til melding om trafikkulykke på Lyngdalsvegen. Det er ett kjøretøy som har kjørt ut. Det er ikke meldt om alvorlig personskade.",
-            "createdOn": "2026-12-20T12:24:55.608513+00:00",
-            "updatedOn": "2026-12-20T12:24:55.6570484+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "261zmg-1",
-            "text": "Fører, en mann i 20-årene, er kjørt til legevakt etter hendelsen. Politiet oppretter sak.",
-            "createdOn": "2026-12-20T12:48:32.8399824+00:00",
-            "updatedOn": "2026-12-20T12:48:32.8399824+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
+    {
+      "title": "«Jerngeneralen» kan utfordre Zelenskyj: – Et potensielt alternativ",
+      "link": "https://www.vg.no/nyheter/i/lMzLO9/jerngeneralen-kan-utfordre-zelenskyj-et-potensielt-alternativ?utm_medium=rss",
+      "pubDate": "Mon, 21 Dec 2026 23:50:46 GMT"
+    },
     {
       "title": "VAR-drama da Chelsea røk for Aston Villa",
       "link": "https://www.vg.no/sport/i/z0rePb/var-drama-da-chelsea-roek-for-aston-villa?utm_medium=rss",
@@ -3569,11 +3556,6 @@
       "title": "Nye hormonregler: – Vil nok skuffe mange",
       "link": "https://www.vg.no/forbruker/i/8P67z1/nye-hormonregler-vil-nok-skuffe-mange?utm_medium=rss",
       "pubDate": "Mon, 21 Dec 2026 15:43:47 GMT"
-    },
-    {
-      "title": "Dopet ned og voldtatt i 13 år: Eksmann dømt til livstidsstraff",
-      "link": "https://www.vg.no/nyheter/i/7P5Q2K/straffeutmaaling-i-overgrepssaken-mot-joanne-young?utm_medium=rss",
-      "pubDate": "Mon, 21 Dec 2026 14:53:23 GMT"
     }
   ],
   "guardian": [
@@ -3681,15 +3663,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-21T23:53:45.309146+00:00"
+      "updated": "2026-12-22T00:59:33.311131+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-21T23:53:45.887069+00:00"
+      "updated": "2026-12-22T00:59:33.869661+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-21T23:53:45.972306+00:00"
+      "updated": "2026-12-22T00:59:33.923733+00:00"
     }
   }
 }
