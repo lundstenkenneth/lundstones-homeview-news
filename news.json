@@ -2,6 +2,38 @@
   "police": {
     "messageThreads": [
       {
+        "id": "26d19m",
+        "district": "Møre og Romsdal Politidistrikt",
+        "districtId": 208,
+        "category": "Trafikk",
+        "municipality": "Ålesund",
+        "area": "Blindheim",
+        "createdOn": "2026-12-22T17:51:08.5736909+00:00",
+        "updatedOn": "2026-12-22T18:03:26.7611358+00:00",
+        "lastMessageOn": "2026-12-22T18:03:26.7611358+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26d19m-0",
+            "text": "Trafikkuhell mellom to biler i rundkjøringen ved Blindheimshallen. Ingen skadd. Politiet er på stedet.",
+            "createdOn": "2026-12-22T17:51:08.5734938+00:00",
+            "updatedOn": "2026-12-22T17:51:08.6884931+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26d19m-1",
+            "text": "Bergingsbil er på stedet.",
+            "createdOn": "2026-12-22T18:03:26.7611358+00:00",
+            "updatedOn": "2026-12-22T18:03:26.7611358+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "261z90",
         "district": "Finnmark Politidistrikt",
         "districtId": 212,
@@ -89,70 +121,6 @@
         ]
       },
       {
-        "id": "26pv9f",
-        "district": "Nordland Politidistrikt",
-        "districtId": 210,
-        "category": "Trafikk",
-        "municipality": "Narvik",
-        "area": "Gratangfjellet",
-        "createdOn": "2026-12-22T17:03:08.0905541+00:00",
-        "updatedOn": "2026-12-22T17:03:08.0905541+00:00",
-        "lastMessageOn": "2026-12-22T17:03:08.0900119+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26pv9f-0",
-            "text": "Trafikkuhell med 2 personbiler involvert. Den ene bilen skal formentlig kommet over i motsatt kjørebane noe som resulterte i at møtene personbil kjørte ut av veien, for å unngå front mot front ulykke.  Ikke meldt om personskader. Veien er nå åpnet for normal ferdsel. Politiet har gjort undersøkelser på stedet. Bilen som kom over i motsatt kjørebane var turister. politiets jourist har besluttet at fører mister førerretten i Norge. sak opprettes.",
-            "createdOn": "2026-12-22T17:03:08.0900119+00:00",
-            "updatedOn": "2026-12-22T17:03:08.1386529+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26xbcf",
-        "district": "Innlandet Politidistrikt",
-        "districtId": 203,
-        "category": "Trafikk",
-        "municipality": "Ringsaker",
-        "area": "Bjønnåsvegen",
-        "createdOn": "2026-12-22T16:05:07.1092265+00:00",
-        "updatedOn": "2026-12-22T16:56:09.569294+00:00",
-        "lastMessageOn": "2026-12-22T16:56:09.569294+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26xbcf-0",
-            "text": "Kl. 16.39: Nødetatene har rykket ut til melding om en trafikkulykke på Bjønnåsvegen litt nord for Kvilheim sag. Det skal være en lastebil som har veltet. Føreren av lastebilen skal være oppegående. Oppdateres.",
-            "createdOn": "2026-12-22T16:05:07.1090065+00:00",
-            "updatedOn": "2026-12-22T16:05:07.2009172+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26xbcf-1",
-            "text": "Kl.17.11: Nødetatene jobber på stedet. Det er en tømmerbil som har veltet. Ligger utenfor vegen. Helsepersonell ser til føreren. Formentlig ikke snakk om noe alvorlig personskade.",
-            "createdOn": "2026-12-22T16:16:18.1470388+00:00",
-            "updatedOn": "2026-12-22T16:16:18.1470388+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26xbcf-3",
-            "text": "Bilberger er varslet.  Vegen vil bli strødd. Nødetatene har avsluttet på stedet.",
-            "createdOn": "2026-12-22T16:56:09.569294+00:00",
-            "updatedOn": "2026-12-22T16:56:09.569294+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
         "id": "26mb64",
         "district": "Finnmark Politidistrikt",
         "districtId": 212,
@@ -169,38 +137,6 @@
             "text": "Politiet dirigerer trafikk på nordsiden av Storvannet, ifm. at en personbil trillet ut på isen. Brannvesenet hjelper bergingsbil slik at man får dratt opp bilen på en trygg måte. Ingen personer var i bilen da den trillet ut på isen.",
             "createdOn": "2026-12-22T16:32:07.6844097+00:00",
             "updatedOn": "2026-12-22T16:32:07.7323152+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26j6ct",
-        "district": "Sør-Øst Politidistrikt",
-        "districtId": 204,
-        "category": "Trafikk",
-        "municipality": "Lier",
-        "area": "E18",
-        "createdOn": "2026-12-22T16:03:43.3842316+00:00",
-        "updatedOn": "2026-12-22T16:18:56.6296974+00:00",
-        "lastMessageOn": "2026-12-22T16:18:56.6296974+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26j6ct-0",
-            "text": "Melding om trafikkuhell på E18 Lierbakkene, sørgående retning. En ambulanse har kjørt inn i bakenden på et annet kjøretøy. Hendelsen har skjedd i lav hastighet. Det er ikke meldt om personskade. Politiet bistår med trafikkregulerende tiltak.",
-            "createdOn": "2026-12-22T16:03:43.384019+00:00",
-            "updatedOn": "2026-12-22T16:03:43.4778586+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26j6ct-1",
-            "text": "Det er trafikale problemer på stedet. Ett kjørefelt er stengt inntil videre.",
-            "createdOn": "2026-12-22T16:18:56.6296974+00:00",
-            "updatedOn": "2026-12-22T16:18:56.6296974+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -386,6 +322,70 @@
         ]
       },
       {
+        "id": "26s486",
+        "district": "Oslo Politidistrikt",
+        "districtId": 201,
+        "category": "Andre hendelser",
+        "municipality": "Asker",
+        "area": "E134",
+        "createdOn": "2026-12-22T17:51:10.3795556+00:00",
+        "updatedOn": "2026-12-22T17:51:22.8564852+00:00",
+        "lastMessageOn": "2026-12-22T17:51:10.3793555+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26s486-0",
+            "text": "I rundkjøringen mellom Merraskott-tunnelen og Oslofjordtunnelen har en lastebil mistet en anleggstank med diesel. Det er blitt hull i denne tanken og en del diesel har rent ut. \n\nBrannvesenet jobber med å pumpe opp diesel fra tanken til en ny tank. Tanken er på ca 800-900 liter. \n\nKjøretøyet hvor tanken satt på er ikke på stedet og har trolig ikke merket at den har falt av. Hvis noen savner denne tanken så ring politiet på 02800.\n\nVi oppretter sak på forholdet.",
+            "createdOn": "2026-12-22T17:51:10.3793555+00:00",
+            "updatedOn": "2026-12-22T17:51:10.4284411+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26j6ct",
+        "district": "Sør-Øst Politidistrikt",
+        "districtId": 204,
+        "category": "Trafikk",
+        "municipality": "Lier",
+        "area": "E18",
+        "createdOn": "2026-12-22T16:03:43.3842316+00:00",
+        "updatedOn": "2026-12-22T17:47:04.6583273+00:00",
+        "lastMessageOn": "2026-12-22T17:47:03.5775531+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26j6ct-0",
+            "text": "Melding om trafikkuhell på E18 Lierbakkene, sørgående retning. En ambulanse har kjørt inn i bakenden på et annet kjøretøy. Hendelsen har skjedd i lav hastighet. Det er ikke meldt om personskade. Politiet bistår med trafikkregulerende tiltak.",
+            "createdOn": "2026-12-22T16:03:43.384019+00:00",
+            "updatedOn": "2026-12-22T16:03:43.4778586+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26j6ct-1",
+            "text": "Det er trafikale problemer på stedet. Ett kjørefelt er stengt inntil videre.",
+            "createdOn": "2026-12-22T16:18:56.6296974+00:00",
+            "updatedOn": "2026-12-22T16:18:56.6296974+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26j6ct-2",
+            "text": "Kl. 18:02 - Veien er åpen for normal ferdsel. Politiet har bistått partene med skademelding.",
+            "createdOn": "2026-12-22T17:47:03.5775531+00:00",
+            "updatedOn": "2026-12-22T17:47:03.5775531+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "26bltt",
         "district": "Troms Politidistrikt",
         "districtId": 211,
@@ -461,6 +461,70 @@
             "text": "To biler er tauet vekk.\nTrafikken går som normalt igjen.",
             "createdOn": "2026-12-22T17:06:08.3783424+00:00",
             "updatedOn": "2026-12-22T17:06:08.3783424+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26pv9f",
+        "district": "Nordland Politidistrikt",
+        "districtId": 210,
+        "category": "Trafikk",
+        "municipality": "Narvik",
+        "area": "Gratangfjellet",
+        "createdOn": "2026-12-22T17:03:08.0905541+00:00",
+        "updatedOn": "2026-12-22T17:40:42.8781821+00:00",
+        "lastMessageOn": "2026-12-22T17:03:08.0900119+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26pv9f-0",
+            "text": "Trafikkuhell med 2 personbiler involvert. Den ene bilen skal formentlig kommet over i motsatt kjørebane noe som resulterte i at møtene personbil kjørte ut av veien, for å unngå front mot front ulykke.  Ikke meldt om personskader. Veien er nå åpnet for normal ferdsel. Politiet har gjort undersøkelser på stedet. Bilen som kom over i motsatt kjørebane var turister. politiets jourist har besluttet at fører mister førerretten i Norge. sak opprettes.",
+            "createdOn": "2026-12-22T17:03:08.0900119+00:00",
+            "updatedOn": "2026-12-22T17:03:08.1386529+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26xbcf",
+        "district": "Innlandet Politidistrikt",
+        "districtId": 203,
+        "category": "Trafikk",
+        "municipality": "Ringsaker",
+        "area": "Bjønnåsvegen",
+        "createdOn": "2026-12-22T16:05:07.1092265+00:00",
+        "updatedOn": "2026-12-22T17:39:52.7403031+00:00",
+        "lastMessageOn": "2026-12-22T16:56:09.569294+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26xbcf-0",
+            "text": "Kl. 16.39: Nødetatene har rykket ut til melding om en trafikkulykke på Bjønnåsvegen litt nord for Kvilheim sag. Det skal være en lastebil som har veltet. Føreren av lastebilen skal være oppegående. Oppdateres.",
+            "createdOn": "2026-12-22T16:05:07.1090065+00:00",
+            "updatedOn": "2026-12-22T16:05:07.2009172+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26xbcf-1",
+            "text": "Kl.17.11: Nødetatene jobber på stedet. Det er en tømmerbil som har veltet. Ligger utenfor vegen. Helsepersonell ser til føreren. Formentlig ikke snakk om noe alvorlig personskade.",
+            "createdOn": "2026-12-22T16:16:18.1470388+00:00",
+            "updatedOn": "2026-12-22T16:16:18.1470388+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26xbcf-3",
+            "text": "Bilberger er varslet.  Vegen vil bli strødd. Nødetatene har avsluttet på stedet.",
+            "createdOn": "2026-12-22T16:56:09.569294+00:00",
+            "updatedOn": "2026-12-22T16:56:09.569294+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -3280,129 +3344,16 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "26b85c",
-        "district": "Vest Politidistrikt",
-        "districtId": 207,
-        "category": "Trafikk",
-        "municipality": "Bergen",
-        "area": "",
-        "createdOn": "2026-12-21T12:24:18.3926554+00:00",
-        "updatedOn": "2026-12-21T12:58:09.2800518+00:00",
-        "lastMessageOn": "2026-12-21T12:58:08.6469532+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26b85c-0",
-            "text": "Fanafjellsvegen kl 1318: melding om trafikkulykke. En mopedbil involvert. Bilen har veltet på siden, ligger i grøften. Fører er ute av bilen, oppegående og tilsnakkenes, ukjent skadeomfang utover det. Det er meldt om glatt veibane.",
-            "createdOn": "2026-12-21T12:24:18.3924569+00:00",
-            "updatedOn": "2026-12-21T12:24:18.4416501+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26b85c-1",
-            "text": "Politi og brannvesen er på vei til stedet. Ambulansen rykker ikke ut.",
-            "createdOn": "2026-12-21T12:27:10.9576856+00:00",
-            "updatedOn": "2026-12-21T12:27:10.9576856+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26b85c-2",
-            "text": "Brannvesenet er på stedet.",
-            "createdOn": "2026-12-21T12:39:06.1590555+00:00",
-            "updatedOn": "2026-12-21T12:39:06.1590555+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26b85c-3",
-            "text": "Politiet er på stedet.",
-            "createdOn": "2026-12-21T12:39:25.5297156+00:00",
-            "updatedOn": "2026-12-21T12:39:25.5297156+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26b85c-4",
-            "text": "Det er ingen personskade. Bilberger er på vei til stedet.",
-            "createdOn": "2026-12-21T12:50:09.2197639+00:00",
-            "updatedOn": "2026-12-21T12:50:09.2197639+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26b85c-5",
-            "text": "Politiet er ferdig på stedet. Vi oppretter ikke sak.",
-            "createdOn": "2026-12-21T12:58:08.6469532+00:00",
-            "updatedOn": "2026-12-21T12:58:08.6469532+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "265vb5",
-        "district": "Nordland Politidistrikt",
-        "districtId": 210,
-        "category": "Trafikk",
-        "municipality": "Vågan",
-        "area": "E10 Ved Helle Flyplass",
-        "createdOn": "2026-12-21T11:17:45.6459994+00:00",
-        "updatedOn": "2026-12-21T12:14:58.0957746+00:00",
-        "lastMessageOn": "2026-12-21T12:14:57.0374295+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "265vb5-0",
-            "text": "Nødetatene rykker ut til melding om trafikkulykke i nærheten av Svolvær lufthavn.",
-            "createdOn": "2026-12-21T11:17:45.6458041+00:00",
-            "updatedOn": "2026-12-21T11:17:45.7331116+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "265vb5-2",
-            "text": "Det skal være snakk om en buss og en personbil som er involvert. Hendelsen skal ha skjedd ved avkjøringen til Svolvær lufthavn fra E10.",
-            "createdOn": "2026-12-21T11:23:00.7632996+00:00",
-            "updatedOn": "2026-12-21T11:23:00.7632996+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "265vb5-3",
-            "text": "Politiet har fått personbilen av veien og det gjenstår litt kosting av nedfall fra kjøretøyene av veien før veien åpnes. Begge to som var i personbilen blir kjørt til legevakten for en sjekk, men det framstår ikke alvorlig.",
-            "createdOn": "2026-12-21T11:40:03.4087484+00:00",
-            "updatedOn": "2026-12-21T11:40:03.4087484+00:00",
-            "hasImage": true,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "265vb5-4",
-            "text": "Politiet har avsluttet på stedet og veien er åpen som normalt. Politiet oppretter sak og etterforsker videre lokalt.",
-            "createdOn": "2026-12-21T12:14:57.0374295+00:00",
-            "updatedOn": "2026-12-21T12:14:57.0374295+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
+    {
+      "title": "Matoma og kona: - Vi prioriterer familie høyt",
+      "link": "https://www.vg.no/rampelys/i/JnJ87R/matoma-og-kona-maren-vi-prioriterer-familie-hoeyt?utm_medium=rss",
+      "pubDate": "Tue, 22 Dec 2026 17:55:18 GMT"
+    },
     {
       "title": "Julegavene dukket aldri opp: Fikk samme beskjed ni ganger",
       "link": "https://www.vg.no/nyheter/i/KLpXK4/julegavene-dukket-aldri-opp-fikk-samme-melding-fra-helthjem-ni-ganger?utm_medium=rss",
@@ -3419,7 +3370,7 @@
       "pubDate": "Tue, 22 Dec 2026 15:03:54 GMT"
     },
     {
-      "title": "Omfattende Xbox-trøbbel: Årsaken er ukjent",
+      "title": "Xbox hadde omfattende trøbbel",
       "link": "https://www.vg.no/nyheter/i/2v3w7q/store-problemer-med-xbox-live?utm_medium=rss",
       "pubDate": "Tue, 22 Dec 2026 14:50:32 GMT"
     },
@@ -3497,11 +3448,6 @@
       "title": "Romjulsværet: – Dårlig nytt",
       "link": "https://www.vg.no/nyheter/i/oM6xQm/vaervarsel-julen-2023-regn-i-vest?utm_medium=rss",
       "pubDate": "Tue, 22 Dec 2026 09:49:13 GMT"
-    },
-    {
-      "title": "Trump vil gjøre Røde Kors-bygg til del av Det hvite hus",
-      "link": "https://www.vg.no/nyheter/i/j3zxdn/trumps-stiftelse-faar-kjoepe-roede-kors-kvartal-paa-billigsalg?utm_medium=rss",
-      "pubDate": "Tue, 22 Dec 2026 09:04:35 GMT"
     }
   ],
   "guardian": [
@@ -3609,15 +3555,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-22T17:25:00.571185+00:00"
+      "updated": "2026-12-22T18:16:31.867966+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-22T17:25:01.093806+00:00"
+      "updated": "2026-12-22T18:16:32.494451+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-22T17:25:01.268279+00:00"
+      "updated": "2026-12-22T18:16:32.698992+00:00"
     }
   }
 }
