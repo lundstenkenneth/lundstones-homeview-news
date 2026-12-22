@@ -2,22 +2,150 @@
   "police": {
     "messageThreads": [
       {
-        "id": "26xrld",
+        "id": "26dgjm",
         "district": "Vest Politidistrikt",
         "districtId": 207,
-        "category": "Ro og orden",
-        "municipality": "Bergen",
-        "area": "Lagunen Terminal    Bergen Sør",
-        "createdOn": "2026-12-22T11:06:55.4814937+00:00",
-        "updatedOn": "2026-12-22T11:06:55.4814937+00:00",
-        "lastMessageOn": "2026-12-22T11:06:55.481271+00:00",
+        "category": "Trafikk",
+        "municipality": "Voss",
+        "area": "E16   Bulken",
+        "createdOn": "2026-12-22T12:13:26.5295298+00:00",
+        "updatedOn": "2026-12-22T12:51:31.4575196+00:00",
+        "lastMessageOn": "2026-12-22T12:51:31.4575196+00:00",
         "isActive": true,
         "messages": [
           {
-            "id": "26xrld-0",
-            "text": "Kl. 1146:  Politiet tatt kontroll på en mann i 40-årene inne på en buss, etter melding fra vektere om at vedkommende bar på pil og bue inne på Lagunen storsenter. Pil og buen skal ikke ha blitt brukt å true med. Ingen personer påført skader. Fra senteret gikk vedkommende bort til terminalen, og deretter inn på bussen. Pil og buen ble ikke fremvist hele tiden. Tatt hånd om inne på bussen uten dramatikk. Funn av pil og bue og kniv på vedkommende. Mistenkte blir nå fremstilt for lege.",
-            "createdOn": "2026-12-22T11:06:55.481271+00:00",
-            "updatedOn": "2026-12-22T11:06:55.5265187+00:00",
+            "id": "26dgjm-0",
+            "text": "Kl. 1305: Trafikkulykke. Meldt inn via AMK. Personbiler involvert. Opplyst å være store materielle skader. Bilene står fremdeles i veien, men trafikken skal passere i det ene kjørefeltet. Ukjent antall personer involvert. Ikke opplyst personskader pr nå. Alle nevnt å være oppegående. Samtlige nødetater på veg. Airbager utløst. Ingen fastklemt.",
+            "createdOn": "2026-12-22T12:13:26.5293258+00:00",
+            "updatedOn": "2026-12-22T12:13:26.576501+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26dgjm-1",
+            "text": "Brannmannskap ankommet. Vegen blir nå stengt på stedet. Bergingsbil rekvirert til de to involverte personbilene. ",
+            "createdOn": "2026-12-22T12:18:42.9371518+00:00",
+            "updatedOn": "2026-12-22T12:19:36.1643869+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Edited"
+          },
+          {
+            "id": "26dgjm-2",
+            "text": "Kun førere i hver av bilene. Blir tilsette av helse. To personbiler, hvor den ene er el-bil. Tidvis manuell dirigering. Skjedd i krysset like øst for overgangsbroen på Bulken. En bil skal ha kommet fra krysset og svingte inn på E16 retning mot Bergen. Bil nr 2 kom på E16 fra Voss mot Bergen. Kollisjon i tilknytning til krysset.",
+            "createdOn": "2026-12-22T12:31:35.4006699+00:00",
+            "updatedOn": "2026-12-22T12:31:35.4006699+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26dgjm-3",
+            "text": "Begge førere blir fraktet til sykehuset på Voss med ambulanse. Bilberger er i gang med å få bort bilene.",
+            "createdOn": "2026-12-22T12:51:31.4575196+00:00",
+            "updatedOn": "2026-12-22T12:51:31.4575196+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "261ck0",
+        "district": "Oslo Politidistrikt",
+        "districtId": 201,
+        "category": "Trafikk",
+        "municipality": "Oslo",
+        "area": "Briskeby",
+        "createdOn": "2026-12-22T12:10:06.1653328+00:00",
+        "updatedOn": "2026-12-22T12:45:11.2530446+00:00",
+        "lastMessageOn": "2026-12-22T12:45:11.2530446+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "261ck0-0",
+            "text": "Vi er på stedet i forbindelse med en trafikkulykke i et gangfelt mellom kjøretøy og sparkesykkel. Sparkesyklist er våken. Politiet undersøker hva som har skjedd.",
+            "createdOn": "2026-12-22T12:10:06.1651266+00:00",
+            "updatedOn": "2026-12-22T12:10:06.2157183+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "261ck0-3",
+            "text": "Fornærmede er sendt til sykehus for oppfølging. Vi har tatt beslag i førerkortet til mistenkte. Politiet oppretter sak.",
+            "createdOn": "2026-12-22T12:45:11.2530446+00:00",
+            "updatedOn": "2026-12-22T12:45:11.2530446+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26hshd",
+        "district": "Øst Politidistrikt",
+        "districtId": 202,
+        "category": "Trafikk",
+        "municipality": "Hurdal",
+        "area": "Langton",
+        "createdOn": "2026-12-22T12:31:22.08364+00:00",
+        "updatedOn": "2026-12-22T12:31:22.08364+00:00",
+        "lastMessageOn": "2026-12-22T12:31:22.083384+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26hshd-0",
+            "text": "Lastebil har kjørt utfor veien. Ingen er skadet. Fører har selv bestilt berging. Det vil ta minst en time før dette iverksettes. Lastebilen hindrer kjøring til og fra Byfellavegen.",
+            "createdOn": "2026-12-22T12:31:22.083384+00:00",
+            "updatedOn": "2026-12-22T12:31:22.1370669+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "263pjt",
+        "district": "Trøndelag Politidistrikt",
+        "districtId": 209,
+        "category": "Tyveri",
+        "municipality": "Trondheim",
+        "area": "Midtbyen",
+        "createdOn": "2026-12-22T12:28:44.3876713+00:00",
+        "updatedOn": "2026-12-22T12:28:44.3876713+00:00",
+        "lastMessageOn": "2026-12-22T12:28:44.3874702+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "263pjt-0",
+            "text": "Politiet mottok kl. 1319 melding om aggressiv mann som har stjålet varer på en dagligvarebutikk i Trondheim sentrum. Politiet rykker ut til stedet.",
+            "createdOn": "2026-12-22T12:28:44.3874702+00:00",
+            "updatedOn": "2026-12-22T12:28:44.4352724+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26p8kd",
+        "district": "Øst Politidistrikt",
+        "districtId": 202,
+        "category": "Ulykke",
+        "municipality": "Hurdal",
+        "area": "",
+        "createdOn": "2026-12-22T12:05:07.9381912+00:00",
+        "updatedOn": "2026-12-22T12:05:07.9381912+00:00",
+        "lastMessageOn": "2026-12-22T12:05:07.9379979+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26p8kd-0",
+            "text": "Nødetater rykker ut til melding om singelulykke, bil kjørt av veien og endt i et tre. Meldt om store materielle skader, men ingen alvorlig personskade.",
+            "createdOn": "2026-12-22T12:05:07.9379979+00:00",
+            "updatedOn": "2026-12-22T12:05:08.1319275+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -82,6 +210,29 @@
             "text": "Politi er sammen med frivillige i Kvænangsbotn i Kvænangen i forbindelse med søk etter en savnet person. Det er pårørende som har meldt han savnet. Beskrivelse av den savnede: Mann 54 år, ca 174cm høy, dongeribukse og en mørk vinterjakke. Dersom noen skulle ha informasjon, kan politiet kontaktes på 02800.",
             "createdOn": "2026-12-22T10:37:40.292963+00:00",
             "updatedOn": "2026-12-22T10:37:40.292963+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26slj6",
+        "district": "Agder Politidistrikt",
+        "districtId": 205,
+        "category": "Trafikk",
+        "municipality": "Kristiansand",
+        "area": "Liane Ringvei",
+        "createdOn": "2026-12-22T12:13:44.6333946+00:00",
+        "updatedOn": "2026-12-22T12:13:47.0395061+00:00",
+        "lastMessageOn": "2026-12-22T12:13:44.6331985+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26slj6-0",
+            "text": "UP har avholdt trafikkontroll på Liane Ringvei på Strømme. 128 førere ble kontrollert, ingen reaksjoner.",
+            "createdOn": "2026-12-22T12:13:44.6331985+00:00",
+            "updatedOn": "2026-12-22T12:13:44.6816889+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -369,6 +520,29 @@
             "text": "Politiet har gjort undersøkelser på stedet, tatt avhør og oppretter sak. Ingen personer kom til skade.",
             "createdOn": "2026-12-22T11:07:18.8027917+00:00",
             "updatedOn": "2026-12-22T11:07:18.8027917+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26xrld",
+        "district": "Vest Politidistrikt",
+        "districtId": 207,
+        "category": "Ro og orden",
+        "municipality": "Bergen",
+        "area": "Lagunen Terminal    Bergen Sør",
+        "createdOn": "2026-12-22T11:06:55.4814937+00:00",
+        "updatedOn": "2026-12-22T12:33:55.4091906+00:00",
+        "lastMessageOn": "2026-12-22T11:06:55.481271+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26xrld-0",
+            "text": "Kl. 1146:  Politiet tatt kontroll på en mann i 40-årene inne på en buss, etter melding fra vektere om at vedkommende bar på pil og bue inne på Lagunen storsenter. Pil og buen skal ikke ha blitt brukt å true med. Ingen personer påført skader. Fra senteret gikk vedkommende bort til terminalen, og deretter inn på bussen. Pil og buen ble ikke fremvist hele tiden. Tatt hånd om inne på bussen uten dramatikk. Funn av pil og bue og kniv på vedkommende. Mistenkte blir nå fremstilt for lege.",
+            "createdOn": "2026-12-22T11:06:55.481271+00:00",
+            "updatedOn": "2026-12-22T11:06:55.5265187+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -3188,212 +3362,21 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "26phcx",
-        "district": "Trøndelag Politidistrikt",
-        "districtId": 209,
-        "category": "Trafikk",
-        "municipality": "Trondheim",
-        "area": "",
-        "createdOn": "2026-12-21T07:02:33.4600688+00:00",
-        "updatedOn": "2026-12-21T08:44:02.4837695+00:00",
-        "lastMessageOn": "2026-12-21T07:02:33.4598589+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26phcx-0",
-            "text": "Melding om at det har vært et sammenstøt mellom to busser i Prinsenkrysset. Ingen personskade, men det meldes om trafikale problemer på stedet. Politiet rykker ut for å bistå med trafikkdirigering.",
-            "createdOn": "2026-12-21T07:02:33.4598589+00:00",
-            "updatedOn": "2026-12-21T07:02:33.5681577+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26mpjk",
-        "district": "Sør-Vest Politidistrikt",
-        "districtId": 206,
-        "category": "Trafikk",
-        "municipality": "Stavanger",
-        "area": "E39 Motorveien",
-        "createdOn": "2026-12-21T05:25:15.1454915+00:00",
-        "updatedOn": "2026-12-21T06:23:18.7306487+00:00",
-        "lastMessageOn": "2026-12-21T06:23:18.7306487+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26mpjk-0",
-            "text": "Politiet har rykket ut til E39 Motorveien, en bil står med motorstans i Sørgående felt like før Auglendstunnelen. Bilen står litt ugunstig til og politiet vil være på stedet frem til bilen er fjernet. Bilberger er varslet. Pr. nå ikke meldt om trafikale utfordringer.",
-            "createdOn": "2026-12-21T05:25:15.1452818+00:00",
-            "updatedOn": "2026-12-21T05:25:15.2519101+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26mpjk-1",
-            "text": "Bilen står i venstre felt, trafikken passerer i høyre felt.",
-            "createdOn": "2026-12-21T05:29:51.1370481+00:00",
-            "updatedOn": "2026-12-21T05:29:51.1370481+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26mpjk-2",
-            "text": "Kl 0654: bilen er fjernet.",
-            "createdOn": "2026-12-21T06:23:18.7306487+00:00",
-            "updatedOn": "2026-12-21T06:23:18.7306487+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26wgkc",
-        "district": "Sør-Øst Politidistrikt",
-        "districtId": 204,
-        "category": "Skadeverk",
-        "municipality": "Tønsberg",
-        "area": "Politistasjonen",
-        "createdOn": "2026-12-21T04:11:44.1980817+00:00",
-        "updatedOn": "2026-12-21T05:53:22.9560699+00:00",
-        "lastMessageOn": "2026-12-21T04:11:44.1978754+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26wgkc-0",
-            "text": "Kl. 03:45 Politiet har innbragt en mann i 20 årene som oppsøkte Tønsberg politistasjon og utøvde skadeverk på hovedinngangsdøren ved å sparke gjentatte ganger i glasset. Mannen er innsatt arrest og anmeldes for skadeverk.",
-            "createdOn": "2026-12-21T04:11:44.1978754+00:00",
-            "updatedOn": "2026-12-21T04:11:44.2476099+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26jcks",
-        "district": "Oslo Politidistrikt",
-        "districtId": 201,
-        "category": "Voldshendelse",
-        "municipality": "Oslo",
-        "area": "Youngstorget",
-        "createdOn": "2026-12-21T03:14:15.8377477+00:00",
-        "updatedOn": "2026-12-21T04:59:28.2762596+00:00",
-        "lastMessageOn": "2026-12-21T04:01:46.4605205+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26jcks-0",
-            "text": "Politiet har rykket ut til Youngstorget etter en voldshendelse. To personer er slått og amb er på vei for en helsesjekk. Politiet er i området i søk etter involverte.",
-            "createdOn": "2026-12-21T03:14:15.8375442+00:00",
-            "updatedOn": "2026-12-21T03:14:15.8842967+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26jcks-1",
-            "text": "Vi har kontroll på 3 personer som knyttes til hendelsen.",
-            "createdOn": "2026-12-21T03:16:41.4948227+00:00",
-            "updatedOn": "2026-12-21T03:16:41.4948227+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26jcks-2",
-            "text": "De to som er utsatt for vold er ikke alvorlig skadet, og ivaretas av amb og på legevakta.",
-            "createdOn": "2026-12-21T03:59:16.0082193+00:00",
-            "updatedOn": "2026-12-21T03:59:16.0082193+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26jcks-3",
-            "text": "To av de tre personene blir pågrepet og kjørt inn til arrest. Sak opprettes.",
-            "createdOn": "2026-12-21T04:01:46.4605205+00:00",
-            "updatedOn": "2026-12-21T04:01:46.4605205+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26t4kk",
-        "district": "Vest Politidistrikt",
-        "districtId": 207,
-        "category": "Trafikk",
-        "municipality": "Ullensvang",
-        "area": "Røldal",
-        "createdOn": "2026-12-21T02:24:43.008244+00:00",
-        "updatedOn": "2026-12-21T04:07:25.7326412+00:00",
-        "lastMessageOn": "2026-12-21T03:46:26.7674396+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26t4kk-0",
-            "text": "Kl 0304 meldt om trafikkulykke på E134 Haukelivegen ved Austmannalia. Det er en lastebil som har kjørt delvis utfor veien og ikke mulig å komme forbi. Det er ikke meldt om personskade. Nødetatene rykker ut til stedet.",
-            "createdOn": "2026-12-21T02:24:43.0080465+00:00",
-            "updatedOn": "2026-12-21T02:24:43.055619+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26t4kk-1",
-            "text": "Politiet er fremme på stedet. Veien er stengt og det vil den bli i lang tid da det er krevende å få ryddet veien. Tungbilberger er varslet og på vei. Det er ingen personer som er skadet.",
-            "createdOn": "2026-12-21T03:08:16.996966+00:00",
-            "updatedOn": "2026-12-21T03:08:16.996966+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26t4kk-4",
-            "text": "Bilberger er fremme på stedet og opprydning startet. Fører uskadd og ingen skade på 3.manns eiendom. Politiet oppretter ikke sak og har avsluttet på stedet.",
-            "createdOn": "2026-12-21T03:46:26.7674396+00:00",
-            "updatedOn": "2026-12-21T03:46:26.7674396+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "2647k5",
-        "district": "Agder Politidistrikt",
-        "districtId": 205,
-        "category": "Ro og orden",
-        "municipality": "Arendal",
-        "area": "Sentrum",
-        "createdOn": "2026-12-21T02:44:24.1336654+00:00",
-        "updatedOn": "2026-12-21T02:44:26.0013741+00:00",
-        "lastMessageOn": "2026-12-21T02:44:24.1334663+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "2647k5-0",
-            "text": "Kl 03:03 Melding fra et serveringssted om en person som slåss med de ansatte. Politiet dro til stedet og tok kontroll på en mann i 20 årene. Han hadde skallet til en ansatt på stedet. Han ble kjørt arrest. Anmeldes for kroppskrenkelse og forulemping av politiet. Fornærmede som ble skallet til, ble truffet i munnpartiet og oppsøker helse selv, ved behov.",
-            "createdOn": "2026-12-21T02:44:24.1334663+00:00",
-            "updatedOn": "2026-12-21T02:44:24.1791544+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
+    {
+      "title": "Dette er nominasjonene til Idrettsgallaen 2027",
+      "link": "https://www.vg.no/sport/i/6PkdPz/dette-er-nominasjonene-til-idrettsgallaen-2027?utm_medium=rss",
+      "pubDate": "Tue, 22 Dec 2026 12:40:22 GMT"
+    },
+    {
+      "title": "Gammel høvding klar til å gå til topps",
+      "link": "https://www.vg.no/nyheter/i/yz7XlK/gammel-hoevding-klar-til-aa-gaa-til-topps?utm_medium=rss",
+      "pubDate": "Tue, 22 Dec 2026 12:26:10 GMT"
+    },
     {
       "title": "Mammablogger Ruby Franke slipper ikke ut",
       "link": "https://www.vg.no/rampelys/i/dJmakJ/mammablogger-ruby-franke-slipper-ikke-ut?utm_medium=rss",
@@ -3483,16 +3466,6 @@
       "title": "Journalist døde i fengsel i Aserbajdsjan",
       "link": "https://www.vg.no/nyheter/i/AR3WOx/journalist-doede-i-fengsel-i-aserbajdsjan?utm_medium=rss",
       "pubDate": "Tue, 22 Dec 2026 03:54:10 GMT"
-    },
-    {
-      "title": "Kvinne ville drepe kona – ble dømt til døden",
-      "link": "https://www.vg.no/nyheter/i/2v3XwG/doemt-til-doeden-for-bestillingsdrap-paa-kona?utm_medium=rss",
-      "pubDate": "Tue, 22 Dec 2026 03:01:00 GMT"
-    },
-    {
-      "title": "Kjendispastor var utro: – Jeg løy til Gud",
-      "link": "https://www.vg.no/rampelys/i/AR3q0z/kjendispastor-carl-lentz-var-utro-jeg-loey-til-gud?utm_medium=rss",
-      "pubDate": "Tue, 22 Dec 2026 02:25:57 GMT"
     }
   ],
   "guardian": [
@@ -3572,6 +3545,11 @@
       "pubDate": "Fri, 18 Dec 2026 17:58:54 GMT"
     },
     {
+      "title": "Tribunal overturns order for Mark Latham to pay Sydney MP Alex Greenwich $100,000",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/22/mark-latham-not-pay-sydney-mp-alex-greenwich-100000-tribunal-ntwnfb",
+      "pubDate": "Tue, 22 Dec 2026 11:29:52 GMT"
+    },
+    {
       "title": "Emergency bushfire warning near Ballarat as fire flares again on Flinders Island and bushwalkers rescued",
       "link": "https://www.theguardian.com/australia-news/2026/dec/22/australia-weather-fire-ban-summer-heatwave-bushfires",
       "pubDate": "Tue, 22 Dec 2026 10:19:12 GMT"
@@ -3590,25 +3568,20 @@
       "title": "One Nation tells members of $16m war chest ahead of next federal election",
       "link": "https://www.theguardian.com/australia-news/2026/dec/22/one-nation-16m-war-chest-federal-election-report-ntwnfb",
       "pubDate": "Tue, 22 Dec 2026 04:54:35 GMT"
-    },
-    {
-      "title": "NSW politicians ‘routinely exaggerate’ youth crime for political gain, damning cross-party report finds",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/22/nsw-chris-minns-youth-crime-bail-laws-justice-reforms-inquiry-political-media-ntwnfb",
-      "pubDate": "Tue, 22 Dec 2026 04:20:53 GMT"
     }
   ],
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-22T12:00:39.826561+00:00"
+      "updated": "2026-12-22T12:57:26.355027+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-22T12:00:40.262479+00:00"
+      "updated": "2026-12-22T12:57:26.977252+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-22T12:00:40.376668+00:00"
+      "updated": "2026-12-22T12:57:27.008563+00:00"
     }
   }
 }
