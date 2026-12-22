@@ -2,123 +2,32 @@
   "police": {
     "messageThreads": [
       {
-        "id": "26r85v",
+        "id": "262c5f",
         "district": "Sør-Vest Politidistrikt",
         "districtId": 206,
-        "category": "Trafikk",
+        "category": "Savnet",
         "municipality": "Stavanger",
         "area": "",
-        "createdOn": "2026-12-22T19:58:19.073734+00:00",
-        "updatedOn": "2026-12-22T20:26:28.5648613+00:00",
-        "lastMessageOn": "2026-12-22T20:26:28.5648613+00:00",
+        "createdOn": "2026-12-22T20:51:18.6990958+00:00",
+        "updatedOn": "2026-12-22T20:51:51.2699746+00:00",
+        "lastMessageOn": "2026-12-22T20:51:51.2699746+00:00",
         "isActive": true,
         "messages": [
           {
-            "id": "26r85v-0",
-            "text": "Melding om trafikkulykke på Solasplitten i nærheten av Motorveien.To biler er invovert.\nVegen er stengt fra avkjørselen Motorveien i retning Solasplitten.\nPoliti og brann er nettopp kommet fram til stedet.",
-            "createdOn": "2026-12-22T19:58:19.0735318+00:00",
-            "updatedOn": "2026-12-22T19:58:19.123358+00:00",
+            "id": "262c5f-0",
+            "text": "Politiet leter etter en mann som er savnet fra et sykehjem i Stavanger sentrum. Han har vært savnet siden 1800-tiden.\nHan er ca 180 cm høy og er trolig iført sixpence, mørk jakke og dongeribukser. \nHan liker å gå og kan ha kommet langt siden han forlot sykehjemmet.\nHvis du ser ham gående i langs veien ta kontakt med politiet med 02800.",
+            "createdOn": "2026-12-22T20:51:18.6955216+00:00",
+            "updatedOn": "2026-12-22T20:51:18.7462723+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
           },
           {
-            "id": "26r85v-1",
-            "text": "To personer blir undersøkt av ambulansepersonell på stedet.",
-            "createdOn": "2026-12-22T19:58:52.9457739+00:00",
-            "updatedOn": "2026-12-22T19:58:52.9457739+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26r85v-2",
-            "text": "Det er avkjørselen nordgående retning på Motorveien mot Solasplitten og påkjørsel mot Stavanger på Solasplitten som er stengt.",
-            "createdOn": "2026-12-22T20:11:23.6500214+00:00",
-            "updatedOn": "2026-12-22T20:11:23.6500214+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26r85v-3",
-            "text": "Det var to personer involvert i treafikkuhellt. Begge to er tatt med av ambulanse for en grundigere sjekk på sykehuset.",
-            "createdOn": "2026-12-22T20:26:28.5648613+00:00",
-            "updatedOn": "2026-12-22T20:26:28.5648613+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26hc8f",
-        "district": "Innlandet Politidistrikt",
-        "districtId": 203,
-        "category": "Trafikk",
-        "municipality": "Åmot",
-        "area": "Rv 3 Opphus",
-        "createdOn": "2026-12-22T18:55:16.1348611+00:00",
-        "updatedOn": "2026-12-22T20:22:56.8069968+00:00",
-        "lastMessageOn": "2026-12-22T20:22:56.8069968+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26hc8f-0",
-            "text": "Nødetatene er på RV 3 litt nord for Opphus etter melding om trafikkulykke. Det skal være snakk om en påkjørsel bakfra. Det skal være to biler og seks personer involvert. Det er ikke meldt om alvorlig personskade. Det må påregnes redusert fremkommelighet på stedet en liten stund fremover.",
-            "createdOn": "2026-12-22T18:55:16.1346674+00:00",
-            "updatedOn": "2026-12-22T18:57:11.7028184+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Edited"
-          },
-          {
-            "id": "26hc8f-1",
-            "text": "Uhellet har trolig skjedd i forbindelse med en oppbremsing på grunn av veiarbeid. De involverte er undersøkt av ambulanse på stedet, og ingen trenger videre oppfølging i dag. Trafikken dirigeres vekselvis forbi i påvente av berging. Det er våt, bar veg på stedet.",
-            "createdOn": "2026-12-22T19:20:16.7524508+00:00",
-            "updatedOn": "2026-12-22T19:20:16.7524508+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26hc8f-2",
-            "text": "Bilene er berget og vegen åpnes for fri ferdsel. Politiet oppretter sak på forholdet.",
-            "createdOn": "2026-12-22T20:22:56.8069968+00:00",
-            "updatedOn": "2026-12-22T20:22:56.8069968+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26n60k",
-        "district": "Øst Politidistrikt",
-        "districtId": 202,
-        "category": "Trafikk",
-        "municipality": "Lillestrøm",
-        "area": "E6 Hvam",
-        "createdOn": "2026-12-22T19:35:11.1215805+00:00",
-        "updatedOn": "2026-12-22T19:39:24.2981182+00:00",
-        "lastMessageOn": "2026-12-22T19:39:24.2981182+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26n60k-0",
-            "text": "Nødetatene rykker ut til E6 nord for Hvamkrysset etter melding om trafikkulykke i nordgående felt.",
-            "createdOn": "2026-12-22T19:35:11.1213348+00:00",
-            "updatedOn": "2026-12-22T19:38:57.2747145+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Edited"
-          },
-          {
-            "id": "26n60k-2",
-            "text": "Nødetatene er fremme på stedet. Ingen åpenbare personskader.",
-            "createdOn": "2026-12-22T19:39:24.2981182+00:00",
-            "updatedOn": "2026-12-22T19:39:24.2981182+00:00",
-            "hasImage": false,
+            "id": "262c5f-1",
+            "text": "Bilde av savnet mann.",
+            "createdOn": "2026-12-22T20:51:51.2699746+00:00",
+            "updatedOn": "2026-12-22T20:51:51.2699746+00:00",
+            "hasImage": true,
             "previouslyIncludedImage": false,
             "type": "Published"
           }
@@ -223,6 +132,156 @@
             "text": "Patruljene på stedet melder at det er trafikale utfordringer på stedet. Bilberging er bestilt og er på vei. Det meldes om sterkt motlys på toppen av Oktstadbakken når man kjører Sørover.",
             "createdOn": "2026-12-22T10:55:04.4537802+00:00",
             "updatedOn": "2026-12-22T10:55:04.4537802+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26r85v",
+        "district": "Sør-Vest Politidistrikt",
+        "districtId": 206,
+        "category": "Trafikk",
+        "municipality": "Stavanger",
+        "area": "",
+        "createdOn": "2026-12-22T19:58:19.073734+00:00",
+        "updatedOn": "2026-12-22T21:18:45.7262887+00:00",
+        "lastMessageOn": "2026-12-22T21:18:17.5043233+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26r85v-0",
+            "text": "Melding om trafikkulykke på Solasplitten i nærheten av Motorveien.To biler er invovert.\nVegen er stengt fra avkjørselen Motorveien i retning Solasplitten.\nPoliti og brann er nettopp kommet fram til stedet.",
+            "createdOn": "2026-12-22T19:58:19.0735318+00:00",
+            "updatedOn": "2026-12-22T19:58:19.123358+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26r85v-1",
+            "text": "To personer blir undersøkt av ambulansepersonell på stedet.",
+            "createdOn": "2026-12-22T19:58:52.9457739+00:00",
+            "updatedOn": "2026-12-22T19:58:52.9457739+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26r85v-2",
+            "text": "Det er avkjørselen nordgående retning på Motorveien mot Solasplitten og påkjørsel mot Stavanger på Solasplitten som er stengt.",
+            "createdOn": "2026-12-22T20:11:23.6500214+00:00",
+            "updatedOn": "2026-12-22T20:11:23.6500214+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26r85v-3",
+            "text": "Det var to personer involvert i trafikkuhellet. Begge to er tatt med av ambulanse for en grundigere sjekk på sykehuset.",
+            "createdOn": "2026-12-22T20:26:28.5648613+00:00",
+            "updatedOn": "2026-12-22T21:18:34.895542+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Edited"
+          },
+          {
+            "id": "26r85v-4",
+            "text": "Begge biler tauet vekk. Vegen er åpen igjen.",
+            "createdOn": "2026-12-22T21:18:09.2105651+00:00",
+            "updatedOn": "2026-12-22T21:18:09.2105651+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26r85v-5",
+            "text": "Politiet oppretter sak.",
+            "createdOn": "2026-12-22T21:18:17.5043233+00:00",
+            "updatedOn": "2026-12-22T21:18:17.5043233+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26n60k",
+        "district": "Øst Politidistrikt",
+        "districtId": 202,
+        "category": "Trafikk",
+        "municipality": "Lillestrøm",
+        "area": "E6 Hvam",
+        "createdOn": "2026-12-22T19:35:11.1215805+00:00",
+        "updatedOn": "2026-12-22T20:58:10.9539243+00:00",
+        "lastMessageOn": "2026-12-22T20:57:59.7765246+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26n60k-0",
+            "text": "Nødetatene rykker ut til E6 nord for Hvamkrysset etter melding om trafikkulykke i nordgående felt.",
+            "createdOn": "2026-12-22T19:35:11.1213348+00:00",
+            "updatedOn": "2026-12-22T19:38:57.2747145+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Edited"
+          },
+          {
+            "id": "26n60k-2",
+            "text": "Nødetatene er fremme på stedet. Ingen åpenbare personskader.",
+            "createdOn": "2026-12-22T19:39:24.2981182+00:00",
+            "updatedOn": "2026-12-22T19:39:24.2981182+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26n60k-4",
+            "text": "Politiet er ferdig på stedet. Vi oppretter sak og har tatt beslag i førerkortet til fører av en lastebil som var involvert. Det pågår fortsatt opprydningsarbeid på stedet. Bilberger er på vei.",
+            "createdOn": "2026-12-22T20:57:59.7765246+00:00",
+            "updatedOn": "2026-12-22T20:57:59.7765246+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26hc8f",
+        "district": "Innlandet Politidistrikt",
+        "districtId": 203,
+        "category": "Trafikk",
+        "municipality": "Åmot",
+        "area": "Rv 3 Opphus",
+        "createdOn": "2026-12-22T18:55:16.1348611+00:00",
+        "updatedOn": "2026-12-22T21:05:50.4258842+00:00",
+        "lastMessageOn": "2026-12-22T20:22:56.8069968+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26hc8f-0",
+            "text": "Nødetatene er på RV 3 litt nord for Opphus etter melding om trafikkulykke. Det skal være snakk om en påkjørsel bakfra. Det skal være to biler og seks personer involvert. Det er ikke meldt om alvorlig personskade. Det må påregnes redusert fremkommelighet på stedet en liten stund fremover.",
+            "createdOn": "2026-12-22T18:55:16.1346674+00:00",
+            "updatedOn": "2026-12-22T18:57:11.7028184+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Edited"
+          },
+          {
+            "id": "26hc8f-1",
+            "text": "Uhellet har trolig skjedd i forbindelse med en oppbremsing på grunn av veiarbeid. De involverte er undersøkt av ambulanse på stedet, og ingen trenger videre oppfølging i dag. Trafikken dirigeres vekselvis forbi i påvente av berging. Det er våt, bar veg på stedet.",
+            "createdOn": "2026-12-22T19:20:16.7524508+00:00",
+            "updatedOn": "2026-12-22T19:20:16.7524508+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26hc8f-2",
+            "text": "Bilene er berget og vegen åpnes for fri ferdsel. Politiet oppretter sak på forholdet.",
+            "createdOn": "2026-12-22T20:22:56.8069968+00:00",
+            "updatedOn": "2026-12-22T20:22:56.8069968+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -3213,56 +3272,6 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "26zg5s",
-        "district": "Oslo Politidistrikt",
-        "districtId": 201,
-        "category": "Trafikk",
-        "municipality": "Asker",
-        "area": "E18 Ved Holmen",
-        "createdOn": "2026-12-21T15:19:48.9049257+00:00",
-        "updatedOn": "2026-12-21T16:38:22.8157356+00:00",
-        "lastMessageOn": "2026-12-21T16:23:26.1691351+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26zg5s-0",
-            "text": "E18 utgående/sørgående retning før avkjøring til Holmen: \n\nTrafikkulykke med flere kjøretøy involvert. Venstre kjørefelt sperret inntil videre. Ikke meldt om personskader.",
-            "createdOn": "2026-12-21T15:19:48.9047259+00:00",
-            "updatedOn": "2026-12-21T15:19:48.9508541+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26zg5s-1",
-            "text": "Vi jobber med å få bilene vekk fra veibanen, slik at alle kjørefelt kan åpnes. Ingen alvorlige personskader.",
-            "createdOn": "2026-12-21T15:32:10.1164952+00:00",
-            "updatedOn": "2026-12-21T15:32:10.1164952+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26zg5s-2",
-            "text": "Bilene er fjernet. Alle kjørefelt åpnet opp.",
-            "createdOn": "2026-12-21T15:34:57.5407364+00:00",
-            "updatedOn": "2026-12-21T15:34:57.5407364+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26zg5s-3",
-            "text": "Det har vært tre biler involvert. En av bilistene har status som mistenkt, og vi oppretter sak på forholdet.",
-            "createdOn": "2026-12-21T16:23:26.1691351+00:00",
-            "updatedOn": "2026-12-21T16:23:26.1691351+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
@@ -3474,15 +3483,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-22T20:49:12.095968+00:00"
+      "updated": "2026-12-22T21:22:53.559193+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-22T20:49:12.735563+00:00"
+      "updated": "2026-12-22T21:22:54.160822+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-22T20:49:12.778793+00:00"
+      "updated": "2026-12-22T21:22:54.244140+00:00"
     }
   }
 }
