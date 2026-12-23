@@ -7,10 +7,10 @@
         "districtId": 207,
         "category": "Trafikk",
         "municipality": "Ullensvang",
-        "area": "Vintertun",
+        "area": "E134  Vintertun",
         "createdOn": "2026-12-23T05:11:32.7825418+00:00",
-        "updatedOn": "2026-12-23T05:11:32.7825418+00:00",
-        "lastMessageOn": "2026-12-23T05:11:32.7821059+00:00",
+        "updatedOn": "2026-12-23T05:51:12.8219004+00:00",
+        "lastMessageOn": "2026-12-23T05:51:12.8219004+00:00",
         "isActive": true,
         "messages": [
           {
@@ -21,6 +21,15 @@
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
+          },
+          {
+            "id": "264v1v-1",
+            "text": "Samtlige nødetater er på stedet. Trailer lastet med fersk fisk. Kun fører i lastebilen. Ikke opplyst å være personskader så langt. En del skader på autovern. Entreprenør på veg til stedet. Bilberger rekvirert. Vegen p.t. stengt. Ukjent ankomsttid på bilberger",
+            "createdOn": "2026-12-23T05:51:12.8219004+00:00",
+            "updatedOn": "2026-12-23T05:56:02.0902579+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Edited"
           }
         ]
       },
@@ -173,6 +182,29 @@
             "text": "Patruljene på stedet melder at det er trafikale utfordringer på stedet. Bilberging er bestilt og er på vei. Det meldes om sterkt motlys på toppen av Oktstadbakken når man kjører Sørover.",
             "createdOn": "2026-12-22T10:55:04.4537802+00:00",
             "updatedOn": "2026-12-22T10:55:04.4537802+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26hz0f",
+        "district": "Oslo Politidistrikt",
+        "districtId": 201,
+        "category": "Innbrudd",
+        "municipality": "Asker",
+        "area": "Billingstad",
+        "createdOn": "2026-12-23T05:26:50.4764843+00:00",
+        "updatedOn": "2026-12-23T05:28:22.8621791+00:00",
+        "lastMessageOn": "2026-12-23T05:26:50.4759563+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26hz0f-0",
+            "text": "Politiet har kontroll på to personer som mistenkes for å ha brutt seg inn i flere biler utenfor en bilforretning på Billingstad. Den ene mistenkes også for å ha kommet kjørende til stede uten gyldig førerkort. De to blir pågrepet. Vi oppretter sak.",
+            "createdOn": "2026-12-23T05:26:50.4759563+00:00",
+            "updatedOn": "2026-12-23T05:26:50.5348957+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -3105,34 +3137,21 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "26p30d",
-        "district": "Agder Politidistrikt",
-        "districtId": 205,
-        "category": "Voldshendelse",
-        "municipality": "Grimstad",
-        "area": "",
-        "createdOn": "2026-12-21T19:27:47.4424739+00:00",
-        "updatedOn": "2026-12-21T19:27:49.9190983+00:00",
-        "lastMessageOn": "2026-12-21T19:27:47.4422752+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26p30d-0",
-            "text": "Kl 18.01: melding fra en person som sier at han og en til person er ranet i området Odden senteret. Flere personer involvert, som løp fra stedet. Fornærmede, som begge er i tenårene,  ble utsatt for vold, men de fremstår uskadet. Politiet har kontroll på involverte parter.  To menn i 20-årene og en jente i tenårene er pågrepet.",
-            "createdOn": "2026-12-21T19:27:47.4422752+00:00",
-            "updatedOn": "2026-12-21T19:27:47.557651+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
+    {
+      "title": "Bygdefolk mest fornøyd med kommune-helse",
+      "link": "https://www.vg.no/helse/i/xJPKjp/innbyggerundersoekelsen-folk-fra-bygda-mest-fornoeyd-med-kommunenes-helse-og-omsorg?utm_medium=rss",
+      "pubDate": "Wed, 23 Dec 2026 05:50:13 GMT"
+    },
+    {
+      "title": "Onsdag 23. desember: Dette har skjedd i natt",
+      "link": "https://www.vg.no/nyheter/i/qORr5e/nattens-viktigste-nyheter?utm_medium=rss",
+      "pubDate": "Wed, 23 Dec 2026 05:29:41 GMT"
+    },
     {
       "title": "Svenskene reagerer på Kollen-grep: – Fysj",
       "link": "https://www.vg.no/sport/i/Oy32q1/svenskene-reagerer-paa-holmenkollen-grep-trist?utm_medium=rss",
@@ -3222,16 +3241,6 @@
       "title": "Barnehagestreiken: NHO Geneo kaller fagforeningene inn til samtaler i romjulen",
       "link": "https://www.vg.no/nyheter/i/kM3Pn6/barnehagestreiken-nho-geneo-kaller-fagforeningene-inn-til-samtaler-i-romjulen?utm_medium=rss",
       "pubDate": "Tue, 22 Dec 2026 15:03:54 GMT"
-    },
-    {
-      "title": "Xbox hadde omfattende trøbbel",
-      "link": "https://www.vg.no/nyheter/i/2v3w7q/store-problemer-med-xbox-live?utm_medium=rss",
-      "pubDate": "Tue, 22 Dec 2026 14:50:32 GMT"
-    },
-    {
-      "title": "Risikerer fem år i russisk fengsel: – Nervene mine er på bristepunktet",
-      "link": "https://www.vg.no/nyheter/i/53nkyE/trodde-han-skulle-faa-bot-risikerer-fem-aar-i-russisk-fengsel?utm_medium=rss",
-      "pubDate": "Tue, 22 Dec 2026 14:09:50 GMT"
     }
   ],
   "guardian": [
@@ -3286,6 +3295,11 @@
       "pubDate": "Mon, 21 Dec 2026 16:32:03 GMT"
     },
     {
+      "title": "North Korea accuses Japan of escalating tensions with ‘reckless’ military buildup",
+      "link": "https://www.theguardian.com/world/2026/dec/23/north-korea-denounces-japan-security-strategy",
+      "pubDate": "Wed, 23 Dec 2026 05:12:59 GMT"
+    },
+    {
       "title": "Burnham urged to act after jailed Hong Kong media tycoon reportedly taken to hospital",
       "link": "https://www.theguardian.com/world/2026/dec/22/andy-burnham-urged-to-act-jimmy-lai-hong-kong-media-tycoon-hospital",
       "pubDate": "Tue, 22 Dec 2026 14:11:48 GMT"
@@ -3306,9 +3320,9 @@
       "pubDate": "Mon, 21 Dec 2026 00:19:42 GMT"
     },
     {
-      "title": "Trump tells South Korean president US troops will be pulled unless trade deficit reduced",
-      "link": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced",
-      "pubDate": "Sat, 19 Dec 2026 01:17:07 GMT"
+      "title": "After the heatwave come the storms: Sydney braces for damaging winds and heavy rainfall",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/23/australia-heatwave-cool-change-christmas-day-weather",
+      "pubDate": "Wed, 23 Dec 2026 05:14:09 GMT"
     },
     {
       "title": "Australian government bodies shut down online services over Christmas break amid cyber-attack crisis",
@@ -3326,11 +3340,6 @@
       "pubDate": "Tue, 22 Dec 2026 23:00:15 GMT"
     },
     {
-      "title": "Cool change brings relief to firefighters as Australia’s Christmas Day weather forecast comes into focus",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/23/australia-heatwave-cool-change-christmas-day-weather",
-      "pubDate": "Tue, 22 Dec 2026 22:52:59 GMT"
-    },
-    {
       "title": "Emergency bushfire warning near Ballarat as bushwalkers rescued from Tasman national park",
       "link": "https://www.theguardian.com/australia-news/2026/dec/22/australia-weather-fire-ban-summer-heatwave-bushfires",
       "pubDate": "Tue, 22 Dec 2026 15:19:34 GMT"
@@ -3339,15 +3348,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-23T05:13:04.324282+00:00"
+      "updated": "2026-12-23T06:05:49.102809+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-23T05:13:04.842272+00:00"
+      "updated": "2026-12-23T06:05:49.620393+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-23T05:13:04.903381+00:00"
+      "updated": "2026-12-23T06:05:49.721011+00:00"
     }
   }
 }
