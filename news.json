@@ -2,6 +2,38 @@
   "police": {
     "messageThreads": [
       {
+        "id": "26xmfg",
+        "district": "Møre og Romsdal Politidistrikt",
+        "districtId": 208,
+        "category": "Brann",
+        "municipality": "Ålesund",
+        "area": "",
+        "createdOn": "2026-12-23T22:26:07.7961153+00:00",
+        "updatedOn": "2026-12-23T22:37:27.7147634+00:00",
+        "lastMessageOn": "2026-12-23T22:37:27.7147634+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26xmfg-0",
+            "text": "Nødetatene rykker ut til Borgundvegen etter melding om brann.  Det skal brenne i en søppelbøtte på stedet.  Oppdateres.",
+            "createdOn": "2026-12-23T22:26:07.7958616+00:00",
+            "updatedOn": "2026-12-23T22:26:07.8407826+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26xmfg-1",
+            "text": "Nødetatene er fremme på stedet. Brannen er slukket. Det har brent i to søppeldunker.  En person skal ha fått i seg litt røyk.",
+            "createdOn": "2026-12-23T22:37:27.7147634+00:00",
+            "updatedOn": "2026-12-23T22:37:27.7147634+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "265df8",
         "district": "Finnmark Politidistrikt",
         "districtId": 212,
@@ -3303,38 +3335,6 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "2653c6",
-        "district": "Oslo Politidistrikt",
-        "districtId": 201,
-        "category": "Brann",
-        "municipality": "Asker",
-        "area": "Asker Sentrum",
-        "createdOn": "2026-12-22T15:39:17.6310153+00:00",
-        "updatedOn": "2026-12-22T16:32:32.7748553+00:00",
-        "lastMessageOn": "2026-12-22T15:45:38.8712153+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "2653c6-0",
-            "text": "Nødetatene er på vei til et garasjeanlegg hvor det er meldt om røyk.",
-            "createdOn": "2026-12-22T15:39:17.6308236+00:00",
-            "updatedOn": "2026-12-22T15:39:17.6801342+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "2653c6-2",
-            "text": "Brannvesenet er på stedet og røyken kommer fra kutting av betong. Ingen dramatikk men blir litt trafikale problemer en liten stund.",
-            "createdOn": "2026-12-22T15:45:38.8712153+00:00",
-            "updatedOn": "2026-12-22T15:45:38.8712153+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
@@ -3518,6 +3518,11 @@
       "pubDate": "Tue, 22 Dec 2026 13:13:07 GMT"
     },
     {
+      "title": "Sydney on track for coolest Christmas in more than a decade as heatwave gives way to severe storms",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/24/australia-christmas-day-weather-forecast-sydney-storms-tasmania-bushfire",
+      "pubDate": "Wed, 23 Dec 2026 22:12:05 GMT"
+    },
+    {
       "title": "The number of Australians on jobseeker payments long term is at a 10-year high. Tracey is one of them",
       "link": "https://www.theguardian.com/australia-news/2026/dec/24/australians-on-jobseeker-long-term-anglicare",
       "pubDate": "Wed, 23 Dec 2026 14:00:38 GMT"
@@ -3536,25 +3541,20 @@
       "title": "Australian government bodies shut down online services over Christmas break amid cyber-attack crisis",
       "link": "https://www.theguardian.com/australia-news/2026/dec/23/several-government-bodies-shut-down-online-services-over-christmas-break-amid-australias-cyber-attack-crisis",
       "pubDate": "Wed, 23 Dec 2026 04:42:33 GMT"
-    },
-    {
-      "title": "Jess Wilson fails in bid to pass protest laws ahead of Invasion Day rally as Victorian Greens, Labor and One Nation join forces",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/23/jess-wilson-protest-laws-invasion-day-rally-as-greens-labor-one-nation-join-forces-ntwnfb",
-      "pubDate": "Wed, 23 Dec 2026 02:50:06 GMT"
     }
   ],
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-23T22:15:19.625548+00:00"
+      "updated": "2026-12-23T22:57:26.472492+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-23T22:15:20.101304+00:00"
+      "updated": "2026-12-23T22:57:27.346403+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-23T22:15:20.142076+00:00"
+      "updated": "2026-12-23T22:57:27.409827+00:00"
     }
   }
 }
