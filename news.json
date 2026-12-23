@@ -2,22 +2,22 @@
   "police": {
     "messageThreads": [
       {
-        "id": "26sq17",
-        "district": "Sør-Øst Politidistrikt",
-        "districtId": 204,
+        "id": "264v1v",
+        "district": "Vest Politidistrikt",
+        "districtId": 207,
         "category": "Trafikk",
-        "municipality": "Sandefjord",
-        "area": "",
-        "createdOn": "2026-12-23T03:39:38.6976375+00:00",
-        "updatedOn": "2026-12-23T03:39:38.6976375+00:00",
-        "lastMessageOn": "2026-12-23T03:39:38.6971314+00:00",
+        "municipality": "Ullensvang",
+        "area": "Vintertun",
+        "createdOn": "2026-12-23T05:11:32.7825418+00:00",
+        "updatedOn": "2026-12-23T05:11:32.7825418+00:00",
+        "lastMessageOn": "2026-12-23T05:11:32.7821059+00:00",
         "isActive": true,
         "messages": [
           {
-            "id": "26sq17-0",
-            "text": "03:06 Patrulje meldte noen løp fra en bil de skulle kontrollere ved Tempokrysset. Politiet søkte etter personene uten hell. Det viste seg at bilen var påsatt stjålne skilt. Bilen ble avskiltet og inntauet. Sak opprettes.",
-            "createdOn": "2026-12-23T03:39:38.6971314+00:00",
-            "updatedOn": "2026-12-23T03:39:38.7439085+00:00",
+            "id": "264v1v-0",
+            "text": "kl 0600: nødetatene rykker ut til trafikkuhell. Trailer har veltet og ligger delvis på siden. Sjåfør er våken og kommet ut av kjøretøyet. Opplyst glatt på stedet.",
+            "createdOn": "2026-12-23T05:11:32.7821059+00:00",
+            "updatedOn": "2026-12-23T05:11:32.8381454+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -32,8 +32,8 @@
         "municipality": "Sarpsborg",
         "area": "Borgenhaugen",
         "createdOn": "2026-12-23T01:58:25.7711977+00:00",
-        "updatedOn": "2026-12-23T02:19:15.7746999+00:00",
-        "lastMessageOn": "2026-12-23T02:19:15.7746999+00:00",
+        "updatedOn": "2026-12-23T04:23:15.8455276+00:00",
+        "lastMessageOn": "2026-12-23T04:23:15.8455276+00:00",
         "isActive": true,
         "messages": [
           {
@@ -59,6 +59,15 @@
             "text": "Grunnet mye røyk er det ønskelig at beboere i området holder dører og vinduer lukket.",
             "createdOn": "2026-12-23T02:19:15.7746999+00:00",
             "updatedOn": "2026-12-23T02:19:15.7746999+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26pd2f-3",
+            "text": "Brannvesenet har nå kontroll på brannen. Det vil pågå etterslukking i lengre tid. Boligen er å anse som totalskadet.",
+            "createdOn": "2026-12-23T04:23:15.8455276+00:00",
+            "updatedOn": "2026-12-23T04:23:15.8455276+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -164,6 +173,29 @@
             "text": "Patruljene på stedet melder at det er trafikale utfordringer på stedet. Bilberging er bestilt og er på vei. Det meldes om sterkt motlys på toppen av Oktstadbakken når man kjører Sørover.",
             "createdOn": "2026-12-22T10:55:04.4537802+00:00",
             "updatedOn": "2026-12-22T10:55:04.4537802+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26sq17",
+        "district": "Sør-Øst Politidistrikt",
+        "districtId": 204,
+        "category": "Trafikk",
+        "municipality": "Sandefjord",
+        "area": "",
+        "createdOn": "2026-12-23T03:39:38.6976375+00:00",
+        "updatedOn": "2026-12-23T04:55:51.8322862+00:00",
+        "lastMessageOn": "2026-12-23T03:39:38.6971314+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26sq17-0",
+            "text": "03:06 Patrulje meldte noen løp fra en bil de skulle kontrollere ved Tempokrysset. Politiet søkte etter personene uten hell. Det viste seg at bilen var påsatt stjålne skilt. Bilen ble avskiltet og inntauet. Sak opprettes.",
+            "createdOn": "2026-12-23T03:39:38.6971314+00:00",
+            "updatedOn": "2026-12-23T03:39:38.7439085+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -3096,43 +3128,16 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "267q1v",
-        "district": "Trøndelag Politidistrikt",
-        "districtId": 209,
-        "category": "Ro og orden",
-        "municipality": "Trondheim",
-        "area": "Sentrum",
-        "createdOn": "2026-12-21T18:40:24.8364032+00:00",
-        "updatedOn": "2026-12-21T21:34:24.4491481+00:00",
-        "lastMessageOn": "2026-12-21T19:16:22.5070539+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "267q1v-0",
-            "text": "Politiet har kontroll på to personer etter melding om mulig vold ved et utested.",
-            "createdOn": "2026-12-21T18:40:24.836149+00:00",
-            "updatedOn": "2026-12-21T18:40:24.8833421+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "267q1v-1",
-            "text": "En mann blir kjørt i arrest etter hendelsen. Han mistenkes for å ha utøvd vold mot en dame. Damen er ikke alvorlig skadd.",
-            "createdOn": "2026-12-21T19:16:22.5070539+00:00",
-            "updatedOn": "2026-12-21T19:16:22.5070539+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
+    {
+      "title": "Svenskene reagerer på Kollen-grep: – Fysj",
+      "link": "https://www.vg.no/sport/i/Oy32q1/svenskene-reagerer-paa-holmenkollen-grep-trist?utm_medium=rss",
+      "pubDate": "Wed, 23 Dec 2026 04:34:04 GMT"
+    },
     {
       "title": "Hus overtent i Sarpsborg",
       "link": "https://www.vg.no/nyheter/i/Oy32Ow/hus-overtent-i-sarpsborg?utm_medium=rss",
@@ -3147,11 +3152,6 @@
       "title": "Tog sporet av i Tokyo",
       "link": "https://www.vg.no/nyheter/i/lMzW29/tog-sporet-av-i-tokyo?utm_medium=rss",
       "pubDate": "Wed, 23 Dec 2026 02:25:03 GMT"
-    },
-    {
-      "title": "Clint Eastwood (96) er død: – Holdt aldri noe tilbake",
-      "link": "https://www.vg.no/rampelys/i/R1y2eO/clint-eastwood-er-doed?utm_medium=rss",
-      "pubDate": "Wed, 23 Dec 2026 01:54:06 GMT"
     },
     {
       "title": "Urvashi (24) funnet død: – Livene våre har stoppet",
@@ -3313,7 +3313,7 @@
     {
       "title": "Australian government bodies shut down online services over Christmas break amid cyber-attack crisis",
       "link": "https://www.theguardian.com/australia-news/2026/dec/23/several-government-bodies-shut-down-online-services-over-christmas-break-amid-australias-cyber-attack-crisis",
-      "pubDate": "Wed, 23 Dec 2026 03:48:04 GMT"
+      "pubDate": "Wed, 23 Dec 2026 04:42:33 GMT"
     },
     {
       "title": "Jess Wilson fails in bid to pass protest laws ahead of Invasion Day rally as Victorian Greens, Labor and One Nation join forces",
@@ -3339,15 +3339,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-23T04:17:46.034109+00:00"
+      "updated": "2026-12-23T05:13:04.324282+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-23T04:17:46.502605+00:00"
+      "updated": "2026-12-23T05:13:04.842272+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-23T04:17:46.577595+00:00"
+      "updated": "2026-12-23T05:13:04.903381+00:00"
     }
   }
 }
