@@ -2,6 +2,47 @@
   "police": {
     "messageThreads": [
       {
+        "id": "26pd2f",
+        "district": "Øst Politidistrikt",
+        "districtId": 202,
+        "category": "Brann",
+        "municipality": "Sarpsborg",
+        "area": "Borgenhaugen",
+        "createdOn": "2026-12-23T01:58:25.7711977+00:00",
+        "updatedOn": "2026-12-23T02:19:15.7746999+00:00",
+        "lastMessageOn": "2026-12-23T02:19:15.7746999+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26pd2f-0",
+            "text": "Meldt om brann i en enebolig. Beboer er evakuert ut av huset sammen med 2 stk hunder.  Nødetatene jobber på stedet.",
+            "createdOn": "2026-12-23T01:58:25.7539945+00:00",
+            "updatedOn": "2026-12-23T01:58:25.952737+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26pd2f-1",
+            "text": "Huset er overtent, slukkearbeid pågår.",
+            "createdOn": "2026-12-23T02:08:09.1098643+00:00",
+            "updatedOn": "2026-12-23T02:08:09.1098643+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26pd2f-2",
+            "text": "Grunnet mye røyk er det ønskelig at beboere i området holder dører og vinduer lukket.",
+            "createdOn": "2026-12-23T02:19:15.7746999+00:00",
+            "updatedOn": "2026-12-23T02:19:15.7746999+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "2699gd",
         "district": "Trøndelag Politidistrikt",
         "districtId": 209,
@@ -100,6 +141,38 @@
             "text": "Patruljene på stedet melder at det er trafikale utfordringer på stedet. Bilberging er bestilt og er på vei. Det meldes om sterkt motlys på toppen av Oktstadbakken når man kjører Sørover.",
             "createdOn": "2026-12-22T10:55:04.4537802+00:00",
             "updatedOn": "2026-12-22T10:55:04.4537802+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26b92v",
+        "district": "Sør-Øst Politidistrikt",
+        "districtId": 204,
+        "category": "Ro og orden",
+        "municipality": "Sandefjord",
+        "area": "Brygga",
+        "createdOn": "2026-12-23T01:37:05.1095112+00:00",
+        "updatedOn": "2026-12-23T01:40:07.3872894+00:00",
+        "lastMessageOn": "2026-12-23T01:40:02.7972001+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26b92v-0",
+            "text": "01:55 Politiet er på stedet etter melding om slagsmål. En mann i 20-åra har muligens knekt nese og kjøres legevakt for videre undersøkelser. En annen mann i 20-åra har fått status som mistenkt.  Politiet har tatt i mot vitneforklaringer og sak opprettes.",
+            "createdOn": "2026-12-23T01:37:05.0837892+00:00",
+            "updatedOn": "2026-12-23T01:37:05.2877309+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26b92v-1",
+            "text": "Mistenkte er besluttet pågrepet og kjøres arrest.",
+            "createdOn": "2026-12-23T01:40:02.7972001+00:00",
+            "updatedOn": "2026-12-23T01:40:02.7972001+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -3091,75 +3164,16 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "26mt1l",
-        "district": "Møre og Romsdal Politidistrikt",
-        "districtId": 208,
-        "category": "Trafikk",
-        "municipality": "Smøla",
-        "area": "",
-        "createdOn": "2026-12-21T18:51:06.4791061+00:00",
-        "updatedOn": "2026-12-21T18:51:15.1515014+00:00",
-        "lastMessageOn": "2026-12-21T18:51:06.4788983+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26mt1l-0",
-            "text": "En person blir anmeldt for kjøring i påvirket tilstand. Førerkort beslaglagt.",
-            "createdOn": "2026-12-21T18:51:06.4788983+00:00",
-            "updatedOn": "2026-12-21T18:51:06.5277684+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "265d25",
-        "district": "Nordland Politidistrikt",
-        "districtId": 210,
-        "category": "Trafikk",
-        "municipality": "Sortland",
-        "area": "Holand",
-        "createdOn": "2026-12-21T18:10:25.7283911+00:00",
-        "updatedOn": "2026-12-21T19:41:43.993189+00:00",
-        "lastMessageOn": "2026-12-21T18:47:54.8521947+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "265d25-0",
-            "text": "Melding om en bil som har kjørt i grøften. Vi rykker ut til stedet.",
-            "createdOn": "2026-12-21T18:10:25.7281932+00:00",
-            "updatedOn": "2026-12-21T18:10:26.2605884+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "265d25-1",
-            "text": "Vi er på stedet og undersøker hva som har skjedd.",
-            "createdOn": "2026-12-21T18:21:33.8970314+00:00",
-            "updatedOn": "2026-12-21T18:21:33.8970314+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "265d25-2",
-            "text": "Kun fører i bilen. Ingen personskade. Bilen blir berget nå.",
-            "createdOn": "2026-12-21T18:47:54.8521947+00:00",
-            "updatedOn": "2026-12-21T18:47:54.8521947+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
+    {
+      "title": "Clint Eastwood er død",
+      "link": "https://www.vg.no/rampelys/i/R1y2eO/clint-eastwood-er-doed?utm_medium=rss",
+      "pubDate": "Wed, 23 Dec 2026 01:54:06 GMT"
+    },
     {
       "title": "Urvashi (24) funnet død: – Livene våre har stoppet",
       "link": "https://www.vg.no/nyheter/i/Oy320V/urvashi-24-funnet-doed-livene-vaare-har-stoppet?utm_medium=rss",
@@ -3254,11 +3268,6 @@
       "title": "Sjekket ikke databasen – dømt til millionbot",
       "link": "https://www.vg.no/nyheter/i/z0rwQ4/hugstselskap-faar-millionbot-etter-oedelagte-hoensehaukreir?utm_medium=rss",
       "pubDate": "Tue, 22 Dec 2026 13:33:21 GMT"
-    },
-    {
-      "title": "Dette er nominasjonene til Idrettsgallaen 2027",
-      "link": "https://www.vg.no/sport/i/6PkdPz/dette-er-nominasjonene-til-idrettsgallaen-2027?utm_medium=rss",
-      "pubDate": "Tue, 22 Dec 2026 12:40:22 GMT"
     }
   ],
   "guardian": [
@@ -3338,6 +3347,11 @@
       "pubDate": "Sat, 19 Dec 2026 01:17:07 GMT"
     },
     {
+      "title": "Australian government bodies shut down online services over Christmas break amid cyber-attack crisis",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/23/several-government-bodies-shut-down-online-services-over-christmas-break-amid-australias-cyber-attack-crisis",
+      "pubDate": "Wed, 23 Dec 2026 02:12:44 GMT"
+    },
+    {
       "title": "‘A win for patients’: pregnancy loss medication could soon be listed on PBS, helping thousands of women",
       "link": "https://www.theguardian.com/australia-news/2026/dec/23/pregnancy-loss-miscarriage-drug-medication-ms2step-pbs-australia-health-subsidised",
       "pubDate": "Tue, 22 Dec 2026 23:00:15 GMT"
@@ -3356,25 +3370,20 @@
       "title": "Mobile alarms, security upgrades and de-escalation training: life for MPs after Helen Haines’ alleged attack",
       "link": "https://www.theguardian.com/australia-news/2026/dec/23/safety-for-politicians-parliament-helen-haines-alleged-attack-ntwnfb",
       "pubDate": "Tue, 22 Dec 2026 13:01:04 GMT"
-    },
-    {
-      "title": "Nearly one in 10 recently bought properties selling at a loss as Australia’s house price downturn hits",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/23/one-in-10-recently-bought-properties-selling-at-a-loss-as-housing-downturn-squeezes-new-owners",
-      "pubDate": "Tue, 22 Dec 2026 13:01:03 GMT"
     }
   ],
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-23T01:33:28.884314+00:00"
+      "updated": "2026-12-23T02:25:15.095563+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-23T01:33:29.468006+00:00"
+      "updated": "2026-12-23T02:25:16.134252+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-23T01:33:29.492897+00:00"
+      "updated": "2026-12-23T02:25:16.312271+00:00"
     }
   }
 }
