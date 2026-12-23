@@ -148,6 +148,61 @@
         ]
       },
       {
+        "id": "261j20",
+        "district": "Oslo Politidistrikt",
+        "districtId": 201,
+        "category": "Trafikk",
+        "municipality": "Oslo",
+        "area": "E6 Inngående Furuset",
+        "createdOn": "2026-12-23T02:30:55.8820294+00:00",
+        "updatedOn": "2026-12-23T02:58:22.3942462+00:00",
+        "lastMessageOn": "2026-12-23T02:53:09.7007831+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "261j20-0",
+            "text": "I forbindelse med arbeid på E6 har en bil har krasjet i en putebil fra entrepenør inngående ved Furuset. Det skal være utløste airbager i bilen men ikke meldt om personskade. En del materielle skader men trafikken flyter greit forbi. Redgo er på vei.",
+            "createdOn": "2026-12-23T02:30:55.881471+00:00",
+            "updatedOn": "2026-12-23T02:30:55.9286921+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "261j20-1",
+            "text": "To personer i den aktuelle bilen, ingen skadet men det blir opprettet sak på forholdet.",
+            "createdOn": "2026-12-23T02:53:09.7007831+00:00",
+            "updatedOn": "2026-12-23T02:53:09.7007831+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26fm1m",
+        "district": "Oslo Politidistrikt",
+        "districtId": 201,
+        "category": "Ro og orden",
+        "municipality": "Asker",
+        "area": "Sentrum",
+        "createdOn": "2026-12-23T02:37:09.7822971+00:00",
+        "updatedOn": "2026-12-23T02:37:12.0498867+00:00",
+        "lastMessageOn": "2026-12-23T02:37:09.7816746+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26fm1m-0",
+            "text": "I natt har det vært fest i Asker sentrum, utestedene har vært fulle og det har tidvis vært mange mennesker ute i bybildet. Politiet har vært til stede for å forebygge og har opplevd generelt god stemning og bra oppførsel. Vi vil benytte anledningen til å takke alle festdeltakere for samarbeidet og ønsker alle en god jul!",
+            "createdOn": "2026-12-23T02:37:09.7816746+00:00",
+            "updatedOn": "2026-12-23T02:37:09.8711875+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "26b92v",
         "district": "Sør-Øst Politidistrikt",
         "districtId": 204,
@@ -3073,104 +3128,28 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "26t92l",
-        "district": "Oslo Politidistrikt",
-        "districtId": 201,
-        "category": "Trafikk",
-        "municipality": "Oslo",
-        "area": "E18 Lysaker",
-        "createdOn": "2026-12-21T17:42:21.2018072+00:00",
-        "updatedOn": "2026-12-21T20:26:33.0520809+00:00",
-        "lastMessageOn": "2026-12-21T19:02:35.2601335+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26t92l-0",
-            "text": "E18 utgående ved Lysaker: \n\nFlere kjøretøy involvert i trafikkulykke. Det er meldt om personskader, men uavklart omfang. Ingen personer skal være fastklemt. Trafikken på E18 går i høyre og midtre felt. Høyre felt er sperret.",
-            "createdOn": "2026-12-21T17:42:21.2016037+00:00",
-            "updatedOn": "2026-12-21T17:42:21.2497686+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26t92l-2",
-            "text": "Det er snakk om to biler involvert, med totalt syv personer til sammen. Disse undersøkes av ambulansepersonell. \n\nHøyre  kjørefelt er fortsatt sperret. Vi jobber med å få oversikt over hendelsesforløp.",
-            "createdOn": "2026-12-21T18:00:24.5212732+00:00",
-            "updatedOn": "2026-12-21T18:51:56.1646065+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Edited"
-          },
-          {
-            "id": "26t92l-3",
-            "text": "Flere av de involverte personene er lettere til moderat skadet. En person karakteriseres som alvorlig skadet. De kjøres til legevakt/sykehus for videre oppfølging hos helsevesenet.",
-            "createdOn": "2026-12-21T18:54:02.5239984+00:00",
-            "updatedOn": "2026-12-21T19:35:30.3941411+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Edited"
-          },
-          {
-            "id": "26t92l-4",
-            "text": "Veien er ryddet, og alle kjørefelt er åpnet opp for trafikk. \n\nVi oppretter sak på forholdet.",
-            "createdOn": "2026-12-21T19:02:35.2601335+00:00",
-            "updatedOn": "2026-12-21T19:02:35.2601335+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26np4s",
-        "district": "Trøndelag Politidistrikt",
-        "districtId": 209,
-        "category": "Trafikk",
-        "municipality": "Nærøysund",
-        "area": "Horvereid",
-        "createdOn": "2026-12-21T15:54:20.9729589+00:00",
-        "updatedOn": "2026-12-21T18:58:29.257238+00:00",
-        "lastMessageOn": "2026-12-21T18:58:24.449356+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26np4s-0",
-            "text": "Politiet rykker ut til et trafikkuhell på Horvereid. To biler skal ha kollidert. Det er ikke meldt om personskade.",
-            "createdOn": "2026-12-21T15:54:20.9727713+00:00",
-            "updatedOn": "2026-12-21T15:54:21.0734372+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26np4s-1",
-            "text": "Den ene bilen har hatt henger. Hengeren har truffet den andre bilen i front. Uhellet skjedde i lav hastighet.",
-            "createdOn": "2026-12-21T16:40:16.5029737+00:00",
-            "updatedOn": "2026-12-21T16:40:16.5029737+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26np4s-2",
-            "text": "Fører av bilen med henger har fått førerkortet beslaglagt.",
-            "createdOn": "2026-12-21T18:58:24.449356+00:00",
-            "updatedOn": "2026-12-21T18:58:24.449356+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
     {
-      "title": "Clint Eastwood er død",
+      "title": "Hus overtent i Sarpsborg",
+      "link": "https://www.vg.no/nyheter/i/Oy32Ow/hus-overtent-i-sarpsborg?utm_medium=rss",
+      "pubDate": "Wed, 23 Dec 2026 03:13:56 GMT"
+    },
+    {
+      "title": "50 Cent benådet etter gamle narkotikadommer",
+      "link": "https://www.vg.no/rampelys/i/Xo621E/50-cent-benaadet-etter-gamle-narkotikadommer?utm_medium=rss",
+      "pubDate": "Wed, 23 Dec 2026 02:30:16 GMT"
+    },
+    {
+      "title": "Tog sporet av i Tokyo",
+      "link": "https://www.vg.no/nyheter/i/lMzW29/tog-sporet-av-i-tokyo?utm_medium=rss",
+      "pubDate": "Wed, 23 Dec 2026 02:25:03 GMT"
+    },
+    {
+      "title": "Clint Eastwood (96) er død: – Holdt aldri noe tilbake",
       "link": "https://www.vg.no/rampelys/i/R1y2eO/clint-eastwood-er-doed?utm_medium=rss",
       "pubDate": "Wed, 23 Dec 2026 01:54:06 GMT"
     },
@@ -3253,21 +3232,6 @@
       "title": "Risikerer fem år i russisk fengsel: – Nervene mine er på bristepunktet",
       "link": "https://www.vg.no/nyheter/i/53nkyE/trodde-han-skulle-faa-bot-risikerer-fem-aar-i-russisk-fengsel?utm_medium=rss",
       "pubDate": "Tue, 22 Dec 2026 14:09:50 GMT"
-    },
-    {
-      "title": "Tom Cleverley får eliteseriedebuten mot KFUM – slik blir Eliteserien i 2027",
-      "link": "https://www.vg.no/sport/i/Vx1rMV/tom-cleverley-faar-eliteseriedebuten-mot-kfum-slik-blir-eliteserien-i-2027?utm_medium=rss",
-      "pubDate": "Tue, 22 Dec 2026 14:03:01 GMT"
-    },
-    {
-      "title": "Harald (29) storspiller i Spania: – Må klype meg i armen",
-      "link": "https://www.vg.no/sport/i/lMzL3L/harald-frey-nordmannen-er-stjerne-i-spansk-basketball?utm_medium=rss",
-      "pubDate": "Tue, 22 Dec 2026 13:38:49 GMT"
-    },
-    {
-      "title": "Sjekket ikke databasen – dømt til millionbot",
-      "link": "https://www.vg.no/nyheter/i/z0rwQ4/hugstselskap-faar-millionbot-etter-oedelagte-hoensehaukreir?utm_medium=rss",
-      "pubDate": "Tue, 22 Dec 2026 13:33:21 GMT"
     }
   ],
   "guardian": [
@@ -3347,6 +3311,11 @@
       "pubDate": "Sat, 19 Dec 2026 01:17:07 GMT"
     },
     {
+      "title": "Jess Wilson fails in bid to pass protest laws ahead of Invasion Day rally as Victorian Greens, Labor and One Nation join forces",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/23/jess-wilson-protest-laws-invasion-day-rally-as-greens-labor-one-nation-join-forces-ntwnfb",
+      "pubDate": "Wed, 23 Dec 2026 02:50:06 GMT"
+    },
+    {
       "title": "Australian government bodies shut down online services over Christmas break amid cyber-attack crisis",
       "link": "https://www.theguardian.com/australia-news/2026/dec/23/several-government-bodies-shut-down-online-services-over-christmas-break-amid-australias-cyber-attack-crisis",
       "pubDate": "Wed, 23 Dec 2026 02:12:44 GMT"
@@ -3365,25 +3334,20 @@
       "title": "Emergency bushfire warning near Ballarat as bushwalkers rescued from Tasman national park",
       "link": "https://www.theguardian.com/australia-news/2026/dec/22/australia-weather-fire-ban-summer-heatwave-bushfires",
       "pubDate": "Tue, 22 Dec 2026 15:19:34 GMT"
-    },
-    {
-      "title": "Mobile alarms, security upgrades and de-escalation training: life for MPs after Helen Haines’ alleged attack",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/23/safety-for-politicians-parliament-helen-haines-alleged-attack-ntwnfb",
-      "pubDate": "Tue, 22 Dec 2026 13:01:04 GMT"
     }
   ],
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-23T02:25:15.095563+00:00"
+      "updated": "2026-12-23T03:22:05.351349+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-23T02:25:16.134252+00:00"
+      "updated": "2026-12-23T03:22:06.079240+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-23T02:25:16.312271+00:00"
+      "updated": "2026-12-23T03:22:06.298870+00:00"
     }
   }
 }
