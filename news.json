@@ -2,47 +2,6 @@
   "police": {
     "messageThreads": [
       {
-        "id": "262c5f",
-        "district": "Sør-Vest Politidistrikt",
-        "districtId": 206,
-        "category": "Savnet",
-        "municipality": "Stavanger",
-        "area": "",
-        "createdOn": "2026-12-22T20:51:18.6990958+00:00",
-        "updatedOn": "2026-12-22T21:52:21.1554092+00:00",
-        "lastMessageOn": "2026-12-22T21:52:21.1554092+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "262c5f-0",
-            "text": "Politiet leter etter en mann som er savnet fra et sykehjem i Stavanger sentrum. Han har vært savnet siden 1800-tiden.\nHan er ca 180 cm høy og er trolig iført sixpence, mørk jakke og dongeribukser. \nHan liker å gå og kan ha kommet langt siden han forlot sykehjemmet.\nHvis du ser ham gående i langs veien ta kontakt med politiet med 02800.",
-            "createdOn": "2026-12-22T20:51:18.6955216+00:00",
-            "updatedOn": "2026-12-22T20:51:18.7462723+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "262c5f-1",
-            "text": "Bilde av savnet mann.",
-            "createdOn": "2026-12-22T20:51:51.2699746+00:00",
-            "updatedOn": "2026-12-22T20:51:51.2699746+00:00",
-            "hasImage": true,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "262c5f-2",
-            "text": "Vi har i samråd med HRS, besluttet å kalle ut frivillige organisasjoner til å bistå oss i letingen etter den savnede. Dersom noen observerer ham, ønsker vi at politiet blir varslet på tlf. 02800, eller nødtelefonen 112 dersom man ikke kommer gjennom på vanlig linje.",
-            "createdOn": "2026-12-22T21:52:21.1554092+00:00",
-            "updatedOn": "2026-12-22T21:52:21.1554092+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
         "id": "2699gd",
         "district": "Trøndelag Politidistrikt",
         "districtId": 209,
@@ -141,6 +100,134 @@
             "text": "Patruljene på stedet melder at det er trafikale utfordringer på stedet. Bilberging er bestilt og er på vei. Det meldes om sterkt motlys på toppen av Oktstadbakken når man kjører Sørover.",
             "createdOn": "2026-12-22T10:55:04.4537802+00:00",
             "updatedOn": "2026-12-22T10:55:04.4537802+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26627v",
+        "district": "Sør-Øst Politidistrikt",
+        "districtId": 204,
+        "category": "Ro og orden",
+        "municipality": "Kongsberg",
+        "area": "Storgata",
+        "createdOn": "2026-12-23T00:43:18.9631007+00:00",
+        "updatedOn": "2026-12-23T01:32:58.8601289+00:00",
+        "lastMessageOn": "2026-12-23T01:32:53.9361665+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26627v-0",
+            "text": "01:20 Melding om slagsmål utenfor et serveringssted. Vektere har kontroll på de involverte og politiet er på stedet for å undersøke hendelsesforløpet.",
+            "createdOn": "2026-12-23T00:43:18.9628493+00:00",
+            "updatedOn": "2026-12-23T00:43:19.010469+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26627v-1",
+            "text": "Politiet er ferdige på stedet. Uklart hvem som har gjort hva og ingen vil anmelde noe. Ingen alvorlig personskade og de involverte har forlatt stedet.",
+            "createdOn": "2026-12-23T01:32:53.9361665+00:00",
+            "updatedOn": "2026-12-23T01:32:53.9361665+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "262c5f",
+        "district": "Sør-Vest Politidistrikt",
+        "districtId": 206,
+        "category": "Savnet",
+        "municipality": "Stavanger",
+        "area": "",
+        "createdOn": "2026-12-22T20:51:18.6990958+00:00",
+        "updatedOn": "2026-12-23T00:36:55.4547546+00:00",
+        "lastMessageOn": "2026-12-23T00:34:33.6591443+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "262c5f-0",
+            "text": "Politiet leter etter en mann som er savnet fra et sykehjem i Stavanger sentrum. Han har vært savnet siden 1800-tiden.\nHan er ca 180 cm høy og er trolig iført sixpence, mørk jakke og dongeribukser. \nHan liker å gå og kan ha kommet langt siden han forlot sykehjemmet.\nHvis du ser ham gående i langs veien ta kontakt med politiet med 02800.",
+            "createdOn": "2026-12-22T20:51:18.6955216+00:00",
+            "updatedOn": "2026-12-22T20:51:18.7462723+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "262c5f-1",
+            "text": "Bilde av savnet mann.",
+            "createdOn": "2026-12-22T20:51:51.2699746+00:00",
+            "updatedOn": "2026-12-23T00:36:50.3272246+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": true,
+            "type": "Edited"
+          },
+          {
+            "id": "262c5f-2",
+            "text": "Vi har i samråd med HRS, besluttet å kalle ut frivillige organisasjoner til å bistå oss i letingen etter den savnede. Dersom noen observerer ham, ønsker vi at politiet blir varslet på tlf. 02800, eller nødtelefonen 112 dersom man ikke kommer gjennom på vanlig linje.",
+            "createdOn": "2026-12-22T21:52:21.1554092+00:00",
+            "updatedOn": "2026-12-22T21:52:21.1554092+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "262c5f-3",
+            "text": "Savnede er funnet av frivillige letemannskaper ved et industriområde i Hillevåg. Han er i god fysisk form, og vil etter hvert bli tilbakeført til sykehjemmet. Både sykehjem og pårørende til savnede er varslet om funnet.",
+            "createdOn": "2026-12-23T00:34:33.6591443+00:00",
+            "updatedOn": "2026-12-23T00:34:33.6591443+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26m33m",
+        "district": "Troms Politidistrikt",
+        "districtId": 211,
+        "category": "Ro og orden",
+        "municipality": "Tromsø",
+        "area": "Sentrum",
+        "createdOn": "2026-12-23T00:33:19.8885854+00:00",
+        "updatedOn": "2026-12-23T00:33:22.119153+00:00",
+        "lastMessageOn": "2026-12-23T00:33:19.8883889+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26m33m-0",
+            "text": "To fulle menn nektet å forlate utested. Vi har vært på stedet og bortvist de fra utestedet resten av natten. 5 minutter senere returnerte de tilbake til samme utested. Begge anmeldes for å ikke ha etterkommet pålegg fra politiet. De har nå forlatt stedet.",
+            "createdOn": "2026-12-23T00:33:19.8883889+00:00",
+            "updatedOn": "2026-12-23T00:33:19.9352248+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26730n",
+        "district": "Troms Politidistrikt",
+        "districtId": 211,
+        "category": "Ro og orden",
+        "municipality": "Tromsø",
+        "area": "Sentrum",
+        "createdOn": "2026-12-23T00:28:40.0329435+00:00",
+        "updatedOn": "2026-12-23T00:28:51.9715633+00:00",
+        "lastMessageOn": "2026-12-23T00:28:40.0327325+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26730n-0",
+            "text": "Melding om godt beruset dame som sto og støttet seg til en vegg i sentrum. Damen hadde problemer med å gjøre rede for seg og hadde mistet mannen sin. Vi har geleidet henne til rett hotell og gjenforent henne med en enda mer beruset ektefelle.",
+            "createdOn": "2026-12-23T00:28:40.0327325+00:00",
+            "updatedOn": "2026-12-23T00:28:40.1257082+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -3068,89 +3155,16 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "26xm1d",
-        "district": "Agder Politidistrikt",
-        "districtId": 205,
-        "category": "Trafikk",
-        "municipality": "Arendal",
-        "area": "Tromøy",
-        "createdOn": "2026-12-21T18:34:53.2606183+00:00",
-        "updatedOn": "2026-12-21T18:35:25.0676921+00:00",
-        "lastMessageOn": "2026-12-21T18:34:53.2604014+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26xm1d-0",
-            "text": "Kl 1703; melding om trafikkuhell mellom to biler. Den ene føreren fremstod som påvirket. Vedkommende, en kvinne i 40 årene, er fremstilt for lege og nødvendige prøver sikret. Kvinnen hadde ikke gyldig førerkort. Politiet oppretter sak.",
-            "createdOn": "2026-12-21T18:34:53.2604014+00:00",
-            "updatedOn": "2026-12-21T18:34:53.3081676+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26jh2s",
-        "district": "Nordland Politidistrikt",
-        "districtId": 210,
-        "category": "Ro og orden",
-        "municipality": "Bodø",
-        "area": "Sentrum",
-        "createdOn": "2026-12-21T18:18:04.8672966+00:00",
-        "updatedOn": "2026-12-21T18:18:07.981615+00:00",
-        "lastMessageOn": "2026-12-21T18:18:04.867102+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26jh2s-0",
-            "text": "Vi har vært ved 7-Eleven hvor det har vært et håndgemeng mellom to menn. Ingen er skadd, og ingen vil anmelde. Den ene parten innbringes i arrest på grunn av beruselse.",
-            "createdOn": "2026-12-21T18:18:04.867102+00:00",
-            "updatedOn": "2026-12-21T18:18:04.9146703+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26g539",
-        "district": "Sør-Vest Politidistrikt",
-        "districtId": 206,
-        "category": "Sjø",
-        "municipality": "Stavanger",
-        "area": "",
-        "createdOn": "2026-12-21T17:18:42.1023768+00:00",
-        "updatedOn": "2026-12-21T17:48:15.2220847+00:00",
-        "lastMessageOn": "2026-12-21T17:36:36.8005858+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26g539-0",
-            "text": "Kl 1802 fikk politiet inn melding om at noen hørte person rop om hjelp i området Ramsvik. Noen minutter etterpå ble en person observert i vannet.\nAlle nødetater ble varslet og kl 1814 ble en person hjulpet opp av vannet.\nPersonen var bevisst, men våt og kald. Blir ivaretatt av helsepersonell på stedet.",
-            "createdOn": "2026-12-21T17:18:42.1021579+00:00",
-            "updatedOn": "2026-12-21T17:19:54.5094817+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Edited"
-          },
-          {
-            "id": "26g539-1",
-            "text": "Personen som hadde vært i vannet fremsto uskadd, men ble tatt med av ambulanse til Stavanger universitetessykehus.",
-            "createdOn": "2026-12-21T17:36:36.8005858+00:00",
-            "updatedOn": "2026-12-21T17:36:36.8005858+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
+    {
+      "title": "Urvashi (24) funnet død: – Livene våre har stoppet",
+      "link": "https://www.vg.no/nyheter/i/Oy320V/urvashi-24-funnet-doed-livene-vaare-har-stoppet?utm_medium=rss",
+      "pubDate": "Wed, 23 Dec 2026 00:17:30 GMT"
+    },
     {
       "title": "Dobbeldrapet på Karmøy: Siktelsen mot én av to henlagt",
       "link": "https://www.vg.no/nyheter/i/R1y22A/dobbeldrapet-paa-karmoey-siktelsen-mot-en-av-to-henlagt?utm_medium=rss",
@@ -3167,7 +3181,7 @@
       "pubDate": "Tue, 22 Dec 2026 22:13:24 GMT"
     },
     {
-      "title": "Trump og Eisenkot møtes for første gang",
+      "title": "Trump: Ingen umiddelbar plan om nye angrep mot Iran",
       "link": "https://www.vg.no/nyheter/i/wd8p6P/eisenkot-moeter-trump-i-florida?utm_medium=rss",
       "pubDate": "Tue, 22 Dec 2026 21:46:19 GMT"
     },
@@ -3245,14 +3259,14 @@
       "title": "Dette er nominasjonene til Idrettsgallaen 2027",
       "link": "https://www.vg.no/sport/i/6PkdPz/dette-er-nominasjonene-til-idrettsgallaen-2027?utm_medium=rss",
       "pubDate": "Tue, 22 Dec 2026 12:40:22 GMT"
-    },
-    {
-      "title": "Gammel høvding klar til å gå til topps",
-      "link": "https://www.vg.no/nyheter/i/yz7XlK/gammel-hoevding-klar-til-aa-gaa-til-topps?utm_medium=rss",
-      "pubDate": "Tue, 22 Dec 2026 12:26:10 GMT"
     }
   ],
   "guardian": [
+    {
+      "title": "US homeland security orders Somali refugees to leave country or be deported",
+      "link": "https://www.theguardian.com/us-news/2026/dec/22/homeland-security-somali-refugees-leave-or-be-deported",
+      "pubDate": "Wed, 23 Dec 2026 00:55:17 GMT"
+    },
     {
       "title": "Ethiopian refugees fleeing fighting told to leave school shelters in Kenya",
       "link": "https://www.theguardian.com/world/2026/dec/22/ethiopian-refugees-told-to-leave-school-shelters-in-kenya-after-fleeing-fighting",
@@ -3274,9 +3288,9 @@
       "pubDate": "Sun, 20 Dec 2026 06:00:59 GMT"
     },
     {
-      "title": "Equatorial Guinea could send man deported by US back to Eritrea, UN warns",
-      "link": "https://www.theguardian.com/us-news/2026/dec/18/equatorial-guinea-eritrea-us-deportation",
-      "pubDate": "Fri, 18 Dec 2026 20:06:26 GMT"
+      "title": "Chile charges Anglo American executives over copper mine river spill",
+      "link": "https://www.theguardian.com/business/2026/dec/23/chile-charges-anglo-american-executives-over-copper-mine-spill",
+      "pubDate": "Wed, 23 Dec 2026 00:44:34 GMT"
     },
     {
       "title": "Six members of Diego Maradona’s medical team convicted over footballer’s death",
@@ -3297,11 +3311,6 @@
       "title": "Anglo American mine’s toxic spill into Chilean river creates environmental crisis",
       "link": "https://www.theguardian.com/world/2026/dec/21/anglo-american-copper-mine-mapocho-river-chile",
       "pubDate": "Mon, 21 Dec 2026 16:32:03 GMT"
-    },
-    {
-      "title": "Escalating US threats against Cuba raise fears of surprise attack",
-      "link": "https://www.theguardian.com/world/2026/dec/21/us-cuba-threats-attack-trump",
-      "pubDate": "Mon, 21 Dec 2026 10:00:31 GMT"
     },
     {
       "title": "Burnham urged to act after jailed Hong Kong media tycoon reportedly taken to hospital",
@@ -3357,15 +3366,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-23T00:20:16.240095+00:00"
+      "updated": "2026-12-23T01:33:28.884314+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-23T00:20:16.812892+00:00"
+      "updated": "2026-12-23T01:33:29.468006+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-23T00:20:16.867542+00:00"
+      "updated": "2026-12-23T01:33:29.492897+00:00"
     }
   }
 }
