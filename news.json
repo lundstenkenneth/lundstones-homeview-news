@@ -2,29 +2,6 @@
   "police": {
     "messageThreads": [
       {
-        "id": "269ff4",
-        "district": "Vest Politidistrikt",
-        "districtId": 207,
-        "category": "Trafikk",
-        "municipality": "Bjørnafjorden",
-        "area": "Skogafjellstunnelen    Os",
-        "createdOn": "2026-12-23T09:21:50.9590187+00:00",
-        "updatedOn": "2026-12-23T09:21:50.9590187+00:00",
-        "lastMessageOn": "2026-12-23T09:21:50.9586607+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "269ff4-0",
-            "text": "Kl. 1014:  Vegtrafikksentralen melder at det står en bil m/tilhenger i tunnelen, retning Bergen. Tilhenger overlastet med stein. Høyre felt er nå stengt. Politiet er på veg.",
-            "createdOn": "2026-12-23T09:21:50.9586607+00:00",
-            "updatedOn": "2026-12-23T09:21:51.0094692+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
         "id": "26l77z",
         "district": "Troms Politidistrikt",
         "districtId": 211,
@@ -32,8 +9,8 @@
         "municipality": "Tromsø",
         "area": "Sentrum",
         "createdOn": "2026-12-23T08:26:06.1718806+00:00",
-        "updatedOn": "2026-12-23T08:59:11.181973+00:00",
-        "lastMessageOn": "2026-12-23T08:59:11.181973+00:00",
+        "updatedOn": "2026-12-23T10:00:55.2718955+00:00",
+        "lastMessageOn": "2026-12-23T10:00:55.2718955+00:00",
         "isActive": true,
         "messages": [
           {
@@ -71,6 +48,38 @@
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Edited"
+          },
+          {
+            "id": "26l77z-5",
+            "text": "Beboere har fått tilgang til sine boliger. \n\nBrannen oppsto i et fellesområde. Som en følge av brannen er det blitt materielle skader. Brannvesenet har luftet ut røyken på stedet.",
+            "createdOn": "2026-12-23T10:00:55.2718955+00:00",
+            "updatedOn": "2026-12-23T10:00:55.2718955+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "260nnc",
+        "district": "Møre og Romsdal Politidistrikt",
+        "districtId": 208,
+        "category": "Trafikk",
+        "municipality": "Surnadal",
+        "area": "Ranes",
+        "createdOn": "2026-12-23T10:00:07.6813553+00:00",
+        "updatedOn": "2026-12-23T10:00:07.6813553+00:00",
+        "lastMessageOn": "2026-12-23T10:00:07.6809883+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "260nnc-0",
+            "text": "Melding om trafikkulykke. 2 kjøretøy involvert. Det er ikke meldt om personskade, og det skal ha vært moderat fart ved sammenstøtet. Politi og ambulanse rykker ut og saken oppdateres.",
+            "createdOn": "2026-12-23T10:00:07.6809883+00:00",
+            "updatedOn": "2026-12-23T10:00:07.7881599+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
           }
         ]
       },
@@ -200,6 +209,38 @@
             "text": "Brannvesenet har nå kontroll på brannen. Det vil pågå etterslukking i lengre tid. Boligen er å anse som totalskadet.",
             "createdOn": "2026-12-23T04:23:15.8455276+00:00",
             "updatedOn": "2026-12-23T04:23:15.8455276+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "269ff4",
+        "district": "Vest Politidistrikt",
+        "districtId": 207,
+        "category": "Trafikk",
+        "municipality": "Bjørnafjorden",
+        "area": "Skogafjellstunnelen    Os",
+        "createdOn": "2026-12-23T09:21:50.9590187+00:00",
+        "updatedOn": "2026-12-23T09:50:16.7943381+00:00",
+        "lastMessageOn": "2026-12-23T09:28:01.2344367+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "269ff4-0",
+            "text": "Kl. 1014:  Vegtrafikksentralen melder at det står en bil m/tilhenger i tunnelen, retning Bergen. Tilhenger overlastet med stein. Høyre felt er nå stengt. Politiet er på veg.",
+            "createdOn": "2026-12-23T09:21:50.9586607+00:00",
+            "updatedOn": "2026-12-23T09:21:51.0094692+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "269ff4-1",
+            "text": "Bil og henger er nå ute av tunnelen. Den åpnes opp igjen.",
+            "createdOn": "2026-12-23T09:28:01.2344367+00:00",
+            "updatedOn": "2026-12-23T09:28:01.2344367+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -3177,41 +3218,23 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "26vrzm",
-        "district": "Vest Politidistrikt",
-        "districtId": 207,
-        "category": "Ro og orden",
-        "municipality": "Bergen",
-        "area": "Åsane",
-        "createdOn": "2026-12-21T22:48:18.6002599+00:00",
-        "updatedOn": "2026-12-21T23:11:12.8398141+00:00",
-        "lastMessageOn": "2026-12-21T22:48:18.6000604+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26vrzm-0",
-            "text": "Kl  2158 meldt om beruset mann som laget bråk på Åsane terminal. Politiet rykket ut og situasjonen var da rolig. Mannen ble tatt med til legevakten for oppfølging av dem, men der lagde han på nytt bråk. Mannen i 30-årene blir innbrakt i drukkenskapsarresten og anmeldt.",
-            "createdOn": "2026-12-21T22:48:18.6000604+00:00",
-            "updatedOn": "2026-12-21T22:48:36.1925867+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Edited"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
     {
+      "title": "TV 2 tapte ankesak – må utlevere skjulte opptak",
+      "link": "https://www.vg.no/rampelys/i/aGWBpE/tv-2-maa-utlevere-skjulte-opptak-i-barnebolig-saken?utm_medium=rss",
+      "pubDate": "Wed, 23 Dec 2026 09:32:12 GMT"
+    },
+    {
       "title": "Ruud klar for Saudi-turnering: – Gjort egne vurderinger av sikkerhetssituasjonen",
       "link": "https://www.vg.no/sport/i/6Pkgy3/ruud-klar-for-saudi-turnering-gjort-egne-vurderinger-av-sikkerhetssituasjonen?utm_medium=rss",
       "pubDate": "Wed, 23 Dec 2026 09:11:26 GMT"
     },
     {
-      "title": "Politiet har siktet to nye menn etter drapet på Metkel Betew",
+      "title": "To nye menn siktet etter drapet på Metkel Betew",
       "link": "https://www.vg.no/nyheter/i/6Pkg3O/to-nye-siktelser-i-betew-drapet?utm_medium=rss",
       "pubDate": "Wed, 23 Dec 2026 07:54:42 GMT"
     },
@@ -3299,11 +3322,6 @@
       "title": "Russland angriper Ukrainas «hjerte av stål»: – Tusenvis av jobber vil forsvinne",
       "link": "https://www.vg.no/nyheter/i/wd8p6n/russland-angriper-ukrainas-hjerte-av-staal?utm_medium=rss",
       "pubDate": "Tue, 22 Dec 2026 22:18:45 GMT"
-    },
-    {
-      "title": "Brennhet Isaksen senket Inter i supercupfinalen",
-      "link": "https://www.vg.no/sport/i/Vx12kp/danske-senket-inter-i-supercupfinalen?utm_medium=rss",
-      "pubDate": "Tue, 22 Dec 2026 22:13:24 GMT"
     }
   ],
   "guardian": [
@@ -3411,15 +3429,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-23T09:24:26.290778+00:00"
+      "updated": "2026-12-23T10:25:03.955644+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-23T09:24:26.851302+00:00"
+      "updated": "2026-12-23T10:25:04.423868+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-23T09:24:26.904325+00:00"
+      "updated": "2026-12-23T10:25:04.498455+00:00"
     }
   }
 }
