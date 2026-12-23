@@ -2,6 +2,52 @@
   "police": {
     "messageThreads": [
       {
+        "id": "26zd8z",
+        "district": "Trøndelag Politidistrikt",
+        "districtId": 209,
+        "category": "Trafikk",
+        "municipality": "Orkland",
+        "area": "",
+        "createdOn": "2026-12-23T23:35:22.505644+00:00",
+        "updatedOn": "2026-12-23T23:35:22.505644+00:00",
+        "lastMessageOn": "2026-12-23T23:35:22.5054392+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26zd8z-0",
+            "text": "Kl 2235: Melding om en bil som står i grøfta på Løkkenveien. Da politipatruljen kom frem til stedet satt det kun en mann i passasjersetet foran. Det er uklart om det er han som har kjørt. Han er ikke samarbeidsvillig. Politiet mistenker kjøring i påvirket tilstand og mann i 30 åra blir tatt med til legevakta for bevissikring.",
+            "createdOn": "2026-12-23T23:35:22.5054392+00:00",
+            "updatedOn": "2026-12-23T23:35:22.555432+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26mvdn",
+        "district": "Trøndelag Politidistrikt",
+        "districtId": 209,
+        "category": "Brann",
+        "municipality": "Overhalla",
+        "area": "",
+        "createdOn": "2026-12-23T23:06:48.4889852+00:00",
+        "updatedOn": "2026-12-23T23:06:48.4889852+00:00",
+        "lastMessageOn": "2026-12-23T23:06:48.4887784+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26mvdn-0",
+            "text": "Kl. 2317: Melding om brann på et stuebord i en enebolig v /Eidsvatnet. Da brannvesenet kom til stedet var det en del røyk i huset, og ei dame i 50 åra var tilstede. Damen blir tilsett av helse på stedet.\nMest sannsynlig har det tatt fyr i noe julepynt og en duk ifm et stearinlys som har vært tent. Politipatruljen gjør undersøkelser på stedet.",
+            "createdOn": "2026-12-23T23:06:48.4887784+00:00",
+            "updatedOn": "2026-12-23T23:06:48.533359+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "26xmfg",
         "district": "Møre og Romsdal Politidistrikt",
         "districtId": 208,
@@ -82,6 +128,38 @@
             "text": "Kl 2031 melder brannvesenet at brannen er slukket. Politiet har iverksatt etterforskning for å kartlegge årsak til at kjøretøyet begynte å brenne.",
             "createdOn": "2026-12-23T19:49:18.1642751+00:00",
             "updatedOn": "2026-12-23T19:49:18.1642751+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "268qd1",
+        "district": "Oslo Politidistrikt",
+        "districtId": 201,
+        "category": "Brann",
+        "municipality": "Oslo",
+        "area": "Mortensrud",
+        "createdOn": "2026-12-23T23:00:22.4281331+00:00",
+        "updatedOn": "2026-12-23T23:21:19.2903482+00:00",
+        "lastMessageOn": "2026-12-23T23:21:18.0751652+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "268qd1-0",
+            "text": "Nødetatene er på en institusjon hvor det har vært røykutvikling på et rom. En person er tatt ut av rommet. \n\nRøykdykkere fra brannvesenet er på vei inn for å undersøke hva røyken kommer av.  \n\nPersonen vil bli undersøkt av ambulanse på stedet.",
+            "createdOn": "2026-12-23T23:00:22.4277113+00:00",
+            "updatedOn": "2026-12-23T23:00:22.4768361+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "268qd1-2",
+            "text": "Røyking som har skapt noe svimerker er trolig årsaken til røykutviklingen. Personen er oppegående. \n\nPolitiet oppretter sak.",
+            "createdOn": "2026-12-23T23:21:18.0751652+00:00",
+            "updatedOn": "2026-12-23T23:21:18.0751652+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -3239,102 +3317,6 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "26xbcf",
-        "district": "Innlandet Politidistrikt",
-        "districtId": 203,
-        "category": "Trafikk",
-        "municipality": "Ringsaker",
-        "area": "Bjønnåsvegen",
-        "createdOn": "2026-12-22T16:05:07.1092265+00:00",
-        "updatedOn": "2026-12-22T17:39:52.7403031+00:00",
-        "lastMessageOn": "2026-12-22T16:56:09.569294+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26xbcf-0",
-            "text": "Kl. 16.39: Nødetatene har rykket ut til melding om en trafikkulykke på Bjønnåsvegen litt nord for Kvilheim sag. Det skal være en lastebil som har veltet. Føreren av lastebilen skal være oppegående. Oppdateres.",
-            "createdOn": "2026-12-22T16:05:07.1090065+00:00",
-            "updatedOn": "2026-12-22T16:05:07.2009172+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26xbcf-1",
-            "text": "Kl.17.11: Nødetatene jobber på stedet. Det er en tømmerbil som har veltet. Ligger utenfor vegen. Helsepersonell ser til føreren. Formentlig ikke snakk om noe alvorlig personskade.",
-            "createdOn": "2026-12-22T16:16:18.1470388+00:00",
-            "updatedOn": "2026-12-22T16:16:18.1470388+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26xbcf-3",
-            "text": "Bilberger er varslet.  Vegen vil bli strødd. Nødetatene har avsluttet på stedet.",
-            "createdOn": "2026-12-22T16:56:09.569294+00:00",
-            "updatedOn": "2026-12-22T16:56:09.569294+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26mb64",
-        "district": "Finnmark Politidistrikt",
-        "districtId": 212,
-        "category": "Trafikk",
-        "municipality": "Hammerfest",
-        "area": "Storvannet",
-        "createdOn": "2026-12-22T16:32:07.6846201+00:00",
-        "updatedOn": "2026-12-22T19:45:28.4068592+00:00",
-        "lastMessageOn": "2026-12-22T16:32:07.6844097+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26mb64-0",
-            "text": "Politiet dirigerer trafikk på nordsiden av Storvannet, ifm. at en personbil trillet ut på isen. Brannvesenet hjelper bergingsbil slik at man får dratt opp bilen på en trygg måte. Ingen personer var i bilen da den trillet ut på isen.",
-            "createdOn": "2026-12-22T16:32:07.6844097+00:00",
-            "updatedOn": "2026-12-22T16:32:07.7323152+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26t0dm",
-        "district": "Vest Politidistrikt",
-        "districtId": 207,
-        "category": "Trafikk",
-        "municipality": "Bergen",
-        "area": "Fyllingsdalen",
-        "createdOn": "2026-12-22T15:39:06.1889023+00:00",
-        "updatedOn": "2026-12-22T15:57:01.3941823+00:00",
-        "lastMessageOn": "2026-12-22T15:57:00.3528389+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26t0dm-0",
-            "text": "En person på sparkesykkel er påkjørt av en personbil. Bilen har stukket fra stedet. Politi og helse er er på vei.",
-            "createdOn": "2026-12-22T15:39:06.1887037+00:00",
-            "updatedOn": "2026-12-22T15:39:06.2371388+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26t0dm-2",
-            "text": "Trafikken går som normalt. Politi og helse avslutter på stedet.",
-            "createdOn": "2026-12-22T15:57:00.3528389+00:00",
-            "updatedOn": "2026-12-22T15:57:00.3528389+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
@@ -3468,6 +3450,11 @@
       "pubDate": "Mon, 21 Dec 2026 16:37:32 GMT"
     },
     {
+      "title": "Floods trap Bolivian miners and Paraguay declares disaster as El Niño bites",
+      "link": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods",
+      "pubDate": "Wed, 23 Dec 2026 22:46:32 GMT"
+    },
+    {
       "title": "Six people arrested in Panama over deaths of two American women",
       "link": "https://www.theguardian.com/world/2026/dec/23/six-arrests-american-deaths-panama",
       "pubDate": "Wed, 23 Dec 2026 18:40:47 GMT"
@@ -3476,11 +3463,6 @@
       "title": "Santiago governor says Anglo American should lose mining licence over toxic chemical spill",
       "link": "https://www.theguardian.com/business/2026/dec/23/chile-charges-anglo-american-executives-over-copper-mine-spill",
       "pubDate": "Wed, 23 Dec 2026 15:37:13 GMT"
-    },
-    {
-      "title": "Floods trap Bolivian miners and Paraguay declares disaster as El Niño bites",
-      "link": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods",
-      "pubDate": "Wed, 23 Dec 2026 14:57:51 GMT"
     },
     {
       "title": "US military kills two people in strike on alleged drug boat in Caribbean",
@@ -3546,15 +3528,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-23T22:57:26.472492+00:00"
+      "updated": "2026-12-23T23:40:22.541492+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-23T22:57:27.346403+00:00"
+      "updated": "2026-12-23T23:40:23.290992+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-23T22:57:27.409827+00:00"
+      "updated": "2026-12-23T23:40:23.321051+00:00"
     }
   }
 }
