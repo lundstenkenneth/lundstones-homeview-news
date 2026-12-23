@@ -9,8 +9,8 @@
         "municipality": "Ullensvang",
         "area": "E134  Vintertun",
         "createdOn": "2026-12-23T05:11:32.7825418+00:00",
-        "updatedOn": "2026-12-23T05:51:12.8219004+00:00",
-        "lastMessageOn": "2026-12-23T05:51:12.8219004+00:00",
+        "updatedOn": "2026-12-23T06:42:17.4523877+00:00",
+        "lastMessageOn": "2026-12-23T06:42:17.4523877+00:00",
         "isActive": true,
         "messages": [
           {
@@ -30,6 +30,56 @@
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Edited"
+          },
+          {
+            "id": "264v1v-4",
+            "text": "Semitrailer som er involvert i hendelsen. Kom kjørende retning østover. Ingen mistanke om påvirkning på fører, mann i 40-årene. Blir tatt med til lokal legevakt.",
+            "createdOn": "2026-12-23T06:06:13.1764816+00:00",
+            "updatedOn": "2026-12-23T06:06:13.1764816+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "264v1v-5",
+            "text": "Manuell dirigering. Mindre kjøretøy kan passere.",
+            "createdOn": "2026-12-23T06:16:05.0081821+00:00",
+            "updatedOn": "2026-12-23T06:16:05.0081821+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "264v1v-6",
+            "text": "Bilberger ankommet.",
+            "createdOn": "2026-12-23T06:42:17.4523877+00:00",
+            "updatedOn": "2026-12-23T06:42:17.4523877+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26w000",
+        "district": "Innlandet Politidistrikt",
+        "districtId": 203,
+        "category": "Trafikk",
+        "municipality": "Tynset",
+        "area": "Fv2218 Elvår",
+        "createdOn": "2026-12-23T06:19:43.6640092+00:00",
+        "updatedOn": "2026-12-23T06:19:43.6640092+00:00",
+        "lastMessageOn": "2026-12-23T06:19:43.6635769+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26w000-0",
+            "text": "I natt ble det meldt om at en bil hadde kjørt av veien. Ved politiets ankomst var fører hentet av venner. Mannen ble lokalisert, og kjørt sykehuset for sjekk og han er mistenkt for kjøring i alkoholpåvirket tilstand.",
+            "createdOn": "2026-12-23T06:19:43.6635769+00:00",
+            "updatedOn": "2026-12-23T06:19:43.7178629+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
           }
         ]
       },
@@ -77,111 +127,6 @@
             "text": "Brannvesenet har nå kontroll på brannen. Det vil pågå etterslukking i lengre tid. Boligen er å anse som totalskadet.",
             "createdOn": "2026-12-23T04:23:15.8455276+00:00",
             "updatedOn": "2026-12-23T04:23:15.8455276+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "2699gd",
-        "district": "Trøndelag Politidistrikt",
-        "districtId": 209,
-        "category": "Ulykke",
-        "municipality": "Malvik",
-        "area": "",
-        "createdOn": "2026-12-22T14:00:23.5741583+00:00",
-        "updatedOn": "2026-12-22T14:23:14.127908+00:00",
-        "lastMessageOn": "2026-12-22T14:23:14.127908+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "2699gd-0",
-            "text": "Melding om to biler som har kollidert på E6 ved Sveberg. En bil skal ha kjørt i bakenden på en annen bil. Ingen airbager skal være utløst. VTS melder om en del kø på stedet. Kun melding om materielle skader. Politiet kjører til stedet.",
-            "createdOn": "2026-12-22T14:00:23.5739508+00:00",
-            "updatedOn": "2026-12-22T14:00:23.6226438+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "2699gd-1",
-            "text": "Politiet er fremme på stedet og tar kontakt med begge parter.",
-            "createdOn": "2026-12-22T14:18:49.8507649+00:00",
-            "updatedOn": "2026-12-22T14:18:49.8507649+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "2699gd-2",
-            "text": "To personer involvert. Begge er i 50 åra. En kvinne og en mann. Partene skriver selv skademelding. Politiet oppretter ikke sak, og er ferdig på stedet.",
-            "createdOn": "2026-12-22T14:23:14.127908+00:00",
-            "updatedOn": "2026-12-22T14:23:14.127908+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "263pjt",
-        "district": "Trøndelag Politidistrikt",
-        "districtId": 209,
-        "category": "Tyveri",
-        "municipality": "Trondheim",
-        "area": "Midtbyen",
-        "createdOn": "2026-12-22T12:28:44.3876713+00:00",
-        "updatedOn": "2026-12-22T12:28:44.3876713+00:00",
-        "lastMessageOn": "2026-12-22T12:28:44.3874702+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "263pjt-0",
-            "text": "Politiet mottok kl. 1319 melding om aggressiv mann som har stjålet varer på en dagligvarebutikk i Trondheim sentrum. Politiet rykker ut til stedet.",
-            "createdOn": "2026-12-22T12:28:44.3874702+00:00",
-            "updatedOn": "2026-12-22T12:28:44.4352724+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "265km6",
-        "district": "Trøndelag Politidistrikt",
-        "districtId": 209,
-        "category": "Ulykke",
-        "municipality": "Trondheim",
-        "area": "Tonstadkrysset",
-        "createdOn": "2026-12-22T10:43:03.663119+00:00",
-        "updatedOn": "2026-12-22T10:55:04.4537802+00:00",
-        "lastMessageOn": "2026-12-22T10:55:04.4537802+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "265km6-0",
-            "text": "Melding om trafikkulykke på E6 ved Tonstadkrysset. En enslig bil skal ha kjørt inn i autovernet ved avkjøringen til Tonstadkrysset. Nødetatene rykker ut til stedet.",
-            "createdOn": "2026-12-22T10:43:03.6629274+00:00",
-            "updatedOn": "2026-12-22T10:43:03.7113004+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "265km6-2",
-            "text": "Første enhet fra nødetatene er fremme på stedet. Den involverte bilen har kjørt inn i en midtdeler på stedet. Det er en person i bilen som blir ivaretatt på stedet. Øvrig trafikk flyter forbi på stedet.",
-            "createdOn": "2026-12-22T10:44:39.5367069+00:00",
-            "updatedOn": "2026-12-22T10:44:39.5367069+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "265km6-3",
-            "text": "Patruljene på stedet melder at det er trafikale utfordringer på stedet. Bilberging er bestilt og er på vei. Det meldes om sterkt motlys på toppen av Oktstadbakken når man kjører Sørover.",
-            "createdOn": "2026-12-22T10:55:04.4537802+00:00",
-            "updatedOn": "2026-12-22T10:55:04.4537802+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -1515,6 +1460,47 @@
         ]
       },
       {
+        "id": "2699gd",
+        "district": "Trøndelag Politidistrikt",
+        "districtId": 209,
+        "category": "Ulykke",
+        "municipality": "Malvik",
+        "area": "",
+        "createdOn": "2026-12-22T14:00:23.5741583+00:00",
+        "updatedOn": "2026-12-23T06:19:46.1946948+00:00",
+        "lastMessageOn": "2026-12-22T14:23:14.127908+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "2699gd-0",
+            "text": "Melding om to biler som har kollidert på E6 ved Sveberg. En bil skal ha kjørt i bakenden på en annen bil. Ingen airbager skal være utløst. VTS melder om en del kø på stedet. Kun melding om materielle skader. Politiet kjører til stedet.",
+            "createdOn": "2026-12-22T14:00:23.5739508+00:00",
+            "updatedOn": "2026-12-22T14:00:23.6226438+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "2699gd-1",
+            "text": "Politiet er fremme på stedet og tar kontakt med begge parter.",
+            "createdOn": "2026-12-22T14:18:49.8507649+00:00",
+            "updatedOn": "2026-12-22T14:18:49.8507649+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "2699gd-2",
+            "text": "To personer involvert. Begge er i 50 åra. En kvinne og en mann. Partene skriver selv skademelding. Politiet oppretter ikke sak, og er ferdig på stedet.",
+            "createdOn": "2026-12-22T14:23:14.127908+00:00",
+            "updatedOn": "2026-12-22T14:23:14.127908+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "26l2h6",
         "district": "Nordland Politidistrikt",
         "districtId": 210,
@@ -1709,6 +1695,29 @@
             "text": "Lastebil har kjørt utfor veien. Ingen er skadet. Fører har selv bestilt berging. Det vil ta minst en time før dette iverksettes. Lastebilen hindrer kjøring til og fra Byfellavegen.",
             "createdOn": "2026-12-22T12:31:22.083384+00:00",
             "updatedOn": "2026-12-22T12:31:22.1370669+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "263pjt",
+        "district": "Trøndelag Politidistrikt",
+        "districtId": 209,
+        "category": "Tyveri",
+        "municipality": "Trondheim",
+        "area": "Midtbyen",
+        "createdOn": "2026-12-22T12:28:44.3876713+00:00",
+        "updatedOn": "2026-12-23T06:19:43.6956156+00:00",
+        "lastMessageOn": "2026-12-22T12:28:44.3874702+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "263pjt-0",
+            "text": "Politiet mottok kl. 1319 melding om aggressiv mann som har stjålet varer på en dagligvarebutikk i Trondheim sentrum. Politiet rykker ut til stedet.",
+            "createdOn": "2026-12-22T12:28:44.3874702+00:00",
+            "updatedOn": "2026-12-22T12:28:44.4352724+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -2120,6 +2129,47 @@
             "text": "UP anmelder en mann i 50-årene for kjøring av bil under påvirkning av narkotika. Forholdet skjedde på søre Sunnmøre.",
             "createdOn": "2026-12-22T11:00:00.7187885+00:00",
             "updatedOn": "2026-12-22T11:00:00.8144381+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "265km6",
+        "district": "Trøndelag Politidistrikt",
+        "districtId": 209,
+        "category": "Ulykke",
+        "municipality": "Trondheim",
+        "area": "Tonstadkrysset",
+        "createdOn": "2026-12-22T10:43:03.663119+00:00",
+        "updatedOn": "2026-12-23T06:19:38.6716827+00:00",
+        "lastMessageOn": "2026-12-22T10:55:04.4537802+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "265km6-0",
+            "text": "Melding om trafikkulykke på E6 ved Tonstadkrysset. En enslig bil skal ha kjørt inn i autovernet ved avkjøringen til Tonstadkrysset. Nødetatene rykker ut til stedet.",
+            "createdOn": "2026-12-22T10:43:03.6629274+00:00",
+            "updatedOn": "2026-12-22T10:43:03.7113004+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "265km6-2",
+            "text": "Første enhet fra nødetatene er fremme på stedet. Den involverte bilen har kjørt inn i en midtdeler på stedet. Det er en person i bilen som blir ivaretatt på stedet. Øvrig trafikk flyter forbi på stedet.",
+            "createdOn": "2026-12-22T10:44:39.5367069+00:00",
+            "updatedOn": "2026-12-22T10:44:39.5367069+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "265km6-3",
+            "text": "Patruljene på stedet melder at det er trafikale utfordringer på stedet. Bilberging er bestilt og er på vei. Det meldes om sterkt motlys på toppen av Oktstadbakken når man kjører Sørover.",
+            "createdOn": "2026-12-22T10:55:04.4537802+00:00",
+            "updatedOn": "2026-12-22T10:55:04.4537802+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -3096,52 +3146,41 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "26b00s",
-        "district": "Sør-Øst Politidistrikt",
-        "districtId": 204,
-        "category": "Trafikk",
-        "municipality": "Horten",
-        "area": "Holtdandalen",
-        "createdOn": "2026-12-21T19:24:56.3726982+00:00",
-        "updatedOn": "2026-12-21T19:56:58.2010263+00:00",
-        "lastMessageOn": "2026-12-21T19:54:52.7233642+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26b00s-0",
-            "text": "Kl. 20:21 Politiet rykker ut etter melding om trafikkulykke - én bil kjørt av veien. Oppdateres.",
-            "createdOn": "2026-12-21T19:24:56.3725015+00:00",
-            "updatedOn": "2026-12-21T19:24:56.4251483+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26b00s-2",
-            "text": "Fremstår udramatisk. Én bil kjørt i grøfta. Fører, som har vært alene i bilen fremstår uskadd.",
-            "createdOn": "2026-12-21T19:36:21.4473924+00:00",
-            "updatedOn": "2026-12-21T19:36:21.4473924+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26b00s-3",
-            "text": "Politiet har pratet med fører, en mann i 70-årene. Fremstår som et hendelig uhell og det blir ingen reaksjoner fra politiet i denne saken. Bilberging var allerede bestilt, og på vei. Vi avslutter på stedet.",
-            "createdOn": "2026-12-21T19:54:52.7233642+00:00",
-            "updatedOn": "2026-12-21T19:54:52.7233642+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
+    {
+      "title": "- Det byr meg imot",
+      "link": "https://www.vg.no/nyheter/i/kMJA3L/stoere-i-stort-juleintervju-vi-kan-klare-alt?utm_medium=rss",
+      "pubDate": "Wed, 23 Dec 2026 07:02:42 GMT"
+    },
+    {
+      "title": "Minst ti drept i nye angrep før våpen­hvile i Ukraina",
+      "link": "https://www.vg.no/nyheter/i/yz7n3R/doedsfall-i-ukraina-ti-mennesker-drept-i-russiske-angrep?utm_medium=rss",
+      "pubDate": "Wed, 23 Dec 2026 07:02:05 GMT"
+    },
+    {
+      "title": "Ny beskjed for Byåsen etter storbrannen: – Vanskelig situasjon",
+      "link": "https://www.vg.no/sport/i/kM3Gaj/ny-beskjed-for-byaasen-etter-storbrannen-vanskelig-situasjon?utm_medium=rss",
+      "pubDate": "Wed, 23 Dec 2026 06:47:50 GMT"
+    },
+    {
+      "title": "Feir julen med VG!",
+      "link": "https://www.vg.no/nyheter/i/8PBLor/vgs-julestudio-2026?utm_medium=rss",
+      "pubDate": "Wed, 23 Dec 2026 06:32:26 GMT"
+    },
+    {
+      "title": "Zuccarello med assist mot gamleklubben – Brandsegg-Nygård også med målpoeng",
+      "link": "https://www.vg.no/sport/i/dJm0gw/zuccarello-med-assist-i-storseier-over-gamleklubben?utm_medium=rss",
+      "pubDate": "Wed, 23 Dec 2026 06:10:25 GMT"
+    },
+    {
+      "title": "Las Vegas får NBA-lag – første nykommer på 24 år",
+      "link": "https://www.vg.no/sport/i/GPQ2vQ/basketball-las-vegas-faar-nba-lag-foerste-nykommer-paa-24-aar?utm_medium=rss",
+      "pubDate": "Wed, 23 Dec 2026 06:09:33 GMT"
+    },
     {
       "title": "Bygdefolk mest fornøyd med kommune-helse",
       "link": "https://www.vg.no/helse/i/xJPKjp/innbyggerundersoekelsen-folk-fra-bygda-mest-fornoeyd-med-kommunenes-helse-og-omsorg?utm_medium=rss",
@@ -3158,7 +3197,7 @@
       "pubDate": "Wed, 23 Dec 2026 04:34:04 GMT"
     },
     {
-      "title": "Hus overtent i Sarpsborg",
+      "title": "Enebolig totalskadet etter kraftig brann i Sarpsborg",
       "link": "https://www.vg.no/nyheter/i/Oy32Ow/hus-overtent-i-sarpsborg?utm_medium=rss",
       "pubDate": "Wed, 23 Dec 2026 03:13:56 GMT"
     },
@@ -3211,39 +3250,14 @@
       "title": "Brennhete Reed overgår Haaland: – Glimt bør klinke 100 millioner på bordet",
       "link": "https://www.vg.no/sport/i/8PB5dw/eliteserien-marcus-haagensen-reed-overgaar-haaland?utm_medium=rss",
       "pubDate": "Tue, 22 Dec 2026 18:56:25 GMT"
-    },
-    {
-      "title": "Ekstra fridager i 2027? Glem det!",
-      "link": "https://www.vg.no/nyheter/i/GPQXRQ/faa-fridager-i-2027?utm_medium=rss",
-      "pubDate": "Tue, 22 Dec 2026 18:40:17 GMT"
-    },
-    {
-      "title": "NRK: Kong Haakon var redd for å miste dronning Mette-Marit",
-      "link": "https://www.vg.no/rampelys/i/Pvy24R/kongen-forteller-om-mette-marits-sykdom?utm_medium=rss",
-      "pubDate": "Tue, 22 Dec 2026 18:29:08 GMT"
-    },
-    {
-      "title": "Matoma og kona: - Vi prioriterer familie høyt",
-      "link": "https://www.vg.no/rampelys/i/JnJ87R/matoma-og-kona-maren-vi-prioriterer-familie-hoeyt?utm_medium=rss",
-      "pubDate": "Tue, 22 Dec 2026 17:55:18 GMT"
-    },
-    {
-      "title": "Julegavene dukket aldri opp: Fikk samme beskjed ni ganger",
-      "link": "https://www.vg.no/nyheter/i/KLpXK4/julegavene-dukket-aldri-opp-fikk-samme-melding-fra-helthjem-ni-ganger?utm_medium=rss",
-      "pubDate": "Tue, 22 Dec 2026 15:57:44 GMT"
-    },
-    {
-      "title": "Diego Maradonas lege dømt til ti år i fengsel",
-      "link": "https://www.vg.no/sport/i/mM1EJl/leopoldo-luque-doemt-for-diego-maradonas-doed?utm_medium=rss",
-      "pubDate": "Tue, 22 Dec 2026 15:31:32 GMT"
-    },
-    {
-      "title": "Barnehagestreiken: NHO Geneo kaller fagforeningene inn til samtaler i romjulen",
-      "link": "https://www.vg.no/nyheter/i/kM3Pn6/barnehagestreiken-nho-geneo-kaller-fagforeningene-inn-til-samtaler-i-romjulen?utm_medium=rss",
-      "pubDate": "Tue, 22 Dec 2026 15:03:54 GMT"
     }
   ],
   "guardian": [
+    {
+      "title": "A 3.7bn-year-old continental core in Botswana is rewriting plate tectonics",
+      "link": "https://www.theguardian.com/science/2026/dec/23/a-37bn-year-old-continental-core-in-botswana-is-rewriting-plate-tectonics",
+      "pubDate": "Wed, 23 Dec 2026 06:00:25 GMT"
+    },
     {
       "title": "US homeland security orders Somali refugees to leave country or be deported",
       "link": "https://www.theguardian.com/us-news/2026/dec/22/homeland-security-somali-refugees-leave-or-be-deported",
@@ -3263,11 +3277,6 @@
       "title": "Storm Diane batters Spain with 20-metre waves",
       "link": "https://www.theguardian.com/environment/2026/dec/21/weather-storm-diane-spain-portugal-tanzania-floods",
       "pubDate": "Mon, 21 Dec 2026 09:28:17 GMT"
-    },
-    {
-      "title": "Kenya’s Ogiek people accuse scientists of ‘robbery’ over study on self-medicating elephants",
-      "link": "https://www.theguardian.com/environment/2026/dec/20/indigenous-ogiek-minority-kenya-selfmedicating-elephants-research",
-      "pubDate": "Sun, 20 Dec 2026 06:00:59 GMT"
     },
     {
       "title": "Chile charges Anglo American executives over copper mine river spill",
@@ -3320,9 +3329,9 @@
       "pubDate": "Mon, 21 Dec 2026 00:19:42 GMT"
     },
     {
-      "title": "After the heatwave come the storms: Sydney braces for damaging winds and heavy rainfall",
+      "title": "After the heatwave came the storms: Sydney battered by damaging winds and heavy rain",
       "link": "https://www.theguardian.com/australia-news/2026/dec/23/australia-heatwave-cool-change-christmas-day-weather",
-      "pubDate": "Wed, 23 Dec 2026 05:14:09 GMT"
+      "pubDate": "Wed, 23 Dec 2026 06:42:29 GMT"
     },
     {
       "title": "Australian government bodies shut down online services over Christmas break amid cyber-attack crisis",
@@ -3348,15 +3357,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-23T06:05:49.102809+00:00"
+      "updated": "2026-12-23T07:07:40.910580+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-23T06:05:49.620393+00:00"
+      "updated": "2026-12-23T07:07:41.543922+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-23T06:05:49.721011+00:00"
+      "updated": "2026-12-23T07:07:41.563410+00:00"
     }
   }
 }
