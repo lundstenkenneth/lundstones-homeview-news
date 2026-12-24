@@ -2,6 +2,29 @@
   "police": {
     "messageThreads": [
       {
+        "id": "26h62g",
+        "district": "Trøndelag Politidistrikt",
+        "districtId": 209,
+        "category": "Trafikk",
+        "municipality": "Indre Fosen",
+        "area": "",
+        "createdOn": "2026-12-24T17:55:28.183901+00:00",
+        "updatedOn": "2026-12-24T17:55:28.183901+00:00",
+        "lastMessageOn": "2026-12-24T17:55:28.1836928+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26h62g-0",
+            "text": "En mann i 60 - årene ble i kveld stoppet i en bil i Bjugn på Fosen. Mannen mistenkes for ruskjøring og ble tatt med til legevakta for blodprøvetaking. Førerkortet ble ikke beslaglagt da man avventer svar på blodprøver.",
+            "createdOn": "2026-12-24T17:55:28.1836928+00:00",
+            "updatedOn": "2026-12-24T17:55:28.2344891+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "26433w",
         "district": "Trøndelag Politidistrikt",
         "districtId": 209,
@@ -3222,38 +3245,6 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "26627v",
-        "district": "Sør-Øst Politidistrikt",
-        "districtId": 204,
-        "category": "Ro og orden",
-        "municipality": "Kongsberg",
-        "area": "Storgata",
-        "createdOn": "2026-12-23T00:43:18.9631007+00:00",
-        "updatedOn": "2026-12-23T01:32:58.8601289+00:00",
-        "lastMessageOn": "2026-12-23T01:32:53.9361665+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26627v-0",
-            "text": "01:20 Melding om slagsmål utenfor et serveringssted. Vektere har kontroll på de involverte og politiet er på stedet for å undersøke hendelsesforløpet.",
-            "createdOn": "2026-12-23T00:43:18.9628493+00:00",
-            "updatedOn": "2026-12-23T00:43:19.010469+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26627v-1",
-            "text": "Politiet er ferdige på stedet. Uklart hvem som har gjort hva og ingen vil anmelde noe. Ingen alvorlig personskade og de involverte har forlatt stedet.",
-            "createdOn": "2026-12-23T01:32:53.9361665+00:00",
-            "updatedOn": "2026-12-23T01:32:53.9361665+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
@@ -3465,15 +3456,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-24T17:18:46.927923+00:00"
+      "updated": "2026-12-24T17:59:32.879585+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-24T17:18:47.479275+00:00"
+      "updated": "2026-12-24T17:59:33.366164+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-24T17:18:47.709477+00:00"
+      "updated": "2026-12-24T17:59:33.518602+00:00"
     }
   }
 }
