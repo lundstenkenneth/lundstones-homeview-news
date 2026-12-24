@@ -2,54 +2,31 @@
   "police": {
     "messageThreads": [
       {
-        "id": "26nv02",
-        "district": "Øst Politidistrikt",
-        "districtId": 202,
-        "category": "Innbrudd",
-        "municipality": "Nordre Follo",
-        "area": "Trollåsen",
-        "createdOn": "2026-12-24T20:08:33.5692535+00:00",
-        "updatedOn": "2026-12-24T20:08:33.5692535+00:00",
-        "lastMessageOn": "2026-12-24T20:08:33.5690497+00:00",
+        "id": "26d108",
+        "district": "Nordland Politidistrikt",
+        "districtId": 210,
+        "category": "Brann",
+        "municipality": "Bodø",
+        "area": "Gamle Riksveg",
+        "createdOn": "2026-12-24T20:31:58.5555665+00:00",
+        "updatedOn": "2026-12-24T20:36:07.8285353+00:00",
+        "lastMessageOn": "2026-12-24T20:36:07.8285353+00:00",
         "isActive": true,
         "messages": [
           {
-            "id": "26nv02-0",
-            "text": "Melding fra alarmselskap om utløst innbruddsalarm i privatbolig på Trollåsen. Politiet er på stedet, bekrefter innbrudd. Uvisst hva som er stjålet.",
-            "createdOn": "2026-12-24T20:08:33.5690497+00:00",
-            "updatedOn": "2026-12-24T20:08:33.6181895+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "269r1h",
-        "district": "Oslo Politidistrikt",
-        "districtId": 201,
-        "category": "Voldshendelse",
-        "municipality": "Oslo",
-        "area": "Oslo S",
-        "createdOn": "2026-12-24T19:38:47.6683795+00:00",
-        "updatedOn": "2026-12-24T19:59:51.153267+00:00",
-        "lastMessageOn": "2026-12-24T19:59:51.153267+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "269r1h-0",
-            "text": "Politiet er på Oslo S etter melding om at en person hadde blitt stukket med kniv. Vi har undersøkt fornærmede, og kun funnet lettere skader. Vi søker etter gjerningsperson(er) i området.",
-            "createdOn": "2026-12-24T19:38:47.6681744+00:00",
-            "updatedOn": "2026-12-24T19:38:47.7247298+00:00",
+            "id": "26d108-0",
+            "text": "Melding og røykutvikling på en adr. Nødetatene begynner å ankomme stedet. Det er ikke meldt om personskade pr nå.",
+            "createdOn": "2026-12-24T20:31:58.5553224+00:00",
+            "updatedOn": "2026-12-24T20:31:58.6033589+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
           },
           {
-            "id": "269r1h-3",
-            "text": "Fornærmede har kommet gående mot Oslo S, fra området Grønland. Han er ikke alvorlig skadet, men har en skade i overkroppen som kan stemme med å ha blitt knivstukket.",
-            "createdOn": "2026-12-24T19:59:51.153267+00:00",
-            "updatedOn": "2026-12-24T19:59:51.153267+00:00",
+            "id": "26d108-1",
+            "text": "Brannen er slukket, virker som det er på utsiden av bygget.",
+            "createdOn": "2026-12-24T20:36:07.8285353+00:00",
+            "updatedOn": "2026-12-24T20:36:07.8285353+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -192,6 +169,102 @@
             "text": "Dersom noen har dash-camera eller overvåkningsvideo som kan vise hendelsene er det av interesse for politiet.",
             "createdOn": "2026-12-24T10:32:57.3400006+00:00",
             "updatedOn": "2026-12-24T10:32:57.3400006+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26nv02",
+        "district": "Øst Politidistrikt",
+        "districtId": 202,
+        "category": "Innbrudd",
+        "municipality": "Nordre Follo",
+        "area": "Trollåsen",
+        "createdOn": "2026-12-24T20:08:33.5692535+00:00",
+        "updatedOn": "2026-12-24T20:49:32.5265883+00:00",
+        "lastMessageOn": "2026-12-24T20:49:31.1613504+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26nv02-0",
+            "text": "Melding fra alarmselskap om utløst innbruddsalarm i privatbolig på Trollåsen. Politiet er på stedet, bekrefter innbrudd. Uvisst hva som er stjålet.",
+            "createdOn": "2026-12-24T20:08:33.5690497+00:00",
+            "updatedOn": "2026-12-24T20:08:33.6181895+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26nv02-2",
+            "text": "Politiet søkt i området uten funn. Det ser ut som det ikke har blitt stjålet noe av verdi. Sak opprettet.",
+            "createdOn": "2026-12-24T20:49:31.1613504+00:00",
+            "updatedOn": "2026-12-24T20:49:31.1613504+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "269r1h",
+        "district": "Oslo Politidistrikt",
+        "districtId": 201,
+        "category": "Voldshendelse",
+        "municipality": "Oslo",
+        "area": "Oslo S",
+        "createdOn": "2026-12-24T19:38:47.6683795+00:00",
+        "updatedOn": "2026-12-24T20:36:41.6633606+00:00",
+        "lastMessageOn": "2026-12-24T20:36:28.0396361+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "269r1h-0",
+            "text": "Politiet er på Oslo S etter melding om at en person hadde blitt stukket med kniv. Vi har undersøkt fornærmede, og kun funnet lettere skader. Vi søker etter gjerningsperson(er) i området.",
+            "createdOn": "2026-12-24T19:38:47.6681744+00:00",
+            "updatedOn": "2026-12-24T19:38:47.7247298+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "269r1h-3",
+            "text": "Fornærmede har kommet gående mot Oslo S, fra området Grønland. Han er ikke alvorlig skadet, men har en skade i overkroppen som kan stemme med å ha blitt knivstukket.",
+            "createdOn": "2026-12-24T19:59:51.153267+00:00",
+            "updatedOn": "2026-12-24T19:59:51.153267+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "269r1h-5",
+            "text": "Fornærmede kjøres til sykehus. Vi etterforsker videre, men har så langt ingen pågrepet i saken.",
+            "createdOn": "2026-12-24T20:36:28.0396361+00:00",
+            "updatedOn": "2026-12-24T20:36:28.0396361+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "260z0p",
+        "district": "Agder Politidistrikt",
+        "districtId": 205,
+        "category": "Ro og orden",
+        "municipality": "Kristiansand",
+        "area": "Kvadraturen",
+        "createdOn": "2026-12-24T20:28:44.5375308+00:00",
+        "updatedOn": "2026-12-24T20:28:50.3024583+00:00",
+        "lastMessageOn": "2026-12-24T20:28:44.537329+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "260z0p-0",
+            "text": "To menn i 20-årene bortvist fra Kristiansand sentrum frem til 0800. Begge var involvert i krangel med dørverter på et utested. En av mennene blir også anmeldt for bæring av kniv på offentlig sted.",
+            "createdOn": "2026-12-24T20:28:44.537329+00:00",
+            "updatedOn": "2026-12-24T20:28:44.5859356+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -3136,104 +3209,13 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "264v1v",
-        "district": "Vest Politidistrikt",
-        "districtId": 207,
-        "category": "Trafikk",
-        "municipality": "Ullensvang",
-        "area": "E134  Vintertun",
-        "createdOn": "2026-12-23T05:11:32.7825418+00:00",
-        "updatedOn": "2026-12-23T08:19:58.4545378+00:00",
-        "lastMessageOn": "2026-12-23T07:58:46.8059557+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "264v1v-0",
-            "text": "kl 0600: nødetatene rykker ut til trafikkuhell. Trailer har veltet og ligger delvis på siden. Sjåfør er våken og kommet ut av kjøretøyet. Opplyst glatt på stedet.",
-            "createdOn": "2026-12-23T05:11:32.7821059+00:00",
-            "updatedOn": "2026-12-23T05:11:32.8381454+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "264v1v-1",
-            "text": "Samtlige nødetater er på stedet. Trailer lastet med fersk fisk. Kun fører i lastebilen. Ikke opplyst å være personskader så langt. En del skader på autovern. Entreprenør på veg til stedet. Bilberger rekvirert. Vegen p.t. stengt. Ukjent ankomsttid på bilberger",
-            "createdOn": "2026-12-23T05:51:12.8219004+00:00",
-            "updatedOn": "2026-12-23T05:56:02.0902579+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Edited"
-          },
-          {
-            "id": "264v1v-4",
-            "text": "Semitrailer som er involvert i hendelsen. Kom kjørende retning østover. Ingen mistanke om påvirkning på fører, mann i 40-årene. Blir tatt med til lokal legevakt.",
-            "createdOn": "2026-12-23T06:06:13.1764816+00:00",
-            "updatedOn": "2026-12-23T06:06:13.1764816+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "264v1v-5",
-            "text": "Manuell dirigering. Mindre kjøretøy kan passere.",
-            "createdOn": "2026-12-23T06:16:05.0081821+00:00",
-            "updatedOn": "2026-12-23T06:16:05.0081821+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "264v1v-6",
-            "text": "Bilberger ankommet.",
-            "createdOn": "2026-12-23T06:42:17.4523877+00:00",
-            "updatedOn": "2026-12-23T06:42:17.4523877+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "264v1v-7",
-            "text": "Trafikkdirigenter ankommet. Politiet avslutter.",
-            "createdOn": "2026-12-23T07:58:46.8059557+00:00",
-            "updatedOn": "2026-12-23T07:58:46.8059557+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26w000",
-        "district": "Innlandet Politidistrikt",
-        "districtId": 203,
-        "category": "Trafikk",
-        "municipality": "Tynset",
-        "area": "Fv2218 Elvår",
-        "createdOn": "2026-12-23T06:19:43.6640092+00:00",
-        "updatedOn": "2026-12-23T08:14:18.109702+00:00",
-        "lastMessageOn": "2026-12-23T06:19:43.6635769+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26w000-0",
-            "text": "I natt ble det meldt om at en bil hadde kjørt av veien. Ved politiets ankomst var fører hentet av venner. Mannen ble lokalisert, og kjørt sykehuset for sjekk og han er mistenkt for kjøring i alkoholpåvirket tilstand.",
-            "createdOn": "2026-12-23T06:19:43.6635769+00:00",
-            "updatedOn": "2026-12-23T06:19:43.7178629+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
     {
-      "title": "Vipps-trøbbel: Flere får feilmelding",
+      "title": "Vipps-trøbbel: – Vi jobber på spreng",
       "link": "https://www.vg.no/nyheter/i/kM3jRX/vipps-troebbel-flere-faar-feilmelding?utm_medium=rss",
       "pubDate": "Thu, 24 Dec 2026 20:10:18 GMT"
     },
@@ -3438,15 +3420,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-24T20:15:07.503798+00:00"
+      "updated": "2026-12-24T20:58:56.676616+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-24T20:15:08.080884+00:00"
+      "updated": "2026-12-24T20:58:57.269134+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-24T20:15:08.129722+00:00"
+      "updated": "2026-12-24T20:58:57.368990+00:00"
     }
   }
 }
