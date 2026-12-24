@@ -25,52 +25,6 @@
         ]
       },
       {
-        "id": "264kbw",
-        "district": "Øst Politidistrikt",
-        "districtId": 202,
-        "category": "Trafikk",
-        "municipality": "Lillestrøm",
-        "area": "Lillestrøm Sentrum",
-        "createdOn": "2026-12-24T03:24:01.47768+00:00",
-        "updatedOn": "2026-12-24T03:24:01.47768+00:00",
-        "lastMessageOn": "2026-12-24T03:24:01.4774521+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "264kbw-0",
-            "text": "Politiet stanset en bil for kontroll. Føreren testet positivt på narkotika og hadde ikke gyldig førerkort. Det opprettes anmeldelse for begge forhold.",
-            "createdOn": "2026-12-24T03:24:01.4774521+00:00",
-            "updatedOn": "2026-12-24T03:24:01.5236564+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26sfb8",
-        "district": "Innlandet Politidistrikt",
-        "districtId": 203,
-        "category": "Ro og orden",
-        "municipality": "Ringsaker",
-        "area": "Brumunddal",
-        "createdOn": "2026-12-24T02:54:56.262299+00:00",
-        "updatedOn": "2026-12-24T02:54:56.262299+00:00",
-        "lastMessageOn": "2026-12-24T02:54:56.2620914+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26sfb8-0",
-            "text": "En beruset mann i 20 årene ble i 03.30 tida i natt innbrakt til politiarresten, etter at han  oppførte seg på en måte som var til sjenanse for omgivelsene og øvrige beboere i et boligkompleks i Brumunddal. Politiet var først på stedet og gav mannen et pålegg om å gå til ro for natten. Etter kort tid måtte patruljen imidlertid tilbake til adressen, da mannen hadde gjenopptatt aktiviteten. Mannen får sove ut i arresten og blir anmeldt for ordensforstyrrelse, samt for ikke å ha etterkommet politiets pålegg.",
-            "createdOn": "2026-12-24T02:54:56.2620914+00:00",
-            "updatedOn": "2026-12-24T02:54:56.3127191+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
         "id": "26zd8z",
         "district": "Trøndelag Politidistrikt",
         "districtId": 209,
@@ -142,6 +96,75 @@
             "text": "Nødetatene er fremme på stedet. Brannen er slukket. Det har brent i to søppeldunker.  En person skal ha fått i seg litt røyk.",
             "createdOn": "2026-12-23T22:37:27.7147634+00:00",
             "updatedOn": "2026-12-23T22:37:27.7147634+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "266v9p",
+        "district": "Sør-Vest Politidistrikt",
+        "districtId": 206,
+        "category": "Andre hendelser",
+        "municipality": "Sør-Vest politidistrikt",
+        "area": "",
+        "createdOn": "2026-12-24T04:57:52.4848962+00:00",
+        "updatedOn": "2026-12-24T04:57:57.4846943+00:00",
+        "lastMessageOn": "2026-12-24T04:57:52.4846993+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "266v9p-0",
+            "text": "Rolig natt til julaften i politidistriktet.",
+            "createdOn": "2026-12-24T04:57:52.4846993+00:00",
+            "updatedOn": "2026-12-24T04:57:52.5851535+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "264kbw",
+        "district": "Øst Politidistrikt",
+        "districtId": 202,
+        "category": "Trafikk",
+        "municipality": "Lillestrøm",
+        "area": "Lillestrøm Sentrum",
+        "createdOn": "2026-12-24T03:24:01.47768+00:00",
+        "updatedOn": "2026-12-24T04:40:35.915484+00:00",
+        "lastMessageOn": "2026-12-24T03:24:01.4774521+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "264kbw-0",
+            "text": "Politiet stanset en bil for kontroll. Føreren testet positivt på narkotika og hadde ikke gyldig førerkort. Det opprettes anmeldelse for begge forhold.",
+            "createdOn": "2026-12-24T03:24:01.4774521+00:00",
+            "updatedOn": "2026-12-24T03:24:01.5236564+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26sfb8",
+        "district": "Innlandet Politidistrikt",
+        "districtId": 203,
+        "category": "Ro og orden",
+        "municipality": "Ringsaker",
+        "area": "Brumunddal",
+        "createdOn": "2026-12-24T02:54:56.262299+00:00",
+        "updatedOn": "2026-12-24T05:03:28.276419+00:00",
+        "lastMessageOn": "2026-12-24T02:54:56.2620914+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26sfb8-0",
+            "text": "En beruset mann i 20 årene ble i 03.30 tida i natt innbrakt til politiarresten, etter at han  oppførte seg på en måte som var til sjenanse for omgivelsene og øvrige beboere i et boligkompleks i Brumunddal. Politiet var først på stedet og gav mannen et pålegg om å gå til ro for natten. Etter kort tid måtte patruljen imidlertid tilbake til adressen, da mannen hadde gjenopptatt aktiviteten. Mannen får sove ut i arresten og blir anmeldt for ordensforstyrrelse, samt for ikke å ha etterkommet politiets pålegg.",
+            "createdOn": "2026-12-24T02:54:56.2620914+00:00",
+            "updatedOn": "2026-12-24T02:54:56.3127191+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -3204,52 +3227,16 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "26brbt",
-        "district": "Sør-Øst Politidistrikt",
-        "districtId": 204,
-        "category": "Brann",
-        "municipality": "Ringerike",
-        "area": "Dronning Ragnhilds Vei",
-        "createdOn": "2026-12-22T17:00:39.652587+00:00",
-        "updatedOn": "2026-12-22T18:48:11.6959683+00:00",
-        "lastMessageOn": "2026-12-22T18:48:10.1996928+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26brbt-0",
-            "text": "Melding om røykutvikling fra flermannsbolig. Nødetater er på vei.",
-            "createdOn": "2026-12-22T17:00:39.6523861+00:00",
-            "updatedOn": "2026-12-22T17:00:39.702791+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26brbt-2",
-            "text": "Nødetatene er på stedet. En kvinne i 30-årene har fått i seg røyk og får behandling av ambulansepersonell.\n\n Det fremstår som at årsaken til hendelsen er matlaging. Det har ikke vært åpne flammer, kun røykutvikling.",
-            "createdOn": "2026-12-22T17:12:15.6855705+00:00",
-            "updatedOn": "2026-12-22T17:12:15.6855705+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26brbt-3",
-            "text": "Politiet har reist fra stedet. Brannvesenet har luftet ut fra leiligheten. Det var kun kvinnen i 30-årene som befant seg i aktuell leilighet. Hun hadde sovnet fra mat som stod i ovnen. \n\nPolitiet oppretter sak.",
-            "createdOn": "2026-12-22T18:48:10.1996928+00:00",
-            "updatedOn": "2026-12-22T18:48:10.1996928+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
+    {
+      "title": "1300 kroner kiloen: – Det lukter turistfelle",
+      "link": "https://www.vg.no/nyheter/i/2v3l94/julemarked-i-tromsoe-faar-kritikk?utm_medium=rss",
+      "pubDate": "Thu, 24 Dec 2026 04:48:35 GMT"
+    },
     {
       "title": "Anklager Gwen Stefani for å ha stjålet en julelåt",
       "link": "https://www.vg.no/rampelys/i/Qrx23W/gwen-stefani-anklages-for-aa-ha-rippet-av-the-waitresses?utm_medium=rss",
@@ -3276,7 +3263,7 @@
       "pubDate": "Wed, 23 Dec 2026 21:58:41 GMT"
     },
     {
-      "title": "Én million Coop-kunder rammet av dataangrep",
+      "title": "Coop og Megaflis rammet av datainnbrudd",
       "link": "https://www.vg.no/nyheter/i/Pvyz1X/en-million-coop-kunder-rammet-av-dataangrep?utm_medium=rss",
       "pubDate": "Wed, 23 Dec 2026 21:50:47 GMT"
     },
@@ -3344,11 +3331,6 @@
       "title": "Haaland overrasket med julegaver: – Det var helt sjokk",
       "link": "https://www.vg.no/sport/i/0v47r2/haaland-overrasket-bryne-restaurant-med-julegaver?utm_medium=rss",
       "pubDate": "Wed, 23 Dec 2026 16:48:38 GMT"
-    },
-    {
-      "title": "Supermåne på julaften: – Du skal være heldig om du ser den",
-      "link": "https://www.vg.no/nyheter/i/7P5wjv/supermaane-paa-julaften-du-skal-vaere-heldig-om-du-ser-den?utm_medium=rss",
-      "pubDate": "Wed, 23 Dec 2026 16:00:56 GMT"
     }
   ],
   "guardian": [
@@ -3403,6 +3385,11 @@
       "pubDate": "Wed, 23 Dec 2026 12:38:02 GMT"
     },
     {
+      "title": "Singapore police fatally shoot bus driver after expressway rampage injures 21 people",
+      "link": "https://www.theguardian.com/world/2026/dec/24/singapore-police-fatally-shoot-bus-driver-after-expressway-rampage",
+      "pubDate": "Thu, 24 Dec 2026 04:17:18 GMT"
+    },
+    {
       "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
       "link": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
       "pubDate": "Wed, 23 Dec 2026 17:14:53 GMT"
@@ -3423,14 +3410,19 @@
       "pubDate": "Wed, 23 Dec 2026 05:12:59 GMT"
     },
     {
-      "title": "Chinese spies thought to have targeted US news site reporting on national security",
-      "link": "https://www.theguardian.com/technology/2026/dec/22/chinese-spies-the-intercept-us-national-security-hewa-network",
-      "pubDate": "Tue, 22 Dec 2026 13:13:07 GMT"
+      "title": "Snow dusts Australia’s alpine peaks the day before a ‘cold, wet and windy’ Christmas Day",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/24/australia-christmas-day-weather-forecast-sydney-storms-tasmania-bushfire",
+      "pubDate": "Thu, 24 Dec 2026 04:56:33 GMT"
     },
     {
-      "title": "Cyber breach of employment services provider includes jobseekers’ medical data",
+      "title": "Cyber breach of Australian employment services provider includes jobseekers’ medical data",
       "link": "https://www.theguardian.com/technology/2026/dec/24/cyber-breach-matchworks-job-services-provider-medical-data-hacked",
       "pubDate": "Thu, 24 Dec 2026 04:10:09 GMT"
+    },
+    {
+      "title": "Two Indigenous people die in custody on the same day in Western Australia",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/24/two-indigenous-people-died-in-custody-on-same-day-western-australia-ntwnfb",
+      "pubDate": "Thu, 24 Dec 2026 03:43:01 GMT"
     },
     {
       "title": "Victoria’s Coalition is ditching the ban on gas appliances. But that won’t fix the state’s looming energy problem",
@@ -3441,30 +3433,20 @@
       "title": "Isla Bell’s former accused killer admits hiding Melbourne teen’s remains and lying to police about death",
       "link": "https://www.theguardian.com/australia-news/2026/dec/24/isla-bell-former-accused-killer-admits-hiding-remains-ntwnfb",
       "pubDate": "Thu, 24 Dec 2026 00:40:01 GMT"
-    },
-    {
-      "title": "Sydney on track for coolest Christmas in more than a decade as heatwave gives way to severe storms",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/24/australia-christmas-day-weather-forecast-sydney-storms-tasmania-bushfire",
-      "pubDate": "Wed, 23 Dec 2026 22:12:05 GMT"
-    },
-    {
-      "title": "The number of Australians on jobseeker payments long term is at a 10-year high. Tracey is one of them",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/24/australians-on-jobseeker-long-term-anglicare",
-      "pubDate": "Wed, 23 Dec 2026 14:00:38 GMT"
     }
   ],
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-24T04:28:42.086047+00:00"
+      "updated": "2026-12-24T05:27:44.559227+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-24T04:28:42.869200+00:00"
+      "updated": "2026-12-24T05:27:45.237337+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-24T04:28:43.086401+00:00"
+      "updated": "2026-12-24T05:27:45.337134+00:00"
     }
   }
 }
