@@ -2,6 +2,38 @@
   "police": {
     "messageThreads": [
       {
+        "id": "261t32",
+        "district": "Oslo Politidistrikt",
+        "districtId": 201,
+        "category": "Trafikk",
+        "municipality": "Oslo",
+        "area": "Ulvensplitten",
+        "createdOn": "2026-12-24T13:43:28.7519306+00:00",
+        "updatedOn": "2026-12-24T13:53:42.0952473+00:00",
+        "lastMessageOn": "2026-12-24T13:53:42.0952473+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "261t32-0",
+            "text": "Trafikkulykke ved Ulvensplitten, inngående mot Oslo. En bil involvert. Snakk om store materielle skader. Vi har ikke fått melding om personskade.",
+            "createdOn": "2026-12-24T13:43:28.7517214+00:00",
+            "updatedOn": "2026-12-24T13:43:28.812819+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "261t32-2",
+            "text": "Avkjøringen til Persveien er stengt. Trafikken går ellers forbi, men noe kø er det. Ulvensplitten er ikke stengt.",
+            "createdOn": "2026-12-24T13:53:42.0952473+00:00",
+            "updatedOn": "2026-12-24T13:53:42.0952473+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "26rl7w",
         "district": "Trøndelag Politidistrikt",
         "districtId": 209,
@@ -3186,29 +3218,6 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "26xx3f",
-        "district": "Sør-Øst Politidistrikt",
-        "districtId": 204,
-        "category": "Ro og orden",
-        "municipality": "Kongsberg",
-        "area": "Storgata",
-        "createdOn": "2026-12-23T00:15:21.7835734+00:00",
-        "updatedOn": "2026-12-23T00:16:48.8296+00:00",
-        "lastMessageOn": "2026-12-23T00:15:21.780756+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26xx3f-0",
-            "text": "00:50 Melding om at vektere hadde tatt kontroll på en utagerende mann utenfor et serveringssted. Politiet på stedet bortviste mannen i 20-åra fra sentrum resten. Ble ivaretatt av en kamerat.",
-            "createdOn": "2026-12-23T00:15:21.780756+00:00",
-            "updatedOn": "2026-12-23T00:15:21.8318191+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
@@ -3392,6 +3401,16 @@
       "pubDate": "Wed, 23 Dec 2026 05:12:59 GMT"
     },
     {
+      "title": "What might Grand Theft Auto set in Australia look like? New game Second Melbourne offers a glimpse",
+      "link": "https://www.theguardian.com/games/2026/dec/25/second-melbourne-game-3d-browser-bryce-adams-australia",
+      "pubDate": "Thu, 24 Dec 2026 14:00:27 GMT"
+    },
+    {
+      "title": "When will house prices stop falling in Australia? Your burning property questions, answered",
+      "link": "https://www.theguardian.com/business/2026/dec/25/property-house-prices-australia-falling-mortgage-interest-rates-sydney-melbourne-brisbane-adelaide-perth-hobart-darwin",
+      "pubDate": "Thu, 24 Dec 2026 14:00:26 GMT"
+    },
+    {
       "title": "Bodies of three children found in search for missing boat off Tasmania’s east coast",
       "link": "https://www.theguardian.com/australia-news/2026/dec/24/three-bodies-found-in-search-for-missing-boat-carrying-children-off-tasmanias-east-coast",
       "pubDate": "Thu, 24 Dec 2026 08:50:31 GMT"
@@ -3405,30 +3424,20 @@
       "title": "Anthony Albanese and Angus Taylor acknowledge cost-of-living pressures in Christmas messages",
       "link": "https://www.theguardian.com/australia-news/2026/dec/24/anthony-albanese-and-angus-taylor-acknowledge-cost-of-living-pressures-in-christmas-messages",
       "pubDate": "Thu, 24 Dec 2026 06:17:25 GMT"
-    },
-    {
-      "title": "Covid cases surge in lead-up to Christmas as new variant spreads in Australia",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/24/covid-christmas-new-variant-pj21-australia-ntwnfb",
-      "pubDate": "Thu, 24 Dec 2026 05:32:10 GMT"
-    },
-    {
-      "title": "Storms, rain and hazardous surf expected for Christmas Day in south-east Australia",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/24/australia-christmas-day-weather-forecast-sydney-storms-tasmania-bushfire",
-      "pubDate": "Thu, 24 Dec 2026 04:56:33 GMT"
     }
   ],
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-24T13:26:44.772716+00:00"
+      "updated": "2026-12-24T14:25:24.484076+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-24T13:26:45.512541+00:00"
+      "updated": "2026-12-24T14:25:25.861139+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-24T13:26:45.570593+00:00"
+      "updated": "2026-12-24T14:25:25.879438+00:00"
     }
   }
 }
