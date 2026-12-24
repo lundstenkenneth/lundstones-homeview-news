@@ -9,8 +9,8 @@
         "municipality": "Alta",
         "area": "",
         "createdOn": "2026-12-24T10:54:28.6371104+00:00",
-        "updatedOn": "2026-12-24T11:22:15.6931084+00:00",
-        "lastMessageOn": "2026-12-24T11:22:15.6931084+00:00",
+        "updatedOn": "2026-12-24T12:16:57.3285121+00:00",
+        "lastMessageOn": "2026-12-24T12:16:57.3285121+00:00",
         "isActive": true,
         "messages": [
           {
@@ -27,6 +27,79 @@
             "text": "Nødetatene fremme på stedet. Snøscooteren har kjørt rett inn i en vegg på en garasje. Det er store materielle skader på garasje og snøscooter. En person tas hånd om av ambulanse på stedet. Politiet oppretter sak og etterforsker hendelsen.",
             "createdOn": "2026-12-24T11:22:15.6931084+00:00",
             "updatedOn": "2026-12-24T11:22:15.6931084+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "268952-2",
+            "text": "Politiet avslutter på stedet. Involvert person skal være en utenlandsk mann i 60-årene. Vedkommende blir fraktet til sykehus nå. Politiet mistenker ikke ruspåvirket kjøring.",
+            "createdOn": "2026-12-24T12:16:57.3285121+00:00",
+            "updatedOn": "2026-12-24T12:16:57.3285121+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26bl4w",
+        "district": "Vest Politidistrikt",
+        "districtId": 207,
+        "category": "Trafikk",
+        "municipality": "Bergen",
+        "area": "Østre Breivikskjenet   Godvik   Bergen Vest",
+        "createdOn": "2026-12-24T12:15:46.3688591+00:00",
+        "updatedOn": "2026-12-24T12:15:46.3688591+00:00",
+        "lastMessageOn": "2026-12-24T12:15:46.3686384+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26bl4w-0",
+            "text": "Kl. 1258:  Brann og politi fremme på adr. Bil rygget utfor vegen og ned en skråning. Truffet en stolpe på en terrasse. Mindre materielle skader på bil. Årsak: feilgiring. Kun fører i bilen, kvinne i 70-årene. Ingen personskader. Skjedd i lav hastighet.",
+            "createdOn": "2026-12-24T12:15:46.3686384+00:00",
+            "updatedOn": "2026-12-24T12:15:46.4177976+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26rl7w",
+        "district": "Trøndelag Politidistrikt",
+        "districtId": 209,
+        "category": "Brann",
+        "municipality": "Nærøysund",
+        "area": "Rørvik",
+        "createdOn": "2026-12-24T09:05:51.6291765+00:00",
+        "updatedOn": "2026-12-24T11:25:40.3923672+00:00",
+        "lastMessageOn": "2026-12-24T11:25:40.3923672+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26rl7w-0",
+            "text": "Nødetatene rykker ut til brann i en enebolig. Det meldes om full fyr i huset. Alle er ute.",
+            "createdOn": "2026-12-24T09:05:51.6289751+00:00",
+            "updatedOn": "2026-12-24T09:05:51.678324+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26rl7w-2",
+            "text": "Brannvesenet er på stedet og arbeider med slukking. Brannen skal ha startet i en garasje eller utebod og deretter spredt seg til eneboligen. Brannvesenet har fått slått ned mye av flammene, men brannen har blusset opp igjen i eneboligen. Slukkearbeidet pågår fortsatt. Det er ikke meldt om personskade.",
+            "createdOn": "2026-12-24T10:00:25.2462941+00:00",
+            "updatedOn": "2026-12-24T10:14:11.7529119+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Edited"
+          },
+          {
+            "id": "26rl7w-4",
+            "text": "Brannvesenet meldte ca kl 1202 kontroll på brannen. Huset er totalskadd og det jobbes med etterslukking. Brannvesenet har forsøkt å redde noen julegaver og andre gjenstander fra huset.",
+            "createdOn": "2026-12-24T11:25:40.3923672+00:00",
+            "updatedOn": "2026-12-24T11:25:40.3923672+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -66,61 +139,6 @@
         ]
       },
       {
-        "id": "26vw6p",
-        "district": "Trøndelag Politidistrikt",
-        "districtId": 209,
-        "category": "Innbrudd",
-        "municipality": "Trondheim",
-        "area": "Pir 2",
-        "createdOn": "2026-12-24T10:10:02.2498828+00:00",
-        "updatedOn": "2026-12-24T10:10:02.2498828+00:00",
-        "lastMessageOn": "2026-12-24T10:10:02.2496752+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26vw6p-0",
-            "text": "Kl. 1003 fikk politiet melding om at en uvedkommende person hadde tatt seg om bord i en båt ved Pir 2 i Trondheim. Politiet rykket ut og fant personen om bord. Mannen, som er i 30 årene og kjent for politiet, er nå tatt med fra stedet. Politiet oppretter sak om mulig uberettiget adgang.",
-            "createdOn": "2026-12-24T10:10:02.2496752+00:00",
-            "updatedOn": "2026-12-24T10:10:02.3017116+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26rl7w",
-        "district": "Trøndelag Politidistrikt",
-        "districtId": 209,
-        "category": "Brann",
-        "municipality": "Nærøysund",
-        "area": "Rørvik",
-        "createdOn": "2026-12-24T09:05:51.6291765+00:00",
-        "updatedOn": "2026-12-24T10:00:25.2462941+00:00",
-        "lastMessageOn": "2026-12-24T10:00:25.2462941+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26rl7w-0",
-            "text": "Nødetatene rykker ut til brann i en enebolig. Det meldes om full fyr i huset. Alle er ute.",
-            "createdOn": "2026-12-24T09:05:51.6289751+00:00",
-            "updatedOn": "2026-12-24T09:05:51.678324+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26rl7w-2",
-            "text": "Brannvesenet er på stedet og arbeider med slukking. Brannen skal ha startet i en garasje eller utebod og deretter spredt seg til eneboligen. Brannvesenet har fått slått ned mye av flammene, men brannen har blusset opp igjen i eneboligen. Slukkearbeidet pågår fortsatt. Det er ikke meldt om personskade.",
-            "createdOn": "2026-12-24T10:00:25.2462941+00:00",
-            "updatedOn": "2026-12-24T10:14:11.7529119+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Edited"
-          }
-        ]
-      },
-      {
         "id": "26cg78",
         "district": "Trøndelag Politidistrikt",
         "districtId": 209,
@@ -144,86 +162,22 @@
         ]
       },
       {
-        "id": "260c8p",
-        "district": "Innlandet Politidistrikt",
-        "districtId": 203,
-        "category": "Brann",
-        "municipality": "Stange",
-        "area": "Enervegen Ilseng",
-        "createdOn": "2026-12-24T07:12:25.2658947+00:00",
-        "updatedOn": "2026-12-24T07:40:58.1313592+00:00",
-        "lastMessageOn": "2026-12-24T07:40:58.1313592+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "260c8p-0",
-            "text": "08.07.\nPoliti og brann er på veg til adresse i Enervegen på Ilseng. Det er meldt om brann i en El-sparkesykkel.\n\nOppdateres når vi er på stedet og har mer informasjon.",
-            "createdOn": "2026-12-24T07:12:25.265682+00:00",
-            "updatedOn": "2026-12-24T07:12:25.3147646+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "260c8p-1",
-            "text": "Brannvesenet er på stedet. Brannen er slukket og det er ikke fare for spredning til bygninger.",
-            "createdOn": "2026-12-24T07:19:57.1811946+00:00",
-            "updatedOn": "2026-12-24T07:19:57.1811946+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "260c8p-2",
-            "text": "Politiet avslutter på stedet. \nBrannen har formentlig startet rett etter at sykkel ble satt til lading. Eier oppdaget at det røyk fra batteriet og fikk dratt sykkel vekk fra huset slik at brannen ikke spredte seg.\nIngen ble skadd. Sykkel er totalskadd. Kun sot skader på husvegg.",
-            "createdOn": "2026-12-24T07:40:58.1313592+00:00",
-            "updatedOn": "2026-12-24T07:40:58.1313592+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26n881",
-        "district": "Innlandet Politidistrikt",
-        "districtId": 203,
+        "id": "26h48n",
+        "district": "Øst Politidistrikt",
+        "districtId": 202,
         "category": "Trafikk",
-        "municipality": "Ringsaker",
-        "area": "Ellevsætervegen",
-        "createdOn": "2026-12-24T07:09:52.1623482+00:00",
-        "updatedOn": "2026-12-24T07:09:52.1623482+00:00",
-        "lastMessageOn": "2026-12-24T07:09:52.1619346+00:00",
-        "isActive": true,
+        "municipality": "Sarpsborg",
+        "area": "Skjebergveien",
+        "createdOn": "2026-12-24T12:01:22.3560429+00:00",
+        "updatedOn": "2026-12-24T12:05:27.7451714+00:00",
+        "lastMessageOn": "2026-12-24T12:01:22.3558449+00:00",
+        "isActive": false,
         "messages": [
           {
-            "id": "26n881-0",
-            "text": "07.20\n\nPolitiet er på stedet etter å ha mottatt melding om en bil som har kjørt ut av vegen.\nBilen var påsatt falske kjennetegn og fører fremstod for patruljen som påvirket. Fører avga positiv spytt test. Vedkommende blir fremstilt for legevakt for blodprøve.",
-            "createdOn": "2026-12-24T07:09:52.1619346+00:00",
-            "updatedOn": "2026-12-24T07:09:52.2118243+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26z19w",
-        "district": "Innlandet Politidistrikt",
-        "districtId": 203,
-        "category": "Andre hendelser",
-        "municipality": "Innlandet politidistrikt",
-        "area": "",
-        "createdOn": "2026-12-24T06:23:25.765401+00:00",
-        "updatedOn": "2026-12-24T06:23:25.765401+00:00",
-        "lastMessageOn": "2026-12-24T06:23:25.7651714+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26z19w-0",
-            "text": "Det har vært en rolig natt til juleaften i Innlandet. Noen meldinger har det vært, men ingen store eller alvorlige hendelser. Vi ønsker store og små innbyggere  en riktig god juleaften, og håper det blir noen fredfylte høytidsdager videre.",
-            "createdOn": "2026-12-24T06:23:25.7651714+00:00",
-            "updatedOn": "2026-12-24T06:23:25.8150629+00:00",
+            "id": "26h48n-0",
+            "text": "Det har vært et lite trafikkuhell i Skjebergveien, Klavestadhaugen. Kun materielle skader. Fører av den ene bilen fremstår beruset og kjøres legevakten for blodprøve. Sak opprettes og førerkortet beslaglegges.",
+            "createdOn": "2026-12-24T12:01:22.3558449+00:00",
+            "updatedOn": "2026-12-24T12:01:22.4542744+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -286,6 +240,29 @@
         ]
       },
       {
+        "id": "26vw6p",
+        "district": "Trøndelag Politidistrikt",
+        "districtId": 209,
+        "category": "Innbrudd",
+        "municipality": "Trondheim",
+        "area": "Pir 2",
+        "createdOn": "2026-12-24T10:10:02.2498828+00:00",
+        "updatedOn": "2026-12-24T11:33:02.5483251+00:00",
+        "lastMessageOn": "2026-12-24T10:10:02.2496752+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26vw6p-0",
+            "text": "Kl. 1003 fikk politiet melding om at en uvedkommende person hadde tatt seg om bord i en båt ved Pir 2 i Trondheim. Politiet rykket ut og fant personen om bord. Mannen, som er i 30 årene og kjent for politiet, er nå tatt med fra stedet. Politiet oppretter sak om mulig uberettiget adgang.",
+            "createdOn": "2026-12-24T10:10:02.2496752+00:00",
+            "updatedOn": "2026-12-24T10:10:02.3017116+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "26gs61",
         "district": "Trøndelag Politidistrikt",
         "districtId": 209,
@@ -341,6 +318,70 @@
         ]
       },
       {
+        "id": "260c8p",
+        "district": "Innlandet Politidistrikt",
+        "districtId": 203,
+        "category": "Brann",
+        "municipality": "Stange",
+        "area": "Enervegen Ilseng",
+        "createdOn": "2026-12-24T07:12:25.2658947+00:00",
+        "updatedOn": "2026-12-24T11:29:01.5147844+00:00",
+        "lastMessageOn": "2026-12-24T07:40:58.1313592+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "260c8p-0",
+            "text": "08.07.\nPoliti og brann er på veg til adresse i Enervegen på Ilseng. Det er meldt om brann i en El-sparkesykkel.\n\nOppdateres når vi er på stedet og har mer informasjon.",
+            "createdOn": "2026-12-24T07:12:25.265682+00:00",
+            "updatedOn": "2026-12-24T07:12:25.3147646+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "260c8p-1",
+            "text": "Brannvesenet er på stedet. Brannen er slukket og det er ikke fare for spredning til bygninger.",
+            "createdOn": "2026-12-24T07:19:57.1811946+00:00",
+            "updatedOn": "2026-12-24T07:19:57.1811946+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "260c8p-2",
+            "text": "Politiet avslutter på stedet. \nBrannen har formentlig startet rett etter at sykkel ble satt til lading. Eier oppdaget at det røyk fra batteriet og fikk dratt sykkel vekk fra huset slik at brannen ikke spredte seg.\nIngen ble skadd. Sykkel er totalskadd. Kun sot skader på husvegg.",
+            "createdOn": "2026-12-24T07:40:58.1313592+00:00",
+            "updatedOn": "2026-12-24T07:40:58.1313592+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26n881",
+        "district": "Innlandet Politidistrikt",
+        "districtId": 203,
+        "category": "Trafikk",
+        "municipality": "Ringsaker",
+        "area": "Ellevsætervegen",
+        "createdOn": "2026-12-24T07:09:52.1623482+00:00",
+        "updatedOn": "2026-12-24T11:28:57.0476043+00:00",
+        "lastMessageOn": "2026-12-24T07:09:52.1619346+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26n881-0",
+            "text": "07.20\n\nPolitiet er på stedet etter å ha mottatt melding om en bil som har kjørt ut av vegen.\nBilen var påsatt falske kjennetegn og fører fremstod for patruljen som påvirket. Fører avga positiv spytt test. Vedkommende blir fremstilt for legevakt for blodprøve.",
+            "createdOn": "2026-12-24T07:09:52.1619346+00:00",
+            "updatedOn": "2026-12-24T07:09:52.2118243+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "26948g",
         "district": "Møre og Romsdal Politidistrikt",
         "districtId": 208,
@@ -357,6 +398,29 @@
             "text": "En mann i 40 årene ble innbragt til politiarrest i natt etter han knuste to ruter på en privatadresse.  Han skal også ha gått til angrep på en person som var til stede på adressen.  Han blir anmeldt for skadeverk og ordensforstyrrelse.",
             "createdOn": "2026-12-24T06:26:51.85828+00:00",
             "updatedOn": "2026-12-24T06:26:51.9036399+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26z19w",
+        "district": "Innlandet Politidistrikt",
+        "districtId": 203,
+        "category": "Andre hendelser",
+        "municipality": "Innlandet politidistrikt",
+        "area": "",
+        "createdOn": "2026-12-24T06:23:25.765401+00:00",
+        "updatedOn": "2026-12-24T11:33:35.8353389+00:00",
+        "lastMessageOn": "2026-12-24T06:23:25.7651714+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26z19w-0",
+            "text": "Det har vært en rolig natt til juleaften i Innlandet. Noen meldinger har det vært, men ingen store eller alvorlige hendelser. Vi ønsker store og små innbyggere  en riktig god juleaften, og håper det blir noen fredfylte høytidsdager videre.",
+            "createdOn": "2026-12-24T06:23:25.7651714+00:00",
+            "updatedOn": "2026-12-24T06:23:25.8150629+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -3118,57 +3182,31 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "26jt4v",
-        "district": "Sør-Øst Politidistrikt",
-        "districtId": 204,
-        "category": "Trafikk",
-        "municipality": "Hemsedal",
-        "area": "Holleskardvegen",
-        "createdOn": "2026-12-22T23:59:56.6693099+00:00",
-        "updatedOn": "2026-12-23T00:05:25.7907721+00:00",
-        "lastMessageOn": "2026-12-22T23:59:56.669074+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26jt4v-0",
-            "text": "23:55 Melding om en mann som satt og sov i en bil som sto i grøfta. Ikke mistanke om personskade. Mannen satt i førersetet og det var synlig alkohol i bilen. Patrulje på stedet tok kontakt med vedkommende, en mann i 20-åra. Han erkjente å ha kjørt bilen og blåste til over lovlig verdi i alkometer. Fremstilles for videre prøver og sak opprettes.",
-            "createdOn": "2026-12-22T23:59:56.669074+00:00",
-            "updatedOn": "2026-12-22T23:59:56.7190573+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "265p47",
-        "district": "Øst Politidistrikt",
-        "districtId": 202,
-        "category": "Trafikk",
-        "municipality": "Lillestrøm",
-        "area": "",
-        "createdOn": "2026-12-22T23:23:36.887059+00:00",
-        "updatedOn": "2026-12-22T23:24:09.6587646+00:00",
-        "lastMessageOn": "2026-12-22T23:23:36.886853+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "265p47-0",
-            "text": "UP stanset kl. 2300 personbil som var målt til 119 km/t i skiltet 80 sone på E6,  etter Djupdalen i retning mot Oslo. Fører mistenkes også for kjøring i ruspåvirket tilstand.  Anmeldt for nevnte forhold, og fikk førerkortet beslaglagt.",
-            "createdOn": "2026-12-22T23:23:36.886853+00:00",
-            "updatedOn": "2026-12-22T23:23:36.9338441+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
+    {
+      "title": "Downdetector: Problemer med Spotify",
+      "link": "https://www.vg.no/nyheter/i/EbwnnA/downdetector-problemer-med-spotify?utm_medium=rss",
+      "pubDate": "Thu, 24 Dec 2026 12:01:18 GMT"
+    },
+    {
+      "title": "Fifa-bråket: Uavhengig aktør varsler gransking – starter på nyåret",
+      "link": "https://www.vg.no/sport/i/4Ez88E/fifa-braaket-uavhengig-aktoer-varsler-gransking-starter-paa-nyaaret?utm_medium=rss",
+      "pubDate": "Thu, 24 Dec 2026 11:45:59 GMT"
+    },
+    {
+      "title": "Han startet Sp-opprøret: – Helt nødvendig at Vedum trakk seg",
+      "link": "https://www.vg.no/nyheter/i/PvyXGe/han-startet-sp-opproeret-var-helt-noedvendig-at-vedum-trakk-seg?utm_medium=rss",
+      "pubDate": "Thu, 24 Dec 2026 11:43:52 GMT"
+    },
+    {
+      "title": "Slovenia dropper neste års Eurovision",
+      "link": "https://www.vg.no/nyheter/i/Xo6ALx/eurovision-song-contest-2027-slovenia-uteblir?utm_medium=rss",
+      "pubDate": "Thu, 24 Dec 2026 11:39:37 GMT"
+    },
     {
       "title": "«Skimmer»-flørten engasjerer: – Vi var veldig spente",
       "link": "https://www.vg.no/rampelys/i/nLw02B/skimmer-floerten-engasjerer-forteller-filip-lubbock-myrseth-18-og-yousef-ali-ismail-18-vi-var-veldig-spente?utm_medium=rss",
@@ -3248,26 +3286,6 @@
       "title": "Barn på akebrett påkjørt av bil i Ål",
       "link": "https://www.vg.no/nyheter/i/pMpvyE/barn-paa-akebrett-paakjoert-av-bil-i-aal?utm_medium=rss",
       "pubDate": "Wed, 23 Dec 2026 21:09:40 GMT"
-    },
-    {
-      "title": "Braathen tok annenplass – ingen norske på pallen",
-      "link": "https://www.vg.no/sport/i/R1ywwa/verdenscup-i-alpint-lucas-pinheiro-braathen-paa-andreplass?utm_medium=rss",
-      "pubDate": "Wed, 23 Dec 2026 20:49:14 GMT"
-    },
-    {
-      "title": "Se kjendisenes juleglimt",
-      "link": "https://www.vg.no/rampelys/i/M51EBE/se-kjendisenes-julebilder-2026?utm_medium=rss",
-      "pubDate": "Wed, 23 Dec 2026 20:45:40 GMT"
-    },
-    {
-      "title": "Emilie Enger Mehl: – Jeg vil tenke mer",
-      "link": "https://www.vg.no/nyheter/i/Oy3J0k/emilie-enger-mehl-jeg-vil-tenke-mer?utm_medium=rss",
-      "pubDate": "Wed, 23 Dec 2026 20:27:26 GMT"
-    },
-    {
-      "title": "Fly måtte avbryte take off på Gardermoen",
-      "link": "https://www.vg.no/nyheter/i/4EzJeq/fly-maatte-avbryte-takeoff-noedetater-rykket-til-gardermoen?utm_medium=rss",
-      "pubDate": "Wed, 23 Dec 2026 19:44:10 GMT"
     }
   ],
   "guardian": [
@@ -3375,15 +3393,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-24T11:22:19.623604+00:00"
+      "updated": "2026-12-24T12:17:58.152491+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-24T11:22:20.110377+00:00"
+      "updated": "2026-12-24T12:17:58.502921+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-24T11:22:20.237716+00:00"
+      "updated": "2026-12-24T12:17:58.528180+00:00"
     }
   }
 }
