@@ -2,6 +2,102 @@
   "police": {
     "messageThreads": [
       {
+        "id": "26vgpp",
+        "district": "Sør-Vest Politidistrikt",
+        "districtId": 206,
+        "category": "Redning",
+        "municipality": "Hå",
+        "area": "Sirevåg",
+        "createdOn": "2026-12-24T22:02:52.8517194+00:00",
+        "updatedOn": "2026-12-24T22:22:23.971428+00:00",
+        "lastMessageOn": "2026-12-24T22:22:23.971428+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26vgpp-0",
+            "text": "Kl 2250. Politiet og redningshelikopteret rykker ut etter at politiet har fått flere meldinger om nødbluss ute på sjøen vest av Sirevåg. Det er ikke verifisert fartøy som er i nød, det er kun observert nødbluss.",
+            "createdOn": "2026-12-24T22:02:52.851521+00:00",
+            "updatedOn": "2026-12-24T22:02:52.8964035+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26vgpp-1",
+            "text": "Kl 2316 : Politiet er på stedet , og undersøker forholdet.",
+            "createdOn": "2026-12-24T22:22:23.971428+00:00",
+            "updatedOn": "2026-12-24T22:22:23.971428+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "265k8t",
+        "district": "Sør-Vest Politidistrikt",
+        "districtId": 206,
+        "category": "Innbrudd",
+        "municipality": "Stavanger",
+        "area": "Wessels Gate",
+        "createdOn": "2026-12-24T22:17:16.6200675+00:00",
+        "updatedOn": "2026-12-24T22:17:16.6200675+00:00",
+        "lastMessageOn": "2026-12-24T22:17:16.6198453+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "265k8t-0",
+            "text": "Kl 2303. Politiet er ved ved en eldre bygning og undersøker stedet etter melding om mulig innbrudd. To personer var sett på stedet med verktøy .",
+            "createdOn": "2026-12-24T22:17:16.6198453+00:00",
+            "updatedOn": "2026-12-24T22:18:46.0433261+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Edited"
+          }
+        ]
+      },
+      {
+        "id": "26gb2l",
+        "district": "Sør-Øst Politidistrikt",
+        "districtId": 204,
+        "category": "Trafikk",
+        "municipality": "Skien",
+        "area": "Porsgrunnsvegen",
+        "createdOn": "2026-12-24T22:00:39.2397621+00:00",
+        "updatedOn": "2026-12-24T22:13:09.8971241+00:00",
+        "lastMessageOn": "2026-12-24T22:13:09.8971241+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26gb2l-0",
+            "text": "Melding om trafikkulykke mellom to biler. Den ene bilen har kjørt inn i siden på den andre bilen. Det er totalt fire personer involvert i hendelsen. Ingen personer sitter fastklemt. Fremstår ikke som at det er noen alvorlig personskade. Større materielle skader på begge biler. Nødetater rykker ut til stedet.",
+            "createdOn": "2026-12-24T22:00:39.2395558+00:00",
+            "updatedOn": "2026-12-24T22:00:39.303454+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26gb2l-2",
+            "text": "Bilene står og sperrer det ene kjørefeltet. Trafikken flyter greit forbi i det andre feltet.",
+            "createdOn": "2026-12-24T22:01:29.2632423+00:00",
+            "updatedOn": "2026-12-24T22:01:29.2632423+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26gb2l-3",
+            "text": "Politiet og ambulansen er på stedet. Samtlige involverte fremstår uskadd. Det er brudd på vikeplikt som er årsaken til trafikkulykken.",
+            "createdOn": "2026-12-24T22:13:09.8971241+00:00",
+            "updatedOn": "2026-12-24T22:13:09.8971241+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "26d108",
         "district": "Nordland Politidistrikt",
         "districtId": 210,
@@ -36,75 +132,6 @@
             "text": "Politiet har grunn til å tro at brannen er påsatt, og har pågrepet en mannsperson i 40 årene et stykke unna brann-åstedet. Dette utfra en beskrivelse fra vitner. Adressen det brant på var tom da det begynte å brenne. Politiet vil etterforske saken videre og oppretter sak.",
             "createdOn": "2026-12-24T20:59:15.6688147+00:00",
             "updatedOn": "2026-12-24T20:59:15.6688147+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26lj18",
-        "district": "Trøndelag Politidistrikt",
-        "districtId": 209,
-        "category": "Tyveri",
-        "municipality": "Trondheim",
-        "area": "",
-        "createdOn": "2026-12-24T18:44:17.7957824+00:00",
-        "updatedOn": "2026-12-24T18:44:17.7957824+00:00",
-        "lastMessageOn": "2026-12-24T18:44:17.795562+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26lj18-0",
-            "text": "En politipatrulje tar to sykkeltyver på fersk gjerning i Trondheim sentrum. Under patruljering så oppdager de to menn i 40 - årene som driver å klipper av låser på sykler med en avbitertang. Patruljen oppretter straffesak på forholdet og bortviser de to tyvene fra sentrum frem til i morgen tidlig.",
-            "createdOn": "2026-12-24T18:44:17.795562+00:00",
-            "updatedOn": "2026-12-24T18:44:17.8444733+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26h62g",
-        "district": "Trøndelag Politidistrikt",
-        "districtId": 209,
-        "category": "Trafikk",
-        "municipality": "Indre Fosen",
-        "area": "",
-        "createdOn": "2026-12-24T17:55:28.183901+00:00",
-        "updatedOn": "2026-12-24T17:55:28.183901+00:00",
-        "lastMessageOn": "2026-12-24T17:55:28.1836928+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26h62g-0",
-            "text": "En mann i 60 - årene ble i kveld stoppet i en bil i Bjugn på Fosen. Mannen mistenkes for ruskjøring og ble tatt med til legevakta for blodprøvetaking. Førerkortet ble ikke beslaglagt da man avventer svar på blodprøver.",
-            "createdOn": "2026-12-24T17:55:28.1836928+00:00",
-            "updatedOn": "2026-12-24T17:55:28.2344891+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26433w",
-        "district": "Trøndelag Politidistrikt",
-        "districtId": 209,
-        "category": "Trafikk",
-        "municipality": "Trondheim",
-        "area": "",
-        "createdOn": "2026-12-24T16:41:03.150937+00:00",
-        "updatedOn": "2026-12-24T16:41:03.150937+00:00",
-        "lastMessageOn": "2026-12-24T16:41:03.1507426+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26433w-0",
-            "text": "Melding kl 1710 til politiets operasjonssentral om at en person kjører med elektrisk rullestol på E6 ved Sluppen. Naturlig nok mottar politiet flere meldinger på dette forholdet og en patrulje stopper etter kort tid en mann i 40 - årene på en elektrisk rullestol. Mannen var iført nisselue, men politiet er av den oppfatning av at gaveutdelingen i de tusen hjem ikke blir forstyrret av at denne mannen ikke får fortsette ferden. Motiv og planlagt kjørerute er i skrivende stund ikke kartlagt.",
-            "createdOn": "2026-12-24T16:41:03.1507426+00:00",
-            "updatedOn": "2026-12-24T16:41:03.2687291+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -377,6 +404,29 @@
         ]
       },
       {
+        "id": "26lj18",
+        "district": "Trøndelag Politidistrikt",
+        "districtId": 209,
+        "category": "Tyveri",
+        "municipality": "Trondheim",
+        "area": "",
+        "createdOn": "2026-12-24T18:44:17.7957824+00:00",
+        "updatedOn": "2026-12-24T22:22:43.2127748+00:00",
+        "lastMessageOn": "2026-12-24T18:44:17.795562+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26lj18-0",
+            "text": "En politipatrulje tar to sykkeltyver på fersk gjerning i Trondheim sentrum. Under patruljering så oppdager de to menn i 40 - årene som driver å klipper av låser på sykler med en avbitertang. Patruljen oppretter straffesak på forholdet og bortviser de to tyvene fra sentrum frem til i morgen tidlig.",
+            "createdOn": "2026-12-24T18:44:17.795562+00:00",
+            "updatedOn": "2026-12-24T18:44:17.8444733+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "266f2p",
         "district": "Vest Politidistrikt",
         "districtId": 207,
@@ -393,6 +443,29 @@
             "text": "Kl. 1915:  Politiet kontroll på to berusede personer etter ordensforstyrrelse på privat adresse. De to er en kvinne i 30-årene og en mann i 20-årene.  Festlighetene på adressen ble raskt tatt kontroll på, og de to ble i første omgang gitt et pålegg om å forlate stedet. De to nektet å gå fra adressen, og ble også etter hvert noe utagerende mot politiet. Begge blir nå fremstilt for lege og innsettes i drukkenskapsarrest. Blir anmeldt for å ikke etterkomme pålegg.",
             "createdOn": "2026-12-24T18:26:37.7175332+00:00",
             "updatedOn": "2026-12-24T18:26:37.766809+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26h62g",
+        "district": "Trøndelag Politidistrikt",
+        "districtId": 209,
+        "category": "Trafikk",
+        "municipality": "Indre Fosen",
+        "area": "",
+        "createdOn": "2026-12-24T17:55:28.183901+00:00",
+        "updatedOn": "2026-12-24T22:22:50.0933779+00:00",
+        "lastMessageOn": "2026-12-24T17:55:28.1836928+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26h62g-0",
+            "text": "En mann i 60 - årene ble i kveld stoppet i en bil i Bjugn på Fosen. Mannen mistenkes for ruskjøring og ble tatt med til legevakta for blodprøvetaking. Førerkortet ble ikke beslaglagt da man avventer svar på blodprøver.",
+            "createdOn": "2026-12-24T17:55:28.1836928+00:00",
+            "updatedOn": "2026-12-24T17:55:28.2344891+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -434,6 +507,29 @@
             "text": "Klokken 1740:\n\nPolitiet er ferdig på stedet.\n\nBrannvesenet jobber med etterslukking en stund utover.\n\nPolitiet oppretter sak.",
             "createdOn": "2026-12-24T16:44:18.4261969+00:00",
             "updatedOn": "2026-12-24T16:44:18.4261969+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26433w",
+        "district": "Trøndelag Politidistrikt",
+        "districtId": 209,
+        "category": "Trafikk",
+        "municipality": "Trondheim",
+        "area": "",
+        "createdOn": "2026-12-24T16:41:03.150937+00:00",
+        "updatedOn": "2026-12-24T22:22:47.9996574+00:00",
+        "lastMessageOn": "2026-12-24T16:41:03.1507426+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26433w-0",
+            "text": "Melding kl 1710 til politiets operasjonssentral om at en person kjører med elektrisk rullestol på E6 ved Sluppen. Naturlig nok mottar politiet flere meldinger på dette forholdet og en patrulje stopper etter kort tid en mann i 40 - årene på en elektrisk rullestol. Mannen var iført nisselue, men politiet er av den oppfatning av at gaveutdelingen i de tusen hjem ikke blir forstyrret av at denne mannen ikke får fortsette ferden. Motiv og planlagt kjørerute er i skrivende stund ikke kartlagt.",
+            "createdOn": "2026-12-24T16:41:03.1507426+00:00",
+            "updatedOn": "2026-12-24T16:41:03.2687291+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -3077,136 +3173,23 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "26l77z",
-        "district": "Troms Politidistrikt",
-        "districtId": 211,
-        "category": "Brann",
-        "municipality": "Tromsø",
-        "area": "Sentrum",
-        "createdOn": "2026-12-23T08:26:06.1718806+00:00",
-        "updatedOn": "2026-12-23T11:10:29.0677294+00:00",
-        "lastMessageOn": "2026-12-23T11:10:28.17781+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26l77z-0",
-            "text": "Nødetatene er på en adresse i Tromsø sentrum etter melding om brann i bygning. Oppdateres.",
-            "createdOn": "2026-12-23T08:26:06.1713383+00:00",
-            "updatedOn": "2026-12-23T08:26:06.2173578+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26l77z-2",
-            "text": "Brannen skal være slukket av beboere, men brannvesenet sender inn røykdykkere for å verifisere dette.",
-            "createdOn": "2026-12-23T08:26:49.1894152+00:00",
-            "updatedOn": "2026-12-23T08:26:49.1894152+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26l77z-3",
-            "text": "Det jobbes med å evakuere alle som bor på adressen.",
-            "createdOn": "2026-12-23T08:51:38.093173+00:00",
-            "updatedOn": "2026-12-23T08:51:38.093173+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26l77z-4",
-            "text": "Ambulansepersonell har gjennomført undersøkelser på 6 personer. Ikke kjent om det er noen personskader. ",
-            "createdOn": "2026-12-23T08:59:11.181973+00:00",
-            "updatedOn": "2026-12-23T09:09:14.7089937+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Edited"
-          },
-          {
-            "id": "26l77z-5",
-            "text": "Beboere har fått tilgang til sine boliger. \n\nBrannen oppsto i et fellesområde. Som en følge av brannen er det blitt materielle skader. Brannvesenet har luftet ut røyken på stedet.",
-            "createdOn": "2026-12-23T10:00:55.2718955+00:00",
-            "updatedOn": "2026-12-23T10:00:55.2718955+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26l77z-6",
-            "text": "Politiet oppretter sak.",
-            "createdOn": "2026-12-23T11:10:28.17781+00:00",
-            "updatedOn": "2026-12-23T11:10:28.17781+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26rwvl",
-        "district": "Agder Politidistrikt",
-        "districtId": 205,
-        "category": "Trafikk",
-        "municipality": "Kristiansand",
-        "area": "",
-        "createdOn": "2026-12-23T10:44:55.2787107+00:00",
-        "updatedOn": "2026-12-23T10:45:28.5267056+00:00",
-        "lastMessageOn": "2026-12-23T10:44:55.2781979+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26rwvl-0",
-            "text": "UP har hatt promillekontroll på Sømsveien. 186 bilførere kontrollert, ingen reaksjoner.",
-            "createdOn": "2026-12-23T10:44:55.2781979+00:00",
-            "updatedOn": "2026-12-23T10:44:55.3254446+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "269ff4",
-        "district": "Vest Politidistrikt",
-        "districtId": 207,
-        "category": "Trafikk",
-        "municipality": "Bjørnafjorden",
-        "area": "Skogafjellstunnelen    Os",
-        "createdOn": "2026-12-23T09:21:50.9590187+00:00",
-        "updatedOn": "2026-12-23T09:50:16.7943381+00:00",
-        "lastMessageOn": "2026-12-23T09:28:01.2344367+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "269ff4-0",
-            "text": "Kl. 1014:  Vegtrafikksentralen melder at det står en bil m/tilhenger i tunnelen, retning Bergen. Tilhenger overlastet med stein. Høyre felt er nå stengt. Politiet er på veg.",
-            "createdOn": "2026-12-23T09:21:50.9586607+00:00",
-            "updatedOn": "2026-12-23T09:21:51.0094692+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "269ff4-1",
-            "text": "Bil og henger er nå ute av tunnelen. Den åpnes opp igjen.",
-            "createdOn": "2026-12-23T09:28:01.2344367+00:00",
-            "updatedOn": "2026-12-23T09:28:01.2344367+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
     {
-      "title": "Trump sier han vil ta Cuba-avgjørelse i løpet av noen uker",
+      "title": "Kjendiser lokker med helseeffekt: – Direkte feil",
+      "link": "https://www.vg.no/forbruker/i/4Ona0G/test-av-effekt-vellafit-stanser-vibrasjonsplate-annonser?utm_medium=rss",
+      "pubDate": "Thu, 24 Dec 2026 21:53:33 GMT"
+    },
+    {
+      "title": "Reuters: 115 har omkommet i flom i Kongos hovedstad Kinshasa denne uken",
+      "link": "https://www.vg.no/nyheter/i/Br3Xje/reuters-115-har-omkommet-i-flom-i-kongos-hovedstad-kinshasa-denne-uken?utm_medium=rss",
+      "pubDate": "Thu, 24 Dec 2026 21:36:21 GMT"
+    },
+    {
+      "title": "Trump vurderer militærmakt mot Cuba",
       "link": "https://www.vg.no/nyheter/i/GPQAa9/trump-sier-han-vil-ta-cuba-avgjoerelse-i-loepet-av-noen-uker?utm_medium=rss",
       "pubDate": "Thu, 24 Dec 2026 21:30:58 GMT"
     },
@@ -3294,16 +3277,6 @@
       "title": "Han startet Sp-opprøret: – Helt nødvendig at Vedum trakk seg",
       "link": "https://www.vg.no/nyheter/i/PvyXGe/han-startet-sp-opproeret-var-helt-noedvendig-at-vedum-trakk-seg?utm_medium=rss",
       "pubDate": "Thu, 24 Dec 2026 11:43:52 GMT"
-    },
-    {
-      "title": "Slovenia dropper neste års Eurovision",
-      "link": "https://www.vg.no/nyheter/i/Xo6ALx/eurovision-song-contest-2027-slovenia-uteblir?utm_medium=rss",
-      "pubDate": "Thu, 24 Dec 2026 11:39:37 GMT"
-    },
-    {
-      "title": "«Skimmer»-flørten engasjerer: – Vi var veldig spente",
-      "link": "https://www.vg.no/rampelys/i/nLw02B/skimmer-floerten-engasjerer-forteller-filip-lubbock-myrseth-18-og-yousef-ali-ismail-18-vi-var-veldig-spente?utm_medium=rss",
-      "pubDate": "Thu, 24 Dec 2026 10:08:22 GMT"
     }
   ],
   "guardian": [
@@ -3411,15 +3384,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-24T21:39:32.287508+00:00"
+      "updated": "2026-12-24T22:24:56.202092+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-24T21:39:32.739320+00:00"
+      "updated": "2026-12-24T22:24:56.887528+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-24T21:39:33.042285+00:00"
+      "updated": "2026-12-24T22:24:56.929751+00:00"
     }
   }
 }
