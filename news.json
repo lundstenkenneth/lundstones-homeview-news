@@ -2,6 +2,61 @@
   "police": {
     "messageThreads": [
       {
+        "id": "26fx3p",
+        "district": "Sør-Øst Politidistrikt",
+        "districtId": 204,
+        "category": "Brann",
+        "municipality": "Hjartdal",
+        "area": "Åsenvegen",
+        "createdOn": "2026-12-24T14:38:55.6192232+00:00",
+        "updatedOn": "2026-12-24T15:22:24.534756+00:00",
+        "lastMessageOn": "2026-12-24T15:22:24.534756+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26fx3p-0",
+            "text": "Klokken 1529:\n\nNødetatene rykker ut etter melding om brann i enebolig på stedet.\n\nDet er meldt om at huset er overtent.\n\nIkke kjent med at det er personer inne i bygningen.\n\nNødetatene er ikke fremme.\n\nOppdateres.",
+            "createdOn": "2026-12-24T14:38:55.6189924+00:00",
+            "updatedOn": "2026-12-24T14:38:55.6916521+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26fx3p-2",
+            "text": "Klokken 1615:\n\nHuset er brent ned og brannvesenet jobber med å sørge for at det ikke sprer seg.\n\nVedkommende som bor på adressen får tilsyn fra helse og politiet tar avhør av vitner på stedet.",
+            "createdOn": "2026-12-24T15:22:24.534756+00:00",
+            "updatedOn": "2026-12-24T15:22:24.534756+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26s038",
+        "district": "Sør-Øst Politidistrikt",
+        "districtId": 204,
+        "category": "Trafikk",
+        "municipality": "Skien",
+        "area": "Geiteryggen/ Voldsvegen",
+        "createdOn": "2026-12-24T15:16:21.823198+00:00",
+        "updatedOn": "2026-12-24T15:16:21.823198+00:00",
+        "lastMessageOn": "2026-12-24T15:16:21.8229914+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26s038-0",
+            "text": "Klokken 1611:\n\nNødetatene rykker ut etter melding om trafikkulykke.\n\nDet skal dreie seg om en bil som har kjørt inn i rundkjøringen og kollidert med den, kun en bil involvert og ikke meldt om alvorlig personskade.\n\nBlir noen trafikale utfordringer.\n\nOppdateres.",
+            "createdOn": "2026-12-24T15:16:21.8229914+00:00",
+            "updatedOn": "2026-12-24T15:16:21.8683139+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "261t32",
         "district": "Oslo Politidistrikt",
         "districtId": 201,
@@ -9,8 +64,8 @@
         "municipality": "Oslo",
         "area": "Ulvensplitten",
         "createdOn": "2026-12-24T13:43:28.7519306+00:00",
-        "updatedOn": "2026-12-24T13:53:42.0952473+00:00",
-        "lastMessageOn": "2026-12-24T13:53:42.0952473+00:00",
+        "updatedOn": "2026-12-24T15:08:19.4036402+00:00",
+        "lastMessageOn": "2026-12-24T15:08:19.4036402+00:00",
         "isActive": true,
         "messages": [
           {
@@ -27,6 +82,24 @@
             "text": "Avkjøringen til Persveien er stengt. Trafikken går ellers forbi, men noe kø er det. Ulvensplitten er ikke stengt.",
             "createdOn": "2026-12-24T13:53:42.0952473+00:00",
             "updatedOn": "2026-12-24T13:53:42.0952473+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "261t32-5",
+            "text": "Sjåføren av bilen var alene og er ikke skadet, men skal til videre til sykehus for sjekk da det foreligger opplysninger om at bilen holdt høy fart før den kolliderte. Bilen har kjørt inn i autovernet og videre inn i en lyktestolpe. \nAvkjøringen til Persveien er fortsatt stengt, E6 går som normalt.",
+            "createdOn": "2026-12-24T14:42:29.509426+00:00",
+            "updatedOn": "2026-12-24T14:42:29.509426+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "261t32-6",
+            "text": "Bilen er tauet, politiet har reist. Entrepenør er på plass for å utbedre en skade på strømledning.",
+            "createdOn": "2026-12-24T15:08:19.4036402+00:00",
+            "updatedOn": "2026-12-24T15:08:19.4036402+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -3172,52 +3245,6 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "26m33m",
-        "district": "Troms Politidistrikt",
-        "districtId": 211,
-        "category": "Ro og orden",
-        "municipality": "Tromsø",
-        "area": "Sentrum",
-        "createdOn": "2026-12-23T00:33:19.8885854+00:00",
-        "updatedOn": "2026-12-23T00:33:22.119153+00:00",
-        "lastMessageOn": "2026-12-23T00:33:19.8883889+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26m33m-0",
-            "text": "To fulle menn nektet å forlate utested. Vi har vært på stedet og bortvist de fra utestedet resten av natten. 5 minutter senere returnerte de tilbake til samme utested. Begge anmeldes for å ikke ha etterkommet pålegg fra politiet. De har nå forlatt stedet.",
-            "createdOn": "2026-12-23T00:33:19.8883889+00:00",
-            "updatedOn": "2026-12-23T00:33:19.9352248+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26730n",
-        "district": "Troms Politidistrikt",
-        "districtId": 211,
-        "category": "Ro og orden",
-        "municipality": "Tromsø",
-        "area": "Sentrum",
-        "createdOn": "2026-12-23T00:28:40.0329435+00:00",
-        "updatedOn": "2026-12-23T00:28:51.9715633+00:00",
-        "lastMessageOn": "2026-12-23T00:28:40.0327325+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26730n-0",
-            "text": "Melding om godt beruset dame som sto og støttet seg til en vegg i sentrum. Damen hadde problemer med å gjøre rede for seg og hadde mistet mannen sin. Vi har geleidet henne til rett hotell og gjenforent henne med en enda mer beruset ektefelle.",
-            "createdOn": "2026-12-23T00:28:40.0327325+00:00",
-            "updatedOn": "2026-12-23T00:28:40.1257082+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
@@ -3429,15 +3456,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-24T14:25:24.484076+00:00"
+      "updated": "2026-12-24T15:24:19.845723+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-24T14:25:25.861139+00:00"
+      "updated": "2026-12-24T15:24:20.367092+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-24T14:25:25.879438+00:00"
+      "updated": "2026-12-24T15:24:20.412237+00:00"
     }
   }
 }
