@@ -2,22 +2,54 @@
   "police": {
     "messageThreads": [
       {
-        "id": "26zm1w",
+        "id": "26nv02",
         "district": "Øst Politidistrikt",
         "districtId": 202,
-        "category": "Ulykke",
-        "municipality": "Våler (Øst)",
-        "area": "Skiptvetveien, Svinndal",
-        "createdOn": "2026-12-24T19:16:49.4398365+00:00",
-        "updatedOn": "2026-12-24T19:16:49.4398365+00:00",
-        "lastMessageOn": "2026-12-24T19:16:49.439166+00:00",
+        "category": "Innbrudd",
+        "municipality": "Nordre Follo",
+        "area": "Trollåsen",
+        "createdOn": "2026-12-24T20:08:33.5692535+00:00",
+        "updatedOn": "2026-12-24T20:08:33.5692535+00:00",
+        "lastMessageOn": "2026-12-24T20:08:33.5690497+00:00",
         "isActive": true,
         "messages": [
           {
-            "id": "26zm1w-0",
-            "text": "Nødetatene er i Skiptvetveien, Svinndal, etter melding om trafikkuhell. Det er en bil som har kjørt av veien, kun fører involvert, han får tilsyn av ambulansen på stedet. Fremstår oppgående. Bilberging rekvirert. Ingen trafikale utfordringer på stedet.",
-            "createdOn": "2026-12-24T19:16:49.439166+00:00",
-            "updatedOn": "2026-12-24T19:16:49.4905026+00:00",
+            "id": "26nv02-0",
+            "text": "Melding fra alarmselskap om utløst innbruddsalarm i privatbolig på Trollåsen. Politiet er på stedet, bekrefter innbrudd. Uvisst hva som er stjålet.",
+            "createdOn": "2026-12-24T20:08:33.5690497+00:00",
+            "updatedOn": "2026-12-24T20:08:33.6181895+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "269r1h",
+        "district": "Oslo Politidistrikt",
+        "districtId": 201,
+        "category": "Voldshendelse",
+        "municipality": "Oslo",
+        "area": "Oslo S",
+        "createdOn": "2026-12-24T19:38:47.6683795+00:00",
+        "updatedOn": "2026-12-24T19:59:51.153267+00:00",
+        "lastMessageOn": "2026-12-24T19:59:51.153267+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "269r1h-0",
+            "text": "Politiet er på Oslo S etter melding om at en person hadde blitt stukket med kniv. Vi har undersøkt fornærmede, og kun funnet lettere skader. Vi søker etter gjerningsperson(er) i området.",
+            "createdOn": "2026-12-24T19:38:47.6681744+00:00",
+            "updatedOn": "2026-12-24T19:38:47.7247298+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "269r1h-3",
+            "text": "Fornærmede har kommet gående mot Oslo S, fra området Grønland. Han er ikke alvorlig skadet, men har en skade i overkroppen som kan stemme med å ha blitt knivstukket.",
+            "createdOn": "2026-12-24T19:59:51.153267+00:00",
+            "updatedOn": "2026-12-24T19:59:51.153267+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -160,6 +192,38 @@
             "text": "Dersom noen har dash-camera eller overvåkningsvideo som kan vise hendelsene er det av interesse for politiet.",
             "createdOn": "2026-12-24T10:32:57.3400006+00:00",
             "updatedOn": "2026-12-24T10:32:57.3400006+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26zm1w",
+        "district": "Øst Politidistrikt",
+        "districtId": 202,
+        "category": "Ulykke",
+        "municipality": "Våler (Øst)",
+        "area": "Skiptvetveien, Svinndal",
+        "createdOn": "2026-12-24T19:16:49.4398365+00:00",
+        "updatedOn": "2026-12-24T19:44:54.9739648+00:00",
+        "lastMessageOn": "2026-12-24T19:44:50.3235442+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26zm1w-0",
+            "text": "Nødetatene er i Skiptvetveien, Svinndal, etter melding om trafikkuhell. Det er en bil som har kjørt av veien, kun fører involvert, han får tilsyn av ambulansen på stedet. Fremstår oppgående. Bilberging rekvirert. Ingen trafikale utfordringer på stedet.",
+            "createdOn": "2026-12-24T19:16:49.439166+00:00",
+            "updatedOn": "2026-12-24T19:16:49.4905026+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26zm1w-1",
+            "text": "Fører kjøres Kalnes for sjekk, fremstår uskadet. Bilen står på et jorde, bileier besørger berging selv i morgen. Ingen politisak.",
+            "createdOn": "2026-12-24T19:44:50.3235442+00:00",
+            "updatedOn": "2026-12-24T19:44:50.3235442+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -3163,84 +3227,26 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "26hz0f",
-        "district": "Oslo Politidistrikt",
-        "districtId": 201,
-        "category": "Innbrudd",
-        "municipality": "Asker",
-        "area": "Billingstad",
-        "createdOn": "2026-12-23T05:26:50.4764843+00:00",
-        "updatedOn": "2026-12-23T05:28:22.8621791+00:00",
-        "lastMessageOn": "2026-12-23T05:26:50.4759563+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26hz0f-0",
-            "text": "Politiet har kontroll på to personer som mistenkes for å ha brutt seg inn i flere biler utenfor en bilforretning på Billingstad. Den ene mistenkes også for å ha kommet kjørende til stede uten gyldig førerkort. De to blir pågrepet. Vi oppretter sak.",
-            "createdOn": "2026-12-23T05:26:50.4759563+00:00",
-            "updatedOn": "2026-12-23T05:26:50.5348957+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26pd2f",
-        "district": "Øst Politidistrikt",
-        "districtId": 202,
-        "category": "Brann",
-        "municipality": "Sarpsborg",
-        "area": "Borgenhaugen",
-        "createdOn": "2026-12-23T01:58:25.7711977+00:00",
-        "updatedOn": "2026-12-23T11:53:53.944643+00:00",
-        "lastMessageOn": "2026-12-23T04:23:15.8455276+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26pd2f-0",
-            "text": "Meldt om brann i en enebolig. Beboer er evakuert ut av huset sammen med 2 stk hunder.  Nødetatene jobber på stedet.",
-            "createdOn": "2026-12-23T01:58:25.7539945+00:00",
-            "updatedOn": "2026-12-23T01:58:25.952737+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26pd2f-1",
-            "text": "Huset er overtent, slukkearbeid pågår.",
-            "createdOn": "2026-12-23T02:08:09.1098643+00:00",
-            "updatedOn": "2026-12-23T02:08:09.1098643+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26pd2f-2",
-            "text": "Grunnet mye røyk er det ønskelig at beboere i området holder dører og vinduer lukket.",
-            "createdOn": "2026-12-23T02:19:15.7746999+00:00",
-            "updatedOn": "2026-12-23T02:19:15.7746999+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26pd2f-3",
-            "text": "Brannvesenet har nå kontroll på brannen. Det vil pågå etterslukking i lengre tid. Boligen er å anse som totalskadet.",
-            "createdOn": "2026-12-23T04:23:15.8455276+00:00",
-            "updatedOn": "2026-12-23T04:23:15.8455276+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
+    {
+      "title": "Vipps-trøbbel: Flere får feilmelding",
+      "link": "https://www.vg.no/nyheter/i/kM3jRX/vipps-troebbel-flere-faar-feilmelding?utm_medium=rss",
+      "pubDate": "Thu, 24 Dec 2026 20:10:18 GMT"
+    },
+    {
+      "title": "Putin hevder våpen­hvilen holder: Ukraina melder om drepte",
+      "link": "https://www.vg.no/nyheter/i/xJ4vK8/putin-vaapenhvilen-holder-hundrevis-av-brudd-meldt?utm_medium=rss",
+      "pubDate": "Thu, 24 Dec 2026 20:01:06 GMT"
+    },
+    {
+      "title": "Melding om knivstikking på Oslo S – politiet søker etter gjerningsperson",
+      "link": "https://www.vg.no/nyheter/i/QrxkoA/melding-om-knivstikking-paa-oslo-s-politiet-soeker-etter-gjerningsperson?utm_medium=rss",
+      "pubDate": "Thu, 24 Dec 2026 19:40:09 GMT"
+    },
     {
       "title": "«Julenisse» stoppet på elektrisk rullestol på E6",
       "link": "https://www.vg.no/nyheter/i/9BEdyr/julenisse-stoppet-paa-elektrisk-rullestol-paa-e6?utm_medium=rss",
@@ -3325,21 +3331,6 @@
       "title": "Erik Solér er død: – Nysgjerrigheten på å utvikle sporten var helt enorm",
       "link": "https://www.vg.no/sport/i/kM3Obv/erik-soler-er-doed?utm_medium=rss",
       "pubDate": "Thu, 24 Dec 2026 09:44:18 GMT"
-    },
-    {
-      "title": "Tiger Woods utløste klausul for fortsatt tilgang til PGA-touren",
-      "link": "https://www.vg.no/sport/i/3B6Oov/tiger-woods-utloeste-klausul-for-fortsatt-tilgang-til-pga-touren?utm_medium=rss",
-      "pubDate": "Thu, 24 Dec 2026 09:00:31 GMT"
-    },
-    {
-      "title": "Mann frikjent etter dødsvold i Halden",
-      "link": "https://www.vg.no/nyheter/i/lMz5rL/mann-frikjent-etter-doedsvold-i-halden?utm_medium=rss",
-      "pubDate": "Thu, 24 Dec 2026 08:35:36 GMT"
-    },
-    {
-      "title": "Den største – også i 100-historien",
-      "link": "https://www.vg.no/sport/i/9BELmd/aarets-100-norske-idrettsstjerner-haaland-topp?utm_medium=rss",
-      "pubDate": "Thu, 24 Dec 2026 08:01:07 GMT"
     }
   ],
   "guardian": [
@@ -3447,15 +3438,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-24T19:31:38.519150+00:00"
+      "updated": "2026-12-24T20:15:07.503798+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-24T19:31:39.015474+00:00"
+      "updated": "2026-12-24T20:15:08.080884+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-24T19:31:39.118091+00:00"
+      "updated": "2026-12-24T20:15:08.129722+00:00"
     }
   }
 }
