@@ -2,6 +2,52 @@
   "police": {
     "messageThreads": [
       {
+        "id": "26rl7w",
+        "district": "Trøndelag Politidistrikt",
+        "districtId": 209,
+        "category": "Brann",
+        "municipality": "Nærøysund",
+        "area": "Rørvik",
+        "createdOn": "2026-12-24T09:05:51.6291765+00:00",
+        "updatedOn": "2026-12-24T09:05:51.6291765+00:00",
+        "lastMessageOn": "2026-12-24T09:05:51.6289751+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26rl7w-0",
+            "text": "Nødetatene rykker ut til brann i en enebolig. Det meldes om full fyr i huset. Alle er ute.",
+            "createdOn": "2026-12-24T09:05:51.6289751+00:00",
+            "updatedOn": "2026-12-24T09:05:51.678324+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26cg78",
+        "district": "Trøndelag Politidistrikt",
+        "districtId": 209,
+        "category": "Andre hendelser",
+        "municipality": "Trøndelag politidistrikt",
+        "area": "",
+        "createdOn": "2026-12-24T08:42:29.786168+00:00",
+        "updatedOn": "2026-12-24T08:42:29.786168+00:00",
+        "lastMessageOn": "2026-12-24T08:42:29.7859558+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26cg78-0",
+            "text": "Vi i Trøndelag politidistrikt ønsker alle en god og fredelig jul.\n\nMange er fortsatt på veien for å komme frem til julefeiringen. Kjør etter forholdene, beregn god tid og senk skuldrene, så kommer alle trygt frem.\n\nSamtidig vet vi at julaften kan være en krevende dag for mange, og at ikke alle har det like lett i høytiden. Vis litt ekstra omtanke for naboer, venner og familie i dag.\n\nPolitiet er på vakt gjennom hele jula, og vi er her hvis du trenger oss. Ved nødsituasjoner ringer du 112, og for andre henvendelser når du oss på 02800.",
+            "createdOn": "2026-12-24T08:42:29.7859558+00:00",
+            "updatedOn": "2026-12-24T08:42:29.8315447+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "260c8p",
         "district": "Innlandet Politidistrikt",
         "districtId": 203,
@@ -3181,57 +3227,16 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "26c556",
-        "district": "Sør-Øst Politidistrikt",
-        "districtId": 204,
-        "category": "Trafikk",
-        "municipality": "Holmestrand",
-        "area": "Hvittingfossveien",
-        "createdOn": "2026-12-22T19:53:16.0479067+00:00",
-        "updatedOn": "2026-12-22T19:53:34.3696276+00:00",
-        "lastMessageOn": "2026-12-22T19:53:16.047684+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26c556-0",
-            "text": "UP stanset mannlig bilfører i 40-årene for kontroll. Mannen innehar ikke gyldig førerkort og anmeldes.",
-            "createdOn": "2026-12-22T19:53:16.047684+00:00",
-            "updatedOn": "2026-12-22T19:53:16.1014655+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26026m",
-        "district": "Sør-Øst Politidistrikt",
-        "districtId": 204,
-        "category": "Trafikk",
-        "municipality": "Horten",
-        "area": "Grønligata",
-        "createdOn": "2026-12-22T19:50:59.1427305+00:00",
-        "updatedOn": "2026-12-22T19:51:43.9375562+00:00",
-        "lastMessageOn": "2026-12-22T19:50:59.1425257+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26026m-0",
-            "text": "Politiet stanset en personbil med utgåtte dagsprøvekjennemerker. Fører en mann i 20-årene anmeldes som følge av dette for bruk av uregistrert motorvogn.",
-            "createdOn": "2026-12-22T19:50:59.1425257+00:00",
-            "updatedOn": "2026-12-22T19:50:59.1928843+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
+    {
+      "title": "Tiger Woods utløste klausul for fortsatt tilgang til PGA-touren",
+      "link": "https://www.vg.no/sport/i/3B6Oov/tiger-woods-utloeste-klausul-for-fortsatt-tilgang-til-pga-touren?utm_medium=rss",
+      "pubDate": "Thu, 24 Dec 2026 09:00:31 GMT"
+    },
     {
       "title": "Mann frikjent etter dødsvold i Halden",
       "link": "https://www.vg.no/nyheter/i/lMz5rL/mann-frikjent-etter-doedsvold-i-halden?utm_medium=rss",
@@ -3241,6 +3246,11 @@
       "title": "Den største – også i 100-historien",
       "link": "https://www.vg.no/sport/i/9BELmd/aarets-100-norske-idrettsstjerner-haaland-topp?utm_medium=rss",
       "pubDate": "Thu, 24 Dec 2026 08:01:07 GMT"
+    },
+    {
+      "title": "LeBron James: Alt forblir uendret med Nike",
+      "link": "https://www.vg.no/sport/i/kM3O8B/lebron-james-alt-forblir-uendret-med-nike?utm_medium=rss",
+      "pubDate": "Thu, 24 Dec 2026 07:20:13 GMT"
     },
     {
       "title": "SpaceX begrenset Starlink: Rammet Ukrainas droner",
@@ -3321,16 +3331,6 @@
       "title": "Ny VG-måling: Mehl knuser konkurrentene",
       "link": "https://www.vg.no/nyheter/i/aGWBX7/emilie-mehl-knuser-konkurrentene-i-lederkampen?utm_medium=rss",
       "pubDate": "Wed, 23 Dec 2026 17:51:45 GMT"
-    },
-    {
-      "title": "VIF-spiller Ambina solgt til MLS-lag",
-      "link": "https://www.vg.no/sport/i/nLwKnJ/vif-spiller-ambina-solgt-til-mls-lag?utm_medium=rss",
-      "pubDate": "Wed, 23 Dec 2026 17:51:44 GMT"
-    },
-    {
-      "title": "Norsk overraskelse i pallkampen: – Det er rått",
-      "link": "https://www.vg.no/sport/i/Lo1GLQ/rassat-leder-slalaam-i-madonna-sandvik-overrasket?utm_medium=rss",
-      "pubDate": "Wed, 23 Dec 2026 17:32:28 GMT"
     }
   ],
   "guardian": [
@@ -3410,6 +3410,11 @@
       "pubDate": "Wed, 23 Dec 2026 05:12:59 GMT"
     },
     {
+      "title": "Bodies of three children found in search for missing boat off Tasmania’s east coast",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/24/three-bodies-found-in-search-for-missing-boat-carrying-children-off-tasmanias-east-coast",
+      "pubDate": "Thu, 24 Dec 2026 08:50:31 GMT"
+    },
+    {
       "title": "‘Sixty litres of custard’: Woolworths’ ‘weird’ Christmas Eve bargains after weeks of cyber-attack drama",
       "link": "https://www.theguardian.com/business/2026/dec/24/sixty-litres-of-custard-woolworths-weird-christmas-eve-bargains-after-weeks-of-cyber-attack-drama",
       "pubDate": "Thu, 24 Dec 2026 06:59:34 GMT"
@@ -3420,12 +3425,7 @@
       "pubDate": "Thu, 24 Dec 2026 06:17:25 GMT"
     },
     {
-      "title": "Bodies of three children found in search for missing boat off Tasmania’s east coast",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/24/three-bodies-found-in-search-for-missing-boat-carrying-children-off-tasmanias-east-coast",
-      "pubDate": "Thu, 24 Dec 2026 05:48:38 GMT"
-    },
-    {
-      "title": "Covid cases surge in lead up to Christmas as new variant spreads in Australia",
+      "title": "Covid cases surge in lead-up to Christmas as new variant spreads in Australia",
       "link": "https://www.theguardian.com/australia-news/2026/dec/24/covid-christmas-new-variant-pj21-australia-ntwnfb",
       "pubDate": "Thu, 24 Dec 2026 05:32:10 GMT"
     },
@@ -3438,15 +3438,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-24T08:41:00.630671+00:00"
+      "updated": "2026-12-24T09:36:14.292731+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-24T08:41:01.220151+00:00"
+      "updated": "2026-12-24T09:36:14.871092+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-24T08:41:01.355284+00:00"
+      "updated": "2026-12-24T09:36:14.963213+00:00"
     }
   }
 }
