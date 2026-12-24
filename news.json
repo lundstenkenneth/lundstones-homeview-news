@@ -2,6 +2,70 @@
   "police": {
     "messageThreads": [
       {
+        "id": "260c8p",
+        "district": "Innlandet Politidistrikt",
+        "districtId": 203,
+        "category": "Brann",
+        "municipality": "Stange",
+        "area": "Enervegen Ilseng",
+        "createdOn": "2026-12-24T07:12:25.2658947+00:00",
+        "updatedOn": "2026-12-24T07:40:58.1313592+00:00",
+        "lastMessageOn": "2026-12-24T07:40:58.1313592+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "260c8p-0",
+            "text": "08.07.\nPoliti og brann er på veg til adresse i Enervegen på Ilseng. Det er meldt om brann i en El-sparkesykkel.\n\nOppdateres når vi er på stedet og har mer informasjon.",
+            "createdOn": "2026-12-24T07:12:25.265682+00:00",
+            "updatedOn": "2026-12-24T07:12:25.3147646+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "260c8p-1",
+            "text": "Brannvesenet er på stedet. Brannen er slukket og det er ikke fare for spredning til bygninger.",
+            "createdOn": "2026-12-24T07:19:57.1811946+00:00",
+            "updatedOn": "2026-12-24T07:19:57.1811946+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "260c8p-2",
+            "text": "Politiet avslutter på stedet. \nBrannen har formentlig startet rett etter at sykkel ble satt til lading. Eier oppdaget at det røyk fra batteriet og fikk dratt sykkel vekk fra huset slik at brannen ikke spredte seg.\nIngen ble skadd. Sykkel er totalskadd. Kun sot skader på husvegg.",
+            "createdOn": "2026-12-24T07:40:58.1313592+00:00",
+            "updatedOn": "2026-12-24T07:40:58.1313592+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26n881",
+        "district": "Innlandet Politidistrikt",
+        "districtId": 203,
+        "category": "Trafikk",
+        "municipality": "Ringsaker",
+        "area": "Ellevsætervegen",
+        "createdOn": "2026-12-24T07:09:52.1623482+00:00",
+        "updatedOn": "2026-12-24T07:09:52.1623482+00:00",
+        "lastMessageOn": "2026-12-24T07:09:52.1619346+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26n881-0",
+            "text": "07.20\n\nPolitiet er på stedet etter å ha mottatt melding om en bil som har kjørt ut av vegen.\nBilen var påsatt falske kjennetegn og fører fremstod for patruljen som påvirket. Fører avga positiv spytt test. Vedkommende blir fremstilt for legevakt for blodprøve.",
+            "createdOn": "2026-12-24T07:09:52.1619346+00:00",
+            "updatedOn": "2026-12-24T07:09:52.2118243+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "26z19w",
         "district": "Innlandet Politidistrikt",
         "districtId": 203,
@@ -48,31 +112,22 @@
         ]
       },
       {
-        "id": "26xmfg",
+        "id": "26948g",
         "district": "Møre og Romsdal Politidistrikt",
         "districtId": 208,
-        "category": "Brann",
-        "municipality": "Ålesund",
+        "category": "Ro og orden",
+        "municipality": "Rauma",
         "area": "",
-        "createdOn": "2026-12-23T22:26:07.7961153+00:00",
-        "updatedOn": "2026-12-23T22:37:27.7147634+00:00",
-        "lastMessageOn": "2026-12-23T22:37:27.7147634+00:00",
-        "isActive": true,
+        "createdOn": "2026-12-24T06:26:51.8586425+00:00",
+        "updatedOn": "2026-12-24T06:26:54.1744333+00:00",
+        "lastMessageOn": "2026-12-24T06:26:51.85828+00:00",
+        "isActive": false,
         "messages": [
           {
-            "id": "26xmfg-0",
-            "text": "Nødetatene rykker ut til Borgundvegen etter melding om brann.  Det skal brenne i en søppelbøtte på stedet.  Oppdateres.",
-            "createdOn": "2026-12-23T22:26:07.7958616+00:00",
-            "updatedOn": "2026-12-23T22:26:07.8407826+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26xmfg-1",
-            "text": "Nødetatene er fremme på stedet. Brannen er slukket. Det har brent i to søppeldunker.  En person skal ha fått i seg litt røyk.",
-            "createdOn": "2026-12-23T22:37:27.7147634+00:00",
-            "updatedOn": "2026-12-23T22:37:27.7147634+00:00",
+            "id": "26948g-0",
+            "text": "En mann i 40 årene ble innbragt til politiarrest i natt etter han knuste to ruter på en privatadresse.  Han skal også ha gått til angrep på en person som var til stede på adressen.  Han blir anmeldt for skadeverk og ordensforstyrrelse.",
+            "createdOn": "2026-12-24T06:26:51.85828+00:00",
+            "updatedOn": "2026-12-24T06:26:51.9036399+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -353,6 +408,38 @@
             "text": "Kl. 2317: Melding om brann på et stuebord i en enebolig v /Eidsvatnet. Da brannvesenet kom til stedet var det en del røyk i huset, og ei dame i 50 åra var tilstede. Damen blir tilsett av helse på stedet.\nMest sannsynlig har det tatt fyr i noe julepynt og en duk ifm et stearinlys som har vært tent. Politipatruljen gjør undersøkelser på stedet.",
             "createdOn": "2026-12-23T23:06:48.4887784+00:00",
             "updatedOn": "2026-12-23T23:06:48.533359+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26xmfg",
+        "district": "Møre og Romsdal Politidistrikt",
+        "districtId": 208,
+        "category": "Brann",
+        "municipality": "Ålesund",
+        "area": "",
+        "createdOn": "2026-12-23T22:26:07.7961153+00:00",
+        "updatedOn": "2026-12-24T06:24:18.5141017+00:00",
+        "lastMessageOn": "2026-12-23T22:37:27.7147634+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26xmfg-0",
+            "text": "Nødetatene rykker ut til Borgundvegen etter melding om brann.  Det skal brenne i en søppelbøtte på stedet.  Oppdateres.",
+            "createdOn": "2026-12-23T22:26:07.7958616+00:00",
+            "updatedOn": "2026-12-23T22:26:07.8407826+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26xmfg-1",
+            "text": "Nødetatene er fremme på stedet. Brannen er slukket. Det har brent i to søppeldunker.  En person skal ha fått i seg litt røyk.",
+            "createdOn": "2026-12-23T22:37:27.7147634+00:00",
+            "updatedOn": "2026-12-23T22:37:27.7147634+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -3140,80 +3227,21 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "269w6f",
-        "district": "Agder Politidistrikt",
-        "districtId": 205,
-        "category": "Trafikk",
-        "municipality": "Kristiansand",
-        "area": "Rv9 Krossen",
-        "createdOn": "2026-12-22T19:32:43.5697089+00:00",
-        "updatedOn": "2026-12-22T19:36:16.6657869+00:00",
-        "lastMessageOn": "2026-12-22T19:32:43.569514+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "269w6f-0",
-            "text": "UP har hatt ruskontroll. 62 kontrollerte. En mann i 40 årene mistenkes for kjøring i ruspåvirket tilstand. Opprettes sak.",
-            "createdOn": "2026-12-22T19:32:43.569514+00:00",
-            "updatedOn": "2026-12-22T19:32:43.6178926+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26zs7v",
-        "district": "Møre og Romsdal Politidistrikt",
-        "districtId": 208,
-        "category": "Trafikk",
-        "municipality": "Sykkylven",
-        "area": "",
-        "createdOn": "2026-12-22T19:31:35.8836804+00:00",
-        "updatedOn": "2026-12-22T19:31:39.9028499+00:00",
-        "lastMessageOn": "2026-12-22T19:31:35.883476+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26zs7v-0",
-            "text": "En beruset bilfører har blitt stoppet av politiet. Vedkommende blir anmeldt for kjøring i påvirket tilstand.",
-            "createdOn": "2026-12-22T19:31:35.883476+00:00",
-            "updatedOn": "2026-12-22T19:31:35.9307803+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26ln76",
-        "district": "Nordland Politidistrikt",
-        "districtId": 210,
-        "category": "Trafikk",
-        "municipality": "Bodø",
-        "area": "Bertnes",
-        "createdOn": "2026-12-22T19:17:00.393437+00:00",
-        "updatedOn": "2026-12-22T19:17:28.4209724+00:00",
-        "lastMessageOn": "2026-12-22T19:17:00.3911527+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26ln76-0",
-            "text": "Etter tips fra publikum har politiet stanset en personbil som viste seg å ha knust frontrute. På bakgrunn av at frontruten var knust mistet fører så mye sikt at kjøringen ble ansett som uaktsom. Førerkortet er tatt i beslag. Sak opprettes.",
-            "createdOn": "2026-12-22T19:17:00.3911527+00:00",
-            "updatedOn": "2026-12-22T19:17:00.4416522+00:00",
-            "hasImage": true,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
+    {
+      "title": "SpaceX begrenset Starlink: Rammet Ukrainas droner",
+      "link": "https://www.vg.no/nyheter/i/1v7boW/spacex-bekrefter-aa-ha-begrenset-starlink-hastigheten-i-ukraina?utm_medium=rss",
+      "pubDate": "Thu, 24 Dec 2026 06:42:27 GMT"
+    },
+    {
+      "title": "Slaktegris ble heldiggris: Bruno overlever jula",
+      "link": "https://www.vg.no/nyheter/i/3B6p5e/bruno-er-en-slaktegris-som-ikke-skal-spises-til-jul?utm_medium=rss",
+      "pubDate": "Thu, 24 Dec 2026 06:41:42 GMT"
+    },
     {
       "title": "1300 kroner kiloen: – Det lukter turistfelle",
       "link": "https://www.vg.no/nyheter/i/2v3l94/julemarked-i-tromsoe-faar-kritikk?utm_medium=rss",
@@ -3280,11 +3308,6 @@
       "pubDate": "Wed, 23 Dec 2026 18:35:31 GMT"
     },
     {
-      "title": "«Leah er ikke i sengen sin»",
-      "link": "https://www.vg.no/nyheter/i/KLyGxM/leah-16-doede-i-trafikken-hun-var-mirakelet-mitt?utm_medium=rss",
-      "pubDate": "Wed, 23 Dec 2026 18:34:34 GMT"
-    },
-    {
       "title": "Ny VG-måling: Mehl knuser konkurrentene",
       "link": "https://www.vg.no/nyheter/i/aGWBX7/emilie-mehl-knuser-konkurrentene-i-lederkampen?utm_medium=rss",
       "pubDate": "Wed, 23 Dec 2026 17:51:45 GMT"
@@ -3308,11 +3331,6 @@
       "title": "Ankelsmell setter Strand Larsen ut av spill mot Arsenal – Mateta også uaktuell",
       "link": "https://www.vg.no/sport/i/M51kq5/ankelsmell-setter-strand-larsen-utenfor-mot-arsenal-mateta-ogsaa-uaktuell?utm_medium=rss",
       "pubDate": "Wed, 23 Dec 2026 17:05:59 GMT"
-    },
-    {
-      "title": "Haaland overrasket med julegaver: – Det var helt sjokk",
-      "link": "https://www.vg.no/sport/i/0v47r2/haaland-overrasket-bryne-restaurant-med-julegaver?utm_medium=rss",
-      "pubDate": "Wed, 23 Dec 2026 16:48:38 GMT"
     }
   ],
   "guardian": [
@@ -3392,6 +3410,16 @@
       "pubDate": "Wed, 23 Dec 2026 05:12:59 GMT"
     },
     {
+      "title": "‘Sixty litres of custard’: Woolworths’ ‘weird’ Christmas Eve bargains after weeks of cyber-attack drama",
+      "link": "https://www.theguardian.com/business/2026/dec/24/sixty-litres-of-custard-woolworths-weird-christmas-eve-bargains-after-weeks-of-cyber-attack-drama",
+      "pubDate": "Thu, 24 Dec 2026 06:59:34 GMT"
+    },
+    {
+      "title": "Anthony Albanese and Angus Taylor acknowledge cost-of-living pressures in Christmas messages",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/24/anthony-albanese-and-angus-taylor-acknowledge-cost-of-living-pressures-in-christmas-messages",
+      "pubDate": "Thu, 24 Dec 2026 06:17:25 GMT"
+    },
+    {
       "title": "Covid cases surge in lead-up to Christmas as new variant spreads in Australia",
       "link": "https://www.theguardian.com/australia-news/2026/dec/24/covid-christmas-new-variant-pj21-australia-ntwnfb",
       "pubDate": "Thu, 24 Dec 2026 05:32:10 GMT"
@@ -3405,30 +3433,20 @@
       "title": "Cyber breach of Australian employment services provider includes jobseekers’ medical data",
       "link": "https://www.theguardian.com/technology/2026/dec/24/cyber-breach-matchworks-job-services-provider-medical-data-hacked",
       "pubDate": "Thu, 24 Dec 2026 04:10:09 GMT"
-    },
-    {
-      "title": "Two Indigenous people die in custody on the same day in Western Australia",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/24/two-indigenous-people-died-in-custody-on-same-day-western-australia-ntwnfb",
-      "pubDate": "Thu, 24 Dec 2026 03:43:01 GMT"
-    },
-    {
-      "title": "Victoria’s Coalition is ditching the ban on gas appliances. But that won’t fix the state’s looming energy problem",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/24/victoria-coalition-ditch-gas-appliance-ban-politics-analysis",
-      "pubDate": "Thu, 24 Dec 2026 01:07:00 GMT"
     }
   ],
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-24T06:24:13.266324+00:00"
+      "updated": "2026-12-24T07:45:24.354816+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-24T06:24:13.815422+00:00"
+      "updated": "2026-12-24T07:45:25.077550+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-24T06:24:13.986572+00:00"
+      "updated": "2026-12-24T07:45:25.116445+00:00"
     }
   }
 }
