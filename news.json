@@ -2,6 +2,29 @@
   "police": {
     "messageThreads": [
       {
+        "id": "26zm1w",
+        "district": "Øst Politidistrikt",
+        "districtId": 202,
+        "category": "Ulykke",
+        "municipality": "Våler (Øst)",
+        "area": "Skiptvetveien, Svinndal",
+        "createdOn": "2026-12-24T19:16:49.4398365+00:00",
+        "updatedOn": "2026-12-24T19:16:49.4398365+00:00",
+        "lastMessageOn": "2026-12-24T19:16:49.439166+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26zm1w-0",
+            "text": "Nødetatene er i Skiptvetveien, Svinndal, etter melding om trafikkuhell. Det er en bil som har kjørt av veien, kun fører involvert, han får tilsyn av ambulansen på stedet. Fremstår oppgående. Bilberging rekvirert. Ingen trafikale utfordringer på stedet.",
+            "createdOn": "2026-12-24T19:16:49.439166+00:00",
+            "updatedOn": "2026-12-24T19:16:49.4905026+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "26lj18",
         "district": "Trøndelag Politidistrikt",
         "districtId": 209,
@@ -18,29 +41,6 @@
             "text": "En politipatrulje tar to sykkeltyver på fersk gjerning i Trondheim sentrum. Under patruljering så oppdager de to menn i 40 - årene som driver å klipper av låser på sykler med en avbitertang. Patruljen oppretter straffesak på forholdet og bortviser de to tyvene fra sentrum frem til i morgen tidlig.",
             "createdOn": "2026-12-24T18:44:17.795562+00:00",
             "updatedOn": "2026-12-24T18:44:17.8444733+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26wb22",
-        "district": "Agder Politidistrikt",
-        "districtId": 205,
-        "category": "Trafikk",
-        "municipality": "Grimstad",
-        "area": "Storgata",
-        "createdOn": "2026-12-24T18:16:39.5119004+00:00",
-        "updatedOn": "2026-12-24T18:16:39.5119004+00:00",
-        "lastMessageOn": "2026-12-24T18:16:39.5116814+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26wb22-0",
-            "text": "Vi er på vei til Storgata i Grimstad etter melding om en liten personbil som har trillet inn i inngangspartiet på en forretning. Ingen personskade og mindre skader på bilen. Bileier er på stedet.",
-            "createdOn": "2026-12-24T18:16:39.5116814+00:00",
-            "updatedOn": "2026-12-24T18:16:39.5641024+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -160,6 +160,38 @@
             "text": "Dersom noen har dash-camera eller overvåkningsvideo som kan vise hendelsene er det av interesse for politiet.",
             "createdOn": "2026-12-24T10:32:57.3400006+00:00",
             "updatedOn": "2026-12-24T10:32:57.3400006+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26wb22",
+        "district": "Agder Politidistrikt",
+        "districtId": 205,
+        "category": "Trafikk",
+        "municipality": "Grimstad",
+        "area": "Storgata",
+        "createdOn": "2026-12-24T18:16:39.5119004+00:00",
+        "updatedOn": "2026-12-24T19:03:40.2119625+00:00",
+        "lastMessageOn": "2026-12-24T19:03:34.8953298+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26wb22-0",
+            "text": "Vi er på vei til Storgata i Grimstad etter melding om en liten personbil som har trillet inn i inngangspartiet på en forretning. Ingen personskade og mindre skader på bilen. Bileier er på stedet.",
+            "createdOn": "2026-12-24T18:16:39.5116814+00:00",
+            "updatedOn": "2026-12-24T18:16:39.5641024+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26wb22-2",
+            "text": "Vi er ferdig på stedet. Bilen er fjernet, og det er mindre skader på to skyvedører i fasaden på butikken. Eier av butikken er varslet. Partene ordner opp seg i mellom. Det hele fremstår som et uhell, bilen ble parkert uten parkeringsbremsen på. Ingen politisak.",
+            "createdOn": "2026-12-24T19:03:34.8953298+00:00",
+            "updatedOn": "2026-12-24T19:03:34.8953298+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -3204,29 +3236,6 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "26sq17",
-        "district": "Sør-Øst Politidistrikt",
-        "districtId": 204,
-        "category": "Trafikk",
-        "municipality": "Sandefjord",
-        "area": "",
-        "createdOn": "2026-12-23T03:39:38.6976375+00:00",
-        "updatedOn": "2026-12-23T04:55:51.8322862+00:00",
-        "lastMessageOn": "2026-12-23T03:39:38.6971314+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26sq17-0",
-            "text": "03:06 Patrulje meldte noen løp fra en bil de skulle kontrollere ved Tempokrysset. Politiet søkte etter personene uten hell. Det viste seg at bilen var påsatt stjålne skilt. Bilen ble avskiltet og inntauet. Sak opprettes.",
-            "createdOn": "2026-12-23T03:39:38.6971314+00:00",
-            "updatedOn": "2026-12-23T03:39:38.7439085+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
@@ -3438,15 +3447,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-24T18:48:58.906373+00:00"
+      "updated": "2026-12-24T19:31:38.519150+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-24T18:48:59.375208+00:00"
+      "updated": "2026-12-24T19:31:39.015474+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-24T18:48:59.465320+00:00"
+      "updated": "2026-12-24T19:31:39.118091+00:00"
     }
   }
 }
