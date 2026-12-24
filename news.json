@@ -89,29 +89,6 @@
         ]
       },
       {
-        "id": "26l980",
-        "district": "Øst Politidistrikt",
-        "districtId": 202,
-        "category": "Tyveri",
-        "municipality": "Lillestrøm",
-        "area": "",
-        "createdOn": "2026-12-24T06:13:44.2908263+00:00",
-        "updatedOn": "2026-12-24T06:13:44.2908263+00:00",
-        "lastMessageOn": "2026-12-24T06:13:44.2904114+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26l980-0",
-            "text": "Vi leter etter en stjålet bil i Lillestrøm, svart Audi A4 med regnr. BR80956. Ble stjålet i Kanalveien mens motoren sto og gikk, og fører var opptatt med å bistå en annen person. Ring politiet på 02800 dersom du ser denne bilen.",
-            "createdOn": "2026-12-24T06:13:44.2904114+00:00",
-            "updatedOn": "2026-12-24T06:13:44.3393098+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
         "id": "26948g",
         "district": "Møre og Romsdal Politidistrikt",
         "districtId": 208,
@@ -128,6 +105,29 @@
             "text": "En mann i 40 årene ble innbragt til politiarrest i natt etter han knuste to ruter på en privatadresse.  Han skal også ha gått til angrep på en person som var til stede på adressen.  Han blir anmeldt for skadeverk og ordensforstyrrelse.",
             "createdOn": "2026-12-24T06:26:51.85828+00:00",
             "updatedOn": "2026-12-24T06:26:51.9036399+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26l980",
+        "district": "Øst Politidistrikt",
+        "districtId": 202,
+        "category": "Tyveri",
+        "municipality": "Lillestrøm",
+        "area": "",
+        "createdOn": "2026-12-24T06:13:44.2908263+00:00",
+        "updatedOn": "2026-12-24T08:23:51.0028631+00:00",
+        "lastMessageOn": "2026-12-24T06:13:44.2904114+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26l980-0",
+            "text": "Vi leter etter en stjålet bil i Lillestrøm, svart Audi A4 med regnr. BR80956. Ble stjålet i Kanalveien mens motoren sto og gikk, og fører var opptatt med å bistå en annen person. Ring politiet på 02800 dersom du ser denne bilen.",
+            "createdOn": "2026-12-24T06:13:44.2904114+00:00",
+            "updatedOn": "2026-12-24T06:13:44.3393098+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -3233,6 +3233,16 @@
   },
   "vg": [
     {
+      "title": "Mann frikjent etter dødsvold i Halden",
+      "link": "https://www.vg.no/nyheter/i/lMz5rL/mann-frikjent-etter-doedsvold-i-halden?utm_medium=rss",
+      "pubDate": "Thu, 24 Dec 2026 08:35:36 GMT"
+    },
+    {
+      "title": "Den største – også i 100-historien",
+      "link": "https://www.vg.no/sport/i/9BELmd/aarets-100-norske-idrettsstjerner-haaland-topp?utm_medium=rss",
+      "pubDate": "Thu, 24 Dec 2026 08:01:07 GMT"
+    },
+    {
       "title": "SpaceX begrenset Starlink: Rammet Ukrainas droner",
       "link": "https://www.vg.no/nyheter/i/1v7boW/spacex-bekrefter-aa-ha-begrenset-starlink-hastigheten-i-ukraina?utm_medium=rss",
       "pubDate": "Thu, 24 Dec 2026 06:42:27 GMT"
@@ -3321,16 +3331,6 @@
       "title": "Norsk overraskelse i pallkampen: – Det er rått",
       "link": "https://www.vg.no/sport/i/Lo1GLQ/rassat-leder-slalaam-i-madonna-sandvik-overrasket?utm_medium=rss",
       "pubDate": "Wed, 23 Dec 2026 17:32:28 GMT"
-    },
-    {
-      "title": "Minst 16 drept før våpenhvilen: – Viser sin tåpelige ondskap",
-      "link": "https://www.vg.no/nyheter/i/4Ezgz9/krig-i-ukraina-hva-betyr-vaapenhvilene?utm_medium=rss",
-      "pubDate": "Wed, 23 Dec 2026 17:28:21 GMT"
-    },
-    {
-      "title": "Ankelsmell setter Strand Larsen ut av spill mot Arsenal – Mateta også uaktuell",
-      "link": "https://www.vg.no/sport/i/M51kq5/ankelsmell-setter-strand-larsen-utenfor-mot-arsenal-mateta-ogsaa-uaktuell?utm_medium=rss",
-      "pubDate": "Wed, 23 Dec 2026 17:05:59 GMT"
     }
   ],
   "guardian": [
@@ -3420,7 +3420,12 @@
       "pubDate": "Thu, 24 Dec 2026 06:17:25 GMT"
     },
     {
-      "title": "Covid cases surge in lead-up to Christmas as new variant spreads in Australia",
+      "title": "Bodies of three children found in search for missing boat off Tasmania’s east coast",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/24/three-bodies-found-in-search-for-missing-boat-carrying-children-off-tasmanias-east-coast",
+      "pubDate": "Thu, 24 Dec 2026 05:48:38 GMT"
+    },
+    {
+      "title": "Covid cases surge in lead up to Christmas as new variant spreads in Australia",
       "link": "https://www.theguardian.com/australia-news/2026/dec/24/covid-christmas-new-variant-pj21-australia-ntwnfb",
       "pubDate": "Thu, 24 Dec 2026 05:32:10 GMT"
     },
@@ -3428,25 +3433,20 @@
       "title": "Snow dusts Australia’s alpine peaks the day before a ‘cold, wet and windy’ Christmas Day",
       "link": "https://www.theguardian.com/australia-news/2026/dec/24/australia-christmas-day-weather-forecast-sydney-storms-tasmania-bushfire",
       "pubDate": "Thu, 24 Dec 2026 04:56:33 GMT"
-    },
-    {
-      "title": "Cyber breach of Australian employment services provider includes jobseekers’ medical data",
-      "link": "https://www.theguardian.com/technology/2026/dec/24/cyber-breach-matchworks-job-services-provider-medical-data-hacked",
-      "pubDate": "Thu, 24 Dec 2026 04:10:09 GMT"
     }
   ],
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-24T07:45:24.354816+00:00"
+      "updated": "2026-12-24T08:41:00.630671+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-24T07:45:25.077550+00:00"
+      "updated": "2026-12-24T08:41:01.220151+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-24T07:45:25.116445+00:00"
+      "updated": "2026-12-24T08:41:01.355284+00:00"
     }
   }
 }
