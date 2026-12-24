@@ -9,8 +9,8 @@
         "municipality": "Bodø",
         "area": "Gamle Riksveg",
         "createdOn": "2026-12-24T20:31:58.5555665+00:00",
-        "updatedOn": "2026-12-24T20:36:07.8285353+00:00",
-        "lastMessageOn": "2026-12-24T20:36:07.8285353+00:00",
+        "updatedOn": "2026-12-24T20:59:15.6688147+00:00",
+        "lastMessageOn": "2026-12-24T20:59:15.6688147+00:00",
         "isActive": true,
         "messages": [
           {
@@ -27,6 +27,15 @@
             "text": "Brannen er slukket, virker som det er på utsiden av bygget.",
             "createdOn": "2026-12-24T20:36:07.8285353+00:00",
             "updatedOn": "2026-12-24T20:36:07.8285353+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26d108-2",
+            "text": "Politiet har grunn til å tro at brannen er påsatt, og har pågrepet en mannsperson i 40 årene et stykke unna brann-åstedet. Dette utfra en beskrivelse fra vitner. Adressen det brant på var tom da det begynte å brenne. Politiet vil etterforske saken videre og oppretter sak.",
+            "createdOn": "2026-12-24T20:59:15.6688147+00:00",
+            "updatedOn": "2026-12-24T20:59:15.6688147+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -169,6 +178,38 @@
             "text": "Dersom noen har dash-camera eller overvåkningsvideo som kan vise hendelsene er det av interesse for politiet.",
             "createdOn": "2026-12-24T10:32:57.3400006+00:00",
             "updatedOn": "2026-12-24T10:32:57.3400006+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26r40w",
+        "district": "Vest Politidistrikt",
+        "districtId": 207,
+        "category": "Ro og orden",
+        "municipality": "Gloppen",
+        "area": "Sandane",
+        "createdOn": "2026-12-24T21:25:15.117749+00:00",
+        "updatedOn": "2026-12-24T21:39:06.8755471+00:00",
+        "lastMessageOn": "2026-12-24T21:38:44.2318592+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26r40w-0",
+            "text": "Kl. 2012:  Behov for politiets bistand på privat adresse, hvor en beruset mann i 70-årene, sørget for ordensforstyrrelse og amper stemning. Mistenkte vært utagerende og skal ha fremsatt verbale trusler mot øvrige på adressen. Mistenkte uønsket på adressen. Besluttet innsatt i drukkenskapsarrest.",
+            "createdOn": "2026-12-24T21:25:15.1175436+00:00",
+            "updatedOn": "2026-12-24T21:25:15.1735328+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26r40w-1",
+            "text": "Korrigering: mistenkte blir tilbake hos helse gjennom natten. Ingen innbringelse i arrest.",
+            "createdOn": "2026-12-24T21:38:44.2318592+00:00",
+            "updatedOn": "2026-12-24T21:38:44.2318592+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -3159,61 +3200,16 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "26630n",
-        "district": "Trøndelag Politidistrikt",
-        "districtId": 209,
-        "category": "Trafikk",
-        "municipality": "Melhus",
-        "area": "E6 Sørgående Hofstad",
-        "createdOn": "2026-12-23T07:40:40.9498556+00:00",
-        "updatedOn": "2026-12-23T15:34:03.6267551+00:00",
-        "lastMessageOn": "2026-12-23T08:18:18.5447696+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26630n-0",
-            "text": "Nødetatene er på veg til en ulykke på E6 ved Hofstad industriområdet. Hastigheten på stedet er redusert. Politiet ber trafikanter være oppmerksomme på hindringer i vegen på motorvegen. Det skal være en buss med kun en person involvert. Skal ha kollidert med et autovern.",
-            "createdOn": "2026-12-23T07:40:40.9495757+00:00",
-            "updatedOn": "2026-12-23T07:40:41.0445609+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26630n-1",
-            "text": "Nødetatene er på stedet og i kontakt med fører av bussen. Fører, en mann i 50 årene, fremstår uskadd. Politiet vil etterforske forholdet for å finne mulig årsak til hendelsen.",
-            "createdOn": "2026-12-23T07:57:33.5212025+00:00",
-            "updatedOn": "2026-12-23T07:57:33.5212025+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26630n-2",
-            "text": "Trafikken flyter greit forbi stedet. Det er åpent i venstre kjørefelt og kjøretøy dirigeres forbi.",
-            "createdOn": "2026-12-23T07:59:57.3787567+00:00",
-            "updatedOn": "2026-12-23T07:59:57.3787567+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26630n-4",
-            "text": "Fører er fraktet til akuttmottaket på St.Olavs Hospital for en sjekk. Det er ikke mistanke om ruskjøring, men førerkortet er tatt i beslag. Det er store skader på bussen og et autovern på stedet. Bilberger vil ta med seg bussen om ca 1 time.",
-            "createdOn": "2026-12-23T08:18:18.5447696+00:00",
-            "updatedOn": "2026-12-23T08:18:18.5447696+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
+    {
+      "title": "Trump sier han vil ta Cuba-avgjørelse i løpet av noen uker",
+      "link": "https://www.vg.no/nyheter/i/GPQAa9/trump-sier-han-vil-ta-cuba-avgjoerelse-i-loepet-av-noen-uker?utm_medium=rss",
+      "pubDate": "Thu, 24 Dec 2026 21:30:58 GMT"
+    },
     {
       "title": "Vipps-trøbbel: – Vi jobber på spreng",
       "link": "https://www.vg.no/nyheter/i/kM3jRX/vipps-troebbel-flere-faar-feilmelding?utm_medium=rss",
@@ -3308,11 +3304,6 @@
       "title": "«Skimmer»-flørten engasjerer: – Vi var veldig spente",
       "link": "https://www.vg.no/rampelys/i/nLw02B/skimmer-floerten-engasjerer-forteller-filip-lubbock-myrseth-18-og-yousef-ali-ismail-18-vi-var-veldig-spente?utm_medium=rss",
       "pubDate": "Thu, 24 Dec 2026 10:08:22 GMT"
-    },
-    {
-      "title": "Erik Solér er død: – Nysgjerrigheten på å utvikle sporten var helt enorm",
-      "link": "https://www.vg.no/sport/i/kM3Obv/erik-soler-er-doed?utm_medium=rss",
-      "pubDate": "Thu, 24 Dec 2026 09:44:18 GMT"
     }
   ],
   "guardian": [
@@ -3420,15 +3411,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-24T20:58:56.676616+00:00"
+      "updated": "2026-12-24T21:39:32.287508+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-24T20:58:57.269134+00:00"
+      "updated": "2026-12-24T21:39:32.739320+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-24T20:58:57.368990+00:00"
+      "updated": "2026-12-24T21:39:33.042285+00:00"
     }
   }
 }
