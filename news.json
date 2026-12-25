@@ -2,6 +2,29 @@
   "police": {
     "messageThreads": [
       {
+        "id": "26np90",
+        "district": "Møre og Romsdal Politidistrikt",
+        "districtId": 208,
+        "category": "Dyr",
+        "municipality": "Ålesund",
+        "area": "Åse",
+        "createdOn": "2026-12-25T08:35:56.6722712+00:00",
+        "updatedOn": "2026-12-25T08:35:56.6722712+00:00",
+        "lastMessageOn": "2026-12-25T08:35:56.6720462+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26np90-0",
+            "text": "En hvit chihuahua er kommet bort fra sin eier i området Åse ved Kebab1. Kontakt politiet på 02800 dersom du observerer denne hunden i området.",
+            "createdOn": "2026-12-25T08:35:56.6720462+00:00",
+            "updatedOn": "2026-12-25T08:35:56.7196577+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "26mkqp",
         "district": "Nordland Politidistrikt",
         "districtId": 210,
@@ -9,8 +32,8 @@
         "municipality": "Herøy (Nordland)",
         "area": "Hestøya",
         "createdOn": "2026-12-25T06:39:18.6878107+00:00",
-        "updatedOn": "2026-12-25T07:50:04.5376878+00:00",
-        "lastMessageOn": "2026-12-25T07:50:04.5376878+00:00",
+        "updatedOn": "2026-12-25T08:14:03.5067366+00:00",
+        "lastMessageOn": "2026-12-25T08:14:03.5067366+00:00",
         "isActive": true,
         "messages": [
           {
@@ -39,6 +62,15 @@
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Edited"
+          },
+          {
+            "id": "26mkqp-5",
+            "text": "Det er mistanke om at fører har vært beruset under kjøring. Han vil framstilles legevakt for bevissikring.",
+            "createdOn": "2026-12-25T08:14:03.5067366+00:00",
+            "updatedOn": "2026-12-25T08:14:03.5067366+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
           }
         ]
       },
@@ -3051,38 +3083,6 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "26rfqv",
-        "district": "Trøndelag Politidistrikt",
-        "districtId": 209,
-        "category": "Trafikk",
-        "municipality": "Orkland",
-        "area": "Vormstad",
-        "createdOn": "2026-12-23T15:39:51.4278677+00:00",
-        "updatedOn": "2026-12-23T16:32:17.3818238+00:00",
-        "lastMessageOn": "2026-12-23T16:06:08.8304357+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26rfqv-0",
-            "text": "Tre biler er involvert i et trafikkuhell langs Fv 65 Orkdalsveien.  Det er meldt om materielle skader, men det skal ha gått bra med involverte personer.\nDet er trafikale problemer på stedet, sørgående felt er stengt.\nPatrulje er på vei til stedet.",
-            "createdOn": "2026-12-23T15:39:51.4272562+00:00",
-            "updatedOn": "2026-12-23T15:39:51.4730619+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26rfqv-1",
-            "text": "Vi er på stedet.  \nIngen personskade, partene skriver skademelding.  \nVeien er i ferd med å ryddes for biler.",
-            "createdOn": "2026-12-23T16:06:08.8304357+00:00",
-            "updatedOn": "2026-12-23T16:06:08.8304357+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
@@ -3266,6 +3266,11 @@
       "pubDate": "Wed, 23 Dec 2026 08:28:44 GMT"
     },
     {
+      "title": "Mainland Australia experiences rare Christmas snow in midst of summer",
+      "link": "https://www.theguardian.com/environment/2026/dec/25/mainland-australia-rare-christmas-snow-summer",
+      "pubDate": "Fri, 25 Dec 2026 08:50:57 GMT"
+    },
+    {
       "title": "Even on Christmas Day, the wheels of justice turn as people make their bid for freedom in online courtrooms",
       "link": "https://www.theguardian.com/australia-news/2026/dec/25/christmas-day-wheels-of-justice-in-cyberspace-as-prisoners-make-bid-for-freedom-ntwnfb",
       "pubDate": "Fri, 25 Dec 2026 05:24:13 GMT"
@@ -3284,25 +3289,20 @@
       "title": "What might Grand Theft Auto set in Australia look like? New game Second Melbourne offers a glimpse",
       "link": "https://www.theguardian.com/games/2026/dec/25/second-melbourne-game-3d-browser-bryce-adams-australia",
       "pubDate": "Thu, 24 Dec 2026 14:00:27 GMT"
-    },
-    {
-      "title": "When will house prices stop falling in Australia? Your burning property questions, answered",
-      "link": "https://www.theguardian.com/business/2026/dec/25/property-house-prices-australia-falling-mortgage-interest-rates-sydney-melbourne-brisbane-adelaide-perth-hobart-darwin",
-      "pubDate": "Thu, 24 Dec 2026 14:00:26 GMT"
     }
   ],
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-25T08:13:50.564880+00:00"
+      "updated": "2026-12-25T09:06:56.966992+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-25T08:13:50.828175+00:00"
+      "updated": "2026-12-25T09:06:57.593780+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-25T08:13:50.849543+00:00"
+      "updated": "2026-12-25T09:06:57.675545+00:00"
     }
   }
 }
