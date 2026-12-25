@@ -2,29 +2,6 @@
   "police": {
     "messageThreads": [
       {
-        "id": "26brpx",
-        "district": "Oslo Politidistrikt",
-        "districtId": 201,
-        "category": "Tyveri",
-        "municipality": "Asker",
-        "area": "Røyken",
-        "createdOn": "2026-12-25T09:34:34.583471+00:00",
-        "updatedOn": "2026-12-25T09:34:34.583471+00:00",
-        "lastMessageOn": "2026-12-25T09:34:34.5832184+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26brpx-0",
-            "text": "En person ringte inn og meldte at en mann hadde tatt seg inn på eiendommen hans og gått inn i et skur. Kort etter kom mannen kjørende ut av skuret på melders traktor. Politipatrulje var rett i nærheten og fikk kontroll på mannen som da hadde gått ut av traktoren igjen. Det hele foregikk uten dramatikk og melder har fått igjen traktoren sin.",
-            "createdOn": "2026-12-25T09:34:34.5832184+00:00",
-            "updatedOn": "2026-12-25T09:34:34.6275163+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
         "id": "26mkqp",
         "district": "Nordland Politidistrikt",
         "districtId": 210,
@@ -32,8 +9,8 @@
         "municipality": "Herøy (Nordland)",
         "area": "Hestøya",
         "createdOn": "2026-12-25T06:39:18.6878107+00:00",
-        "updatedOn": "2026-12-25T08:14:03.5067366+00:00",
-        "lastMessageOn": "2026-12-25T08:14:03.5067366+00:00",
+        "updatedOn": "2026-12-25T10:28:17.8497631+00:00",
+        "lastMessageOn": "2026-12-25T10:28:17.8497631+00:00",
         "isActive": true,
         "messages": [
           {
@@ -68,6 +45,47 @@
             "text": "Det er mistanke om at fører har vært beruset under kjøring. Han vil framstilles legevakt for bevissikring.",
             "createdOn": "2026-12-25T08:14:03.5067366+00:00",
             "updatedOn": "2026-12-25T08:14:03.5067366+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26mkqp-6",
+            "text": "Skader på autovern.",
+            "createdOn": "2026-12-25T10:27:51.5699498+00:00",
+            "updatedOn": "2026-12-25T10:27:51.5699498+00:00",
+            "hasImage": true,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26mkqp-7",
+            "text": "Bilen under vann.",
+            "createdOn": "2026-12-25T10:28:17.8497631+00:00",
+            "updatedOn": "2026-12-25T10:28:17.8497631+00:00",
+            "hasImage": true,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26qvph",
+        "district": "Sør-Vest Politidistrikt",
+        "districtId": 206,
+        "category": "Skadeverk",
+        "municipality": "Stavanger",
+        "area": "",
+        "createdOn": "2026-12-25T09:52:47.9734891+00:00",
+        "updatedOn": "2026-12-25T09:52:47.9734891+00:00",
+        "lastMessageOn": "2026-12-25T09:52:47.973274+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26qvph-0",
+            "text": "Kl. 06.28. Politiet har mottatt meldinger om flere knuste busskur. Dersom noen har vært vitne til, eller har tips om hvem som står bak, så ring oss på 02800.",
+            "createdOn": "2026-12-25T09:52:47.973274+00:00",
+            "updatedOn": "2026-12-25T09:52:48.02207+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -109,6 +127,38 @@
             "text": "Politiet avslutter på stedet. Involvert person skal være en utenlandsk mann i 60-årene. Vedkommende blir fraktet til sykehus nå. Politiet mistenker ikke ruspåvirket kjøring.",
             "createdOn": "2026-12-24T12:16:57.3285121+00:00",
             "updatedOn": "2026-12-24T12:16:57.3285121+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26brpx",
+        "district": "Oslo Politidistrikt",
+        "districtId": 201,
+        "category": "Tyveri",
+        "municipality": "Asker",
+        "area": "Røyken",
+        "createdOn": "2026-12-25T09:34:34.583471+00:00",
+        "updatedOn": "2026-12-25T10:09:43.7384933+00:00",
+        "lastMessageOn": "2026-12-25T10:09:37.1239569+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26brpx-0",
+            "text": "En person ringte inn og meldte at en mann hadde tatt seg inn på eiendommen hans og gått inn i et skur. Kort etter kom mannen kjørende ut av skuret på melders traktor. Politipatrulje var rett i nærheten og fikk kontroll på mannen som da hadde gått ut av traktoren igjen. Det hele foregikk uten dramatikk og melder har fått igjen traktoren sin.",
+            "createdOn": "2026-12-25T09:34:34.5832184+00:00",
+            "updatedOn": "2026-12-25T09:34:34.6275163+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26brpx-1",
+            "text": "Mistenkte hadde vært på besøk i området og skulle sykle hjem. Siden det regner var han blitt våt og kald og satte seg i melder sin traktor for å varme seg. Han var ærlig og sa han vurderte å kjøre traktoren helt hjem for å holde varmen, men valgte å ikke gjøre dette. Politiet oppretter sak og mistenkte er sendt hjemover.",
+            "createdOn": "2026-12-25T10:09:37.1239569+00:00",
+            "updatedOn": "2026-12-25T10:09:37.1239569+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -3069,34 +3119,21 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "265vp7",
-        "district": "Agder Politidistrikt",
-        "districtId": 205,
-        "category": "Sjø",
-        "municipality": "Kristiansand",
-        "area": "",
-        "createdOn": "2026-12-23T16:19:44.3049573+00:00",
-        "updatedOn": "2026-12-23T16:19:51.5971379+00:00",
-        "lastMessageOn": "2026-12-23T16:19:44.2903369+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "265vp7-0",
-            "text": "Denne båten ble funnet drivende utenfor gjestehavna. Den er bragt i land. Dersom eier kjenner igjen båten ta kontakt med politiet på tlf. 02800. \nHar ikke eier meldt seg innen 14 dager, vil båten bli skrotet/inntauet som hittegods. Melder eier seg etter 14 dager, vil kostnader knyttet til inntauing og oppbevaring bli belastet eier.",
-            "createdOn": "2026-12-23T16:19:44.2903369+00:00",
-            "updatedOn": "2026-12-23T16:19:44.3542339+00:00",
-            "hasImage": true,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
+    {
+      "title": "Busskur-desperado løs i Stavanger – 24 skur knust i natt",
+      "link": "https://www.vg.no/nyheter/i/9BEAer/24-busskur-knust-i-stavanger?utm_medium=rss",
+      "pubDate": "Fri, 25 Dec 2026 10:22:40 GMT"
+    },
+    {
+      "title": "– Et mirakel at det skulle skje",
+      "link": "https://www.vg.no/sport/i/pMA7OE/silje-opseth-og-mathias-harstad-om-graviditet-og-tidlig-overgangsalder-et-mirakel?utm_medium=rss",
+      "pubDate": "Fri, 25 Dec 2026 10:02:00 GMT"
+    },
     {
       "title": "Flere israelske angrep mot Gaza på julaften",
       "link": "https://www.vg.no/nyheter/i/7P5A4w/israelske-angrep-paa-gazastripen-julaften-minst-tre-palestinere-drept?utm_medium=rss",
@@ -3186,16 +3223,6 @@
       "title": "Italiensk mafiaboss er død",
       "link": "https://www.vg.no/nyheter/i/PvyA76/italiensk-mafiaboss-giuseppe-pino-piromalli-er-doed?utm_medium=rss",
       "pubDate": "Thu, 24 Dec 2026 16:28:31 GMT"
-    },
-    {
-      "title": "Forurensings­rekord i Kairo",
-      "link": "https://www.vg.no/nyheter/i/JnEyj8/forurensingsrekord-i-kairo?utm_medium=rss",
-      "pubDate": "Thu, 24 Dec 2026 16:22:55 GMT"
-    },
-    {
-      "title": "«Salsa Tequila»-Anders er blitt pappa",
-      "link": "https://www.vg.no/rampelys/i/xJ4vqn/salsa-tequila-artisten-har-blitt-pappa?utm_medium=rss",
-      "pubDate": "Thu, 24 Dec 2026 15:35:00 GMT"
     }
   ],
   "guardian": [
@@ -3303,15 +3330,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-25T09:52:08.021215+00:00"
+      "updated": "2026-12-25T10:34:19.213734+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-25T09:52:08.717820+00:00"
+      "updated": "2026-12-25T10:34:19.661903+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-25T09:52:08.819915+00:00"
+      "updated": "2026-12-25T10:34:19.680326+00:00"
     }
   }
 }
