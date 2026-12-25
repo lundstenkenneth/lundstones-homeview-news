@@ -2,22 +2,22 @@
   "police": {
     "messageThreads": [
       {
-        "id": "26np90",
-        "district": "Møre og Romsdal Politidistrikt",
-        "districtId": 208,
-        "category": "Dyr",
-        "municipality": "Ålesund",
-        "area": "Åse",
-        "createdOn": "2026-12-25T08:35:56.6722712+00:00",
-        "updatedOn": "2026-12-25T08:35:56.6722712+00:00",
-        "lastMessageOn": "2026-12-25T08:35:56.6720462+00:00",
+        "id": "26brpx",
+        "district": "Oslo Politidistrikt",
+        "districtId": 201,
+        "category": "Tyveri",
+        "municipality": "Asker",
+        "area": "Røyken",
+        "createdOn": "2026-12-25T09:34:34.583471+00:00",
+        "updatedOn": "2026-12-25T09:34:34.583471+00:00",
+        "lastMessageOn": "2026-12-25T09:34:34.5832184+00:00",
         "isActive": true,
         "messages": [
           {
-            "id": "26np90-0",
-            "text": "En hvit chihuahua er kommet bort fra sin eier i området Åse ved Kebab1. Kontakt politiet på 02800 dersom du observerer denne hunden i området.",
-            "createdOn": "2026-12-25T08:35:56.6720462+00:00",
-            "updatedOn": "2026-12-25T08:35:56.7196577+00:00",
+            "id": "26brpx-0",
+            "text": "En person ringte inn og meldte at en mann hadde tatt seg inn på eiendommen hans og gått inn i et skur. Kort etter kom mannen kjørende ut av skuret på melders traktor. Politipatrulje var rett i nærheten og fikk kontroll på mannen som da hadde gått ut av traktoren igjen. Det hele foregikk uten dramatikk og melder har fått igjen traktoren sin.",
+            "createdOn": "2026-12-25T09:34:34.5832184+00:00",
+            "updatedOn": "2026-12-25T09:34:34.6275163+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -109,6 +109,38 @@
             "text": "Politiet avslutter på stedet. Involvert person skal være en utenlandsk mann i 60-årene. Vedkommende blir fraktet til sykehus nå. Politiet mistenker ikke ruspåvirket kjøring.",
             "createdOn": "2026-12-24T12:16:57.3285121+00:00",
             "updatedOn": "2026-12-24T12:16:57.3285121+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26np90",
+        "district": "Møre og Romsdal Politidistrikt",
+        "districtId": 208,
+        "category": "Dyr",
+        "municipality": "Ålesund",
+        "area": "Åse",
+        "createdOn": "2026-12-25T08:35:56.6722712+00:00",
+        "updatedOn": "2026-12-25T09:15:25.809457+00:00",
+        "lastMessageOn": "2026-12-25T09:15:08.9627377+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26np90-0",
+            "text": "En hvit chihuahua er kommet bort fra sin eier i området Åse ved Kebab1. Kontakt politiet på 02800 dersom du observerer denne hunden i området.",
+            "createdOn": "2026-12-25T08:35:56.6720462+00:00",
+            "updatedOn": "2026-12-25T08:35:56.7196577+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26np90-1",
+            "text": "Hunden er nå gjenforent med sin eier.",
+            "createdOn": "2026-12-25T09:15:08.9627377+00:00",
+            "updatedOn": "2026-12-25T09:15:08.9627377+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -3060,34 +3092,16 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "26trpn",
-        "district": "Trøndelag Politidistrikt",
-        "districtId": 209,
-        "category": "Tyveri",
-        "municipality": "Trondheim",
-        "area": "",
-        "createdOn": "2026-12-23T16:16:32.5627022+00:00",
-        "updatedOn": "2026-12-23T16:25:53.5762163+00:00",
-        "lastMessageOn": "2026-12-23T16:16:32.5559153+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26trpn-0",
-            "text": "Til obs med tanke på morgendagens funn under juletreet.\nEn bruktbutikk er utsatt for et tyveri i dag.  To elggevir med hodeskaller montert på tunge treplater er stjålet.  Ukjent hvem tyven er, og butikken anmelder forholdet selv.",
-            "createdOn": "2026-12-23T16:16:32.5559153+00:00",
-            "updatedOn": "2026-12-23T16:16:32.6599502+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
+    {
+      "title": "Flere israelske angrep mot Gaza på julaften",
+      "link": "https://www.vg.no/nyheter/i/7P5A4w/israelske-angrep-paa-gazastripen-julaften-minst-tre-palestinere-drept?utm_medium=rss",
+      "pubDate": "Fri, 25 Dec 2026 09:06:03 GMT"
+    },
     {
       "title": "Det er hans oppskrift på et rikt liv",
       "link": "https://www.vg.no/helse/i/nLa4pQ/tor-bjoervik-83-sykler-to-mil-hver-tirsdag-for-aa-besoeke-eldre?utm_medium=rss",
@@ -3182,11 +3196,6 @@
       "title": "«Salsa Tequila»-Anders er blitt pappa",
       "link": "https://www.vg.no/rampelys/i/xJ4vqn/salsa-tequila-artisten-har-blitt-pappa?utm_medium=rss",
       "pubDate": "Thu, 24 Dec 2026 15:35:00 GMT"
-    },
-    {
-      "title": "Ønsker seg trygg is til jul",
-      "link": "https://www.vg.no/nyheter/i/j3zmAz/oensker-seg-trygg-is-til-jul?utm_medium=rss",
-      "pubDate": "Thu, 24 Dec 2026 15:29:58 GMT"
     }
   ],
   "guardian": [
@@ -3294,15 +3303,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-25T09:06:56.966992+00:00"
+      "updated": "2026-12-25T09:52:08.021215+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-25T09:06:57.593780+00:00"
+      "updated": "2026-12-25T09:52:08.717820+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-25T09:06:57.675545+00:00"
+      "updated": "2026-12-25T09:52:08.819915+00:00"
     }
   }
 }
