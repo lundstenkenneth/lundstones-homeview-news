@@ -2,22 +2,91 @@
   "police": {
     "messageThreads": [
       {
-        "id": "26ghj2",
-        "district": "Oslo Politidistrikt",
-        "districtId": 201,
-        "category": "Brann",
-        "municipality": "Oslo",
-        "area": "",
-        "createdOn": "2026-12-25T17:13:07.7332071+00:00",
-        "updatedOn": "2026-12-25T17:13:07.7332071+00:00",
-        "lastMessageOn": "2026-12-25T17:13:07.7330057+00:00",
+        "id": "26m3gq",
+        "district": "Øst Politidistrikt",
+        "districtId": 202,
+        "category": "Innbrudd",
+        "municipality": "Fredrikstad",
+        "area": "Agatveien",
+        "createdOn": "2026-12-25T18:16:57.0654724+00:00",
+        "updatedOn": "2026-12-25T18:16:57.0654724+00:00",
+        "lastMessageOn": "2026-12-25T18:16:57.0652617+00:00",
         "isActive": true,
         "messages": [
           {
-            "id": "26ghj2-0",
-            "text": "Nødetatene er i Tuengen allè etter melding om brann i en enebolig. Brannen skal være slukket,  men det er en del røyk på stedet. Ikke meldt om personskader.",
-            "createdOn": "2026-12-25T17:13:07.7330057+00:00",
-            "updatedOn": "2026-12-25T17:13:07.7810691+00:00",
+            "id": "26m3gq-0",
+            "text": "Boligeier vært bortreist siden formiddag 23.12. Oppdaget ved hjemkomst i ettermiddag at det hadde vært innbrudd i boligen. Kjøkkenvindu er brutt opp. Er stjålet mye sølvtøy. Patrulje har undersøkt åstedet.",
+            "createdOn": "2026-12-25T18:16:57.0652617+00:00",
+            "updatedOn": "2026-12-25T18:16:57.1107557+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "2680g3",
+        "district": "Sør-Øst Politidistrikt",
+        "districtId": 204,
+        "category": "Ro og orden",
+        "municipality": "Sandefjord",
+        "area": "Byparken",
+        "createdOn": "2026-12-25T18:05:31.8786838+00:00",
+        "updatedOn": "2026-12-25T18:05:31.8786838+00:00",
+        "lastMessageOn": "2026-12-25T18:05:31.8784896+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "2680g3-0",
+            "text": "18:10 Politiet er på stedet etter melding om krangel og håndgemeng mellom en som plukket søppel og noen ungdommer. Patruljen prater med de involverte og undersøker hendelsesforløpet.",
+            "createdOn": "2026-12-25T18:05:31.8784896+00:00",
+            "updatedOn": "2026-12-25T18:05:31.9734678+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "265qh9",
+        "district": "Sør-Øst Politidistrikt",
+        "districtId": 204,
+        "category": "Brann",
+        "municipality": "Bamble",
+        "area": "Europaveien",
+        "createdOn": "2026-12-25T17:51:10.0083792+00:00",
+        "updatedOn": "2026-12-25T17:51:10.0083792+00:00",
+        "lastMessageOn": "2026-12-25T17:51:10.0081517+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "265qh9-0",
+            "text": "18:47 Nødetatene er på vei etter melding om brann i bolig. Brannen skal være slukket, men en person har fått brannskader på en arm. Det var seks personer i boligen da brannen startet.",
+            "createdOn": "2026-12-25T17:51:10.0081517+00:00",
+            "updatedOn": "2026-12-25T17:51:10.0677073+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26vljq",
+        "district": "Trøndelag Politidistrikt",
+        "districtId": 209,
+        "category": "Dyr",
+        "municipality": "Inderøy",
+        "area": "Sandvollanvegen Ved Nr 160",
+        "createdOn": "2026-12-25T17:45:15.7259145+00:00",
+        "updatedOn": "2026-12-25T17:45:15.7259145+00:00",
+        "lastMessageOn": "2026-12-25T17:45:15.7257099+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26vljq-0",
+            "text": "Påkjørsel av elg, frontrute knust på personbil og ingen personskade. Elgen har et skadet bein, viltnemnda er varslet.",
+            "createdOn": "2026-12-25T17:45:15.7257099+00:00",
+            "updatedOn": "2026-12-25T17:45:15.7707088+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -105,6 +174,61 @@
             "text": "Politiet avslutter på stedet. Involvert person skal være en utenlandsk mann i 60-årene. Vedkommende blir fraktet til sykehus nå. Politiet mistenker ikke ruspåvirket kjøring.",
             "createdOn": "2026-12-24T12:16:57.3285121+00:00",
             "updatedOn": "2026-12-24T12:16:57.3285121+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26ghj2",
+        "district": "Oslo Politidistrikt",
+        "districtId": 201,
+        "category": "Brann",
+        "municipality": "Oslo",
+        "area": "",
+        "createdOn": "2026-12-25T17:13:07.7332071+00:00",
+        "updatedOn": "2026-12-25T17:55:34.8136946+00:00",
+        "lastMessageOn": "2026-12-25T17:55:33.7653131+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26ghj2-0",
+            "text": "Nødetatene er i Tuengen allè etter melding om brann i en enebolig. Brannen skal være slukket,  men det er en del røyk på stedet. Ikke meldt om personskader.",
+            "createdOn": "2026-12-25T17:13:07.7330057+00:00",
+            "updatedOn": "2026-12-25T17:13:07.7810691+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26ghj2-1",
+            "text": "Formentlig elektrisk årsak. Kun vært røykutvikling. Nødetatene har forlatt stedet.",
+            "createdOn": "2026-12-25T17:55:33.7653131+00:00",
+            "updatedOn": "2026-12-25T17:55:33.7653131+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26kthx",
+        "district": "Øst Politidistrikt",
+        "districtId": 202,
+        "category": "Andre hendelser",
+        "municipality": "Ullensaker",
+        "area": "Oslo Lufthavn Gardermoen",
+        "createdOn": "2026-12-25T17:51:49.6841684+00:00",
+        "updatedOn": "2026-12-25T17:51:52.3781135+00:00",
+        "lastMessageOn": "2026-12-25T17:51:49.6839742+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26kthx-0",
+            "text": "Politiet har hatt ruskontroller på OSL. Totalt 18 mannskaper (bakkemannskap, piloter og kabinpersonell) er kontrollert og alt var ok.",
+            "createdOn": "2026-12-25T17:51:49.6839742+00:00",
+            "updatedOn": "2026-12-25T17:51:49.7329269+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -2950,144 +3074,26 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "260thn",
-        "district": "Agder Politidistrikt",
-        "districtId": 205,
-        "category": "Ro og orden",
-        "municipality": "Kristiansand",
-        "area": "Sentrum",
-        "createdOn": "2026-12-23T19:21:17.9631181+00:00",
-        "updatedOn": "2026-12-23T19:40:21.8279478+00:00",
-        "lastMessageOn": "2026-12-23T19:40:17.7644695+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "260thn-0",
-            "text": "Kl. 2012. Melding om slagsmål ved Wergelandsparken. Meldt at det er 3-4 personer involvert. Politiet er på stedet. Noen av de involverte skal ha gått fra stedet. Ikke meldt at noen er skadet.",
-            "createdOn": "2026-12-23T19:21:17.9628755+00:00",
-            "updatedOn": "2026-12-23T19:21:18.0130999+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "260thn-1",
-            "text": "Noen har dyttet på hverandre så en falt i bakken og noen gjenstander knuste. En mann er bortvist fra sentrum. Partene får eventuelt vurdere anmeldelse selv.",
-            "createdOn": "2026-12-23T19:40:17.7644695+00:00",
-            "updatedOn": "2026-12-23T19:40:17.7644695+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26gmq1",
-        "district": "Sør-Øst Politidistrikt",
-        "districtId": 204,
-        "category": "Trafikk",
-        "municipality": "Drammen",
-        "area": "Colletsgate/ Elsters Gate",
-        "createdOn": "2026-12-23T16:09:44.8135009+00:00",
-        "updatedOn": "2026-12-23T18:51:51.2196935+00:00",
-        "lastMessageOn": "2026-12-23T18:50:15.9997884+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26gmq1-0",
-            "text": "Klokken 1705:\n\nNødetatene rykker ut etter melding om trafikkulykke på stedet.\n\nDet er en fotgjenger som skal være påkjørt i et gangfelt.\n\nIkke meldt om alvorlig personskade, person påkjørt av bil og det er også kollisjon mellom to biler på stedet.\n\nOppdateres.",
-            "createdOn": "2026-12-23T16:09:44.8132681+00:00",
-            "updatedOn": "2026-12-23T16:09:44.8639547+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26gmq1-1",
-            "text": "Klokken 1801:\n\nPolitiet er ferdig på stedet, det er besluttet førerkortbeslag i forbindelse med ulykken. Mannen som fikk førerkortet beslaglagt er en norsk mann i 50 årene.\n\nPolitiet avslutter på stedet.",
-            "createdOn": "2026-12-23T18:50:15.9997884+00:00",
-            "updatedOn": "2026-12-23T18:50:15.9997884+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "269ljg",
-        "district": "Trøndelag Politidistrikt",
-        "districtId": 209,
-        "category": "Trafikk",
-        "municipality": "Trondheim",
-        "area": "",
-        "createdOn": "2026-12-23T18:45:34.9083398+00:00",
-        "updatedOn": "2026-12-23T18:45:55.4085993+00:00",
-        "lastMessageOn": "2026-12-23T18:45:34.9079232+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "269ljg-0",
-            "text": "UP har kontrollert 113 sjåfører i en promillekontroll på Lilleby.  Ingen med promille.\nÉn sjåfør anmeldes for kjøring uten gyldig førerkort.",
-            "createdOn": "2026-12-23T18:45:34.9079232+00:00",
-            "updatedOn": "2026-12-23T18:45:34.9564328+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26zhjw",
-        "district": "Trøndelag Politidistrikt",
-        "districtId": 209,
-        "category": "Trafikk",
-        "municipality": "Melhus",
-        "area": "",
-        "createdOn": "2026-12-23T18:43:25.5790698+00:00",
-        "updatedOn": "2026-12-23T18:45:48.4356992+00:00",
-        "lastMessageOn": "2026-12-23T18:43:25.5787925+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26zhjw-0",
-            "text": "UP har kontrollert 84 sjåfører i en promillekontroll langs E6 Lundamo.  Ingen med promille.",
-            "createdOn": "2026-12-23T18:43:25.5787925+00:00",
-            "updatedOn": "2026-12-23T18:43:25.6234823+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "2668kn",
-        "district": "Sør-Øst Politidistrikt",
-        "districtId": 204,
-        "category": "Brann",
-        "municipality": "Tinn",
-        "area": "Tveito Alle",
-        "createdOn": "2026-12-23T18:40:53.3964033+00:00",
-        "updatedOn": "2026-12-23T19:09:57.462737+00:00",
-        "lastMessageOn": "2026-12-23T18:40:53.395974+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "2668kn-0",
-            "text": "Klokken 1925:\n\nNødetatene er på stedet i forbindelse med røykutvikling i en 4 mannsbolig på stedet.\n\nSamtlige beboere er gjort rede for og årsaken fremstår som om det er en plastkniv som har smeltet på vedovnen.\n\nIkke åpne flammer.\n\nEn person som var i leiligheten blitt tatt med av helse for en liten sjekk.",
-            "createdOn": "2026-12-23T18:40:53.395974+00:00",
-            "updatedOn": "2026-12-23T18:40:53.4789619+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
+    {
+      "title": "Tenåring siktet for forsøk på terrorhandling",
+      "link": "https://www.vg.no/nyheter/i/wd8jwd/tenaaring-siktet-for-forsoek-paa-terrorhandling?utm_medium=rss",
+      "pubDate": "Fri, 25 Dec 2026 18:02:56 GMT"
+    },
+    {
+      "title": "Landet som forsvant",
+      "link": "https://www.vg.no/rampelys/i/R1yo42/anmeldelse-fatherland?utm_medium=rss",
+      "pubDate": "Fri, 25 Dec 2026 17:51:13 GMT"
+    },
+    {
+      "title": "Dataangrep hos Helsenorge-leverandør – pasientinfo kan være på avveie",
+      "link": "https://www.vg.no/nyheter/i/9BEAPq/dataangrep-hos-helsenorge-leverandoer-pasientinfo-kan-vaere-paa-avveie?utm_medium=rss",
+      "pubDate": "Fri, 25 Dec 2026 17:35:05 GMT"
+    },
     {
       "title": "Avslører Trumps «Hjemme alene»-krav",
       "link": "https://www.vg.no/rampelys/i/1v7pEB/culkin-avsloerer-trumps-hjemme-alene-krav?utm_medium=rss",
@@ -3099,7 +3105,7 @@
       "pubDate": "Fri, 25 Dec 2026 17:11:22 GMT"
     },
     {
-      "title": "Eirik Jensen: - Det er ting som ikke er kommet fram",
+      "title": "Eirik Jensen: - Det er ting som ikke er kommet frem",
       "link": "https://www.vg.no/nyheter/i/z0rjmv/eirik-jensen-om-straffesaken-ting-har-ikke-kommet-fram?utm_medium=rss",
       "pubDate": "Fri, 25 Dec 2026 17:07:53 GMT"
     },
@@ -3172,21 +3178,6 @@
       "title": "«Det er bare tull»",
       "link": "https://www.vg.no/nyheter/i/Pvyyzb/listhaug-om-hvorfor-frp-er-stoerst?utm_medium=rss",
       "pubDate": "Fri, 25 Dec 2026 04:56:32 GMT"
-    },
-    {
-      "title": "Tre til legevakt etter brann på Fagerstrand",
-      "link": "https://www.vg.no/nyheter/i/Br3Xrl/brann-i-seksmannsbolig-paa-fagerstrand?utm_medium=rss",
-      "pubDate": "Fri, 25 Dec 2026 01:29:14 GMT"
-    },
-    {
-      "title": "Trump: Vi får snart vite årsaken til Serbia-eksplosjonen",
-      "link": "https://www.vg.no/nyheter/i/3B631L/trump-vi-faar-snart-vite-aarsaken-til-serbia-eksplosjonen?utm_medium=rss",
-      "pubDate": "Fri, 25 Dec 2026 01:20:24 GMT"
-    },
-    {
-      "title": "Frykter kvante-hacking: Ber myndighetene ta grep",
-      "link": "https://www.vg.no/nyheter/i/r8AMgw/frykter-kvante-hacking-ber-myndighetene-ta-grep?utm_medium=rss",
-      "pubDate": "Fri, 25 Dec 2026 00:57:05 GMT"
     }
   ],
   "guardian": [
@@ -3294,15 +3285,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-25T17:40:25.787443+00:00"
+      "updated": "2026-12-25T18:24:10.702459+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-25T17:40:26.615626+00:00"
+      "updated": "2026-12-25T18:24:10.983153+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-25T17:40:26.788844+00:00"
+      "updated": "2026-12-25T18:24:11.038469+00:00"
     }
   }
 }
