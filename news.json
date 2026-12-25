@@ -134,6 +134,29 @@
         ]
       },
       {
+        "id": "26f1np",
+        "district": "Oslo Politidistrikt",
+        "districtId": 201,
+        "category": "Trafikk",
+        "municipality": "Oslo",
+        "area": "Bygdøylokket",
+        "createdOn": "2026-12-25T11:11:05.2708103+00:00",
+        "updatedOn": "2026-12-25T11:11:07.4972604+00:00",
+        "lastMessageOn": "2026-12-25T11:11:05.270617+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26f1np-0",
+            "text": "Politiet har avholdt promillekontroll ved Bygdøylokket. Over en periode på en time ble 129 førere kontrollert og to personer gjorde utslag på lavpromille (altså utslag på promille men under lovlig grense på 0,2). Ingen strafferettslige reaksjoner.\nVi takker alle kontrollerte for godt samarbeid og ønsker alle en gledelig jul videre.",
+            "createdOn": "2026-12-25T11:11:05.270617+00:00",
+            "updatedOn": "2026-12-25T11:11:05.332478+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "26brpx",
         "district": "Oslo Politidistrikt",
         "districtId": 201,
@@ -3096,34 +3119,21 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "26jzpv",
-        "district": "Nordland Politidistrikt",
-        "districtId": 210,
-        "category": "Ro og orden",
-        "municipality": "Bodø",
-        "area": "Sentrum",
-        "createdOn": "2026-12-23T16:21:27.5580927+00:00",
-        "updatedOn": "2026-12-23T16:27:56.6503515+00:00",
-        "lastMessageOn": "2026-12-23T16:21:27.5578131+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26jzpv-0",
-            "text": "Politiet har vært på et hotell i sentrum etter meldinger om en beruset person som var til sjenanse. Mann i 40 årene bortvist fra stedet av patruljen.",
-            "createdOn": "2026-12-23T16:21:27.5578131+00:00",
-            "updatedOn": "2026-12-23T16:21:27.6093278+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
+    {
+      "title": "Stubb: Trolig russisk missil som ble skutt ned over Finland",
+      "link": "https://www.vg.no/nyheter/i/2v3AwR/stubb-dronen-som-ble-skutt-ned-over-finland-var-russisk?utm_medium=rss",
+      "pubDate": "Fri, 25 Dec 2026 10:49:57 GMT"
+    },
+    {
+      "title": "Medier: Ekstremister planla angrep under innsettelsen av Lula i Brasil",
+      "link": "https://www.vg.no/nyheter/i/QrxkW8/ekstremistgruppe-planla-angrep-i-brasil?utm_medium=rss",
+      "pubDate": "Fri, 25 Dec 2026 10:36:04 GMT"
+    },
     {
       "title": "Busskur-desperado løs i Stavanger – 24 skur knust i natt",
       "link": "https://www.vg.no/nyheter/i/9BEAer/24-busskur-knust-i-stavanger?utm_medium=rss",
@@ -3213,16 +3223,6 @@
       "title": "Så mye tjente Casper Ruud i 2026 – se stor oversikt",
       "link": "https://www.vg.no/sport/i/7P5Gbw/saa-mye-tjente-casper-ruud-i-2026-se-stor-oversikt?utm_medium=rss",
       "pubDate": "Thu, 24 Dec 2026 16:47:02 GMT"
-    },
-    {
-      "title": "United-krisen: Må bryte marerittaktig julestatistikk",
-      "link": "https://www.vg.no/sport/i/4Ez8yg/united-krisen-maa-bryte-marerittaktig-julestatistikk?utm_medium=rss",
-      "pubDate": "Thu, 24 Dec 2026 16:46:44 GMT"
-    },
-    {
-      "title": "Italiensk mafiaboss er død",
-      "link": "https://www.vg.no/nyheter/i/PvyA76/italiensk-mafiaboss-giuseppe-pino-piromalli-er-doed?utm_medium=rss",
-      "pubDate": "Thu, 24 Dec 2026 16:28:31 GMT"
     }
   ],
   "guardian": [
@@ -3330,15 +3330,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-25T10:34:19.213734+00:00"
+      "updated": "2026-12-25T11:19:01.167347+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-25T10:34:19.661903+00:00"
+      "updated": "2026-12-25T11:19:01.738169+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-25T10:34:19.680326+00:00"
+      "updated": "2026-12-25T11:19:01.819557+00:00"
     }
   }
 }
