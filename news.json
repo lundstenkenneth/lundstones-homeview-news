@@ -2,22 +2,22 @@
   "police": {
     "messageThreads": [
       {
-        "id": "263djh",
-        "district": "Sør-Vest Politidistrikt",
-        "districtId": 206,
+        "id": "26ghj2",
+        "district": "Oslo Politidistrikt",
+        "districtId": 201,
         "category": "Brann",
-        "municipality": "Stavanger",
-        "area": "Vågsmyrgata",
-        "createdOn": "2026-12-25T16:48:39.4233964+00:00",
-        "updatedOn": "2026-12-25T16:48:39.4233964+00:00",
-        "lastMessageOn": "2026-12-25T16:48:39.4231395+00:00",
+        "municipality": "Oslo",
+        "area": "",
+        "createdOn": "2026-12-25T17:13:07.7332071+00:00",
+        "updatedOn": "2026-12-25T17:13:07.7332071+00:00",
+        "lastMessageOn": "2026-12-25T17:13:07.7330057+00:00",
         "isActive": true,
         "messages": [
           {
-            "id": "263djh-0",
-            "text": "Melding om røyk fra en adr i Vågsmyrgata. Nødetatene på vei til stedet for å sjekke dette.",
-            "createdOn": "2026-12-25T16:48:39.4231395+00:00",
-            "updatedOn": "2026-12-25T16:48:39.4828686+00:00",
+            "id": "26ghj2-0",
+            "text": "Nødetatene er i Tuengen allè etter melding om brann i en enebolig. Brannen skal være slukket,  men det er en del røyk på stedet. Ikke meldt om personskader.",
+            "createdOn": "2026-12-25T17:13:07.7330057+00:00",
+            "updatedOn": "2026-12-25T17:13:07.7810691+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -71,29 +71,6 @@
         ]
       },
       {
-        "id": "26qvph",
-        "district": "Sør-Vest Politidistrikt",
-        "districtId": 206,
-        "category": "Skadeverk",
-        "municipality": "Stavanger",
-        "area": "",
-        "createdOn": "2026-12-25T09:52:47.9734891+00:00",
-        "updatedOn": "2026-12-25T09:52:47.9734891+00:00",
-        "lastMessageOn": "2026-12-25T09:52:47.973274+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26qvph-0",
-            "text": "Kl. 06.28. Politiet har mottatt meldinger om flere knuste busskur. Dersom noen har vært vitne til, eller har tips om hvem som står bak, så ring oss på 02800.",
-            "createdOn": "2026-12-25T09:52:47.973274+00:00",
-            "updatedOn": "2026-12-25T09:52:48.02207+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
         "id": "268952",
         "district": "Finnmark Politidistrikt",
         "districtId": 212,
@@ -128,6 +105,38 @@
             "text": "Politiet avslutter på stedet. Involvert person skal være en utenlandsk mann i 60-årene. Vedkommende blir fraktet til sykehus nå. Politiet mistenker ikke ruspåvirket kjøring.",
             "createdOn": "2026-12-24T12:16:57.3285121+00:00",
             "updatedOn": "2026-12-24T12:16:57.3285121+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "263djh",
+        "district": "Sør-Vest Politidistrikt",
+        "districtId": 206,
+        "category": "Brann",
+        "municipality": "Stavanger",
+        "area": "Vågsmyrgata",
+        "createdOn": "2026-12-25T16:48:39.4233964+00:00",
+        "updatedOn": "2026-12-25T17:24:14.6241322+00:00",
+        "lastMessageOn": "2026-12-25T17:16:04.9150592+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "263djh-0",
+            "text": "Melding om røyk fra en adr i Vågsmyrgata. Nødetatene på vei til stedet for å sjekke dette.",
+            "createdOn": "2026-12-25T16:48:39.4231395+00:00",
+            "updatedOn": "2026-12-25T16:48:39.4828686+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "263djh-1",
+            "text": "Har vært et branntilløp som er slukket. 2 stykker er tatt med av ambulanse for videre sjekk da de har fått i seg røyk.",
+            "createdOn": "2026-12-25T17:16:04.9150592+00:00",
+            "updatedOn": "2026-12-25T17:16:04.9150592+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -566,6 +575,29 @@
             "text": "Mistenkte hadde vært på besøk i området og skulle sykle hjem. Siden det regner var han blitt våt og kald og satte seg i melder sin traktor for å varme seg. Han var ærlig og sa han vurderte å kjøre traktoren helt hjem for å holde varmen, men valgte å ikke gjøre dette. Politiet oppretter sak og mistenkte er sendt hjemover.",
             "createdOn": "2026-12-25T10:09:37.1239569+00:00",
             "updatedOn": "2026-12-25T10:09:37.1239569+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26qvph",
+        "district": "Sør-Vest Politidistrikt",
+        "districtId": 206,
+        "category": "Skadeverk",
+        "municipality": "Stavanger",
+        "area": "",
+        "createdOn": "2026-12-25T09:52:47.9734891+00:00",
+        "updatedOn": "2026-12-25T17:24:12.1795699+00:00",
+        "lastMessageOn": "2026-12-25T09:52:47.973274+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26qvph-0",
+            "text": "Kl. 06.28. Politiet har mottatt meldinger om flere knuste busskur. Dersom noen har vært vitne til, eller har tips om hvem som står bak, så ring oss på 02800.",
+            "createdOn": "2026-12-25T09:52:47.973274+00:00",
+            "updatedOn": "2026-12-25T09:52:48.02207+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -3051,52 +3083,26 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "26bgmv",
-        "district": "Nordland Politidistrikt",
-        "districtId": 210,
-        "category": "Tyveri",
-        "municipality": "Bodø",
-        "area": "Sentrumsterminalen",
-        "createdOn": "2026-12-23T17:03:20.4340726+00:00",
-        "updatedOn": "2026-12-23T18:28:42.7990514+00:00",
-        "lastMessageOn": "2026-12-23T18:28:38.145802+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26bgmv-0",
-            "text": "Politiet fikk kl.17:40 melding om at to personer skal ha blitt frastjålet bagasje/varer fra sentrumsterminalen. Politiet er på stedet og gjør undersøkelser. Saken oppdateres.",
-            "createdOn": "2026-12-23T17:03:20.4338589+00:00",
-            "updatedOn": "2026-12-23T17:03:20.6008246+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26bgmv-1",
-            "text": "Totalt tre personer har blitt utsatt for tyveri. Politiet oppretter sak og følger opp. Bevis er sikret.",
-            "createdOn": "2026-12-23T17:32:06.6383607+00:00",
-            "updatedOn": "2026-12-23T17:32:06.6383607+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26bgmv-2",
-            "text": "Etterforskning har resultert i at politiet har fått tak i en mistenkt for tyveriene. Det er også funnet gjenstander hos mistenkte som kan knyttes til tyveriet.",
-            "createdOn": "2026-12-23T18:28:38.145802+00:00",
-            "updatedOn": "2026-12-23T18:28:38.145802+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
+    {
+      "title": "Avslører Trumps «Hjemme alene»-krav",
+      "link": "https://www.vg.no/rampelys/i/1v7pEB/culkin-avsloerer-trumps-hjemme-alene-krav?utm_medium=rss",
+      "pubDate": "Fri, 25 Dec 2026 17:13:16 GMT"
+    },
+    {
+      "title": "Tallknusere: Viking-kapteinen skaper mest i Europa",
+      "link": "https://www.vg.no/sport/i/aGWE6E/tallknusere-viking-kapteinen-skaper-mest-i-europa?utm_medium=rss",
+      "pubDate": "Fri, 25 Dec 2026 17:11:22 GMT"
+    },
+    {
+      "title": "Eirik Jensen: - Det er ting som ikke er kommet fram",
+      "link": "https://www.vg.no/nyheter/i/z0rjmv/eirik-jensen-om-straffesaken-ting-har-ikke-kommet-fram?utm_medium=rss",
+      "pubDate": "Fri, 25 Dec 2026 17:07:53 GMT"
+    },
     {
       "title": "Kjemper for sine drepte barns leker: – Politiet bør rydde opp",
       "link": "https://www.vg.no/nyheter/i/qOA59L/kjemper-for-sine-drepte-barns-leker-politiet-boer-rydde-opp?utm_medium=rss",
@@ -3181,21 +3187,6 @@
       "title": "Frykter kvante-hacking: Ber myndighetene ta grep",
       "link": "https://www.vg.no/nyheter/i/r8AMgw/frykter-kvante-hacking-ber-myndighetene-ta-grep?utm_medium=rss",
       "pubDate": "Fri, 25 Dec 2026 00:57:05 GMT"
-    },
-    {
-      "title": "Jake Paul slått ut av Cédric Doumbé",
-      "link": "https://www.vg.no/sport/i/oM6aKR/jake-paul-slaatt-ut-av-cedric-doumbe?utm_medium=rss",
-      "pubDate": "Fri, 25 Dec 2026 00:30:12 GMT"
-    },
-    {
-      "title": "Reuters: 115 har omkommet i flom i Kongos hovedstad Kinshasa denne uken",
-      "link": "https://www.vg.no/nyheter/i/Br3Xje/reuters-115-har-omkommet-i-flom-i-kongos-hovedstad-kinshasa-denne-uken?utm_medium=rss",
-      "pubDate": "Thu, 24 Dec 2026 21:36:21 GMT"
-    },
-    {
-      "title": "Trump vurderer militærmakt mot Cuba",
-      "link": "https://www.vg.no/nyheter/i/GPQAa9/trump-sier-han-vil-ta-cuba-avgjoerelse-i-loepet-av-noen-uker?utm_medium=rss",
-      "pubDate": "Thu, 24 Dec 2026 21:30:58 GMT"
     }
   ],
   "guardian": [
@@ -3303,15 +3294,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-25T16:59:19.660958+00:00"
+      "updated": "2026-12-25T17:40:25.787443+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-25T16:59:20.295514+00:00"
+      "updated": "2026-12-25T17:40:26.615626+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-25T16:59:20.336793+00:00"
+      "updated": "2026-12-25T17:40:26.788844+00:00"
     }
   }
 }
