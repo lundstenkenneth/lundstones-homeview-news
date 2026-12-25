@@ -2,6 +2,61 @@
   "police": {
     "messageThreads": [
       {
+        "id": "266kmq",
+        "district": "Oslo Politidistrikt",
+        "districtId": 201,
+        "category": "Brann",
+        "municipality": "Oslo",
+        "area": "Skøyen",
+        "createdOn": "2026-12-25T13:47:24.2647697+00:00",
+        "updatedOn": "2026-12-25T13:47:24.2647697+00:00",
+        "lastMessageOn": "2026-12-25T13:47:24.2645731+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "266kmq-0",
+            "text": "Nødetatene  rykker ut til melding om røyk fra en leilighet i 1. etasje i Harbitzalleen. Beboer i den aktuelle leiligheten har kommet seg ut og skal være uskadd og det er svidd mat på komfyren som er kilden til røyken. Brannvesenet er inne i leiligheten og har kontroll der. Det er ingen fare for andre beboere.",
+            "createdOn": "2026-12-25T13:47:24.2645731+00:00",
+            "updatedOn": "2026-12-25T13:47:24.3184398+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26wgm2",
+        "district": "Øst Politidistrikt",
+        "districtId": 202,
+        "category": "Brann",
+        "municipality": "Halden",
+        "area": "",
+        "createdOn": "2026-12-25T13:22:17.1670751+00:00",
+        "updatedOn": "2026-12-25T13:24:23.2577717+00:00",
+        "lastMessageOn": "2026-12-25T13:24:23.2577717+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26wgm2-0",
+            "text": "Nødetatene rykker ut til Halden sentrum etter melding om branntilløp i en flermannsbolig. Branntilløpet skal angivelig være slukket av innringer.",
+            "createdOn": "2026-12-25T13:22:17.1668715+00:00",
+            "updatedOn": "2026-12-25T13:22:17.2602899+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26wgm2-2",
+            "text": "Det er nå bekreftet at branntilløpet er slukket.",
+            "createdOn": "2026-12-25T13:24:23.2577717+00:00",
+            "updatedOn": "2026-12-25T13:24:23.2577717+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "26hcmh",
         "district": "Møre og Romsdal Politidistrikt",
         "districtId": 208,
@@ -3028,88 +3083,6 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "26n3r1",
-        "district": "Sør-Øst Politidistrikt",
-        "districtId": 204,
-        "category": "Trafikk",
-        "municipality": "Vinje",
-        "area": "Rauland V Skisenteret",
-        "createdOn": "2026-12-23T15:04:23.5046834+00:00",
-        "updatedOn": "2026-12-23T17:08:30.4666052+00:00",
-        "lastMessageOn": "2026-12-23T16:59:09.69817+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26n3r1-0",
-            "text": "Klokken 1558:\n\nNødetatene rykker ut etter melding om trafikkulykke rett ved Rauland Skisenter  på Rjukanvegen, det er meldt om front mot frontulykke og det er uavklart skadeomfang.\n\nOppdateres.",
-            "createdOn": "2026-12-23T15:04:23.5038076+00:00",
-            "updatedOn": "2026-12-23T15:04:23.5540423+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26n3r1-1",
-            "text": "Klokken 1611:\n\nDet er saktegående kø ved ulykkesstedet. Ulykken har skjedd rett nord for avkjøringen til Rauland Skisenter.\n\nDet er to pasienter og ambulansen er straks på stedet.\n\nIkke meldt om alvorlig personskade, men det er trafikale utfordringer på stedet.\n\nNødetatene på vei til ulykkesstedet melder om glatte kjøreforhold på veiene og at det er lett snøvær.\n\nOppdateres.",
-            "createdOn": "2026-12-23T15:16:52.1566163+00:00",
-            "updatedOn": "2026-12-23T15:16:52.1566163+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26n3r1-2",
-            "text": "Klokken 1632:\n\nEn ambulanse som var på vei mot ulykkesstedet ble truffet av en annen bil og ambulansen har havnet i grøfta. Det er ikke meldt om personskade i denne ulykken, men ambulansen står i grøfta og det blir sendt ekstra ambulanse til den opprinnelige ulykken.\n\nOppdateres.",
-            "createdOn": "2026-12-23T15:37:19.3414382+00:00",
-            "updatedOn": "2026-12-23T15:37:19.3414382+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26n3r1-3",
-            "text": "Klokken 1755:\n\nNødetatene er i ferd med å avslutte på stedet.\n\nDet er noe etterforskning som gjenstår. \n\nDe involverte har fått tilsyn av helse og ingen er alvorlig skadet.\n\nPolitiet oppretter sak i begge tilfellene på Rauland.",
-            "createdOn": "2026-12-23T16:59:09.69817+00:00",
-            "updatedOn": "2026-12-23T16:59:09.69817+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26m7nn",
-        "district": "Møre og Romsdal Politidistrikt",
-        "districtId": 208,
-        "category": "Brann",
-        "municipality": "Kristiansund",
-        "area": "",
-        "createdOn": "2026-12-23T16:44:15.7399454+00:00",
-        "updatedOn": "2026-12-23T17:09:02.2667945+00:00",
-        "lastMessageOn": "2026-12-23T16:57:34.4695733+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26m7nn-0",
-            "text": "Nødetatene rykker ut etter melding om røyk fra en leilighet i Nerlandsdalen. Oppdateres.",
-            "createdOn": "2026-12-23T16:44:15.739735+00:00",
-            "updatedOn": "2026-12-23T16:44:15.8180626+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26m7nn-1",
-            "text": "Alle nødetater er fremme på stedet. Brannvesenet er inne i leiligheten og har kontroll. Røykutviklingen skyldes matlaging, en komfyr som var glemt avslått. Ingen hjemme på adressen, men vi er i kontakt med beboer som er informert om situasjonen.",
-            "createdOn": "2026-12-23T16:57:34.4695733+00:00",
-            "updatedOn": "2026-12-23T16:57:34.4695733+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
@@ -3321,15 +3294,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-25T12:52:32.273057+00:00"
+      "updated": "2026-12-25T13:55:09.117777+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-25T12:52:32.746312+00:00"
+      "updated": "2026-12-25T13:55:09.539240+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-25T12:52:32.899266+00:00"
+      "updated": "2026-12-25T13:55:09.611104+00:00"
     }
   }
 }
