@@ -134,6 +134,61 @@
         ]
       },
       {
+        "id": "2648nx",
+        "district": "Troms Politidistrikt",
+        "districtId": 211,
+        "category": "Dyr",
+        "municipality": "Tromsø",
+        "area": "Kvaløya",
+        "createdOn": "2026-12-25T11:42:21.4868869+00:00",
+        "updatedOn": "2026-12-25T11:42:36.4082939+00:00",
+        "lastMessageOn": "2026-12-25T11:42:21.4788925+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "2648nx-0",
+            "text": "En rein er påkjørt like ved krematoriet på Salarøyvegen (FV863). Dyret er dødt. Reineier er varslet.",
+            "createdOn": "2026-12-25T11:42:21.4788925+00:00",
+            "updatedOn": "2026-12-25T11:42:21.565326+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26s4n9",
+        "district": "Vest Politidistrikt",
+        "districtId": 207,
+        "category": "Voldshendelse",
+        "municipality": "Bergen",
+        "area": "Gyldenpris",
+        "createdOn": "2026-12-25T11:36:09.9069876+00:00",
+        "updatedOn": "2026-12-25T11:53:23.8332763+00:00",
+        "lastMessageOn": "2026-12-25T11:38:43.9431519+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26s4n9-0",
+            "text": "Politiet rykker ut til Gyldenpris - mulig voldshendelse.",
+            "createdOn": "2026-12-25T11:36:09.9067867+00:00",
+            "updatedOn": "2026-12-25T11:36:09.9541599+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26s4n9-2",
+            "text": "Politiet har kontroll på fornærmet part og formentlig mistenkt part.",
+            "createdOn": "2026-12-25T11:38:43.9431519+00:00",
+            "updatedOn": "2026-12-25T11:38:43.9431519+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "26f1np",
         "district": "Oslo Politidistrikt",
         "districtId": 201,
@@ -3055,75 +3110,16 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "2674n1",
-        "district": "Vest Politidistrikt",
-        "districtId": 207,
-        "category": "Voldshendelse",
-        "municipality": "Askøy",
-        "area": "Ask",
-        "createdOn": "2026-12-23T16:41:45.1115273+00:00",
-        "updatedOn": "2026-12-23T18:12:54.7264702+00:00",
-        "lastMessageOn": "2026-12-23T16:41:45.1113067+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "2674n1-0",
-            "text": "Kl 1700 rykket politiet ut til Ask etter melding om slagsmål og trusler. Vi er på stedet nå. Ingen som er skadet. Vi undersøker forholdet nærmere.",
-            "createdOn": "2026-12-23T16:41:45.1113067+00:00",
-            "updatedOn": "2026-12-23T16:41:45.2070939+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "2690rg",
-        "district": "Oslo Politidistrikt",
-        "districtId": 201,
-        "category": "Trafikk",
-        "municipality": "Oslo",
-        "area": "Tøyen",
-        "createdOn": "2026-12-23T14:48:04.6676199+00:00",
-        "updatedOn": "2026-12-23T16:28:37.2780681+00:00",
-        "lastMessageOn": "2026-12-23T16:26:40.030953+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "2690rg-0",
-            "text": "Nødetatene er på vei til Kjølberggata hvor en fotgjenger er påkjørt av en bil. Det er trafikale utfordringer på stedet.",
-            "createdOn": "2026-12-23T14:48:04.6673956+00:00",
-            "updatedOn": "2026-12-23T14:48:04.7139047+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "2690rg-2",
-            "text": "Veien er åpnet for trafikk igjen. Fotgjengeren undersøkes av ambulanse, hun fremstår ikke alvorlig skadd.",
-            "createdOn": "2026-12-23T14:57:11.7151163+00:00",
-            "updatedOn": "2026-12-23T14:57:11.7151163+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "2690rg-3",
-            "text": "Fotgjenger ble kjørt til legevakt for videre undersøkelser. Påkjørselen skjedde i et gangfelt, sak opprettes.",
-            "createdOn": "2026-12-23T16:26:40.030953+00:00",
-            "updatedOn": "2026-12-23T16:26:40.030953+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
+    {
+      "title": "1700 uten strøm på Trysil",
+      "link": "https://www.vg.no/nyheter/i/dJm9Bz/stroembrudd-i-trysil-1-juledag-uten-stroem?utm_medium=rss",
+      "pubDate": "Fri, 25 Dec 2026 11:43:38 GMT"
+    },
     {
       "title": "Stubb: Trolig russisk missil som ble skutt ned over Finland",
       "link": "https://www.vg.no/nyheter/i/2v3AwR/stubb-dronen-som-ble-skutt-ned-over-finland-var-russisk?utm_medium=rss",
@@ -3218,11 +3214,6 @@
       "title": "«Julenisse» stoppet på elektrisk rullestol på E6",
       "link": "https://www.vg.no/nyheter/i/9BEdyr/julenisse-stoppet-paa-elektrisk-rullestol-paa-e6?utm_medium=rss",
       "pubDate": "Thu, 24 Dec 2026 17:07:46 GMT"
-    },
-    {
-      "title": "Så mye tjente Casper Ruud i 2026 – se stor oversikt",
-      "link": "https://www.vg.no/sport/i/7P5Gbw/saa-mye-tjente-casper-ruud-i-2026-se-stor-oversikt?utm_medium=rss",
-      "pubDate": "Thu, 24 Dec 2026 16:47:02 GMT"
     }
   ],
   "guardian": [
@@ -3330,15 +3321,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-25T11:19:01.167347+00:00"
+      "updated": "2026-12-25T11:57:44.030965+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-25T11:19:01.738169+00:00"
+      "updated": "2026-12-25T11:57:44.437022+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-25T11:19:01.819557+00:00"
+      "updated": "2026-12-25T11:57:44.460897+00:00"
     }
   }
 }
