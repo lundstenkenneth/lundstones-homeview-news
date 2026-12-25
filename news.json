@@ -2,6 +2,29 @@
   "police": {
     "messageThreads": [
       {
+        "id": "26mkqp",
+        "district": "Nordland Politidistrikt",
+        "districtId": 210,
+        "category": "Trafikk",
+        "municipality": "Herøy (Nordland)",
+        "area": "Hestøya",
+        "createdOn": "2026-12-25T06:39:18.6878107+00:00",
+        "updatedOn": "2026-12-25T06:39:18.6878107+00:00",
+        "lastMessageOn": "2026-12-25T06:39:18.6876007+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26mkqp-0",
+            "text": "Nødetatene rykker ut til Herøy i nærheten av Hestøya etter melding om bil i vann. Oppdateres.",
+            "createdOn": "2026-12-25T06:39:18.6876007+00:00",
+            "updatedOn": "2026-12-25T06:39:18.7354407+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "268952",
         "district": "Finnmark Politidistrikt",
         "districtId": 212,
@@ -36,6 +59,29 @@
             "text": "Politiet avslutter på stedet. Involvert person skal være en utenlandsk mann i 60-årene. Vedkommende blir fraktet til sykehus nå. Politiet mistenker ikke ruspåvirket kjøring.",
             "createdOn": "2026-12-24T12:16:57.3285121+00:00",
             "updatedOn": "2026-12-24T12:16:57.3285121+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "268fq2",
+        "district": "Møre og Romsdal Politidistrikt",
+        "districtId": 208,
+        "category": "Trafikk",
+        "municipality": "Ålesund",
+        "area": "Sentrum",
+        "createdOn": "2026-12-25T06:23:43.1516288+00:00",
+        "updatedOn": "2026-12-25T06:23:51.8694076+00:00",
+        "lastMessageOn": "2026-12-25T06:23:43.1514054+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "268fq2-0",
+            "text": "En mann i 40-årene er mistenkt for kjøring i påvirket tilstand. Han er fremstilt for lege og FK er beslaglagt.",
+            "createdOn": "2026-12-25T06:23:43.1514054+00:00",
+            "updatedOn": "2026-12-25T06:23:43.1962262+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -3019,97 +3065,6 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "26cbq7",
-        "district": "Øst Politidistrikt",
-        "districtId": 202,
-        "category": "Ulykke",
-        "municipality": "Nordre Follo",
-        "area": "Ski",
-        "createdOn": "2026-12-23T15:36:39.1343463+00:00",
-        "updatedOn": "2026-12-23T16:32:12.6703285+00:00",
-        "lastMessageOn": "2026-12-23T16:05:46.1084846+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26cbq7-0",
-            "text": "En person påkjørt av bil i Kirkeveien ved Ski Skole og ligger nede i veibanen. Uvisst om det er personskade.",
-            "createdOn": "2026-12-23T15:36:39.1341276+00:00",
-            "updatedOn": "2026-12-23T15:36:39.1814261+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26cbq7-1",
-            "text": "En kvinne sjekkes av ambulanse. Er våken og bevisst med en del smerter. Noen trafikale utfordringer på stedet men det jobbes med å rydde veien så fort som mulig.",
-            "createdOn": "2026-12-23T15:51:22.0044731+00:00",
-            "updatedOn": "2026-12-23T15:51:22.0044731+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26cbq7-2",
-            "text": "Fotgjenger kjøres med ambulanse til legevakt for videre undersøkelser. Trafikken flyter nå fint forbi.",
-            "createdOn": "2026-12-23T16:05:46.1084846+00:00",
-            "updatedOn": "2026-12-23T16:05:46.1084846+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26lts7",
-        "district": "Oslo Politidistrikt",
-        "districtId": 201,
-        "category": "Brann",
-        "municipality": "Asker",
-        "area": "Tofte",
-        "createdOn": "2026-12-23T13:54:13.2329446+00:00",
-        "updatedOn": "2026-12-23T15:43:26.5144448+00:00",
-        "lastMessageOn": "2026-12-23T15:43:20.1653601+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26lts7-0",
-            "text": "Nødetatene er på vei til Tofte etter melding om brann i en garasje tilknyttet en enebolig. Bygningen skal være under oppussing og det skal ikke være personer i huset eller garasjen.",
-            "createdOn": "2026-12-23T13:54:13.232489+00:00",
-            "updatedOn": "2026-12-23T13:55:14.190849+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Edited"
-          },
-          {
-            "id": "26lts7-2",
-            "text": "Brannvesenet er fremme. Det har vært full fyr i garasjen, men brannvesenet har fått kontroll på brannen. Det er ikke spredningsfare til andre bygg.",
-            "createdOn": "2026-12-23T14:07:59.6705555+00:00",
-            "updatedOn": "2026-12-23T14:07:59.6705555+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26lts7-3",
-            "text": "Brannvesenet har slukket brannen, men blir på stedet i noen timer for etterkontroll.",
-            "createdOn": "2026-12-23T14:37:56.0853248+00:00",
-            "updatedOn": "2026-12-23T14:37:56.0853248+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26lts7-4",
-            "text": "Politiet har tatt avhør på stedet og oppretter sak.",
-            "createdOn": "2026-12-23T15:43:20.1653601+00:00",
-            "updatedOn": "2026-12-23T15:43:20.1653601+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
@@ -3321,15 +3276,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-25T05:54:52.314618+00:00"
+      "updated": "2026-12-25T07:05:09.298473+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-25T05:54:52.757981+00:00"
+      "updated": "2026-12-25T07:05:09.980772+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-25T05:54:52.834011+00:00"
+      "updated": "2026-12-25T07:05:10.091876+00:00"
     }
   }
 }
