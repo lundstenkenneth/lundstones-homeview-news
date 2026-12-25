@@ -2,54 +2,22 @@
   "police": {
     "messageThreads": [
       {
-        "id": "266kmq",
-        "district": "Oslo Politidistrikt",
-        "districtId": 201,
-        "category": "Brann",
-        "municipality": "Oslo",
-        "area": "Skøyen",
-        "createdOn": "2026-12-25T13:47:24.2647697+00:00",
-        "updatedOn": "2026-12-25T13:47:24.2647697+00:00",
-        "lastMessageOn": "2026-12-25T13:47:24.2645731+00:00",
+        "id": "26lpl9",
+        "district": "Trøndelag Politidistrikt",
+        "districtId": 209,
+        "category": "Trafikk",
+        "municipality": "Grong",
+        "area": "Fv775 Nord For Gartland",
+        "createdOn": "2026-12-25T14:15:20.6597871+00:00",
+        "updatedOn": "2026-12-25T14:15:20.6597871+00:00",
+        "lastMessageOn": "2026-12-25T14:15:20.6595864+00:00",
         "isActive": true,
         "messages": [
           {
-            "id": "266kmq-0",
-            "text": "Nødetatene  rykker ut til melding om røyk fra en leilighet i 1. etasje i Harbitzalleen. Beboer i den aktuelle leiligheten har kommet seg ut og skal være uskadd og det er svidd mat på komfyren som er kilden til røyken. Brannvesenet er inne i leiligheten og har kontroll der. Det er ingen fare for andre beboere.",
-            "createdOn": "2026-12-25T13:47:24.2645731+00:00",
-            "updatedOn": "2026-12-25T13:47:24.3184398+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26wgm2",
-        "district": "Øst Politidistrikt",
-        "districtId": 202,
-        "category": "Brann",
-        "municipality": "Halden",
-        "area": "",
-        "createdOn": "2026-12-25T13:22:17.1670751+00:00",
-        "updatedOn": "2026-12-25T13:24:23.2577717+00:00",
-        "lastMessageOn": "2026-12-25T13:24:23.2577717+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26wgm2-0",
-            "text": "Nødetatene rykker ut til Halden sentrum etter melding om branntilløp i en flermannsbolig. Branntilløpet skal angivelig være slukket av innringer.",
-            "createdOn": "2026-12-25T13:22:17.1668715+00:00",
-            "updatedOn": "2026-12-25T13:22:17.2602899+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26wgm2-2",
-            "text": "Det er nå bekreftet at branntilløpet er slukket.",
-            "createdOn": "2026-12-25T13:24:23.2577717+00:00",
-            "updatedOn": "2026-12-25T13:24:23.2577717+00:00",
+            "id": "26lpl9-0",
+            "text": "Meldes om glatte kjøreforhold, vi har fått informasjon om utforkjøringer uten personskade. Veitrafikksentralen har rekvirert entreprenør.",
+            "createdOn": "2026-12-25T14:15:20.6595864+00:00",
+            "updatedOn": "2026-12-25T14:15:20.7069053+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -137,6 +105,79 @@
             "text": "Politiet avslutter på stedet. Involvert person skal være en utenlandsk mann i 60-årene. Vedkommende blir fraktet til sykehus nå. Politiet mistenker ikke ruspåvirket kjøring.",
             "createdOn": "2026-12-24T12:16:57.3285121+00:00",
             "updatedOn": "2026-12-24T12:16:57.3285121+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "266kmq",
+        "district": "Oslo Politidistrikt",
+        "districtId": 201,
+        "category": "Brann",
+        "municipality": "Oslo",
+        "area": "Skøyen",
+        "createdOn": "2026-12-25T13:47:24.2647697+00:00",
+        "updatedOn": "2026-12-25T14:02:17.909494+00:00",
+        "lastMessageOn": "2026-12-25T14:02:16.3227292+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "266kmq-0",
+            "text": "Nødetatene  rykker ut til melding om røyk fra en leilighet i 1. etasje i Harbitzalleen. Beboer i den aktuelle leiligheten har kommet seg ut og skal være uskadd og det er svidd mat på komfyren som er kilden til røyken. Brannvesenet er inne i leiligheten og har kontroll der. Det er ingen fare for andre beboere.",
+            "createdOn": "2026-12-25T13:47:24.2645731+00:00",
+            "updatedOn": "2026-12-25T13:47:24.3184398+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "266kmq-2",
+            "text": "Bekreftet at det er matlaging so mer årsaken til røyk. Også bekreftet at det var begrenset med røyk og at det ikke var noen helsefare involvert. Nødetatene gjør seg ferdig på stedet og reiser snart.",
+            "createdOn": "2026-12-25T14:02:16.3227292+00:00",
+            "updatedOn": "2026-12-25T14:02:16.3227292+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26wgm2",
+        "district": "Øst Politidistrikt",
+        "districtId": 202,
+        "category": "Brann",
+        "municipality": "Halden",
+        "area": "",
+        "createdOn": "2026-12-25T13:22:17.1670751+00:00",
+        "updatedOn": "2026-12-25T13:58:33.3727916+00:00",
+        "lastMessageOn": "2026-12-25T13:56:37.4389801+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26wgm2-0",
+            "text": "Nødetatene rykker ut til Halden sentrum etter melding om branntilløp i en flermannsbolig. Branntilløpet skal angivelig være slukket av innringer.",
+            "createdOn": "2026-12-25T13:22:17.1668715+00:00",
+            "updatedOn": "2026-12-25T13:22:17.2602899+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26wgm2-2",
+            "text": "Det er nå bekreftet at branntilløpet er slukket.",
+            "createdOn": "2026-12-25T13:24:23.2577717+00:00",
+            "updatedOn": "2026-12-25T13:24:23.2577717+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26wgm2-3",
+            "text": "Nødetatene er ferdige på stedet. Det har vært snakk om et mindre branntilløp i oppvaskmaskin som ble slukket av beboere på stedet. Politiet oppretter sak.",
+            "createdOn": "2026-12-25T13:56:37.4389801+00:00",
+            "updatedOn": "2026-12-25T13:56:37.4389801+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -3060,34 +3101,16 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "261nm1",
-        "district": "Nordland Politidistrikt",
-        "districtId": 210,
-        "category": "Trafikk",
-        "municipality": "Bodø",
-        "area": "Sentrum",
-        "createdOn": "2026-12-23T17:20:37.7336152+00:00",
-        "updatedOn": "2026-12-23T17:35:27.171687+00:00",
-        "lastMessageOn": "2026-12-23T17:20:37.7331573+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "261nm1-0",
-            "text": "I forbindelse med en promillekontroll stanset utrykningspolitiet en bil der fører ikke hadde gyldig førerkort. Fører, en mann i 80 årene, erkjente forholdene og utrykningspolitiet opprettet sak.",
-            "createdOn": "2026-12-23T17:20:37.7331573+00:00",
-            "updatedOn": "2026-12-23T17:20:37.7779643+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
+    {
+      "title": "Tilbake i toppen etter marerittsesong: – Driter i det",
+      "link": "https://www.vg.no/sport/i/8PB16x/tilbake-i-toppen-etter-marerittsesong-driter-i-det?utm_medium=rss",
+      "pubDate": "Fri, 25 Dec 2026 14:02:57 GMT"
+    },
     {
       "title": "Dronning Sonja om kong Harald i «Året med kongefamilien»: – Livsgnisten forsvant",
       "link": "https://www.vg.no/nyheter/i/GPQAgx/kong-haakon-forteller-om-aaret-som-snudde-livet-hans-paa-hodet?utm_medium=rss",
@@ -3182,11 +3205,6 @@
       "title": "Putin hevder våpen­hvilen holder: Ukraina melder om drepte",
       "link": "https://www.vg.no/nyheter/i/xJ4vK8/putin-vaapenhvilen-holder-hundrevis-av-brudd-meldt?utm_medium=rss",
       "pubDate": "Thu, 24 Dec 2026 20:01:06 GMT"
-    },
-    {
-      "title": "Melding om knivstikking på Oslo S – politiet søker etter gjerningsperson",
-      "link": "https://www.vg.no/nyheter/i/QrxkoA/melding-om-knivstikking-paa-oslo-s-politiet-soeker-etter-gjerningsperson?utm_medium=rss",
-      "pubDate": "Thu, 24 Dec 2026 19:40:09 GMT"
     }
   ],
   "guardian": [
@@ -3266,6 +3284,11 @@
       "pubDate": "Wed, 23 Dec 2026 08:28:44 GMT"
     },
     {
+      "title": "From world-first teen social media ban to AI-fuelled cyber-attacks, Australia faces 2027 in tech turmoil",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/26/from-world-first-teen-social-media-ban-to-ai-fuelled-cyber-attacks-australia-faces-2027-in-tech-turmoil",
+      "pubDate": "Fri, 25 Dec 2026 14:00:54 GMT"
+    },
+    {
       "title": "Mainland Australia experiences rare Christmas snow in midst of summer",
       "link": "https://www.theguardian.com/environment/2026/dec/25/mainland-australia-rare-christmas-snow-summer",
       "pubDate": "Fri, 25 Dec 2026 08:50:57 GMT"
@@ -3284,25 +3307,20 @@
       "title": "Two men found dead after bodies of three children located in search for missing boat off Tasmania",
       "link": "https://www.theguardian.com/australia-news/2026/dec/25/brothers-dead-bodies-of-three-children-located-search-missing-boat-bicheno-tasmania-ntwnfb",
       "pubDate": "Fri, 25 Dec 2026 02:23:50 GMT"
-    },
-    {
-      "title": "What might Grand Theft Auto set in Australia look like? New game Second Melbourne offers a glimpse",
-      "link": "https://www.theguardian.com/games/2026/dec/25/second-melbourne-game-3d-browser-bryce-adams-australia",
-      "pubDate": "Thu, 24 Dec 2026 14:00:27 GMT"
     }
   ],
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-25T13:55:09.117777+00:00"
+      "updated": "2026-12-25T14:48:00.435501+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-25T13:55:09.539240+00:00"
+      "updated": "2026-12-25T14:48:00.716436+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-25T13:55:09.611104+00:00"
+      "updated": "2026-12-25T14:48:00.752367+00:00"
     }
   }
 }
