@@ -2,22 +2,86 @@
   "police": {
     "messageThreads": [
       {
-        "id": "26xh7j",
-        "district": "Sør-Vest Politidistrikt",
-        "districtId": 206,
-        "category": "Trafikk",
-        "municipality": "Karmøy",
-        "area": "Kvalavåg",
-        "createdOn": "2026-12-25T23:06:19.296858+00:00",
-        "updatedOn": "2026-12-25T23:06:19.296858+00:00",
-        "lastMessageOn": "2026-12-25T23:06:19.2966613+00:00",
+        "id": "26t69f",
+        "district": "Agder Politidistrikt",
+        "districtId": 205,
+        "category": "Brann",
+        "municipality": "Kristiansand",
+        "area": "Vestre Strandgate",
+        "createdOn": "2026-12-25T23:42:24.4085652+00:00",
+        "updatedOn": "2026-12-25T23:47:23.3508623+00:00",
+        "lastMessageOn": "2026-12-25T23:47:23.3508623+00:00",
         "isActive": true,
         "messages": [
           {
-            "id": "26xh7j-0",
-            "text": "0000. En patrulje har kommet over et trafikkuhell, en bil hadde kjørt inn i en fjellvegg på Sundvegen. Det var fire personer i bilen, de var ute av bilen og opplyste at de var uskadd.",
-            "createdOn": "2026-12-25T23:06:19.2966613+00:00",
-            "updatedOn": "2026-12-25T23:06:19.3977013+00:00",
+            "id": "26t69f-0",
+            "text": "Nødetatene rykker ut etter melding om røykutvikling fra en leilighet. Meldingen kom inn til 110-sentralen. BRANN er nå fremme på stedet.",
+            "createdOn": "2026-12-25T23:42:24.4083394+00:00",
+            "updatedOn": "2026-12-25T23:42:24.4567336+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26t69f-1",
+            "text": "BRANN er inne i aktuell leilighet, noe røyk. En person i leiligheten, våken og bevisst, tas ut for tilsyn av AMB.",
+            "createdOn": "2026-12-25T23:45:51.673121+00:00",
+            "updatedOn": "2026-12-25T23:45:51.673121+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26t69f-2",
+            "text": "BRANN har kontroll på stedet, ingen brann, trolig røykutvikling i forbindelse med matlaging.",
+            "createdOn": "2026-12-25T23:47:23.3508623+00:00",
+            "updatedOn": "2026-12-25T23:47:23.3508623+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26mp7q",
+        "district": "Sør-Vest Politidistrikt",
+        "districtId": 206,
+        "category": "Innbrudd",
+        "municipality": "Stavanger",
+        "area": "Sentrum",
+        "createdOn": "2026-12-25T23:29:41.2669455+00:00",
+        "updatedOn": "2026-12-25T23:29:41.2669455+00:00",
+        "lastMessageOn": "2026-12-25T23:29:41.2667457+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26mp7q-0",
+            "text": "Politiet rykker ut etter melding om innbrudd i butikk. Det er  knust et vindu og stjålet noen klær, to personer er sett løpende fra stedet.",
+            "createdOn": "2026-12-25T23:29:41.2667457+00:00",
+            "updatedOn": "2026-12-25T23:29:41.3121644+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "268l73",
+        "district": "Sør-Vest Politidistrikt",
+        "districtId": 206,
+        "category": "Trafikk",
+        "municipality": "Strand",
+        "area": "Tau",
+        "createdOn": "2026-12-25T23:13:41.7489006+00:00",
+        "updatedOn": "2026-12-25T23:13:41.7489006+00:00",
+        "lastMessageOn": "2026-12-25T23:13:41.7486988+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "268l73-0",
+            "text": "Kl 2358. Politiet rykker ut etter melding om at en bil hadde kjørt inn i et steingjerde/ mur. Fører  gikk ut å sjekket bilen og kjørte deretter av gårde. Politiet  har stanset bilen på Solbakk, og kontrollerer fører.",
+            "createdOn": "2026-12-25T23:13:41.7486988+00:00",
+            "updatedOn": "2026-12-25T23:13:41.9415741+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -130,29 +194,6 @@
         ]
       },
       {
-        "id": "26rw9x",
-        "district": "Øst Politidistrikt",
-        "districtId": 202,
-        "category": "Ulykke",
-        "municipality": "Nannestad",
-        "area": "Fv120",
-        "createdOn": "2026-12-25T22:01:40.6839943+00:00",
-        "updatedOn": "2026-12-25T22:01:40.6839943+00:00",
-        "lastMessageOn": "2026-12-25T22:01:40.6837875+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26rw9x-0",
-            "text": "Nødetatene på vei til mindre trafikkulykke på FV120. Bil som skal ha kjørt av veien. Det skal være svært glatt på stedet.",
-            "createdOn": "2026-12-25T22:01:40.6837875+00:00",
-            "updatedOn": "2026-12-25T22:01:40.7349441+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
         "id": "26w1c3",
         "district": "Øst Politidistrikt",
         "districtId": 202,
@@ -256,6 +297,93 @@
             "text": "Politiet avslutter på stedet. Involvert person skal være en utenlandsk mann i 60-årene. Vedkommende blir fraktet til sykehus nå. Politiet mistenker ikke ruspåvirket kjøring.",
             "createdOn": "2026-12-24T12:16:57.3285121+00:00",
             "updatedOn": "2026-12-24T12:16:57.3285121+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26bx6z",
+        "district": "Øst Politidistrikt",
+        "districtId": 202,
+        "category": "Voldshendelse",
+        "municipality": "Lillestrøm",
+        "area": "Sentrum",
+        "createdOn": "2026-12-25T23:48:58.3872118+00:00",
+        "updatedOn": "2026-12-25T23:49:00.7636447+00:00",
+        "lastMessageOn": "2026-12-25T23:48:58.3869855+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26bx6z-0",
+            "text": "Person bortvises fra sentrum etter å ha slått til vekter på en pub.",
+            "createdOn": "2026-12-25T23:48:58.3869855+00:00",
+            "updatedOn": "2026-12-25T23:48:58.4809951+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26xh7j",
+        "district": "Sør-Vest Politidistrikt",
+        "districtId": 206,
+        "category": "Trafikk",
+        "municipality": "Karmøy",
+        "area": "Kvalavåg",
+        "createdOn": "2026-12-25T23:06:19.296858+00:00",
+        "updatedOn": "2026-12-25T23:44:52.4542757+00:00",
+        "lastMessageOn": "2026-12-25T23:44:50.8657737+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26xh7j-0",
+            "text": "0000. En patrulje har kommet over et trafikkuhell, en bil hadde kjørt inn i en fjellvegg på Sundvegen. Det var fire personer i bilen, de var ute av bilen og opplyste at de var uskadd.",
+            "createdOn": "2026-12-25T23:06:19.2966613+00:00",
+            "updatedOn": "2026-12-25T23:06:19.3977013+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26xh7j-1",
+            "text": "Fører, ung mann i slutten av tenårene, blåste til 0 i alkometeret. Passasjerene i bilen, var tre jenter i samme alder, en av disse hadde fått en liten kul i pannen og hun vil oppsøke legevakten. Bilen står utenfor veibanen og fører fjerner den selv. Ingen politisak.",
+            "createdOn": "2026-12-25T23:44:50.8657737+00:00",
+            "updatedOn": "2026-12-25T23:44:50.8657737+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26rw9x",
+        "district": "Øst Politidistrikt",
+        "districtId": 202,
+        "category": "Ulykke",
+        "municipality": "Nannestad",
+        "area": "Fv120",
+        "createdOn": "2026-12-25T22:01:40.6839943+00:00",
+        "updatedOn": "2026-12-25T23:18:03.8567848+00:00",
+        "lastMessageOn": "2026-12-25T23:18:01.2437927+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26rw9x-0",
+            "text": "Nødetatene på vei til mindre trafikkulykke på FV120. Bil som skal ha kjørt av veien. Det skal være svært glatt på stedet.",
+            "createdOn": "2026-12-25T22:01:40.6837875+00:00",
+            "updatedOn": "2026-12-25T22:01:40.7349441+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26rw9x-3",
+            "text": "Nødetatene er ferdig på stedet. Bergingsbilen vil jobbe på stedet en halvtime til.",
+            "createdOn": "2026-12-25T23:18:01.2437927+00:00",
+            "updatedOn": "2026-12-25T23:18:01.2437927+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -3090,98 +3218,6 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "26n881",
-        "district": "Innlandet Politidistrikt",
-        "districtId": 203,
-        "category": "Trafikk",
-        "municipality": "Ringsaker",
-        "area": "Ellevsætervegen",
-        "createdOn": "2026-12-24T07:09:52.1623482+00:00",
-        "updatedOn": "2026-12-24T11:28:57.0476043+00:00",
-        "lastMessageOn": "2026-12-24T07:09:52.1619346+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26n881-0",
-            "text": "07.20\n\nPolitiet er på stedet etter å ha mottatt melding om en bil som har kjørt ut av vegen.\nBilen var påsatt falske kjennetegn og fører fremstod for patruljen som påvirket. Fører avga positiv spytt test. Vedkommende blir fremstilt for legevakt for blodprøve.",
-            "createdOn": "2026-12-24T07:09:52.1619346+00:00",
-            "updatedOn": "2026-12-24T07:09:52.2118243+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26948g",
-        "district": "Møre og Romsdal Politidistrikt",
-        "districtId": 208,
-        "category": "Ro og orden",
-        "municipality": "Rauma",
-        "area": "",
-        "createdOn": "2026-12-24T06:26:51.8586425+00:00",
-        "updatedOn": "2026-12-24T06:26:54.1744333+00:00",
-        "lastMessageOn": "2026-12-24T06:26:51.85828+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26948g-0",
-            "text": "En mann i 40 årene ble innbragt til politiarrest i natt etter han knuste to ruter på en privatadresse.  Han skal også ha gått til angrep på en person som var til stede på adressen.  Han blir anmeldt for skadeverk og ordensforstyrrelse.",
-            "createdOn": "2026-12-24T06:26:51.85828+00:00",
-            "updatedOn": "2026-12-24T06:26:51.9036399+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26z19w",
-        "district": "Innlandet Politidistrikt",
-        "districtId": 203,
-        "category": "Andre hendelser",
-        "municipality": "Innlandet politidistrikt",
-        "area": "",
-        "createdOn": "2026-12-24T06:23:25.765401+00:00",
-        "updatedOn": "2026-12-24T11:33:35.8353389+00:00",
-        "lastMessageOn": "2026-12-24T06:23:25.7651714+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26z19w-0",
-            "text": "Det har vært en rolig natt til juleaften i Innlandet. Noen meldinger har det vært, men ingen store eller alvorlige hendelser. Vi ønsker store og små innbyggere  en riktig god juleaften, og håper det blir noen fredfylte høytidsdager videre.",
-            "createdOn": "2026-12-24T06:23:25.7651714+00:00",
-            "updatedOn": "2026-12-24T06:23:25.8150629+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26l980",
-        "district": "Øst Politidistrikt",
-        "districtId": 202,
-        "category": "Tyveri",
-        "municipality": "Lillestrøm",
-        "area": "",
-        "createdOn": "2026-12-24T06:13:44.2908263+00:00",
-        "updatedOn": "2026-12-24T10:17:35.3984252+00:00",
-        "lastMessageOn": "2026-12-24T06:13:44.2904114+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26l980-0",
-            "text": "Vi leter etter en stjålet bil i Lillestrøm, svart Audi A4 med regnr. BR80956. Ble stjålet i Kanalveien mens motoren sto og gikk, og fører var opptatt med å bistå en annen person. Ring politiet på 02800 dersom du ser denne bilen.",
-            "createdOn": "2026-12-24T06:13:44.2904114+00:00",
-            "updatedOn": "2026-12-24T06:13:44.3393098+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
@@ -3393,15 +3429,16 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-25T23:10:05.421845+00:00"
+      "updated": "2026-12-25T23:51:21.459578+00:00"
     },
     "vg": {
-      "ok": true,
+      "ok": false,
+      "error": "HTTP Error 429: Too Many Requests",
       "updated": "2026-12-25T23:10:05.854224+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-25T23:10:05.878615+00:00"
+      "updated": "2026-12-25T23:51:21.607388+00:00"
     }
   }
 }
