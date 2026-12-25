@@ -2,45 +2,22 @@
   "police": {
     "messageThreads": [
       {
-        "id": "26d5k9",
-        "district": "Nordland Politidistrikt",
-        "districtId": 210,
-        "category": "Trafikk",
-        "municipality": "Bodø",
-        "area": "Snippen",
-        "createdOn": "2026-12-25T15:44:21.2712569+00:00",
-        "updatedOn": "2026-12-25T15:44:21.2712569+00:00",
-        "lastMessageOn": "2026-12-25T15:44:21.2710624+00:00",
+        "id": "263djh",
+        "district": "Sør-Vest Politidistrikt",
+        "districtId": 206,
+        "category": "Brann",
+        "municipality": "Stavanger",
+        "area": "Vågsmyrgata",
+        "createdOn": "2026-12-25T16:48:39.4233964+00:00",
+        "updatedOn": "2026-12-25T16:48:39.4233964+00:00",
+        "lastMessageOn": "2026-12-25T16:48:39.4231395+00:00",
         "isActive": true,
         "messages": [
           {
-            "id": "26d5k9-0",
-            "text": "Trafikkuhell i rundkjøringen ved Snippen. To biler har kollidert, ingen personskader. Politiet er på stedet og gjør undersøkelser. Trafikken kan passere ulykkesstedet.",
-            "createdOn": "2026-12-25T15:44:21.2710624+00:00",
-            "updatedOn": "2026-12-25T15:44:21.3152294+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "2602kq",
-        "district": "Nordland Politidistrikt",
-        "districtId": 210,
-        "category": "Ulykke",
-        "municipality": "Vefsn",
-        "area": "Hagforsen",
-        "createdOn": "2026-12-25T15:36:50.0989478+00:00",
-        "updatedOn": "2026-12-25T15:36:50.0989478+00:00",
-        "lastMessageOn": "2026-12-25T15:36:50.0987536+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "2602kq-0",
-            "text": "Nødetatene rykker ut til Hagforsen etter melding om at en bil har sklidd av veien. Tre involverte personer - alle  er ute av kjøretøyet, våkne og bevisste. \nPolitiet gjør undersøkelser på stedet.",
-            "createdOn": "2026-12-25T15:36:50.0987536+00:00",
-            "updatedOn": "2026-12-25T15:36:50.1483805+00:00",
+            "id": "263djh-0",
+            "text": "Melding om røyk fra en adr i Vågsmyrgata. Nødetatene på vei til stedet for å sjekke dette.",
+            "createdOn": "2026-12-25T16:48:39.4231395+00:00",
+            "updatedOn": "2026-12-25T16:48:39.4828686+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -87,29 +64,6 @@
             "text": "Meldes om glatte kjøreforhold, vi har fått informasjon om utforkjøringer uten personskade. Veitrafikksentralen har rekvirert entreprenør.",
             "createdOn": "2026-12-25T14:15:20.6595864+00:00",
             "updatedOn": "2026-12-25T14:15:20.7069053+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26hcmh",
-        "district": "Møre og Romsdal Politidistrikt",
-        "districtId": 208,
-        "category": "Trafikk",
-        "municipality": "Volda",
-        "area": "Grodås Fylkesvei 60",
-        "createdOn": "2026-12-25T12:10:45.6739939+00:00",
-        "updatedOn": "2026-12-25T12:10:45.6739939+00:00",
-        "lastMessageOn": "2026-12-25T12:10:45.6737864+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26hcmh-0",
-            "text": "Melding om trafikkulykke. En enslig bil har kjørt i grøfta, to personer i bilen. Det er ikke meldt om personskade. Politiet rykker ut og saken oppdateres.",
-            "createdOn": "2026-12-25T12:10:45.6737864+00:00",
-            "updatedOn": "2026-12-25T12:10:45.7192749+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -174,6 +128,102 @@
             "text": "Politiet avslutter på stedet. Involvert person skal være en utenlandsk mann i 60-årene. Vedkommende blir fraktet til sykehus nå. Politiet mistenker ikke ruspåvirket kjøring.",
             "createdOn": "2026-12-24T12:16:57.3285121+00:00",
             "updatedOn": "2026-12-24T12:16:57.3285121+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26hcmh",
+        "district": "Møre og Romsdal Politidistrikt",
+        "districtId": 208,
+        "category": "Trafikk",
+        "municipality": "Volda",
+        "area": "Grodås Fylkesvei 60",
+        "createdOn": "2026-12-25T12:10:45.6739939+00:00",
+        "updatedOn": "2026-12-25T16:48:21.5108373+00:00",
+        "lastMessageOn": "2026-12-25T16:48:14.1454043+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26hcmh-0",
+            "text": "Melding om trafikkulykke. En enslig bil har kjørt i grøfta, to personer i bilen. Det er ikke meldt om personskade. Politiet rykker ut og saken oppdateres.",
+            "createdOn": "2026-12-25T12:10:45.6737864+00:00",
+            "updatedOn": "2026-12-25T12:10:45.7192749+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26hcmh-2",
+            "text": "Ingen personskade. Politiet oppretter sak.",
+            "createdOn": "2026-12-25T16:48:14.1454043+00:00",
+            "updatedOn": "2026-12-25T16:48:14.1454043+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "2602kq",
+        "district": "Nordland Politidistrikt",
+        "districtId": 210,
+        "category": "Ulykke",
+        "municipality": "Vefsn",
+        "area": "Hagforsen",
+        "createdOn": "2026-12-25T15:36:50.0989478+00:00",
+        "updatedOn": "2026-12-25T16:26:54.0303921+00:00",
+        "lastMessageOn": "2026-12-25T16:26:52.3615505+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "2602kq-0",
+            "text": "Nødetatene rykker ut til Hagforsen etter melding om at en bil har sklidd av veien. Tre involverte personer - alle  er ute av kjøretøyet, våkne og bevisste. \nPolitiet gjør undersøkelser på stedet.",
+            "createdOn": "2026-12-25T15:36:50.0987536+00:00",
+            "updatedOn": "2026-12-25T15:36:50.1483805+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "2602kq-1",
+            "text": "Ingen personskader påvist, men to av passasjerene oppsøker legevakt for en sjekk. \nIngen videre tiltak fra politiet.",
+            "createdOn": "2026-12-25T16:26:52.3615505+00:00",
+            "updatedOn": "2026-12-25T16:26:52.3615505+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26d5k9",
+        "district": "Nordland Politidistrikt",
+        "districtId": 210,
+        "category": "Trafikk",
+        "municipality": "Bodø",
+        "area": "Snippen",
+        "createdOn": "2026-12-25T15:44:21.2712569+00:00",
+        "updatedOn": "2026-12-25T16:20:48.8638285+00:00",
+        "lastMessageOn": "2026-12-25T16:19:45.4947563+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26d5k9-0",
+            "text": "Trafikkuhell i rundkjøringen ved Snippen. To biler har kollidert, ingen personskader. Politiet er på stedet og gjør undersøkelser. Trafikken kan passere ulykkesstedet.",
+            "createdOn": "2026-12-25T15:44:21.2710624+00:00",
+            "updatedOn": "2026-12-25T15:44:21.3152294+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26d5k9-1",
+            "text": "Sammenstøtet har medført materielle skader på involverte kjøretøy. \nDen ene føreren mistenkes for brudd på vikeplikten, vedtatt forenklet forelegg. \nPolitiet avslutter på stedet.",
+            "createdOn": "2026-12-25T16:19:45.4947563+00:00",
+            "updatedOn": "2026-12-25T16:19:45.4947563+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -3042,38 +3092,6 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "26h2kg",
-        "district": "Trøndelag Politidistrikt",
-        "districtId": 209,
-        "category": "Ro og orden",
-        "municipality": "Trondheim",
-        "area": "Midtbyen",
-        "createdOn": "2026-12-23T18:00:29.9615702+00:00",
-        "updatedOn": "2026-12-23T18:26:43.2495095+00:00",
-        "lastMessageOn": "2026-12-23T18:26:39.5513205+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26h2kg-0",
-            "text": "Ansatt på matbutikk har bedt om hjelp til å bli kvitt en aggressiv og beruset kunde, som står og røyker inne i butikken.\nPatrulje er nå på stedet, og i kontakt med vedkommende.",
-            "createdOn": "2026-12-23T18:00:29.961116+00:00",
-            "updatedOn": "2026-12-23T18:00:30.0111193+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26h2kg-1",
-            "text": "Vedkommende er tatt ut av butikken.",
-            "createdOn": "2026-12-23T18:26:39.5513205+00:00",
-            "updatedOn": "2026-12-23T18:26:39.5513205+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
@@ -3285,15 +3303,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-25T16:16:55.114049+00:00"
+      "updated": "2026-12-25T16:59:19.660958+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-25T16:16:55.695049+00:00"
+      "updated": "2026-12-25T16:59:20.295514+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-25T16:16:55.719285+00:00"
+      "updated": "2026-12-25T16:59:20.336793+00:00"
     }
   }
 }
