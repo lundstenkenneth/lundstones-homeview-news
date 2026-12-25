@@ -2,6 +2,29 @@
   "police": {
     "messageThreads": [
       {
+        "id": "26dms8",
+        "district": "Sør-Vest Politidistrikt",
+        "districtId": 206,
+        "category": "Innbrudd",
+        "municipality": "Stavanger",
+        "area": "Sentrum",
+        "createdOn": "2026-12-25T02:28:04.1118917+00:00",
+        "updatedOn": "2026-12-25T02:28:04.1118917+00:00",
+        "lastMessageOn": "2026-12-25T02:28:04.1116916+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26dms8-0",
+            "text": "Kl 0322. Politiet er på stedet  etter utløst innbruddsalarm i en bedrift. Det er en åpen dør på stedet.",
+            "createdOn": "2026-12-25T02:28:04.1116916+00:00",
+            "updatedOn": "2026-12-25T02:28:04.16063+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "26htwh",
         "district": "Øst Politidistrikt",
         "districtId": 202,
@@ -27,29 +50,6 @@
             "text": "Brannvesenet har kontroll på brannen. 4 personer undersøkes på stedet etter å ha fått i seg røyk.",
             "createdOn": "2026-12-25T01:57:13.468609+00:00",
             "updatedOn": "2026-12-25T01:57:13.468609+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "2699th",
-        "district": "Sør-Vest Politidistrikt",
-        "districtId": 206,
-        "category": "Andre hendelser",
-        "municipality": "Sandnes",
-        "area": "",
-        "createdOn": "2026-12-25T01:55:40.8941432+00:00",
-        "updatedOn": "2026-12-25T01:55:40.8941432+00:00",
-        "lastMessageOn": "2026-12-25T01:55:40.8939442+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "2699th-0",
-            "text": "Kl 0220. Politiet rykker etter melding om at en person hadde vært inne på en bensinstasjon og hatt med seg  noe som er beskrevet som et våpen i en sekk.. Det har ikke vært noen trusselsituasjon og ingen er skadet.  Personen har forlatt bensinstasjonen. Politiet er i kontakt med betjeningen på bensinstasjonen.",
-            "createdOn": "2026-12-25T01:55:40.8939442+00:00",
-            "updatedOn": "2026-12-25T01:55:40.9575732+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -146,6 +146,102 @@
             "text": "Politiet avslutter på stedet. Involvert person skal være en utenlandsk mann i 60-årene. Vedkommende blir fraktet til sykehus nå. Politiet mistenker ikke ruspåvirket kjøring.",
             "createdOn": "2026-12-24T12:16:57.3285121+00:00",
             "updatedOn": "2026-12-24T12:16:57.3285121+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26rqsx",
+        "district": "Øst Politidistrikt",
+        "districtId": 202,
+        "category": "Trafikk",
+        "municipality": "Indre Østfold",
+        "area": "Spydeberg",
+        "createdOn": "2026-12-25T02:44:55.9718878+00:00",
+        "updatedOn": "2026-12-25T02:45:35.7668207+00:00",
+        "lastMessageOn": "2026-12-25T02:44:55.9716847+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26rqsx-0",
+            "text": "Politiet stanser kjøretøy kl. 02:42 der fører blåser alkotest til over lovlig verdi. Anmeldes for forholdet og førerkortet er tatt i beslag.",
+            "createdOn": "2026-12-25T02:44:55.9716847+00:00",
+            "updatedOn": "2026-12-25T02:44:56.0199817+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "260jtp",
+        "district": "Sør-Vest Politidistrikt",
+        "districtId": 206,
+        "category": "Ro og orden",
+        "municipality": "Stavanger",
+        "area": "",
+        "createdOn": "2026-12-25T02:21:55.4967204+00:00",
+        "updatedOn": "2026-12-25T02:38:22.4969616+00:00",
+        "lastMessageOn": "2026-12-25T02:38:20.3954128+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "260jtp-0",
+            "text": "Politiet rykker ut etter melding om krangel og bråk utenfor en adresse. Skal være flere personer involvert.",
+            "createdOn": "2026-12-25T02:21:55.4965153+00:00",
+            "updatedOn": "2026-12-25T02:21:55.5429716+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "260jtp-1",
+            "text": "Politiet er på stedet , de involverte har gått i hver sin retning.",
+            "createdOn": "2026-12-25T02:23:34.1244783+00:00",
+            "updatedOn": "2026-12-25T02:23:34.1244783+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "260jtp-2",
+            "text": "Politiet har vært i kontakt med de involverte,  en mann og en kvinne i 20 årene.  De er beruset og sier at ingenting har skjedd. Politiet avslutter.",
+            "createdOn": "2026-12-25T02:38:20.3954128+00:00",
+            "updatedOn": "2026-12-25T02:38:20.3954128+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "2699th",
+        "district": "Sør-Vest Politidistrikt",
+        "districtId": 206,
+        "category": "Andre hendelser",
+        "municipality": "Sandnes",
+        "area": "",
+        "createdOn": "2026-12-25T01:55:40.8941432+00:00",
+        "updatedOn": "2026-12-25T02:30:21.0210493+00:00",
+        "lastMessageOn": "2026-12-25T02:19:06.9753917+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "2699th-0",
+            "text": "Kl 0220. Politiet rykker ut etter melding om at en person hadde vært inne på en bensinstasjon og hatt med seg noe som er beskrevet som et våpen i en sekk. Det har ikke vært noen trusselsituasjon og ingen er skadet.  Personen har forlatt bensinstasjonen. Politiet er i kontakt med betjeningen på bensinstasjonen.",
+            "createdOn": "2026-12-25T01:55:40.8939442+00:00",
+            "updatedOn": "2026-12-25T02:30:06.2236249+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Edited"
+          },
+          {
+            "id": "2699th-1",
+            "text": "Kl 0256. Politiet er i kontakt med en person, mann i slutten av 30 årene, som har vært på bensinstasjonen. Han var i besittelse av en softgun, den ble beslaglagt. Mistenkte samtykket ikke i destruksjon av denne. Politiet har avsluttet og oppretter sak på ulovlig bevæpning på offentlig sted.",
+            "createdOn": "2026-12-25T02:19:06.9753917+00:00",
+            "updatedOn": "2026-12-25T02:19:06.9753917+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -3059,75 +3155,6 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "26wmt1",
-        "district": "Agder Politidistrikt",
-        "districtId": 205,
-        "category": "Trafikk",
-        "municipality": "Kristiansand",
-        "area": "Barstølveien",
-        "createdOn": "2026-12-23T13:09:43.2986689+00:00",
-        "updatedOn": "2026-12-23T13:18:35.7026529+00:00",
-        "lastMessageOn": "2026-12-23T13:09:43.298426+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26wmt1-0",
-            "text": "Politiet rykket ut etter melding om en bil som hadde kjørt over en midtrabatt. Tok kontroll på fører, en kvinne i 30 årene, som anmeldes for ruskjøring og kjøring uten gyldig førerkort. Nødvendige prøver er sikret.",
-            "createdOn": "2026-12-23T13:09:43.298426+00:00",
-            "updatedOn": "2026-12-23T13:09:55.4508936+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Edited"
-          }
-        ]
-      },
-      {
-        "id": "26hhtf",
-        "district": "Vest Politidistrikt",
-        "districtId": 207,
-        "category": "Trafikk",
-        "municipality": "Kinn",
-        "area": "Havrenesvegen    Florø",
-        "createdOn": "2026-12-23T13:01:37.620337+00:00",
-        "updatedOn": "2026-12-23T13:13:47.7616975+00:00",
-        "lastMessageOn": "2026-12-23T13:01:37.6201104+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26hhtf-0",
-            "text": "Kl. 1320:  Politiet i kontakt med bilfører etter tips om vinglete kjøring og mistanke promillekjøring. Bilfører, mann i 40-årene, blåst til over tillatt verdi på alkometer. Mistenkte vil bli fremstilt for lege for gjennomføring av blodprøve.",
-            "createdOn": "2026-12-23T13:01:37.6201104+00:00",
-            "updatedOn": "2026-12-23T13:01:37.6706833+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "264dtv",
-        "district": "Møre og Romsdal Politidistrikt",
-        "districtId": 208,
-        "category": "Tyveri",
-        "municipality": "Ålesund",
-        "area": "Spjelkavik Barneskole",
-        "createdOn": "2026-12-23T12:57:05.806011+00:00",
-        "updatedOn": "2026-12-23T16:44:36.6763194+00:00",
-        "lastMessageOn": "2026-12-23T12:57:05.805785+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "264dtv-0",
-            "text": "Det har i løpet av kvelden/natten vært innbrudd og utført skadeverk og tilgrising ved Spjelkavik barneskole. Skole-eier har varslet at de vil anmelde forholdet. Saken vil deretter bli etterforsket av politiet.",
-            "createdOn": "2026-12-23T12:57:05.805785+00:00",
-            "updatedOn": "2026-12-23T12:57:05.8562925+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
@@ -3311,14 +3338,14 @@
       "pubDate": "Wed, 23 Dec 2026 05:12:59 GMT"
     },
     {
-      "title": "Two men found dead after bodies of three children located in search for missing boat off Tasmania",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/25/brothers-dead-bodies-of-three-children-located-search-missing-boat-bicheno-tasmania-ntwnfb",
-      "pubDate": "Fri, 25 Dec 2026 01:41:05 GMT"
-    },
-    {
       "title": "‘People should stay well away’: strong winds, dangerous surf and high tides usher in a wet Christmas for south-east Australia",
       "link": "https://www.theguardian.com/australia-news/2026/dec/25/christmas-day-warnings-issued-to-avoid-dangerous-surf-on-nsw-beaches-amid-windy-wet-weather",
-      "pubDate": "Fri, 25 Dec 2026 00:36:33 GMT"
+      "pubDate": "Fri, 25 Dec 2026 02:43:10 GMT"
+    },
+    {
+      "title": "Two men found dead after bodies of three children located in search for missing boat off Tasmania",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/25/brothers-dead-bodies-of-three-children-located-search-missing-boat-bicheno-tasmania-ntwnfb",
+      "pubDate": "Fri, 25 Dec 2026 02:23:50 GMT"
     },
     {
       "title": "What might Grand Theft Auto set in Australia look like? New game Second Melbourne offers a glimpse",
@@ -3339,15 +3366,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-25T02:02:04.071795+00:00"
+      "updated": "2026-12-25T02:52:54.765784+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-25T02:02:04.647153+00:00"
+      "updated": "2026-12-25T02:52:55.333620+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-25T02:02:04.802843+00:00"
+      "updated": "2026-12-25T02:52:55.418895+00:00"
     }
   }
 }
