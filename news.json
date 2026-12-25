@@ -2,31 +2,77 @@
   "police": {
     "messageThreads": [
       {
-        "id": "26ds99",
+        "id": "26xh7j",
         "district": "Sør-Vest Politidistrikt",
         "districtId": 206,
-        "category": "Ro og orden",
-        "municipality": "Eigersund",
-        "area": "Sentrum",
-        "createdOn": "2026-12-25T21:54:26.262223+00:00",
-        "updatedOn": "2026-12-25T22:14:40.2268397+00:00",
-        "lastMessageOn": "2026-12-25T22:14:40.2268397+00:00",
+        "category": "Trafikk",
+        "municipality": "Karmøy",
+        "area": "Kvalavåg",
+        "createdOn": "2026-12-25T23:06:19.296858+00:00",
+        "updatedOn": "2026-12-25T23:06:19.296858+00:00",
+        "lastMessageOn": "2026-12-25T23:06:19.2966613+00:00",
         "isActive": true,
         "messages": [
           {
-            "id": "26ds99-0",
-            "text": "Kl 2250. Politiet rykker ut etter melding om at tre ungdommer er vanskelige og nekter å forlate et utested.",
-            "createdOn": "2026-12-25T21:54:26.2620268+00:00",
-            "updatedOn": "2026-12-25T21:54:26.3099506+00:00",
+            "id": "26xh7j-0",
+            "text": "0000. En patrulje har kommet over et trafikkuhell, en bil hadde kjørt inn i en fjellvegg på Sundvegen. Det var fire personer i bilen, de var ute av bilen og opplyste at de var uskadd.",
+            "createdOn": "2026-12-25T23:06:19.2966613+00:00",
+            "updatedOn": "2026-12-25T23:06:19.3977013+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26kc7x",
+        "district": "Sør-Vest Politidistrikt",
+        "districtId": 206,
+        "category": "Trafikk",
+        "municipality": "Vindafjord",
+        "area": "Skjold",
+        "createdOn": "2026-12-25T23:01:20.1757824+00:00",
+        "updatedOn": "2026-12-25T23:01:20.1757824+00:00",
+        "lastMessageOn": "2026-12-25T23:01:20.175583+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26kc7x-0",
+            "text": "Politiet har gjennomført ruskontroll på E134  i tidsrommet 2250-2350.  Det ble kontrollert 63 bilførere, 1 utslag. En ung mann, i slutten av tenårene, blåste til over lovlig verdi i alkometeret. Han blir fremstilt på legevakten for nødvendige prøver.",
+            "createdOn": "2026-12-25T23:01:20.175583+00:00",
+            "updatedOn": "2026-12-25T23:01:20.2708994+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26v58q",
+        "district": "Innlandet Politidistrikt",
+        "districtId": 203,
+        "category": "Ro og orden",
+        "municipality": "Elverum",
+        "area": "Sentrum",
+        "createdOn": "2026-12-25T22:59:37.4797822+00:00",
+        "updatedOn": "2026-12-25T23:00:17.0412125+00:00",
+        "lastMessageOn": "2026-12-25T23:00:17.0412125+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26v58q-0",
+            "text": "Ca kl 2320: Et skjenkested i Elverum ba om politiets bistand til å bortvise en kranglete gjest. Ved politiets ankomst fortsatte vedkommende å være kranglete, også mot politiet. Vedkommende var godt beruset, og får sove ut i politiets arrest.",
+            "createdOn": "2026-12-25T22:59:37.4795784+00:00",
+            "updatedOn": "2026-12-25T22:59:37.5249327+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
           },
           {
-            "id": "26ds99-1",
-            "text": "Kl 2258. Politiet var på stedet, det går rolig for seg.",
-            "createdOn": "2026-12-25T22:14:40.2268397+00:00",
-            "updatedOn": "2026-12-25T22:14:40.2268397+00:00",
+            "id": "26v58q-2",
+            "text": "Den kranglete gjesten blir også anmeldt for ordensforstyrrelse.",
+            "createdOn": "2026-12-25T23:00:17.0412125+00:00",
+            "updatedOn": "2026-12-25T23:00:17.0412125+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -41,8 +87,8 @@
         "municipality": "Hustadvika",
         "area": "Elnesvågen",
         "createdOn": "2026-12-25T21:35:53.4364892+00:00",
-        "updatedOn": "2026-12-25T22:10:52.751507+00:00",
-        "lastMessageOn": "2026-12-25T22:10:52.751507+00:00",
+        "updatedOn": "2026-12-25T22:56:48.461256+00:00",
+        "lastMessageOn": "2026-12-25T22:56:48.461256+00:00",
         "isActive": true,
         "messages": [
           {
@@ -68,6 +114,15 @@
             "text": "Brannen er slukket og det pågår utlufting. Boenhetene rundt er evakuert.",
             "createdOn": "2026-12-25T22:10:52.751507+00:00",
             "updatedOn": "2026-12-25T22:10:52.751507+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26pkb3-6",
+            "text": "Enheten det er brent i og enheten over er ubeboelig. De andre enhetene blir beboelig ila kort tid.",
+            "createdOn": "2026-12-25T22:56:48.461256+00:00",
+            "updatedOn": "2026-12-25T22:56:48.461256+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -201,6 +256,97 @@
             "text": "Politiet avslutter på stedet. Involvert person skal være en utenlandsk mann i 60-årene. Vedkommende blir fraktet til sykehus nå. Politiet mistenker ikke ruspåvirket kjøring.",
             "createdOn": "2026-12-24T12:16:57.3285121+00:00",
             "updatedOn": "2026-12-24T12:16:57.3285121+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26g183",
+        "district": "Sør-Vest Politidistrikt",
+        "districtId": 206,
+        "category": "Voldshendelse",
+        "municipality": "Eigersund",
+        "area": "Sentrum",
+        "createdOn": "2026-12-25T22:26:36.6545247+00:00",
+        "updatedOn": "2026-12-25T23:08:25.087901+00:00",
+        "lastMessageOn": "2026-12-25T23:08:19.9344282+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26g183-0",
+            "text": "KL 2322. Politiet er ved et utested etter melding om at en vekter var slått ned av en gjest. Mistenkte hadde forlatt stedet.",
+            "createdOn": "2026-12-25T22:26:36.6543285+00:00",
+            "updatedOn": "2026-12-25T22:26:36.7041814+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26g183-1",
+            "text": "Politiet søker etter mistenkte i sentrum.",
+            "createdOn": "2026-12-25T22:33:41.9795792+00:00",
+            "updatedOn": "2026-12-25T22:33:41.9795792+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26g183-2",
+            "text": "Kl 2345. Hendelsen fremstår ikke så alvorlig som først antatt. Vekteren har ingen synlige skader og han er usikker på om han vil anmelde forholdet. Politiet lokaliserte mistenkte, mann i 20 årene. Han blir bortvist fra Egersund sentrum i 12 timer og anmeldt for ordensforstyrrelse på offentlig sted.",
+            "createdOn": "2026-12-25T22:52:08.8588396+00:00",
+            "updatedOn": "2026-12-25T22:52:08.8588396+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26g183-3",
+            "text": "Politiet oppretter og sak på voldshendelsen, de har avsluttet på stedet.",
+            "createdOn": "2026-12-25T23:08:19.9344282+00:00",
+            "updatedOn": "2026-12-25T23:08:19.9344282+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26ds99",
+        "district": "Sør-Vest Politidistrikt",
+        "districtId": 206,
+        "category": "Ro og orden",
+        "municipality": "Eigersund",
+        "area": "Sentrum",
+        "createdOn": "2026-12-25T21:54:26.262223+00:00",
+        "updatedOn": "2026-12-25T22:32:47.5554025+00:00",
+        "lastMessageOn": "2026-12-25T22:32:19.5242001+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26ds99-0",
+            "text": "Kl 2250. Politiet rykker ut etter melding om at tre ungdommer er vanskelige og nekter å forlate et serveringssted.",
+            "createdOn": "2026-12-25T21:54:26.2620268+00:00",
+            "updatedOn": "2026-12-25T22:32:38.2314776+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Edited"
+          },
+          {
+            "id": "26ds99-1",
+            "text": "Kl 2258. Politiet var på stedet, det går rolig for seg.",
+            "createdOn": "2026-12-25T22:14:40.2268397+00:00",
+            "updatedOn": "2026-12-25T22:14:40.2268397+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26ds99-2",
+            "text": "Kl 2322. En mindreårig gutt som hadde forsøkt å rive ned et overvåkningskamera inne på serveringsstedet ble bortvist fra Egersund sentrum til lørdag morgen kl 0800.",
+            "createdOn": "2026-12-25T22:32:19.5242001+00:00",
+            "updatedOn": "2026-12-25T22:32:19.5242001+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -3036,103 +3182,16 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "266v9p",
-        "district": "Sør-Vest Politidistrikt",
-        "districtId": 206,
-        "category": "Andre hendelser",
-        "municipality": "Sør-Vest politidistrikt",
-        "area": "",
-        "createdOn": "2026-12-24T04:57:52.4848962+00:00",
-        "updatedOn": "2026-12-24T04:57:57.4846943+00:00",
-        "lastMessageOn": "2026-12-24T04:57:52.4846993+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "266v9p-0",
-            "text": "Rolig natt til julaften i politidistriktet.",
-            "createdOn": "2026-12-24T04:57:52.4846993+00:00",
-            "updatedOn": "2026-12-24T04:57:52.5851535+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26hnbg",
-        "district": "Trøndelag Politidistrikt",
-        "districtId": 209,
-        "category": "Trafikk",
-        "municipality": "Trondheim",
-        "area": "",
-        "createdOn": "2026-12-24T04:25:22.0674431+00:00",
-        "updatedOn": "2026-12-24T06:05:07.7143241+00:00",
-        "lastMessageOn": "2026-12-24T04:25:22.0672102+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26hnbg-0",
-            "text": "Kl. 0335: Politiet stanset en bil i Blomsterbyen, Nardo. Fører mistenkes for kjøring i påvirket tilstand. Fører, mann i 40 åra, hadde heller ikke gyldig førerkort. Mistenkte ble kjørt til lege for bevissikring. Sak opprettes.",
-            "createdOn": "2026-12-24T04:25:22.0672102+00:00",
-            "updatedOn": "2026-12-24T04:25:22.1171146+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "264kbw",
-        "district": "Øst Politidistrikt",
-        "districtId": 202,
-        "category": "Trafikk",
-        "municipality": "Lillestrøm",
-        "area": "Lillestrøm Sentrum",
-        "createdOn": "2026-12-24T03:24:01.47768+00:00",
-        "updatedOn": "2026-12-24T04:40:35.915484+00:00",
-        "lastMessageOn": "2026-12-24T03:24:01.4774521+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "264kbw-0",
-            "text": "Politiet stanset en bil for kontroll. Føreren testet positivt på narkotika og hadde ikke gyldig førerkort. Det opprettes anmeldelse for begge forhold.",
-            "createdOn": "2026-12-24T03:24:01.4774521+00:00",
-            "updatedOn": "2026-12-24T03:24:01.5236564+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26sfb8",
-        "district": "Innlandet Politidistrikt",
-        "districtId": 203,
-        "category": "Ro og orden",
-        "municipality": "Ringsaker",
-        "area": "Brumunddal",
-        "createdOn": "2026-12-24T02:54:56.262299+00:00",
-        "updatedOn": "2026-12-24T05:03:28.276419+00:00",
-        "lastMessageOn": "2026-12-24T02:54:56.2620914+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26sfb8-0",
-            "text": "En beruset mann i 20 årene ble i 03.30 tida i natt innbrakt til politiarresten, etter at han  oppførte seg på en måte som var til sjenanse for omgivelsene og øvrige beboere i et boligkompleks i Brumunddal. Politiet var først på stedet og gav mannen et pålegg om å gå til ro for natten. Etter kort tid måtte patruljen imidlertid tilbake til adressen, da mannen hadde gjenopptatt aktiviteten. Mannen får sove ut i arresten og blir anmeldt for ordensforstyrrelse, samt for ikke å ha etterkommet politiets pålegg.",
-            "createdOn": "2026-12-24T02:54:56.2620914+00:00",
-            "updatedOn": "2026-12-24T02:54:56.3127191+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
+    {
+      "title": "Våpenhvilen er over – nytt angrep mot Kyiv",
+      "link": "https://www.vg.no/nyheter/i/8PB862/vaapenhvilen-er-over-nytt-angrep-mot-kyiv?utm_medium=rss",
+      "pubDate": "Fri, 25 Dec 2026 22:41:34 GMT"
+    },
     {
       "title": "Skjøv mammas bil til verdens­toppen: – Helt utrolig",
       "link": "https://www.vg.no/sport/i/3BJ1z9/henriette-jaeger-skjoev-mammas-bil-til-verdenstoppen-helt-utrolig?utm_medium=rss",
@@ -3227,11 +3286,6 @@
       "title": "Over 2000 var uten strøm i Trysil",
       "link": "https://www.vg.no/nyheter/i/dJm9Bz/stroembrudd-i-trysil-1-juledag-uten-stroem?utm_medium=rss",
       "pubDate": "Fri, 25 Dec 2026 11:43:38 GMT"
-    },
-    {
-      "title": "Russland advarte Finland om missil som ble skutt ned 3 mil fra våpenlager",
-      "link": "https://www.vg.no/nyheter/i/2v3AwR/stubb-dronen-som-ble-skutt-ned-over-finland-var-russisk?utm_medium=rss",
-      "pubDate": "Fri, 25 Dec 2026 10:49:57 GMT"
     }
   ],
   "guardian": [
@@ -3339,15 +3393,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-25T22:25:34.152749+00:00"
+      "updated": "2026-12-25T23:10:05.421845+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-25T22:25:34.923682+00:00"
+      "updated": "2026-12-25T23:10:05.854224+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-25T22:25:35.193224+00:00"
+      "updated": "2026-12-25T23:10:05.878615+00:00"
     }
   }
 }
