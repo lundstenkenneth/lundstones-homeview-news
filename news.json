@@ -2,6 +2,143 @@
   "police": {
     "messageThreads": [
       {
+        "id": "26jt6k",
+        "district": "Sør-Øst Politidistrikt",
+        "districtId": 204,
+        "category": "Ro og orden",
+        "municipality": "Tønsberg",
+        "area": "",
+        "createdOn": "2026-12-26T18:57:43.6480281+00:00",
+        "updatedOn": "2026-12-26T19:46:26.0771566+00:00",
+        "lastMessageOn": "2026-12-26T19:46:26.0771566+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26jt6k-0",
+            "text": "Politiet rykker ut til en privat adresse i sentrum, etter flere meldinger fra publikum om slagsmål mellom 3 personer. Oppdateres.",
+            "createdOn": "2026-12-26T18:57:43.6477987+00:00",
+            "updatedOn": "2026-12-26T18:57:43.7638279+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26jt6k-1",
+            "text": "Politiet er på stedet og har kontroll på totalt 4 personer. Ingen er fysisk skadet. Politiet jobber med å skaffe oversikt.",
+            "createdOn": "2026-12-26T19:05:59.2022636+00:00",
+            "updatedOn": "2026-12-26T19:06:09.8420091+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Edited"
+          },
+          {
+            "id": "26jt6k-2",
+            "text": "En mann er i 30 årene er anmeldt av politiet for trusler med en øks. Politiet har bortvist mannen fra adressen og beslaglagt øksen.",
+            "createdOn": "2026-12-26T19:46:26.0771566+00:00",
+            "updatedOn": "2026-12-26T19:46:26.0771566+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26fh7r",
+        "district": "Sør-Vest Politidistrikt",
+        "districtId": 206,
+        "category": "Ulykke",
+        "municipality": "Bømlo",
+        "area": "Bremnesvegen - Finnås",
+        "createdOn": "2026-12-26T18:38:41.3843822+00:00",
+        "updatedOn": "2026-12-26T19:34:28.3443685+00:00",
+        "lastMessageOn": "2026-12-26T19:34:28.3443685+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26fh7r-0",
+            "text": "Nødetatene har rykket ut til melding om trafikkulykke og melder tilbake at dette dreier som om to biler som har kollidert i et kryss. Det står etter forholdene bra til med de involverte. Totalt seks personer. Melding kom først som et automatisk nødanrop. Begge bilene fremstår som totalskadet og bilberger er rekvirert. \n\nTrafikken mot fylkesveien står stille, mens den ruller gjennom Bremnesvegen, oppdateres.",
+            "createdOn": "2026-12-26T18:38:41.3841631+00:00",
+            "updatedOn": "2026-12-26T18:38:41.429313+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26fh7r-1",
+            "text": "Veien er åpnet igjen. Alle de involverte ble tatt med til traumemottak for sjekk pga høyenergi i kollisjonsøyeblikket. Pga mistanke om vikeplikts brudd så ble førerkortet til den ene parten, en mann i 80 årene, beslaglagt. Han samtykket ikke til dette. Sak opprettet.",
+            "createdOn": "2026-12-26T19:34:28.3443685+00:00",
+            "updatedOn": "2026-12-26T19:34:28.3443685+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "2675s5",
+        "district": "Møre og Romsdal Politidistrikt",
+        "districtId": 208,
+        "category": "Dyr",
+        "municipality": "Kristiansund",
+        "area": "Frei",
+        "createdOn": "2026-12-26T19:25:55.2442502+00:00",
+        "updatedOn": "2026-12-26T19:25:55.2442502+00:00",
+        "lastMessageOn": "2026-12-26T19:25:55.2314763+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "2675s5-0",
+            "text": "Noen som kjenner til denne hunden som er funnet på Frei? Ring politiet på 02800 dersom du eier den eller har opplysninger om hvem den tilhører.",
+            "createdOn": "2026-12-26T19:25:55.2314763+00:00",
+            "updatedOn": "2026-12-26T19:25:55.2921158+00:00",
+            "hasImage": true,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "262d74",
+        "district": "Sør-Øst Politidistrikt",
+        "districtId": 204,
+        "category": "Brann",
+        "municipality": "Hemsedal",
+        "area": "Solheisen Skisenter",
+        "createdOn": "2026-12-26T18:18:32.8512855+00:00",
+        "updatedOn": "2026-12-26T19:12:51.1187082+00:00",
+        "lastMessageOn": "2026-12-26T19:12:51.1187082+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "262d74-0",
+            "text": "Nødetatene rykker ut til utløst brannalarm på Fjellkafeen til Solheisen skisenter. Det skal ikke være folk inne i kafeen. Oppdateres.",
+            "createdOn": "2026-12-26T18:18:32.8510904+00:00",
+            "updatedOn": "2026-12-26T18:18:32.9028556+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "262d74-1",
+            "text": "Det brenner i kjelleretasjen, og brannvesenet jobber med slukking.",
+            "createdOn": "2026-12-26T18:50:25.9452489+00:00",
+            "updatedOn": "2026-12-26T18:50:25.9452489+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "262d74-2",
+            "text": "Brannen er slukket. To ansatte ved skisenteret har pustet inn røyk og ivaretas av helse.",
+            "createdOn": "2026-12-26T19:12:51.1187082+00:00",
+            "updatedOn": "2026-12-26T19:12:51.1187082+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "26wx64",
         "district": "Oslo Politidistrikt",
         "districtId": 201,
@@ -36,93 +173,6 @@
             "text": "Nødetatene er på stedet. Det meldes at det ikke ser ut ser ut som det er alvorlige skader, men at det medfører en del trafikale problemer.",
             "createdOn": "2026-12-26T19:09:51.4760472+00:00",
             "updatedOn": "2026-12-26T19:09:51.4760472+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26jt6k",
-        "district": "Sør-Øst Politidistrikt",
-        "districtId": 204,
-        "category": "Ro og orden",
-        "municipality": "Tønsberg",
-        "area": "",
-        "createdOn": "2026-12-26T18:57:43.6480281+00:00",
-        "updatedOn": "2026-12-26T19:05:59.2022636+00:00",
-        "lastMessageOn": "2026-12-26T19:05:59.2022636+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26jt6k-0",
-            "text": "Politiet rykker ut til en privat adresse i sentrum, etter flere meldinger fra publikum om slagsmål mellom 3 personer. Oppdateres.",
-            "createdOn": "2026-12-26T18:57:43.6477987+00:00",
-            "updatedOn": "2026-12-26T18:57:43.7638279+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26jt6k-1",
-            "text": "Politiet er på stedet og har kontroll på totalt 4 personer. Ingen er fysisk skadet. Politiet jobber med å skaffe oversikt.",
-            "createdOn": "2026-12-26T19:05:59.2022636+00:00",
-            "updatedOn": "2026-12-26T19:06:09.8420091+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Edited"
-          }
-        ]
-      },
-      {
-        "id": "262d74",
-        "district": "Sør-Øst Politidistrikt",
-        "districtId": 204,
-        "category": "Brann",
-        "municipality": "Hemsedal",
-        "area": "Solheisen Skisenter",
-        "createdOn": "2026-12-26T18:18:32.8512855+00:00",
-        "updatedOn": "2026-12-26T18:50:25.9452489+00:00",
-        "lastMessageOn": "2026-12-26T18:50:25.9452489+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "262d74-0",
-            "text": "Nødetatene rykker ut til utløst brannalarm på Fjellkafeen til Solheisen skisenter. Det skal ikke være folk inne i kafeen. Oppdateres.",
-            "createdOn": "2026-12-26T18:18:32.8510904+00:00",
-            "updatedOn": "2026-12-26T18:18:32.9028556+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "262d74-1",
-            "text": "Det brenner i kjelleretasjen, og brannvesenet jobber med slukking.",
-            "createdOn": "2026-12-26T18:50:25.9452489+00:00",
-            "updatedOn": "2026-12-26T18:50:25.9452489+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26fh7r",
-        "district": "Sør-Vest Politidistrikt",
-        "districtId": 206,
-        "category": "Ulykke",
-        "municipality": "Bømlo",
-        "area": "Bremnesvegen - Finnås",
-        "createdOn": "2026-12-26T18:38:41.3843822+00:00",
-        "updatedOn": "2026-12-26T18:38:41.3843822+00:00",
-        "lastMessageOn": "2026-12-26T18:38:41.3841631+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26fh7r-0",
-            "text": "Nødetatene har rykket ut til melding om trafikkulykke og melder tilbake at dette dreier som om to biler som har kollidert i et kryss. Det står etter forholdene bra til med de involverte. Totalt seks personer. Melding kom først som et automatisk nødanrop. Begge bilene fremstår som totalskadet og bilberger er rekvirert. \n\nTrafikken mot fylkesveien står stille, mens den ruller gjennom Bremnesvegen, oppdateres.",
-            "createdOn": "2026-12-26T18:38:41.3841631+00:00",
-            "updatedOn": "2026-12-26T18:38:41.429313+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -224,29 +274,6 @@
             "text": "06.55.\n\nPolitiet på Hamar har i løpet av dagen etterforsket flere tyverier og skadeverk i området Stange. Det er nå pågrepet 3 personer mistenkt for forholdene.\nPolitiet er tidlig i etterforskningen og har foreløpig ikke oversikt over alle forhold og hva som er stjålet.\nPersonene som er pågrepet er lokale.",
             "createdOn": "2026-12-26T17:56:39.4662757+00:00",
             "updatedOn": "2026-12-26T17:56:39.5107861+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "268w94",
-        "district": "Møre og Romsdal Politidistrikt",
-        "districtId": 208,
-        "category": "Ro og orden",
-        "municipality": "Molde",
-        "area": "",
-        "createdOn": "2026-12-26T17:48:37.1001592+00:00",
-        "updatedOn": "2026-12-26T17:48:37.1001592+00:00",
-        "lastMessageOn": "2026-12-26T17:48:37.0996941+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "268w94-0",
-            "text": "Beruset og utagerende kvinne kjøres til arresten. Hun har vært innom flere utested og vært utagerende. Kvinnen truet med å utøve vold.",
-            "createdOn": "2026-12-26T17:48:37.0996941+00:00",
-            "updatedOn": "2026-12-26T17:48:37.1962509+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -575,6 +602,29 @@
             "text": "Nødetatene er ferdig på stedet. Alle de tre involverte er fraktet til akuttmottaket i Kristiansand. Politiet oppretter sak. Bilen vil bli berget på et senere tidspunkt.",
             "createdOn": "2026-12-26T17:59:17.4195158+00:00",
             "updatedOn": "2026-12-26T17:59:17.4195158+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "268w94",
+        "district": "Møre og Romsdal Politidistrikt",
+        "districtId": 208,
+        "category": "Ro og orden",
+        "municipality": "Molde",
+        "area": "",
+        "createdOn": "2026-12-26T17:48:37.1001592+00:00",
+        "updatedOn": "2026-12-26T19:16:46.5280871+00:00",
+        "lastMessageOn": "2026-12-26T17:48:37.0996941+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "268w94-0",
+            "text": "Beruset og utagerende kvinne kjøres til arresten. Hun har vært innom flere utested og vært utagerende. Kvinnen truet med å utøve vold.",
+            "createdOn": "2026-12-26T17:48:37.0996941+00:00",
+            "updatedOn": "2026-12-26T17:48:37.1962509+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -3132,34 +3182,31 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "26wm43",
-        "district": "Møre og Romsdal Politidistrikt",
-        "districtId": 208,
-        "category": "Andre hendelser",
-        "municipality": "Molde",
-        "area": "",
-        "createdOn": "2026-12-26T00:24:36.2153123+00:00",
-        "updatedOn": "2026-12-26T00:24:41.0731042+00:00",
-        "lastMessageOn": "2026-12-26T00:24:36.2151172+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26wm43-0",
-            "text": "En mann i 60-årene er pågrepet etter en kroppskrenkelse i en bolig. Ingen skal være skadet.",
-            "createdOn": "2026-12-26T00:24:36.2151172+00:00",
-            "updatedOn": "2026-12-26T00:24:36.2592672+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
+    {
+      "title": "Maratonhåpet løper igjen: – Veldig redd for å få vondt",
+      "link": "https://www.vg.no/forbruker/i/R19k7r/marte-maehlum-johansen-loeper-igjen-etter-kneproblemene?utm_medium=rss",
+      "pubDate": "Sat, 26 Dec 2026 19:47:18 GMT"
+    },
+    {
+      "title": "Ella Marie Hætta Isaksen har blitt mamma",
+      "link": "https://www.vg.no/rampelys/i/QrxzlR/ella-marie-haetta-isaksen-har-faatt-sitt-foerste-barn?utm_medium=rss",
+      "pubDate": "Sat, 26 Dec 2026 19:31:11 GMT"
+    },
+    {
+      "title": "Liverpool-raseri: – Fullstendig latterlig",
+      "link": "https://www.vg.no/sport/i/qORg21/liverpool-hull-se-alexis-mac-allister-scoret?utm_medium=rss",
+      "pubDate": "Sat, 26 Dec 2026 19:23:53 GMT"
+    },
+    {
+      "title": "Norge blir trolig formannskapsland i OSSE",
+      "link": "https://www.vg.no/nyheter/i/7P5vn8/norge-blir-trolig-formannskapsland-i-osse?utm_medium=rss",
+      "pubDate": "Sat, 26 Dec 2026 19:19:40 GMT"
+    },
     {
       "title": "Frank Løkes datter ble alvorlig syk: – Livet er urettferdig",
       "link": "https://www.vg.no/sport/i/nLwxpJ/frank-loekes-datter-ada-20-ble-alvorlig-syk-livet-er-urettferdig?utm_medium=rss",
@@ -3239,26 +3286,6 @@
       "title": "Milits truer USAs ambassade i Irak – regjeringen lover å svare med «jernhånd»",
       "link": "https://www.vg.no/nyheter/i/4Eze89/milits-truer-usas-ambassade-i-irak-regjeringen-lover-aa-svare-med-jernhaand?utm_medium=rss",
       "pubDate": "Sat, 26 Dec 2026 13:36:26 GMT"
-    },
-    {
-      "title": "Russisk skistjerne fratas nøytral-statusen",
-      "link": "https://www.vg.no/sport/i/nLwxP5/russisk-skistjerne-fratas-noeytral-statusen?utm_medium=rss",
-      "pubDate": "Sat, 26 Dec 2026 12:53:11 GMT"
-    },
-    {
-      "title": "Vendela Kirsebom: – Det føles vanvittig vondt",
-      "link": "https://www.vg.no/rampelys/i/z0rJx9/vendela-kirsebom-bodde-hos-epstein-tilknyttet-modellagent?utm_medium=rss",
-      "pubDate": "Sat, 26 Dec 2026 12:31:17 GMT"
-    },
-    {
-      "title": "Kaldere vær i vente – kan bli snø på nyttårsaften",
-      "link": "https://www.vg.no/nyheter/i/R1yenJ/kaldere-vaer-i-vente-kan-bli-snoe-paa-nyttaarsaften?utm_medium=rss",
-      "pubDate": "Sat, 26 Dec 2026 12:07:46 GMT"
-    },
-    {
-      "title": "To siktet for bunadstyveri",
-      "link": "https://www.vg.no/nyheter/i/qORgbg/denne-bunaden-er-politiet-paa-jakt-etter?utm_medium=rss",
-      "pubDate": "Sat, 26 Dec 2026 10:39:19 GMT"
     }
   ],
   "guardian": [
@@ -3366,15 +3393,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-26T19:11:18.418060+00:00"
+      "updated": "2026-12-26T19:51:48.156500+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-26T19:11:19.458316+00:00"
+      "updated": "2026-12-26T19:51:48.589348+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-26T19:11:19.475231+00:00"
+      "updated": "2026-12-26T19:51:48.807426+00:00"
     }
   }
 }
