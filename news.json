@@ -9,8 +9,8 @@
         "municipality": "Arendal",
         "area": "Hansnes",
         "createdOn": "2026-12-26T08:07:04.2914365+00:00",
-        "updatedOn": "2026-12-26T08:50:31.3358437+00:00",
-        "lastMessageOn": "2026-12-26T08:50:31.3358437+00:00",
+        "updatedOn": "2026-12-26T09:33:17.7194697+00:00",
+        "lastMessageOn": "2026-12-26T09:33:17.7194697+00:00",
         "isActive": true,
         "messages": [
           {
@@ -45,6 +45,38 @@
             "text": "Alle personer med tilknytning til boligen som brenner er gjort rede for. Politiet har ingen informasjon om at det skal ha vært andre personer inne i boligen.",
             "createdOn": "2026-12-26T08:50:31.3358437+00:00",
             "updatedOn": "2026-12-26T08:50:31.3358437+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26p8m4-5",
+            "text": "Brannvesenet har slukket brannen, men bedriver etterslokking på stedet. Politiet blir også værende på stedet en stund til i etterforskningsøyemed.",
+            "createdOn": "2026-12-26T09:33:17.7194697+00:00",
+            "updatedOn": "2026-12-26T09:33:17.7194697+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "260cmr",
+        "district": "Oslo Politidistrikt",
+        "districtId": 201,
+        "category": "Tyveri",
+        "municipality": "Oslo",
+        "area": "Jernbanetorget",
+        "createdOn": "2026-12-26T09:25:41.1673948+00:00",
+        "updatedOn": "2026-12-26T09:25:41.1673948+00:00",
+        "lastMessageOn": "2026-12-26T09:25:41.1671948+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "260cmr-0",
+            "text": "Politiet er i kontakt med en person som har blitt ranet av to andre i området Jernbanetorget. Han er uskadd, men har blitt frastjålet noen armbånd. Gjerningspersonene beskrives som to menn og de forlot stedet til fots, ukjent retning. Vi er i området med flere patruljer og søker etter gjerningspersoner samtidig som vi ivaretar fornærmede. Det blir opprettet sak.",
+            "createdOn": "2026-12-26T09:25:41.1671948+00:00",
+            "updatedOn": "2026-12-26T09:25:41.2599096+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -84,29 +116,6 @@
         ]
       },
       {
-        "id": "2695nk",
-        "district": "Finnmark Politidistrikt",
-        "districtId": 212,
-        "category": "Brann",
-        "municipality": "Kautokeino",
-        "area": "",
-        "createdOn": "2026-12-26T07:32:01.990252+00:00",
-        "updatedOn": "2026-12-26T07:32:01.990252+00:00",
-        "lastMessageOn": "2026-12-26T07:32:01.9900254+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "2695nk-0",
-            "text": "Nødetatene har rykket ut etter melding om brann i en enebolig i Kautokeino. Huset skal være ubebodd. Det er ikke spredningsfare til nærliggende bygg. Brannvesenet har startet slukkeinnsats.",
-            "createdOn": "2026-12-26T07:32:01.9900254+00:00",
-            "updatedOn": "2026-12-26T07:32:02.0359219+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
         "id": "26tgqb",
         "district": "Øst Politidistrikt",
         "districtId": 202,
@@ -123,6 +132,61 @@
             "text": "Melding om knivstikking, en person skadd.",
             "createdOn": "2026-12-26T04:20:49.1430544+00:00",
             "updatedOn": "2026-12-26T04:20:49.190267+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26dhmb",
+        "district": "Oslo Politidistrikt",
+        "districtId": 201,
+        "category": "Trafikk",
+        "municipality": "Oslo",
+        "area": "Bygdøy",
+        "createdOn": "2026-12-26T09:33:45.5176627+00:00",
+        "updatedOn": "2026-12-26T09:33:51.4690747+00:00",
+        "lastMessageOn": "2026-12-26T09:33:45.5174602+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26dhmb-0",
+            "text": "Politiet har avholdt trafikkontroll i Dronning Blancas vei på Bygdøy også i dag. 59 kontrollerte førere og det endte med anmeldelse mot en av dem for kjøring uten gyldig førerkort og for brudd på vegtrafikklovens § 3 da aktuell fører utviste svært dårlig kjøreadferd i forbindelse med kontrollen. Utover dette rapporteres det fra patruljen at det bare var hyggelige mennesker som ble kontrollert i dag. Politiet takker alle for samarbeidet.",
+            "createdOn": "2026-12-26T09:33:45.5174602+00:00",
+            "updatedOn": "2026-12-26T09:33:45.5646425+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "2695nk",
+        "district": "Finnmark Politidistrikt",
+        "districtId": 212,
+        "category": "Brann",
+        "municipality": "Kautokeino",
+        "area": "",
+        "createdOn": "2026-12-26T07:32:01.990252+00:00",
+        "updatedOn": "2026-12-26T09:26:05.2111722+00:00",
+        "lastMessageOn": "2026-12-26T09:06:33.070058+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "2695nk-0",
+            "text": "Nødetatene har rykket ut etter melding om brann i en enebolig i Kautokeino. Huset skal være ubebodd. Det er ikke spredningsfare til nærliggende bygg. Brannvesenet har startet slukkeinnsats.",
+            "createdOn": "2026-12-26T07:32:01.9900254+00:00",
+            "updatedOn": "2026-12-26T07:32:02.0359219+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "2695nk-2",
+            "text": "Huset lot seg ikke redde og brant ned til grunnen. Brannvesenet er fortsatt på stedet og driver med etterslukning. Politiet oppretter sak og har startet etterforskning.",
+            "createdOn": "2026-12-26T09:06:33.070058+00:00",
+            "updatedOn": "2026-12-26T09:06:33.070058+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -2920,66 +2984,21 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "26lpl9",
-        "district": "Trøndelag Politidistrikt",
-        "districtId": 209,
-        "category": "Trafikk",
-        "municipality": "Grong",
-        "area": "Fv775 Nord For Gartland",
-        "createdOn": "2026-12-25T14:15:20.6597871+00:00",
-        "updatedOn": "2026-12-26T00:14:36.2983164+00:00",
-        "lastMessageOn": "2026-12-25T14:15:20.6595864+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26lpl9-0",
-            "text": "Meldes om glatte kjøreforhold, vi har fått informasjon om utforkjøringer uten personskade. Veitrafikksentralen har rekvirert entreprenør.",
-            "createdOn": "2026-12-25T14:15:20.6595864+00:00",
-            "updatedOn": "2026-12-25T14:15:20.7069053+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "266kmq",
-        "district": "Oslo Politidistrikt",
-        "districtId": 201,
-        "category": "Brann",
-        "municipality": "Oslo",
-        "area": "Skøyen",
-        "createdOn": "2026-12-25T13:47:24.2647697+00:00",
-        "updatedOn": "2026-12-25T14:02:17.909494+00:00",
-        "lastMessageOn": "2026-12-25T14:02:16.3227292+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "266kmq-0",
-            "text": "Nødetatene  rykker ut til melding om røyk fra en leilighet i 1. etasje i Harbitzalleen. Beboer i den aktuelle leiligheten har kommet seg ut og skal være uskadd og det er svidd mat på komfyren som er kilden til røyken. Brannvesenet er inne i leiligheten og har kontroll der. Det er ingen fare for andre beboere.",
-            "createdOn": "2026-12-25T13:47:24.2645731+00:00",
-            "updatedOn": "2026-12-25T13:47:24.3184398+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "266kmq-2",
-            "text": "Bekreftet at det er matlaging so mer årsaken til røyk. Også bekreftet at det var begrenset med røyk og at det ikke var noen helsefare involvert. Nødetatene gjør seg ferdig på stedet og reiser snart.",
-            "createdOn": "2026-12-25T14:02:16.3227292+00:00",
-            "updatedOn": "2026-12-25T14:02:16.3227292+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
+    {
+      "title": "Madison Beer får skylden for NFL-fiaskoen",
+      "link": "https://www.vg.no/sport/i/R1yQ1x/justin-herbert-og-madison-beer-popstjernen-fikk-skylden-for-chargers-fiaskoen?utm_medium=rss",
+      "pubDate": "Sat, 26 Dec 2026 09:12:43 GMT"
+    },
+    {
+      "title": "Matbud skal ha grepet inn mot familievold – får skryt av politiet",
+      "link": "https://www.vg.no/nyheter/i/PvyxO7/matbud-skal-ha-grepet-inn-mot-familievold-faar-skryt-av-politiet?utm_medium=rss",
+      "pubDate": "Sat, 26 Dec 2026 09:02:22 GMT"
+    },
     {
       "title": "Den første julen uten Nikoline (17)",
       "link": "https://www.vg.no/nyheter/i/GPag44/den-foerste-julen-uten-nikoline-17?utm_medium=rss",
@@ -2991,7 +3010,7 @@
       "pubDate": "Sat, 26 Dec 2026 06:11:10 GMT"
     },
     {
-      "title": "Nannestad: Mann alvorlig skadet etter knivstikking på bensinstasjon",
+      "title": "Politiet truet med våpen under pågripelse etter knivstikking",
       "link": "https://www.vg.no/nyheter/i/nLwx1o/person-knivstukket-flere-ganger-paa-maura?utm_medium=rss",
       "pubDate": "Sat, 26 Dec 2026 04:53:26 GMT"
     },
@@ -3069,16 +3088,6 @@
       "title": "Dataangrep hos Helsenorge-leverandør – pasientinfo kan være på avveie",
       "link": "https://www.vg.no/nyheter/i/9BEAPq/dataangrep-hos-helsenorge-leverandoer-pasientinfo-kan-vaere-paa-avveie?utm_medium=rss",
       "pubDate": "Fri, 25 Dec 2026 17:35:05 GMT"
-    },
-    {
-      "title": "Avslører Trumps «Hjemme alene»-krav",
-      "link": "https://www.vg.no/rampelys/i/1v7pEB/culkin-avsloerer-trumps-hjemme-alene-krav?utm_medium=rss",
-      "pubDate": "Fri, 25 Dec 2026 17:13:16 GMT"
-    },
-    {
-      "title": "Tallknusere: Viking-kapteinen skaper mest i Europa",
-      "link": "https://www.vg.no/sport/i/aGWE6E/tallknusere-viking-kapteinen-skaper-mest-i-europa?utm_medium=rss",
-      "pubDate": "Fri, 25 Dec 2026 17:11:22 GMT"
     }
   ],
   "guardian": [
@@ -3186,15 +3195,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-26T08:59:43.492375+00:00"
+      "updated": "2026-12-26T09:38:58.416359+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-26T08:59:43.989944+00:00"
+      "updated": "2026-12-26T09:38:58.880051+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-26T08:59:44.098968+00:00"
+      "updated": "2026-12-26T09:38:58.902629+00:00"
     }
   }
 }
