@@ -2,6 +2,29 @@
   "police": {
     "messageThreads": [
       {
+        "id": "26p8m4",
+        "district": "Agder Politidistrikt",
+        "districtId": 205,
+        "category": "Brann",
+        "municipality": "Arendal",
+        "area": "Hansnes",
+        "createdOn": "2026-12-26T08:07:04.2914365+00:00",
+        "updatedOn": "2026-12-26T08:07:04.2914365+00:00",
+        "lastMessageOn": "2026-12-26T08:07:04.2912293+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26p8m4-0",
+            "text": "Nødetatene rykker ut til en privatadresse i Hansnesåsen etter melding om brann i bolig. Ikke meldt om personskade. Det er ikke oversikt pr. nå over evt. spredningsfare.",
+            "createdOn": "2026-12-26T08:07:04.2912293+00:00",
+            "updatedOn": "2026-12-26T08:09:29.7757089+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Edited"
+          }
+        ]
+      },
+      {
         "id": "261nz8",
         "district": "Trøndelag Politidistrikt",
         "districtId": 209,
@@ -9,8 +32,8 @@
         "municipality": "Ørland",
         "area": "Fv710",
         "createdOn": "2026-12-26T07:21:49.3381861+00:00",
-        "updatedOn": "2026-12-26T07:21:49.3381861+00:00",
-        "lastMessageOn": "2026-12-26T07:21:49.3379785+00:00",
+        "updatedOn": "2026-12-26T07:47:45.7639941+00:00",
+        "lastMessageOn": "2026-12-26T07:47:45.7639941+00:00",
         "isActive": true,
         "messages": [
           {
@@ -21,26 +44,35 @@
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
+          },
+          {
+            "id": "261nz8-2",
+            "text": "Brann og politi har nettopp kommet frem til stedet. Meldes om veldig glatte forhold. Bilen står godt utenfor vegbanen og er ikke til hinder for øvrig trafikk. Politiet er i kontakt med de involverte.",
+            "createdOn": "2026-12-26T07:47:45.7639941+00:00",
+            "updatedOn": "2026-12-26T07:47:45.7639941+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
           }
         ]
       },
       {
-        "id": "26lnbx",
-        "district": "Sør-Øst Politidistrikt",
-        "districtId": 204,
-        "category": "Ro og orden",
-        "municipality": "Skien",
-        "area": "Nenset",
-        "createdOn": "2026-12-26T06:42:34.7252374+00:00",
-        "updatedOn": "2026-12-26T06:42:34.7252374+00:00",
-        "lastMessageOn": "2026-12-26T06:42:34.7250302+00:00",
+        "id": "2695nk",
+        "district": "Finnmark Politidistrikt",
+        "districtId": 212,
+        "category": "Brann",
+        "municipality": "Kautokeino",
+        "area": "",
+        "createdOn": "2026-12-26T07:32:01.990252+00:00",
+        "updatedOn": "2026-12-26T07:32:01.990252+00:00",
+        "lastMessageOn": "2026-12-26T07:32:01.9900254+00:00",
         "isActive": true,
         "messages": [
           {
-            "id": "26lnbx-0",
-            "text": "Klokken 0700:\n\nPolitipatrulje får kontroll på en dame i starten av 30 årene som fremstår noe spesiell.\n\nHun har i løpet av sin ferd stjålet med seg 17 bilskilt som nå politiet har kontroll på.\n\nHun vil bli fremstilt for å få nødvendig helsehjelp før hun evt håndteres videre av politiet.",
-            "createdOn": "2026-12-26T06:42:34.7250302+00:00",
-            "updatedOn": "2026-12-26T06:42:34.7758738+00:00",
+            "id": "2695nk-0",
+            "text": "Nødetatene har rykket ut etter melding om brann i en enebolig i Kautokeino. Huset skal være ubebodd. Det er ikke spredningsfare til nærliggende bygg. Brannvesenet har startet slukkeinnsats.",
+            "createdOn": "2026-12-26T07:32:01.9900254+00:00",
+            "updatedOn": "2026-12-26T07:32:02.0359219+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -64,6 +96,29 @@
             "text": "Melding om knivstikking, en person skadd.",
             "createdOn": "2026-12-26T04:20:49.1430544+00:00",
             "updatedOn": "2026-12-26T04:20:49.190267+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26lnbx",
+        "district": "Sør-Øst Politidistrikt",
+        "districtId": 204,
+        "category": "Ro og orden",
+        "municipality": "Skien",
+        "area": "Nenset",
+        "createdOn": "2026-12-26T06:42:34.7252374+00:00",
+        "updatedOn": "2026-12-26T07:50:12.2548068+00:00",
+        "lastMessageOn": "2026-12-26T06:42:34.7250302+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26lnbx-0",
+            "text": "Klokken 0700:\n\nPolitipatrulje får kontroll på en dame i starten av 30 årene som fremstår noe spesiell.\n\nHun har i løpet av sin ferd stjålet med seg 17 bilskilt som nå politiet har kontroll på.\n\nHun vil bli fremstilt for å få nødvendig helsehjelp før hun evt håndteres videre av politiet.",
+            "createdOn": "2026-12-26T06:42:34.7250302+00:00",
+            "updatedOn": "2026-12-26T06:42:34.7758738+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -2893,124 +2948,6 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "26wgm2",
-        "district": "Øst Politidistrikt",
-        "districtId": 202,
-        "category": "Brann",
-        "municipality": "Halden",
-        "area": "",
-        "createdOn": "2026-12-25T13:22:17.1670751+00:00",
-        "updatedOn": "2026-12-25T13:58:33.3727916+00:00",
-        "lastMessageOn": "2026-12-25T13:56:37.4389801+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26wgm2-0",
-            "text": "Nødetatene rykker ut til Halden sentrum etter melding om branntilløp i en flermannsbolig. Branntilløpet skal angivelig være slukket av innringer.",
-            "createdOn": "2026-12-25T13:22:17.1668715+00:00",
-            "updatedOn": "2026-12-25T13:22:17.2602899+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26wgm2-2",
-            "text": "Det er nå bekreftet at branntilløpet er slukket.",
-            "createdOn": "2026-12-25T13:24:23.2577717+00:00",
-            "updatedOn": "2026-12-25T13:24:23.2577717+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26wgm2-3",
-            "text": "Nødetatene er ferdige på stedet. Det har vært snakk om et mindre branntilløp i oppvaskmaskin som ble slukket av beboere på stedet. Politiet oppretter sak.",
-            "createdOn": "2026-12-25T13:56:37.4389801+00:00",
-            "updatedOn": "2026-12-25T13:56:37.4389801+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26mkqp",
-        "district": "Nordland Politidistrikt",
-        "districtId": 210,
-        "category": "Trafikk",
-        "municipality": "Herøy (Nordland)",
-        "area": "Hestøya",
-        "createdOn": "2026-12-25T06:39:18.6878107+00:00",
-        "updatedOn": "2026-12-25T12:45:13.7554899+00:00",
-        "lastMessageOn": "2026-12-25T12:45:09.4120998+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26mkqp-0",
-            "text": "Nødetatene rykker ut til Herøy i nærheten av Hestøya etter melding om bil i vann. Oppdateres.",
-            "createdOn": "2026-12-25T06:39:18.6876007+00:00",
-            "updatedOn": "2026-12-25T06:39:18.7354407+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26mkqp-3",
-            "text": "Det er satt i gang et stort apparat med redningsressurser til stedet.\nBrannvesenet har overflatedykkere på stedet og har fått sjekket ut bilen. Ingen personer i bilen.\nPolitibåten og redningsskøyta er på tur.",
-            "createdOn": "2026-12-25T07:23:17.3037437+00:00",
-            "updatedOn": "2026-12-25T07:23:17.3037437+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26mkqp-4",
-            "text": "Oppdatering:\nKl 0730 fikk politiets operasjonssentral melding fra en forbipasserende om at det lå en bil i vannet ved FV828/Øksingveien.\nDet ble håndtert som et redningsoppdrag og det ble sendt mye redningsressurser til stedet.\nBrannvesenet som var første enhet på stedet fikk søkt av bilen og kunne bekrefte at det ikke var personer i bilen. De søkte også i vann med overflatedykkere.\nEtter hvert kom vi i kontakt med bileier som kunne bekrefte at det var han som hadde kjørt bilen i natt og at han hadde vært alene i bilen.\nBileier framstår uskadd men tilses av helsepersonell på egen adresse.\nPolitiet vil gjøre undersøkelser på åstedet og snakke med bilfører for å komme fram til hendelsesforløpet.\nDet er skader på autovernet på stedet og dette er varslet videre til entreprenør som vil sørge for at dette håndteres og utbedres. Bilberger vil varsles for berging av bilen.",
-            "createdOn": "2026-12-25T07:50:04.5376878+00:00",
-            "updatedOn": "2026-12-25T07:51:04.0738026+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Edited"
-          },
-          {
-            "id": "26mkqp-5",
-            "text": "Det er mistanke om at fører har vært beruset under kjøring. Han vil framstilles legevakt for bevissikring.",
-            "createdOn": "2026-12-25T08:14:03.5067366+00:00",
-            "updatedOn": "2026-12-25T08:14:03.5067366+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26mkqp-6",
-            "text": "Skader på autovern.",
-            "createdOn": "2026-12-25T10:27:51.5699498+00:00",
-            "updatedOn": "2026-12-25T10:27:51.5699498+00:00",
-            "hasImage": true,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26mkqp-7",
-            "text": "Bilen under vann.",
-            "createdOn": "2026-12-25T10:28:17.8497631+00:00",
-            "updatedOn": "2026-12-25T10:28:17.8497631+00:00",
-            "hasImage": true,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26mkqp-8",
-            "text": "Sak opprettes og fører har fått beslaglagt sitt førerkort.",
-            "createdOn": "2026-12-25T12:45:09.4120998+00:00",
-            "updatedOn": "2026-12-25T12:45:09.4120998+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
@@ -3144,6 +3081,16 @@
       "pubDate": "Tue, 22 Dec 2026 05:00:56 GMT"
     },
     {
+      "title": "‘My house blew into the mangrove’: rebuilding the lives torn apart by Hurricane Melissa",
+      "link": "https://www.theguardian.com/society/2026/dec/26/hurricane-melissa-guardian-charity-appeal-caribbean",
+      "pubDate": "Sat, 26 Dec 2026 08:00:17 GMT"
+    },
+    {
+      "title": "Ecuador landslides kill at least 17 as mudslide death toll in Peru climbs over 70",
+      "link": "https://www.theguardian.com/environment/2026/dec/26/ecuador-landslides-deadly-mudslide-deaths-peru",
+      "pubDate": "Sat, 26 Dec 2026 07:27:33 GMT"
+    },
+    {
       "title": "At least 14 die in retirement home fire in Brazil",
       "link": "https://www.theguardian.com/world/2026/dec/26/deadly-retirement-home-fire-brazil",
       "pubDate": "Sat, 26 Dec 2026 05:27:33 GMT"
@@ -3157,16 +3104,6 @@
       "title": "Floods trap Bolivian miners and Paraguay declares disaster as El Niño bites",
       "link": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods",
       "pubDate": "Wed, 23 Dec 2026 22:46:32 GMT"
-    },
-    {
-      "title": "Six people arrested in Panama over deaths of two American women",
-      "link": "https://www.theguardian.com/world/2026/dec/23/six-arrests-american-deaths-panama",
-      "pubDate": "Wed, 23 Dec 2026 18:40:47 GMT"
-    },
-    {
-      "title": "Santiago governor says Anglo American should lose mining licence over toxic chemical spill",
-      "link": "https://www.theguardian.com/business/2026/dec/23/chile-charges-anglo-american-executives-over-copper-mine-spill",
-      "pubDate": "Wed, 23 Dec 2026 15:37:13 GMT"
     },
     {
       "title": "Rare all-white panda in China makes ‘amazing’ survival into adulthood",
@@ -3222,15 +3159,16 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-26T07:25:13.501916+00:00"
+      "updated": "2026-12-26T08:17:38.777600+00:00"
     },
     "vg": {
-      "ok": true,
+      "ok": false,
+      "error": "HTTP Error 429: Too Many Requests",
       "updated": "2026-12-26T07:25:13.948407+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-26T07:25:13.962324+00:00"
+      "updated": "2026-12-26T08:17:39.005722+00:00"
     }
   }
 }
