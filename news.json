@@ -2,31 +2,45 @@
   "police": {
     "messageThreads": [
       {
-        "id": "26fh7r",
-        "district": "Sør-Vest Politidistrikt",
-        "districtId": 206,
-        "category": "Ulykke",
-        "municipality": "Bømlo",
-        "area": "Bremnesvegen - Finnås",
-        "createdOn": "2026-12-26T18:38:41.3843822+00:00",
-        "updatedOn": "2026-12-26T19:34:28.3443685+00:00",
-        "lastMessageOn": "2026-12-26T19:34:28.3443685+00:00",
+        "id": "260j4s",
+        "district": "Trøndelag Politidistrikt",
+        "districtId": 209,
+        "category": "Voldshendelse",
+        "municipality": "Trondheim",
+        "area": "Sentrum",
+        "createdOn": "2026-12-26T22:08:23.6302182+00:00",
+        "updatedOn": "2026-12-26T22:08:23.6302182+00:00",
+        "lastMessageOn": "2026-12-26T22:08:23.6300262+00:00",
         "isActive": true,
         "messages": [
           {
-            "id": "26fh7r-0",
-            "text": "Nødetatene har rykket ut til melding om trafikkulykke og melder tilbake at dette dreier som om to biler som har kollidert i et kryss. Det står etter forholdene bra til med de involverte. Totalt seks personer. Melding kom først som et automatisk nødanrop. Begge bilene fremstår som totalskadet og bilberger er rekvirert. \n\nTrafikken mot fylkesveien står stille, mens den ruller gjennom Bremnesvegen, oppdateres.",
-            "createdOn": "2026-12-26T18:38:41.3841631+00:00",
-            "updatedOn": "2026-12-26T18:38:41.429313+00:00",
+            "id": "260j4s-0",
+            "text": "Politiet er i Trondheim sentrum etter melding om en voldshendelse utendørs. 3-5 personer skal ha vært involvert. En person skal ha havnet på bakken, muligens med skader.",
+            "createdOn": "2026-12-26T22:08:23.6300262+00:00",
+            "updatedOn": "2026-12-26T22:08:23.7230936+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
-          },
+          }
+        ]
+      },
+      {
+        "id": "26pf44",
+        "district": "Agder Politidistrikt",
+        "districtId": 205,
+        "category": "Brann",
+        "municipality": "Risør",
+        "area": "Søndeled",
+        "createdOn": "2026-12-26T22:00:57.7456543+00:00",
+        "updatedOn": "2026-12-26T22:00:57.7456543+00:00",
+        "lastMessageOn": "2026-12-26T22:00:57.7454492+00:00",
+        "isActive": true,
+        "messages": [
           {
-            "id": "26fh7r-1",
-            "text": "Veien er åpnet igjen. Alle de involverte ble tatt med til traumemottak for sjekk pga høyenergi i kollisjonsøyeblikket. Pga mistanke om vikeplikts brudd så ble førerkortet til den ene parten, en mann i 80 årene, beslaglagt. Han samtykket ikke til dette. Sak opprettet.",
-            "createdOn": "2026-12-26T19:34:28.3443685+00:00",
-            "updatedOn": "2026-12-26T19:34:28.3443685+00:00",
+            "id": "26pf44-0",
+            "text": "Politiet har fått melding om brann i bolig. Boligen skal være overtent. Nødetater er på vei til stedet.",
+            "createdOn": "2026-12-26T22:00:57.7454492+00:00",
+            "updatedOn": "2026-12-26T22:00:57.8006579+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -51,193 +65,6 @@
             "createdOn": "2026-12-26T19:25:55.2314763+00:00",
             "updatedOn": "2026-12-26T19:25:55.2921158+00:00",
             "hasImage": true,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26q88k",
-        "district": "Sør-Vest Politidistrikt",
-        "districtId": 206,
-        "category": "Voldshendelse",
-        "municipality": "Stavanger",
-        "area": "Forus",
-        "createdOn": "2026-12-26T18:07:41.8423146+00:00",
-        "updatedOn": "2026-12-26T18:07:41.8423146+00:00",
-        "lastMessageOn": "2026-12-26T18:07:41.8419843+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26q88k-0",
-            "text": "En kvinne i 30 årene ble like over kl 1800 utsatt for et ran utenfor en dagligvarebutikk. En mann, beskrevet som rundt 30-40 år, rundt 175-180 cm høy, og muligens skjeggvekst, forsøkte å true kvinnen til å ta ut penger fra en minibank i området, men ble avbrutt da det kom en annen person til stedet. Han stakk da av til fots, men fikk allikevel med seg en gjenstand. Politiets søker i området og tar i mot forklaringer på stedet. Sak opprettes.",
-            "createdOn": "2026-12-26T18:07:41.8419843+00:00",
-            "updatedOn": "2026-12-26T18:07:41.8864818+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26c589",
-        "district": "Trøndelag Politidistrikt",
-        "districtId": 209,
-        "category": "Tyveri",
-        "municipality": "Namsos",
-        "area": "Sentrum",
-        "createdOn": "2026-12-26T18:07:03.9496242+00:00",
-        "updatedOn": "2026-12-26T18:07:03.9496242+00:00",
-        "lastMessageOn": "2026-12-26T18:07:03.949376+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26c589-0",
-            "text": "Politiet fikk melding om tyveri av bil.  Bilen sto på tomgang utenfor et utested i Namsos sentrum. Vi fikk tips om hvem som stjal bilen. Vi har kontroll på en dame i 50-årene som vi mistenker stjal bilen, hun mistenktes også for kjøring i påvirket tilstand og blir innbrakt legevakta for bevissikring.",
-            "createdOn": "2026-12-26T18:07:03.949376+00:00",
-            "updatedOn": "2026-12-26T18:07:03.993782+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "2638ck",
-        "district": "Trøndelag Politidistrikt",
-        "districtId": 209,
-        "category": "Redning",
-        "municipality": "Heim",
-        "area": "Vinjeøra",
-        "createdOn": "2026-12-26T15:27:23.2453766+00:00",
-        "updatedOn": "2026-12-26T17:01:18.1321522+00:00",
-        "lastMessageOn": "2026-12-26T17:01:18.1321522+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "2638ck-0",
-            "text": "Politiets operasjonssentral har fått melding om en båt som har kantret. Skal være fire personer som var i båten og et familiemedlem på land har varslet nødetatene. Det er kontroll på en av de involverte som var i båten. Nødetater på vei.",
-            "createdOn": "2026-12-26T15:27:23.2451702+00:00",
-            "updatedOn": "2026-12-26T15:27:23.2978453+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "2638ck-1",
-            "text": "Kun en person er igjen i vannet og holder seg fast i båten. Luftambulanse er også på vei til stedet.",
-            "createdOn": "2026-12-26T15:33:45.9195212+00:00",
-            "updatedOn": "2026-12-26T15:33:45.9195212+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "2638ck-3",
-            "text": "Ambulanse er på stedet, siste person har kommet seg opp av vannet og blir ivaretatt av ambulanse.",
-            "createdOn": "2026-12-26T15:46:20.3284385+00:00",
-            "updatedOn": "2026-12-26T15:46:20.3284385+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "2638ck-5",
-            "text": "Det er ukjent for oss hvor lenge personene har vært i vannet, alle er oppegående og virker å være uskadet. De blir tilsett av ambulanse i hytta. Luftressurs returnerer.",
-            "createdOn": "2026-12-26T15:51:21.0720979+00:00",
-            "updatedOn": "2026-12-26T15:51:21.0720979+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "2638ck-6",
-            "text": "Patrulje har vært og snakket med de involverte som var ute på vannet i båt for å fiske. En person hadde lent seg ut fra båten slik at båten tok inn vann. Alle fire valgte å hoppe ut av båten selv fordi de var redd for at båten skulle tippe. Alle  hadde på redningsvest. Tre av dem svømte inn til land. Den siste ble hentet av en robåt som kom til unnsetning.",
-            "createdOn": "2026-12-26T17:00:43.6181537+00:00",
-            "updatedOn": "2026-12-26T17:00:43.6181537+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "2638ck-7",
-            "text": "Brannvesen har fraktet båten til havna i Vinjeøra.",
-            "createdOn": "2026-12-26T17:01:18.1321522+00:00",
-            "updatedOn": "2026-12-26T17:01:18.1321522+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "260cr0",
-        "district": "Trøndelag Politidistrikt",
-        "districtId": 209,
-        "category": "Trafikk",
-        "municipality": "Røros",
-        "area": "Fv30- Nord For Orvos",
-        "createdOn": "2026-12-26T14:31:00.9959252+00:00",
-        "updatedOn": "2026-12-26T15:03:08.4693715+00:00",
-        "lastMessageOn": "2026-12-26T15:03:08.4693715+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "260cr0-0",
-            "text": "Nødetater på vei til trafikkulykke, en person involvert. Våken eller ukjent skadegrad.",
-            "createdOn": "2026-12-26T14:31:00.9957253+00:00",
-            "updatedOn": "2026-12-26T14:31:01.0521703+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "260cr0-1",
-            "text": "Mye snø og sporete vegbane, bilen står utenfor vegbanen. Flere trafikanter har kommet til for å bistå. Stillestående trafikk på begge sider, folk på stedet starter trafikkdirigering. Ambulanse er fremme, pasienten er ute av bilen og blir straks tilsett av ambulansen. Fører er en mann i 80-årene.",
-            "createdOn": "2026-12-26T14:42:10.002097+00:00",
-            "updatedOn": "2026-12-26T14:42:10.002097+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "260cr0-2",
-            "text": "Ambulanse kjører til legevakta med fører, brannvesenet har kommet frem og har startet dirigering på stedet. Bilen ligger på siden utenfor vegen. Bilberging er på vei.  Ut fra spor har fører kommet og kjørt ut i en sving.",
-            "createdOn": "2026-12-26T15:03:08.4693715+00:00",
-            "updatedOn": "2026-12-26T15:03:08.4693715+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26fzgr",
-        "district": "Trøndelag Politidistrikt",
-        "districtId": 209,
-        "category": "Trafikk",
-        "municipality": "Steinkjer",
-        "area": "Hjellosen",
-        "createdOn": "2026-12-26T12:38:19.5253168+00:00",
-        "updatedOn": "2026-12-26T13:18:45.4473942+00:00",
-        "lastMessageOn": "2026-12-26T13:18:45.4473942+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26fzgr-0",
-            "text": "Nødetatene rykker ut til en trafikkulykke der en personbil har kjørt av vegbanen ved Hjellosen FV17. Skal være to personer i bilen. Ukjent skadeomfang.",
-            "createdOn": "2026-12-26T12:38:19.5250821+00:00",
-            "updatedOn": "2026-12-26T12:38:19.5701002+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26fzgr-3",
-            "text": "De to involverte, en mann og en kvinne i 20-årene kjøres til Namsos sykehus for undersøkelser. Bilberger er rekvirert. Bilen ligger i grøfta 10 meter utenfor vegbanen. Politiet oppretter sak. Vegen er fortsatt stengt.",
-            "createdOn": "2026-12-26T13:18:45.4473942+00:00",
-            "updatedOn": "2026-12-26T13:18:45.4473942+00:00",
-            "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
           }
@@ -449,6 +276,38 @@
         ]
       },
       {
+        "id": "26fh7r",
+        "district": "Sør-Vest Politidistrikt",
+        "districtId": 206,
+        "category": "Ulykke",
+        "municipality": "Bømlo",
+        "area": "Bremnesvegen - Finnås",
+        "createdOn": "2026-12-26T18:38:41.3843822+00:00",
+        "updatedOn": "2026-12-26T21:54:28.4584106+00:00",
+        "lastMessageOn": "2026-12-26T19:34:28.3443685+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26fh7r-0",
+            "text": "Nødetatene har rykket ut til melding om trafikkulykke og melder tilbake at dette dreier som om to biler som har kollidert i et kryss. Det står etter forholdene bra til med de involverte. Totalt seks personer. Melding kom først som et automatisk nødanrop. Begge bilene fremstår som totalskadet og bilberger er rekvirert. \n\nTrafikken mot fylkesveien står stille, mens den ruller gjennom Bremnesvegen, oppdateres.",
+            "createdOn": "2026-12-26T18:38:41.3841631+00:00",
+            "updatedOn": "2026-12-26T18:38:41.429313+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26fh7r-1",
+            "text": "Veien er åpnet igjen. Alle de involverte ble tatt med til traumemottak for sjekk pga høyenergi i kollisjonsøyeblikket. Pga mistanke om vikeplikts brudd så ble førerkortet til den ene parten, en mann i 80 årene, beslaglagt. Han samtykket ikke til dette. Sak opprettet.",
+            "createdOn": "2026-12-26T19:34:28.3443685+00:00",
+            "updatedOn": "2026-12-26T19:34:28.3443685+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "264q6w",
         "district": "Vest Politidistrikt",
         "districtId": 207,
@@ -538,6 +397,52 @@
             "text": "Politiet er fremme ved bilen. Det er mistanke om ruspåvirket kjøring. Politiet oppretter sak og sikrer bevis.",
             "createdOn": "2026-12-26T18:16:15.9286956+00:00",
             "updatedOn": "2026-12-26T18:16:15.9286956+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26q88k",
+        "district": "Sør-Vest Politidistrikt",
+        "districtId": 206,
+        "category": "Voldshendelse",
+        "municipality": "Stavanger",
+        "area": "Forus",
+        "createdOn": "2026-12-26T18:07:41.8423146+00:00",
+        "updatedOn": "2026-12-26T21:54:34.68622+00:00",
+        "lastMessageOn": "2026-12-26T18:07:41.8419843+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26q88k-0",
+            "text": "En kvinne i 30 årene ble like over kl 1800 utsatt for et ran utenfor en dagligvarebutikk. En mann, beskrevet som rundt 30-40 år, rundt 175-180 cm høy, og muligens skjeggvekst, forsøkte å true kvinnen til å ta ut penger fra en minibank i området, men ble avbrutt da det kom en annen person til stedet. Han stakk da av til fots, men fikk allikevel med seg en gjenstand. Politiets søker i området og tar i mot forklaringer på stedet. Sak opprettes.",
+            "createdOn": "2026-12-26T18:07:41.8419843+00:00",
+            "updatedOn": "2026-12-26T18:07:41.8864818+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26c589",
+        "district": "Trøndelag Politidistrikt",
+        "districtId": 209,
+        "category": "Tyveri",
+        "municipality": "Namsos",
+        "area": "Sentrum",
+        "createdOn": "2026-12-26T18:07:03.9496242+00:00",
+        "updatedOn": "2026-12-26T21:43:01.1606107+00:00",
+        "lastMessageOn": "2026-12-26T18:07:03.949376+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26c589-0",
+            "text": "Politiet fikk melding om tyveri av bil.  Bilen sto på tomgang utenfor et utested i Namsos sentrum. Vi fikk tips om hvem som stjal bilen. Vi har kontroll på en dame i 50-årene som vi mistenker stjal bilen, hun mistenktes også for kjøring i påvirket tilstand og blir innbrakt legevakta for bevissikring.",
+            "createdOn": "2026-12-26T18:07:03.949376+00:00",
+            "updatedOn": "2026-12-26T18:07:03.993782+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -732,6 +637,74 @@
         ]
       },
       {
+        "id": "2638ck",
+        "district": "Trøndelag Politidistrikt",
+        "districtId": 209,
+        "category": "Redning",
+        "municipality": "Heim",
+        "area": "Vinjeøra",
+        "createdOn": "2026-12-26T15:27:23.2453766+00:00",
+        "updatedOn": "2026-12-26T21:41:41.4642831+00:00",
+        "lastMessageOn": "2026-12-26T17:01:18.1321522+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "2638ck-0",
+            "text": "Politiets operasjonssentral har fått melding om en båt som har kantret. Skal være fire personer som var i båten og et familiemedlem på land har varslet nødetatene. Det er kontroll på en av de involverte som var i båten. Nødetater på vei.",
+            "createdOn": "2026-12-26T15:27:23.2451702+00:00",
+            "updatedOn": "2026-12-26T15:27:23.2978453+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "2638ck-1",
+            "text": "Kun en person er igjen i vannet og holder seg fast i båten. Luftambulanse er også på vei til stedet.",
+            "createdOn": "2026-12-26T15:33:45.9195212+00:00",
+            "updatedOn": "2026-12-26T15:33:45.9195212+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "2638ck-3",
+            "text": "Ambulanse er på stedet, siste person har kommet seg opp av vannet og blir ivaretatt av ambulanse.",
+            "createdOn": "2026-12-26T15:46:20.3284385+00:00",
+            "updatedOn": "2026-12-26T15:46:20.3284385+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "2638ck-5",
+            "text": "Det er ukjent for oss hvor lenge personene har vært i vannet, alle er oppegående og virker å være uskadet. De blir tilsett av ambulanse i hytta. Luftressurs returnerer.",
+            "createdOn": "2026-12-26T15:51:21.0720979+00:00",
+            "updatedOn": "2026-12-26T15:51:21.0720979+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "2638ck-6",
+            "text": "Patrulje har vært og snakket med de involverte som var ute på vannet i båt for å fiske. En person hadde lent seg ut fra båten slik at båten tok inn vann. Alle fire valgte å hoppe ut av båten selv fordi de var redd for at båten skulle tippe. Alle  hadde på redningsvest. Tre av dem svømte inn til land. Den siste ble hentet av en robåt som kom til unnsetning.",
+            "createdOn": "2026-12-26T17:00:43.6181537+00:00",
+            "updatedOn": "2026-12-26T17:00:43.6181537+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "2638ck-7",
+            "text": "Brannvesen har fraktet båten til havna i Vinjeøra.",
+            "createdOn": "2026-12-26T17:01:18.1321522+00:00",
+            "updatedOn": "2026-12-26T17:01:18.1321522+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "26vgbr",
         "district": "Nordland Politidistrikt",
         "districtId": 210,
@@ -889,6 +862,47 @@
             "text": "Vi har avsluttet på stedet. Kun sjåfør i hvert av kjøretøyene. De ordner opp seg i mellom med skademelding. Vi oppretter ikke sak.",
             "createdOn": "2026-12-26T16:04:51.7940593+00:00",
             "updatedOn": "2026-12-26T16:04:51.7940593+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "260cr0",
+        "district": "Trøndelag Politidistrikt",
+        "districtId": 209,
+        "category": "Trafikk",
+        "municipality": "Røros",
+        "area": "Fv30- Nord For Orvos",
+        "createdOn": "2026-12-26T14:31:00.9959252+00:00",
+        "updatedOn": "2026-12-26T21:41:34.1601394+00:00",
+        "lastMessageOn": "2026-12-26T15:03:08.4693715+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "260cr0-0",
+            "text": "Nødetater på vei til trafikkulykke, en person involvert. Våken eller ukjent skadegrad.",
+            "createdOn": "2026-12-26T14:31:00.9957253+00:00",
+            "updatedOn": "2026-12-26T14:31:01.0521703+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "260cr0-1",
+            "text": "Mye snø og sporete vegbane, bilen står utenfor vegbanen. Flere trafikanter har kommet til for å bistå. Stillestående trafikk på begge sider, folk på stedet starter trafikkdirigering. Ambulanse er fremme, pasienten er ute av bilen og blir straks tilsett av ambulansen. Fører er en mann i 80-årene.",
+            "createdOn": "2026-12-26T14:42:10.002097+00:00",
+            "updatedOn": "2026-12-26T14:42:10.002097+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "260cr0-2",
+            "text": "Ambulanse kjører til legevakta med fører, brannvesenet har kommet frem og har startet dirigering på stedet. Bilen ligger på siden utenfor vegen. Bilberging er på vei.  Ut fra spor har fører kommet og kjørt ut i en sving.",
+            "createdOn": "2026-12-26T15:03:08.4693715+00:00",
+            "updatedOn": "2026-12-26T15:03:08.4693715+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -1090,6 +1104,38 @@
             "text": "Det skal være to personer som har blitt slått med jernrør. Ingen av de involverte fremstår som alvorlig skadet. Det virker som om hendelsen har utløp i en tidligere konflikt mellom noen av de involverte partene. Alle de involverte er kjent av politiet fra tidligere.",
             "createdOn": "2026-12-26T13:26:33.1291253+00:00",
             "updatedOn": "2026-12-26T13:26:33.1291253+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26fzgr",
+        "district": "Trøndelag Politidistrikt",
+        "districtId": 209,
+        "category": "Trafikk",
+        "municipality": "Steinkjer",
+        "area": "Hjellosen",
+        "createdOn": "2026-12-26T12:38:19.5253168+00:00",
+        "updatedOn": "2026-12-26T21:41:30.7809226+00:00",
+        "lastMessageOn": "2026-12-26T13:18:45.4473942+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26fzgr-0",
+            "text": "Nødetatene rykker ut til en trafikkulykke der en personbil har kjørt av vegbanen ved Hjellosen FV17. Skal være to personer i bilen. Ukjent skadeomfang.",
+            "createdOn": "2026-12-26T12:38:19.5250821+00:00",
+            "updatedOn": "2026-12-26T12:38:19.5701002+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26fzgr-3",
+            "text": "De to involverte, en mann og en kvinne i 20-årene kjøres til Namsos sykehus for undersøkelser. Bilberger er rekvirert. Bilen ligger i grøfta 10 meter utenfor vegbanen. Politiet oppretter sak. Vegen er fortsatt stengt.",
+            "createdOn": "2026-12-26T13:18:45.4473942+00:00",
+            "updatedOn": "2026-12-26T13:18:45.4473942+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -3145,66 +3191,21 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "268l73",
-        "district": "Sør-Vest Politidistrikt",
-        "districtId": 206,
-        "category": "Trafikk",
-        "municipality": "Strand",
-        "area": "Tau",
-        "createdOn": "2026-12-25T23:13:41.7489006+00:00",
-        "updatedOn": "2026-12-26T00:45:18.3523861+00:00",
-        "lastMessageOn": "2026-12-26T00:45:02.5588287+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "268l73-0",
-            "text": "Kl 2358. Politiet rykker ut etter melding om at en bil hadde kjørt inn i et steingjerde/ mur. Fører  gikk ut å sjekket bilen og kjørte deretter av gårde. Politiet  har stanset bilen på Solbakk, og kontrollerer fører.",
-            "createdOn": "2026-12-25T23:13:41.7486988+00:00",
-            "updatedOn": "2026-12-25T23:13:41.9415741+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "268l73-1",
-            "text": "Fører, mann i 70 årene, blåste til under lovlig verdi i alkometeret. Han ble avhørt på stedet og patruljen oppretter sak på brudd på  vegtrafikklovens §3, ingen promillesak da det var lavpromille.",
-            "createdOn": "2026-12-26T00:45:02.5588287+00:00",
-            "updatedOn": "2026-12-26T00:45:02.5588287+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26903j",
-        "district": "Øst Politidistrikt",
-        "districtId": 202,
-        "category": "Ro og orden",
-        "municipality": "Sarpsborg",
-        "area": "Sentrum",
-        "createdOn": "2026-12-26T00:39:06.8067186+00:00",
-        "updatedOn": "2026-12-26T00:39:18.6844731+00:00",
-        "lastMessageOn": "2026-12-26T00:39:06.80652+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26903j-0",
-            "text": "Person bortvises fra sentrum etter forstyrrelse av ro og orden inne på en pub.",
-            "createdOn": "2026-12-26T00:39:06.80652+00:00",
-            "updatedOn": "2026-12-26T00:39:06.8504753+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
+    {
+      "title": "Haaland-hyllest: – Finnes ikke noe mer spektakulært i Premier League",
+      "link": "https://www.vg.no/sport/i/PvyJRe/haaland-med-maal-og-maalgivende-da-city-slo-newcastle?utm_medium=rss",
+      "pubDate": "Sat, 26 Dec 2026 21:58:36 GMT"
+    },
+    {
+      "title": "USA samler militære styrker nær Cuba",
+      "link": "https://www.vg.no/nyheter/i/2v3xEG/usa-samler-militaere-styrker-naer-cuba?utm_medium=rss",
+      "pubDate": "Sat, 26 Dec 2026 21:55:37 GMT"
+    },
     {
       "title": "Israel hevder å ha drept Hizbollah-topp i Libanon",
       "link": "https://www.vg.no/nyheter/i/6PkQ6r/israel-hevder-aa-ha-drept-hizbollah-topp-i-libanon?utm_medium=rss",
@@ -3294,16 +3295,6 @@
       "title": "Junior-VM i ishockey: Tsjekkia - Norge",
       "link": "https://tv.vg.no/video/421169/tsjekkia-norge?utm_medium=rss",
       "pubDate": "Sat, 26 Dec 2026 14:29:59 GMT"
-    },
-    {
-      "title": "Tesla med syv tenåringer kjørte inn i hus i Danmark i 100km/t",
-      "link": "https://www.vg.no/nyheter/i/R1ye0A/ulykke-i-danmark-sju-ungdommer-skadet-da-bil-kjoerte-inn-i-villa?utm_medium=rss",
-      "pubDate": "Sat, 26 Dec 2026 14:29:41 GMT"
-    },
-    {
-      "title": "Villa stormer videre etter utrolig selvmål – ubeseiret i 13 kamper",
-      "link": "https://www.vg.no/sport/i/2v3xxR/villa-stormer-videre-etter-utrolig-selvmaal-ubeseiret-i-13-kamper?utm_medium=rss",
-      "pubDate": "Sat, 26 Dec 2026 14:22:47 GMT"
     }
   ],
   "guardian": [
@@ -3411,15 +3402,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-26T21:35:38.094572+00:00"
+      "updated": "2026-12-26T22:09:52.427962+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-26T21:35:38.700229+00:00"
+      "updated": "2026-12-26T22:09:53.146530+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-26T21:35:38.720671+00:00"
+      "updated": "2026-12-26T22:09:53.245457+00:00"
     }
   }
 }
