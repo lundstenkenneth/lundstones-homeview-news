@@ -2,22 +2,45 @@
   "police": {
     "messageThreads": [
       {
-        "id": "26fbqr",
-        "district": "Sør-Øst Politidistrikt",
-        "districtId": 204,
-        "category": "Voldshendelse",
-        "municipality": "Drangedal",
-        "area": "Sentrum",
-        "createdOn": "2026-12-26T04:02:28.8793025+00:00",
-        "updatedOn": "2026-12-26T04:02:28.8793025+00:00",
-        "lastMessageOn": "2026-12-26T04:02:28.8790982+00:00",
+        "id": "264kpz",
+        "district": "Trøndelag Politidistrikt",
+        "districtId": 209,
+        "category": "Trafikk",
+        "municipality": "Trondheim",
+        "area": "Tiller",
+        "createdOn": "2026-12-26T04:39:55.9004556+00:00",
+        "updatedOn": "2026-12-26T04:39:55.9004556+00:00",
+        "lastMessageOn": "2026-12-26T04:39:55.9002618+00:00",
         "isActive": true,
         "messages": [
           {
-            "id": "26fbqr-0",
-            "text": "Politiet har pågrepet en mann i slutten av tenårene etter en voldshendelse på et serveringssted. En mann i 20-årene har status som fornærmet. Han er kjørt sykehus med det som fremstår som moderate skader.",
-            "createdOn": "2026-12-26T04:02:28.8790982+00:00",
-            "updatedOn": "2026-12-26T04:02:28.9259771+00:00",
+            "id": "264kpz-0",
+            "text": "En politipatrulje stanset kl. 0533 en bil hvor fører ikke innehar gyldig førerkort. En mann i 20 årene anmeldes for forholdet.",
+            "createdOn": "2026-12-26T04:39:55.9002618+00:00",
+            "updatedOn": "2026-12-26T04:39:55.9453493+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26tgqb",
+        "district": "Øst Politidistrikt",
+        "districtId": 202,
+        "category": "Voldshendelse",
+        "municipality": "Nannestad",
+        "area": "Maura",
+        "createdOn": "2026-12-26T04:20:49.1433303+00:00",
+        "updatedOn": "2026-12-26T04:20:49.1433303+00:00",
+        "lastMessageOn": "2026-12-26T04:20:49.1430544+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26tgqb-0",
+            "text": "Melding om knivstikking, en person skadd.",
+            "createdOn": "2026-12-26T04:20:49.1430544+00:00",
+            "updatedOn": "2026-12-26T04:20:49.190267+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -77,6 +100,29 @@
             "text": "En person ble funnet omkommet i boligen. Det opprettes sak.",
             "createdOn": "2026-12-26T02:07:53.3421627+00:00",
             "updatedOn": "2026-12-26T02:07:53.3421627+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26fbqr",
+        "district": "Sør-Øst Politidistrikt",
+        "districtId": 204,
+        "category": "Voldshendelse",
+        "municipality": "Drangedal",
+        "area": "Sentrum",
+        "createdOn": "2026-12-26T04:02:28.8793025+00:00",
+        "updatedOn": "2026-12-26T04:38:29.8443372+00:00",
+        "lastMessageOn": "2026-12-26T04:02:28.8790982+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26fbqr-0",
+            "text": "Politiet har pågrepet en mann i slutten av tenårene etter en voldshendelse på et serveringssted. En mann i 20-årene har status som fornærmet. Han er kjørt sykehus med det som fremstår som moderate skader.",
+            "createdOn": "2026-12-26T04:02:28.8790982+00:00",
+            "updatedOn": "2026-12-26T04:02:28.9259771+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -2983,68 +3029,13 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "26qvph",
-        "district": "Sør-Vest Politidistrikt",
-        "districtId": 206,
-        "category": "Skadeverk",
-        "municipality": "Stavanger",
-        "area": "",
-        "createdOn": "2026-12-25T09:52:47.9734891+00:00",
-        "updatedOn": "2026-12-25T17:24:12.1795699+00:00",
-        "lastMessageOn": "2026-12-25T09:52:47.973274+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26qvph-0",
-            "text": "Kl. 06.28. Politiet har mottatt meldinger om flere knuste busskur. Dersom noen har vært vitne til, eller har tips om hvem som står bak, så ring oss på 02800.",
-            "createdOn": "2026-12-25T09:52:47.973274+00:00",
-            "updatedOn": "2026-12-25T09:52:48.02207+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26np90",
-        "district": "Møre og Romsdal Politidistrikt",
-        "districtId": 208,
-        "category": "Dyr",
-        "municipality": "Ålesund",
-        "area": "Åse",
-        "createdOn": "2026-12-25T08:35:56.6722712+00:00",
-        "updatedOn": "2026-12-25T09:15:25.809457+00:00",
-        "lastMessageOn": "2026-12-25T09:15:08.9627377+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26np90-0",
-            "text": "En hvit chihuahua er kommet bort fra sin eier i området Åse ved Kebab1. Kontakt politiet på 02800 dersom du observerer denne hunden i området.",
-            "createdOn": "2026-12-25T08:35:56.6720462+00:00",
-            "updatedOn": "2026-12-25T08:35:56.7196577+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26np90-1",
-            "text": "Hunden er nå gjenforent med sin eier.",
-            "createdOn": "2026-12-25T09:15:08.9627377+00:00",
-            "updatedOn": "2026-12-25T09:15:08.9627377+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
     {
-      "title": "En person bekreftet omkommet i boligbrann i Møre og Romsdal",
+      "title": "Én omkom i boligbrann i Møre og Romsdal",
       "link": "https://www.vg.no/nyheter/i/KLpmMG/en-person-bekreftet-omkommet-i-boligbrann-i-moere-og-romsdal?utm_medium=rss",
       "pubDate": "Sat, 26 Dec 2026 03:27:07 GMT"
     },
@@ -3221,6 +3212,11 @@
       "pubDate": "Wed, 23 Dec 2026 08:28:44 GMT"
     },
     {
+      "title": "More wild weather on way for Australia’s south-east as Queensland braces for cyclone",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/26/more-wild-weather-on-way-for-australias-south-east-as-queensland-braces-for-cyclone",
+      "pubDate": "Sat, 26 Dec 2026 04:12:09 GMT"
+    },
+    {
       "title": "Iran designates Australian Navy as terrorist organisation in political retaliation",
       "link": "https://www.theguardian.com/australia-news/2026/dec/26/iran-designates-australian-navy-as-terrorist-organisation-in-political-retaliation-ntwnfb",
       "pubDate": "Sat, 26 Dec 2026 02:14:08 GMT"
@@ -3239,25 +3235,20 @@
       "title": "Even on Christmas Day, the wheels of justice turn as people make their bid for freedom in online courtrooms",
       "link": "https://www.theguardian.com/australia-news/2026/dec/25/christmas-day-wheels-of-justice-in-cyberspace-as-prisoners-make-bid-for-freedom-ntwnfb",
       "pubDate": "Fri, 25 Dec 2026 05:24:13 GMT"
-    },
-    {
-      "title": "‘People should stay well away’: strong winds, dangerous surf and high tides usher in a wet Christmas for south-east Australia",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/25/christmas-day-warnings-issued-to-avoid-dangerous-surf-on-nsw-beaches-amid-windy-wet-weather",
-      "pubDate": "Fri, 25 Dec 2026 04:15:30 GMT"
     }
   ],
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-26T04:06:55.255860+00:00"
+      "updated": "2026-12-26T04:51:26.231501+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-26T04:06:55.822220+00:00"
+      "updated": "2026-12-26T04:51:26.822060+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-26T04:06:56.014783+00:00"
+      "updated": "2026-12-26T04:51:26.944406+00:00"
     }
   }
 }
