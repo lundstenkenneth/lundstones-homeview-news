@@ -2,29 +2,6 @@
   "police": {
     "messageThreads": [
       {
-        "id": "264kpz",
-        "district": "Trøndelag Politidistrikt",
-        "districtId": 209,
-        "category": "Trafikk",
-        "municipality": "Trondheim",
-        "area": "Tiller",
-        "createdOn": "2026-12-26T04:39:55.9004556+00:00",
-        "updatedOn": "2026-12-26T04:39:55.9004556+00:00",
-        "lastMessageOn": "2026-12-26T04:39:55.9002618+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "264kpz-0",
-            "text": "En politipatrulje stanset kl. 0533 en bil hvor fører ikke innehar gyldig førerkort. En mann i 20 årene anmeldes for forholdet.",
-            "createdOn": "2026-12-26T04:39:55.9002618+00:00",
-            "updatedOn": "2026-12-26T04:39:55.9453493+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
         "id": "26tgqb",
         "district": "Øst Politidistrikt",
         "districtId": 202,
@@ -48,58 +25,45 @@
         ]
       },
       {
-        "id": "26pkb3",
-        "district": "Møre og Romsdal Politidistrikt",
-        "districtId": 208,
-        "category": "Brann",
-        "municipality": "Hustadvika",
-        "area": "Elnesvågen",
-        "createdOn": "2026-12-25T21:35:53.4364892+00:00",
-        "updatedOn": "2026-12-26T02:07:53.3421627+00:00",
-        "lastMessageOn": "2026-12-26T02:07:53.3421627+00:00",
-        "isActive": true,
+        "id": "26jnpj",
+        "district": "Agder Politidistrikt",
+        "districtId": 205,
+        "category": "Andre hendelser",
+        "municipality": "Agder politidistrikt",
+        "area": "",
+        "createdOn": "2026-12-26T04:54:58.0769892+00:00",
+        "updatedOn": "2026-12-26T04:55:16.7720472+00:00",
+        "lastMessageOn": "2026-12-26T04:54:58.0761127+00:00",
+        "isActive": false,
         "messages": [
           {
-            "id": "26pkb3-0",
-            "text": "Melding om brann i bolig. Nødetatene rykker ut. Oppdateres.",
-            "createdOn": "2026-12-25T21:35:53.4362842+00:00",
-            "updatedOn": "2026-12-25T21:35:53.5208392+00:00",
+            "id": "26jnpj-0",
+            "text": "Vi er i ferd med å legge bak oss en rolig natt for politiet i Agder. Det har ikke blitt meldt om noen alvorlige hendelser. Noen få, mindre ordensforstyrrelser i forbindelse med uteliv. Totalt er det bortvist 4 personer fra bysentrum i Arendal, Flekkefjord og Kristiansand. Ingen personer er innbrakt.\n\nPå Vikeland i Vennesla ble det kl. 0205 meldt om uvettig bruk av fyrverkeri, men patruljen vi hadde på stedet kom ikke i kontakt med personer som kunne knyttes til dette.",
+            "createdOn": "2026-12-26T04:54:58.0761127+00:00",
+            "updatedOn": "2026-12-26T04:54:58.121854+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
-          },
+          }
+        ]
+      },
+      {
+        "id": "264kpz",
+        "district": "Trøndelag Politidistrikt",
+        "districtId": 209,
+        "category": "Trafikk",
+        "municipality": "Trondheim",
+        "area": "Tiller",
+        "createdOn": "2026-12-26T04:39:55.9004556+00:00",
+        "updatedOn": "2026-12-26T05:25:17.9323453+00:00",
+        "lastMessageOn": "2026-12-26T04:39:55.9002618+00:00",
+        "isActive": false,
+        "messages": [
           {
-            "id": "26pkb3-3",
-            "text": "Brann i en enhet i en fleremannsbolig.",
-            "createdOn": "2026-12-25T22:09:29.288588+00:00",
-            "updatedOn": "2026-12-25T22:09:29.288588+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26pkb3-4",
-            "text": "Brannen er slukket og det pågår utlufting. Boenhetene rundt er evakuert.",
-            "createdOn": "2026-12-25T22:10:52.751507+00:00",
-            "updatedOn": "2026-12-25T22:10:52.751507+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26pkb3-6",
-            "text": "Enheten det er brent i og enheten over er ubeboelig. De andre enhetene blir beboelig ila kort tid.",
-            "createdOn": "2026-12-25T22:56:48.461256+00:00",
-            "updatedOn": "2026-12-25T22:56:48.461256+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26pkb3-7",
-            "text": "En person ble funnet omkommet i boligen. Det opprettes sak.",
-            "createdOn": "2026-12-26T02:07:53.3421627+00:00",
-            "updatedOn": "2026-12-26T02:07:53.3421627+00:00",
+            "id": "264kpz-0",
+            "text": "En politipatrulje stanset kl. 0533 en bil hvor fører ikke innehar gyldig førerkort. En mann i 20 årene anmeldes for forholdet.",
+            "createdOn": "2026-12-26T04:39:55.9002618+00:00",
+            "updatedOn": "2026-12-26T04:39:55.9453493+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -947,6 +911,65 @@
             "text": "Person bortvist fra sentrum etter forutgående mindre voldshendelse. Fornærmede oppsøker selv legevakten etter slag mot ansiktet.",
             "createdOn": "2026-12-26T02:08:50.432456+00:00",
             "updatedOn": "2026-12-26T02:08:50.4877876+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26pkb3",
+        "district": "Møre og Romsdal Politidistrikt",
+        "districtId": 208,
+        "category": "Brann",
+        "municipality": "Hustadvika",
+        "area": "Elnesvågen",
+        "createdOn": "2026-12-25T21:35:53.4364892+00:00",
+        "updatedOn": "2026-12-26T05:02:10.2889447+00:00",
+        "lastMessageOn": "2026-12-26T02:07:53.3421627+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26pkb3-0",
+            "text": "Melding om brann i bolig. Nødetatene rykker ut. Oppdateres.",
+            "createdOn": "2026-12-25T21:35:53.4362842+00:00",
+            "updatedOn": "2026-12-25T21:35:53.5208392+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26pkb3-3",
+            "text": "Brann i en enhet i en fleremannsbolig.",
+            "createdOn": "2026-12-25T22:09:29.288588+00:00",
+            "updatedOn": "2026-12-25T22:09:29.288588+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26pkb3-4",
+            "text": "Brannen er slukket og det pågår utlufting. Boenhetene rundt er evakuert.",
+            "createdOn": "2026-12-25T22:10:52.751507+00:00",
+            "updatedOn": "2026-12-25T22:10:52.751507+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26pkb3-6",
+            "text": "Enheten det er brent i og enheten over er ubeboelig. De andre enhetene blir beboelig ila kort tid.",
+            "createdOn": "2026-12-25T22:56:48.461256+00:00",
+            "updatedOn": "2026-12-25T22:56:48.461256+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26pkb3-7",
+            "text": "En person ble funnet omkommet i boligen. Det opprettes sak.",
+            "createdOn": "2026-12-26T02:07:53.3421627+00:00",
+            "updatedOn": "2026-12-26T02:07:53.3421627+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -2997,43 +3020,16 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "26brpx",
-        "district": "Oslo Politidistrikt",
-        "districtId": 201,
-        "category": "Tyveri",
-        "municipality": "Asker",
-        "area": "Røyken",
-        "createdOn": "2026-12-25T09:34:34.583471+00:00",
-        "updatedOn": "2026-12-25T10:09:43.7384933+00:00",
-        "lastMessageOn": "2026-12-25T10:09:37.1239569+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26brpx-0",
-            "text": "En person ringte inn og meldte at en mann hadde tatt seg inn på eiendommen hans og gått inn i et skur. Kort etter kom mannen kjørende ut av skuret på melders traktor. Politipatrulje var rett i nærheten og fikk kontroll på mannen som da hadde gått ut av traktoren igjen. Det hele foregikk uten dramatikk og melder har fått igjen traktoren sin.",
-            "createdOn": "2026-12-25T09:34:34.5832184+00:00",
-            "updatedOn": "2026-12-25T09:34:34.6275163+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26brpx-1",
-            "text": "Mistenkte hadde vært på besøk i området og skulle sykle hjem. Siden det regner var han blitt våt og kald og satte seg i melder sin traktor for å varme seg. Han var ærlig og sa han vurderte å kjøre traktoren helt hjem for å holde varmen, men valgte å ikke gjøre dette. Politiet oppretter sak og mistenkte er sendt hjemover.",
-            "createdOn": "2026-12-25T10:09:37.1239569+00:00",
-            "updatedOn": "2026-12-25T10:09:37.1239569+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
+    {
+      "title": "Nannestad: Mann alvorlig skadet etter knivstikking på bensinstasjon",
+      "link": "https://www.vg.no/nyheter/i/nLwx1o/person-knivstukket-flere-ganger-paa-maura?utm_medium=rss",
+      "pubDate": "Sat, 26 Dec 2026 04:53:26 GMT"
+    },
     {
       "title": "Én omkom i boligbrann i Møre og Romsdal",
       "link": "https://www.vg.no/nyheter/i/KLpmMG/en-person-bekreftet-omkommet-i-boligbrann-i-moere-og-romsdal?utm_medium=rss",
@@ -3050,7 +3046,7 @@
       "pubDate": "Sat, 26 Dec 2026 00:23:50 GMT"
     },
     {
-      "title": "Våpenhvilen er over – nytt angrep mot Kyiv",
+      "title": "Våpenhvilen over – Kyiv angrepet",
       "link": "https://www.vg.no/nyheter/i/8PB862/vaapenhvilen-er-over-nytt-angrep-mot-kyiv?utm_medium=rss",
       "pubDate": "Fri, 25 Dec 2026 22:41:34 GMT"
     },
@@ -3128,11 +3124,6 @@
       "title": "Kjemper for sine drepte barns leker: – Politiet bør rydde opp",
       "link": "https://www.vg.no/nyheter/i/qOA59L/kjemper-for-sine-drepte-barns-leker-politiet-boer-rydde-opp?utm_medium=rss",
       "pubDate": "Fri, 25 Dec 2026 15:30:09 GMT"
-    },
-    {
-      "title": "Tour de Ski 2026/27: Program og sendeskjema",
-      "link": "https://www.vg.no/sport/i/3B6Qp0/tour-de-ski-2026-2027-program?utm_medium=rss",
-      "pubDate": "Fri, 25 Dec 2026 15:30:00 GMT"
     }
   ],
   "guardian": [
@@ -3240,15 +3231,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-26T04:51:26.231501+00:00"
+      "updated": "2026-12-26T05:29:01.701340+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-26T04:51:26.822060+00:00"
+      "updated": "2026-12-26T05:29:02.270840+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-26T04:51:26.944406+00:00"
+      "updated": "2026-12-26T05:29:02.328960+00:00"
     }
   }
 }
