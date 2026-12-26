@@ -9,8 +9,8 @@
         "municipality": "Arendal",
         "area": "Hansnes",
         "createdOn": "2026-12-26T08:07:04.2914365+00:00",
-        "updatedOn": "2026-12-26T08:07:04.2914365+00:00",
-        "lastMessageOn": "2026-12-26T08:07:04.2912293+00:00",
+        "updatedOn": "2026-12-26T08:50:31.3358437+00:00",
+        "lastMessageOn": "2026-12-26T08:50:31.3358437+00:00",
         "isActive": true,
         "messages": [
           {
@@ -21,6 +21,33 @@
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Edited"
+          },
+          {
+            "id": "26p8m4-2",
+            "text": "Politi og brannvesen er fremme på stedet. Boligen beskrives som overtent, brannvesenet jobber på stedet med slukking. Politiet har evakuert personer fra en nærliggende bolig. ",
+            "createdOn": "2026-12-26T08:19:46.4042775+00:00",
+            "updatedOn": "2026-12-26T08:20:39.0533995+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Edited"
+          },
+          {
+            "id": "26p8m4-3",
+            "text": "Brannvesenet har slått ned brannen og har delvis kontroll. Det skal ikke være fare for spredning til nærliggende bygg.",
+            "createdOn": "2026-12-26T08:47:28.1300849+00:00",
+            "updatedOn": "2026-12-26T08:47:28.1300849+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26p8m4-4",
+            "text": "Alle personer med tilknytning til boligen som brenner er gjort rede for. Politiet har ingen informasjon om at det skal ha vært andre personer inne i boligen.",
+            "createdOn": "2026-12-26T08:50:31.3358437+00:00",
+            "updatedOn": "2026-12-26T08:50:31.3358437+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
           }
         ]
       },
@@ -2954,6 +2981,11 @@
   },
   "vg": [
     {
+      "title": "Den første julen uten Nikoline (17)",
+      "link": "https://www.vg.no/nyheter/i/GPag44/den-foerste-julen-uten-nikoline-17?utm_medium=rss",
+      "pubDate": "Sat, 26 Dec 2026 07:33:05 GMT"
+    },
+    {
       "title": "Mann på el-sparkesykkel forsøkte å kjøre fra politiet",
       "link": "https://www.vg.no/nyheter/i/dJm1JA/mann-paa-el-sparkesykkel-forsoekte-aa-kjoere-fra-politiet?utm_medium=rss",
       "pubDate": "Sat, 26 Dec 2026 06:11:10 GMT"
@@ -3047,11 +3079,6 @@
       "title": "Tallknusere: Viking-kapteinen skaper mest i Europa",
       "link": "https://www.vg.no/sport/i/aGWE6E/tallknusere-viking-kapteinen-skaper-mest-i-europa?utm_medium=rss",
       "pubDate": "Fri, 25 Dec 2026 17:11:22 GMT"
-    },
-    {
-      "title": "Eirik Jensen: - Det er ting som ikke er kommet frem",
-      "link": "https://www.vg.no/nyheter/i/z0rjmv/eirik-jensen-om-straffesaken-ting-har-ikke-kommet-fram?utm_medium=rss",
-      "pubDate": "Fri, 25 Dec 2026 17:07:53 GMT"
     }
   ],
   "guardian": [
@@ -3159,16 +3186,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-26T08:17:38.777600+00:00"
+      "updated": "2026-12-26T08:59:43.492375+00:00"
     },
     "vg": {
-      "ok": false,
-      "error": "HTTP Error 429: Too Many Requests",
-      "updated": "2026-12-26T07:25:13.948407+00:00"
+      "ok": true,
+      "updated": "2026-12-26T08:59:43.989944+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-26T08:17:39.005722+00:00"
+      "updated": "2026-12-26T08:59:44.098968+00:00"
     }
   }
 }
