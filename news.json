@@ -2,6 +2,52 @@
   "police": {
     "messageThreads": [
       {
+        "id": "268w94",
+        "district": "Møre og Romsdal Politidistrikt",
+        "districtId": 208,
+        "category": "Ro og orden",
+        "municipality": "Molde",
+        "area": "",
+        "createdOn": "2026-12-26T17:48:37.1001592+00:00",
+        "updatedOn": "2026-12-26T17:48:37.1001592+00:00",
+        "lastMessageOn": "2026-12-26T17:48:37.0996941+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "268w94-0",
+            "text": "Beruset og utagerende kvinne kjøres til arresten. Hun har vært innom flere utested og vært utagerende. Kvinnen truet med å utøve vold.",
+            "createdOn": "2026-12-26T17:48:37.0996941+00:00",
+            "updatedOn": "2026-12-26T17:48:37.1962509+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26zs9k",
+        "district": "Øst Politidistrikt",
+        "districtId": 202,
+        "category": "Trafikk",
+        "municipality": "Nesodden",
+        "area": "Nesoddtangen",
+        "createdOn": "2026-12-26T17:48:16.9507707+00:00",
+        "updatedOn": "2026-12-26T17:48:16.9507707+00:00",
+        "lastMessageOn": "2026-12-26T17:48:16.9505732+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26zs9k-0",
+            "text": "Politiet har mottatt melding om vinglete kjøring på en bil på Nesodden. Bilen har krasjet inn i en rundkjøring og kjører rundt på punkterte dekk. Nødetatene er på vei til stedet.",
+            "createdOn": "2026-12-26T17:48:16.9505732+00:00",
+            "updatedOn": "2026-12-26T17:48:16.9954382+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "2638ck",
         "district": "Trøndelag Politidistrikt",
         "districtId": 209,
@@ -161,56 +207,6 @@
         ]
       },
       {
-        "id": "269rdk",
-        "district": "Vest Politidistrikt",
-        "districtId": 207,
-        "category": "Trafikk",
-        "municipality": "Vaksdal",
-        "area": "Stanghelle",
-        "createdOn": "2026-12-26T14:24:17.4750196+00:00",
-        "updatedOn": "2026-12-26T16:14:50.9151218+00:00",
-        "lastMessageOn": "2026-12-26T16:14:50.9151218+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "269rdk-0",
-            "text": "Vi rykker ut til trafikkulykke på E16 ved Fossmark. To biler involvert, alle involverte er ute av kjøretøyene og våkne. Trafikken står i begge retninger.",
-            "createdOn": "2026-12-26T14:24:17.474816+00:00",
-            "updatedOn": "2026-12-26T14:24:17.5189237+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "269rdk-1",
-            "text": "Gjøres forsøk på å rydde bilene av veien for å slippe opp trafikken.",
-            "createdOn": "2026-12-26T14:40:30.8641737+00:00",
-            "updatedOn": "2026-12-26T14:40:30.8641737+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "269rdk-2",
-            "text": "Manuell dirigering på stedet. Tre biler som er involvert. Alle har behov for berging.",
-            "createdOn": "2026-12-26T15:34:06.0917059+00:00",
-            "updatedOn": "2026-12-26T15:34:06.0917059+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "269rdk-3",
-            "text": "Lange køer som følge av ulykken. Veien er nå åpnet for fri ferdsel.",
-            "createdOn": "2026-12-26T16:14:50.9151218+00:00",
-            "updatedOn": "2026-12-26T16:14:50.9151218+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
         "id": "266kbc",
         "district": "Troms Politidistrikt",
         "districtId": 211,
@@ -268,29 +264,6 @@
             "text": "Ambulanse kjører til legevakta med fører, brannvesenet har kommet frem og har startet dirigering på stedet. Bilen ligger på siden utenfor vegen. Bilberging er på vei.  Ut fra spor har fører kommet og kjørt ut i en sving.",
             "createdOn": "2026-12-26T15:03:08.4693715+00:00",
             "updatedOn": "2026-12-26T15:03:08.4693715+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26ndqr",
-        "district": "Innlandet Politidistrikt",
-        "districtId": 203,
-        "category": "Trafikk",
-        "municipality": "Lillehammer",
-        "area": "",
-        "createdOn": "2026-12-26T14:19:23.7051758+00:00",
-        "updatedOn": "2026-12-26T14:19:23.7051758+00:00",
-        "lastMessageOn": "2026-12-26T14:19:23.7049789+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26ndqr-0",
-            "text": "Kl 1320, meldt om personbil som vinglet nordover E6 mellom Mjøsbrua og Lillehammer, bilen stanset, fører, mann i 60 årene, mistenkt for ruspåvirket kjøring, blodprøve sikret, førerkortet beslaglagt.",
-            "createdOn": "2026-12-26T14:19:23.7049789+00:00",
-            "updatedOn": "2026-12-26T14:19:23.7961091+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -364,6 +337,65 @@
             "text": "De to involverte, en mann og en kvinne i 20-årene kjøres til Namsos sykehus for undersøkelser. Bilberger er rekvirert. Bilen ligger i grøfta 10 meter utenfor vegbanen. Politiet oppretter sak. Vegen er fortsatt stengt.",
             "createdOn": "2026-12-26T13:18:45.4473942+00:00",
             "updatedOn": "2026-12-26T13:18:45.4473942+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "269rdk",
+        "district": "Vest Politidistrikt",
+        "districtId": 207,
+        "category": "Trafikk",
+        "municipality": "Vaksdal",
+        "area": "Stanghelle",
+        "createdOn": "2026-12-26T14:24:17.4750196+00:00",
+        "updatedOn": "2026-12-26T17:25:28.7322087+00:00",
+        "lastMessageOn": "2026-12-26T17:25:24.9342644+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "269rdk-0",
+            "text": "Vi rykker ut til trafikkulykke på E16 ved Fossmark. To biler involvert, alle involverte er ute av kjøretøyene og våkne. Trafikken står i begge retninger.",
+            "createdOn": "2026-12-26T14:24:17.474816+00:00",
+            "updatedOn": "2026-12-26T14:24:17.5189237+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "269rdk-1",
+            "text": "Gjøres forsøk på å rydde bilene av veien for å slippe opp trafikken.",
+            "createdOn": "2026-12-26T14:40:30.8641737+00:00",
+            "updatedOn": "2026-12-26T14:40:30.8641737+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "269rdk-2",
+            "text": "Manuell dirigering på stedet. Tre biler som er involvert. Alle har behov for berging.",
+            "createdOn": "2026-12-26T15:34:06.0917059+00:00",
+            "updatedOn": "2026-12-26T15:34:06.0917059+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "269rdk-3",
+            "text": "Lange køer som følge av ulykken. Veien er nå åpnet for fri ferdsel.",
+            "createdOn": "2026-12-26T16:14:50.9151218+00:00",
+            "updatedOn": "2026-12-26T16:14:50.9151218+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "269rdk-4",
+            "text": "Vi oppretter sak og har tatt beslag i førerkortet til fører av den ene bilen, en mann i 80-årene. Han ble fraktet med ambulanse til Voss legevakt for nærmere helsesjekk.",
+            "createdOn": "2026-12-26T17:25:24.9342644+00:00",
+            "updatedOn": "2026-12-26T17:25:24.9342644+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -533,6 +565,29 @@
             "text": "Redgo er på vei.",
             "createdOn": "2026-12-26T14:22:26.6165743+00:00",
             "updatedOn": "2026-12-26T14:22:26.6165743+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26ndqr",
+        "district": "Innlandet Politidistrikt",
+        "districtId": 203,
+        "category": "Trafikk",
+        "municipality": "Lillehammer",
+        "area": "",
+        "createdOn": "2026-12-26T14:19:23.7051758+00:00",
+        "updatedOn": "2026-12-26T17:48:45.9912076+00:00",
+        "lastMessageOn": "2026-12-26T14:19:23.7049789+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26ndqr-0",
+            "text": "Kl 1320, meldt om personbil som vinglet nordover E6 mellom Mjøsbrua og Lillehammer, bilen stanset, fører, mann i 60 årene, mistenkt for ruspåvirket kjøring, blodprøve sikret, førerkortet beslaglagt.",
+            "createdOn": "2026-12-26T14:19:23.7049789+00:00",
+            "updatedOn": "2026-12-26T14:19:23.7961091+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -3064,93 +3119,16 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "26rw9x",
-        "district": "Øst Politidistrikt",
-        "districtId": 202,
-        "category": "Ulykke",
-        "municipality": "Nannestad",
-        "area": "Fv120",
-        "createdOn": "2026-12-25T22:01:40.6839943+00:00",
-        "updatedOn": "2026-12-25T23:18:03.8567848+00:00",
-        "lastMessageOn": "2026-12-25T23:18:01.2437927+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26rw9x-0",
-            "text": "Nødetatene på vei til mindre trafikkulykke på FV120. Bil som skal ha kjørt av veien. Det skal være svært glatt på stedet.",
-            "createdOn": "2026-12-25T22:01:40.6837875+00:00",
-            "updatedOn": "2026-12-25T22:01:40.7349441+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26rw9x-3",
-            "text": "Nødetatene er ferdig på stedet. Bergingsbilen vil jobbe på stedet en halvtime til.",
-            "createdOn": "2026-12-25T23:18:01.2437927+00:00",
-            "updatedOn": "2026-12-25T23:18:01.2437927+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26g183",
-        "district": "Sør-Vest Politidistrikt",
-        "districtId": 206,
-        "category": "Voldshendelse",
-        "municipality": "Eigersund",
-        "area": "Sentrum",
-        "createdOn": "2026-12-25T22:26:36.6545247+00:00",
-        "updatedOn": "2026-12-25T23:08:25.087901+00:00",
-        "lastMessageOn": "2026-12-25T23:08:19.9344282+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26g183-0",
-            "text": "KL 2322. Politiet er ved et utested etter melding om at en vekter var slått ned av en gjest. Mistenkte hadde forlatt stedet.",
-            "createdOn": "2026-12-25T22:26:36.6543285+00:00",
-            "updatedOn": "2026-12-25T22:26:36.7041814+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26g183-1",
-            "text": "Politiet søker etter mistenkte i sentrum.",
-            "createdOn": "2026-12-25T22:33:41.9795792+00:00",
-            "updatedOn": "2026-12-25T22:33:41.9795792+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26g183-2",
-            "text": "Kl 2345. Hendelsen fremstår ikke så alvorlig som først antatt. Vekteren har ingen synlige skader og han er usikker på om han vil anmelde forholdet. Politiet lokaliserte mistenkte, mann i 20 årene. Han blir bortvist fra Egersund sentrum i 12 timer og anmeldt for ordensforstyrrelse på offentlig sted.",
-            "createdOn": "2026-12-25T22:52:08.8588396+00:00",
-            "updatedOn": "2026-12-25T22:52:08.8588396+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26g183-3",
-            "text": "Politiet oppretter og sak på voldshendelsen, de har avsluttet på stedet.",
-            "createdOn": "2026-12-25T23:08:19.9344282+00:00",
-            "updatedOn": "2026-12-25T23:08:19.9344282+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
+    {
+      "title": "Missilekspert: Kan ha vært bevisst",
+      "link": "https://www.vg.no/nyheter/i/dJm1yq/missil-skutt-ned-i-finland-ekspertene-uenige?utm_medium=rss",
+      "pubDate": "Sat, 26 Dec 2026 17:41:44 GMT"
+    },
     {
       "title": "Tottenham med etterlengtet seier – Berges Fulham med stortap",
       "link": "https://www.vg.no/sport/i/g30no1/tottenham-med-etterlengtet-seier-slo-formsvakt-bournemouth?utm_medium=rss",
@@ -3160,11 +3138,6 @@
       "title": "Derfor kan verden gå tom for røkelse",
       "link": "https://www.vg.no/nyheter/i/1v79aQ/derfor-kan-verden-gaa-tom-for-roekelse?utm_medium=rss",
       "pubDate": "Sat, 26 Dec 2026 16:52:11 GMT"
-    },
-    {
-      "title": "Finland krever svar etter russisk missil",
-      "link": "https://www.vg.no/nyheter/i/nLwxzm/finland-krever-svar-etter-russisk-raketthendelse?utm_medium=rss",
-      "pubDate": "Sat, 26 Dec 2026 16:18:47 GMT"
     },
     {
       "title": "Simon Jeppsson forlater Kolstad – vender hjem",
@@ -3357,15 +3330,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-26T17:16:54.280214+00:00"
+      "updated": "2026-12-26T17:51:14.028289+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-26T17:16:54.750103+00:00"
+      "updated": "2026-12-26T17:51:14.470845+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-26T17:16:54.866652+00:00"
+      "updated": "2026-12-26T17:51:14.505553+00:00"
     }
   }
 }
