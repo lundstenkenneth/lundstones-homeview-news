@@ -2,6 +2,125 @@
   "police": {
     "messageThreads": [
       {
+        "id": "26cmhm",
+        "district": "Agder Politidistrikt",
+        "districtId": 205,
+        "category": "Trafikk",
+        "municipality": "Lyngdal",
+        "area": "Farsundveien",
+        "createdOn": "2026-12-26T11:35:58.113588+00:00",
+        "updatedOn": "2026-12-26T11:35:58.113588+00:00",
+        "lastMessageOn": "2026-12-26T11:35:58.113364+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26cmhm-0",
+            "text": "Nødetatene er på vei til Farsundveien etter melding om trafikkulykke. Enslig MC ut av vei. En person involvert. Ukjent skadeomfang.",
+            "createdOn": "2026-12-26T11:35:58.113364+00:00",
+            "updatedOn": "2026-12-26T11:35:58.518278+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26jjbj",
+        "district": "Sør-Øst Politidistrikt",
+        "districtId": 204,
+        "category": "Trafikk",
+        "municipality": "Gol",
+        "area": "Valdresvegen 2015",
+        "createdOn": "2026-12-26T11:23:07.2135908+00:00",
+        "updatedOn": "2026-12-26T11:32:46.1173795+00:00",
+        "lastMessageOn": "2026-12-26T11:32:46.1173795+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26jjbj-0",
+            "text": "Klokken 1219:\n\nNødetatene rykker ut etter melding om trafikkulykke på stedet.\n\nDet er en brøytebil som har sklidd av veien og ligger på siden ned i grøfta.\n\nIkke meldt om alvorlig personskade.\n\nDet er meldt om særdeles glatt veibane, brøytebilen som har sklidd av veien var ute for å salte veibanen.\n\nVeitrafikksentralen er varslet.\n\nOppdateres.",
+            "createdOn": "2026-12-26T11:23:07.2131317+00:00",
+            "updatedOn": "2026-12-26T11:23:07.2627928+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26jjbj-1",
+            "text": "Politiet ønsker å minne bilister på at det er utfordrende kjøreforhold i fjellet både i Buskerud og Telemark nå i dag på 2. juledag.\n\nPolitiet har mottatt flere telefoner om biler som har sklidd av veien og sist gikk en brøytebil som var på veien for å strø som har sklidd av veien på Golsfjellet.\n\nPolitiet oppfordrer bilister om kjøre forsiktig og ta hensyn til utfordrende kjøreforhold.",
+            "createdOn": "2026-12-26T11:29:28.0111449+00:00",
+            "updatedOn": "2026-12-26T11:29:28.0111449+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26jjbj-2",
+            "text": "Klokken 1230:\n\nI forbindelse med trafikkulykken hvor brøytebil har kjørt av veien er det trafikale utfordringer og begrenset fremkommelighet.\n\nOppdateres.",
+            "createdOn": "2026-12-26T11:32:46.1173795+00:00",
+            "updatedOn": "2026-12-26T11:32:46.1173795+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26ndjr",
+        "district": "Troms Politidistrikt",
+        "districtId": 211,
+        "category": "Trafikk",
+        "municipality": "Tromsø",
+        "area": "Snarbyeidet",
+        "createdOn": "2026-12-26T11:15:16.3500175+00:00",
+        "updatedOn": "2026-12-26T11:24:02.8728417+00:00",
+        "lastMessageOn": "2026-12-26T11:24:02.8728417+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26ndjr-0",
+            "text": "En bil skal ha kjørt ut av veien på FV 864 ved Snarbyeidet. Det skal være to personer i bilen og en av disse skal ha smerter i en hånd. Meldingen kom inn via en automatisk Ecall og vi har ikke flere opplysninger pr. nå. Vi er på vei til stedet.",
+            "createdOn": "2026-12-26T11:15:16.3498134+00:00",
+            "updatedOn": "2026-12-26T11:15:16.4591328+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26ndjr-1",
+            "text": "Bilen står helt ute av vegen. De to som var i bilen har kommet seg ut. De vil få tilsyn av ambulansepersonell på stedet.",
+            "createdOn": "2026-12-26T11:24:02.8728417+00:00",
+            "updatedOn": "2026-12-26T11:24:02.8728417+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "2689j4",
+        "district": "Vest Politidistrikt",
+        "districtId": 207,
+        "category": "Ulykke",
+        "municipality": "Øygarden",
+        "area": "Sture",
+        "createdOn": "2026-12-26T11:10:24.0590688+00:00",
+        "updatedOn": "2026-12-26T11:10:24.0590688+00:00",
+        "lastMessageOn": "2026-12-26T11:10:24.0588382+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "2689j4-0",
+            "text": "Nødetater rykker ut til mulig arbeidsulykke.",
+            "createdOn": "2026-12-26T11:10:24.0588382+00:00",
+            "updatedOn": "2026-12-26T11:10:24.1109621+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "26k2kz",
         "district": "Trøndelag Politidistrikt",
         "districtId": 209,
@@ -2856,116 +2975,6 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "2680g3",
-        "district": "Sør-Øst Politidistrikt",
-        "districtId": 204,
-        "category": "Ro og orden",
-        "municipality": "Sandefjord",
-        "area": "Byparken",
-        "createdOn": "2026-12-25T18:05:31.8786838+00:00",
-        "updatedOn": "2026-12-25T18:24:37.5493093+00:00",
-        "lastMessageOn": "2026-12-25T18:24:32.9993632+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "2680g3-0",
-            "text": "18:10 Politiet er på stedet etter melding om krangel og håndgemeng mellom en som plukket søppel og noen ungdommer. Patruljen prater med de involverte og undersøker hendelsesforløpet.",
-            "createdOn": "2026-12-25T18:05:31.8784896+00:00",
-            "updatedOn": "2026-12-25T18:05:31.9734678+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "2680g3-1",
-            "text": "Patruljen har meglet mellom partene og varslet foreldre til en av de involverte guttene. Det blir foreløpig ikke opprettet noen politisak.",
-            "createdOn": "2026-12-25T18:24:32.9993632+00:00",
-            "updatedOn": "2026-12-25T18:24:32.9993632+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26m3gq",
-        "district": "Øst Politidistrikt",
-        "districtId": 202,
-        "category": "Innbrudd",
-        "municipality": "Fredrikstad",
-        "area": "Agatveien",
-        "createdOn": "2026-12-25T18:16:57.0654724+00:00",
-        "updatedOn": "2026-12-25T19:58:34.3206774+00:00",
-        "lastMessageOn": "2026-12-25T18:16:57.0652617+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26m3gq-0",
-            "text": "Boligeier vært bortreist siden formiddag 23.12. Oppdaget ved hjemkomst i ettermiddag at det hadde vært innbrudd i boligen. Kjøkkenvindu er brutt opp. Er stjålet mye sølvtøy. Patrulje har undersøkt åstedet.",
-            "createdOn": "2026-12-25T18:16:57.0652617+00:00",
-            "updatedOn": "2026-12-25T18:16:57.1107557+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26ghj2",
-        "district": "Oslo Politidistrikt",
-        "districtId": 201,
-        "category": "Brann",
-        "municipality": "Oslo",
-        "area": "",
-        "createdOn": "2026-12-25T17:13:07.7332071+00:00",
-        "updatedOn": "2026-12-25T17:55:34.8136946+00:00",
-        "lastMessageOn": "2026-12-25T17:55:33.7653131+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26ghj2-0",
-            "text": "Nødetatene er i Tuengen allè etter melding om brann i en enebolig. Brannen skal være slukket,  men det er en del røyk på stedet. Ikke meldt om personskader.",
-            "createdOn": "2026-12-25T17:13:07.7330057+00:00",
-            "updatedOn": "2026-12-25T17:13:07.7810691+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26ghj2-1",
-            "text": "Formentlig elektrisk årsak. Kun vært røykutvikling. Nødetatene har forlatt stedet.",
-            "createdOn": "2026-12-25T17:55:33.7653131+00:00",
-            "updatedOn": "2026-12-25T17:55:33.7653131+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26kthx",
-        "district": "Øst Politidistrikt",
-        "districtId": 202,
-        "category": "Andre hendelser",
-        "municipality": "Ullensaker",
-        "area": "Oslo Lufthavn Gardermoen",
-        "createdOn": "2026-12-25T17:51:49.6841684+00:00",
-        "updatedOn": "2026-12-25T17:51:52.3781135+00:00",
-        "lastMessageOn": "2026-12-25T17:51:49.6839742+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26kthx-0",
-            "text": "Politiet har hatt ruskontroller på OSL. Totalt 18 mannskaper (bakkemannskap, piloter og kabinpersonell) er kontrollert og alt var ok.",
-            "createdOn": "2026-12-25T17:51:49.6839742+00:00",
-            "updatedOn": "2026-12-25T17:51:49.7329269+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
@@ -3099,6 +3108,11 @@
       "pubDate": "Tue, 22 Dec 2026 05:00:56 GMT"
     },
     {
+      "title": "Miami’s Cuban exiles pin hopes on Marco Rubio as speculation grows over 2028 run",
+      "link": "https://www.theguardian.com/us-news/2026/dec/26/miami-cuban-exiles-marco-rubio",
+      "pubDate": "Sat, 26 Dec 2026 11:00:21 GMT"
+    },
+    {
       "title": "‘My house blew into the mangrove’: rebuilding the lives torn apart by Hurricane Melissa",
       "link": "https://www.theguardian.com/society/2026/dec/26/hurricane-melissa-guardian-charity-appeal-caribbean",
       "pubDate": "Sat, 26 Dec 2026 08:00:17 GMT"
@@ -3117,11 +3131,6 @@
       "title": "26 Bolivian miners trapped by El Niño floods rescued after two days underground",
       "link": "https://www.theguardian.com/world/2026/dec/24/bolivian-miners-trapped-by-el-nino-floods-rescued-after-two-days-underground",
       "pubDate": "Thu, 24 Dec 2026 15:23:55 GMT"
-    },
-    {
-      "title": "Floods trap Bolivian miners and Paraguay declares disaster as El Niño bites",
-      "link": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods",
-      "pubDate": "Wed, 23 Dec 2026 22:46:32 GMT"
     },
     {
       "title": "China hopes boosting childcare will address looming demographic crisis",
@@ -3177,15 +3186,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-26T10:54:48.607632+00:00"
+      "updated": "2026-12-26T11:36:01.163342+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-26T10:54:49.011164+00:00"
+      "updated": "2026-12-26T11:36:01.545959+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-26T10:54:49.055183+00:00"
+      "updated": "2026-12-26T11:36:01.563500+00:00"
     }
   }
 }
