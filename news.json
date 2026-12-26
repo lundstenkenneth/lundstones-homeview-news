@@ -2,22 +2,45 @@
   "police": {
     "messageThreads": [
       {
-        "id": "26zb2k",
-        "district": "Trøndelag Politidistrikt",
-        "districtId": 209,
+        "id": "26f1sb",
+        "district": "Innlandet Politidistrikt",
+        "districtId": 203,
         "category": "Ro og orden",
-        "municipality": "Namsos",
+        "municipality": "Gjøvik",
         "area": "Sentrum",
-        "createdOn": "2026-12-26T22:49:48.7074979+00:00",
-        "updatedOn": "2026-12-26T22:49:48.7074979+00:00",
-        "lastMessageOn": "2026-12-26T22:49:48.7072981+00:00",
+        "createdOn": "2026-12-26T23:21:00.187572+00:00",
+        "updatedOn": "2026-12-26T23:21:00.187572+00:00",
+        "lastMessageOn": "2026-12-26T23:21:00.1873761+00:00",
         "isActive": true,
         "messages": [
           {
-            "id": "26zb2k-0",
-            "text": "Politiet har bortvist en mann i 20 årene fra Namsos etter at vi fikk melding om et slagsmål ved et utested. Det var to personer involvert i slagsmålet. Ingen skal være skadet.",
-            "createdOn": "2026-12-26T22:49:48.7072981+00:00",
-            "updatedOn": "2026-12-26T22:49:48.7552386+00:00",
+            "id": "26f1sb-0",
+            "text": "Ca kl 2340 fikk politiet flere meldinger om full slåsskamp ved et utested i Gjøvik sentrum. Vi har ikke full oversikt, men en vekter ble kjørt til legevakt for en sjekk. En person ble bortvist fra Gjøvik sentrum resten av helgen. Mulig vekter anmelder forholdet i ettertid.",
+            "createdOn": "2026-12-26T23:21:00.1873761+00:00",
+            "updatedOn": "2026-12-26T23:21:00.2871373+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "262057",
+        "district": "Møre og Romsdal Politidistrikt",
+        "districtId": 208,
+        "category": "Ro og orden",
+        "municipality": "Molde",
+        "area": "",
+        "createdOn": "2026-12-26T23:19:57.7623129+00:00",
+        "updatedOn": "2026-12-26T23:19:57.7623129+00:00",
+        "lastMessageOn": "2026-12-26T23:19:57.7621188+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "262057-0",
+            "text": "Patrulje rykket ut til en bolig etter melding om at festdeltakere nektet å forlate stedet etter oppfordring. Oppdateres.",
+            "createdOn": "2026-12-26T23:19:57.7621188+00:00",
+            "updatedOn": "2026-12-26T23:19:57.8107522+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -57,6 +80,84 @@
         ]
       },
       {
+        "id": "26t5cf",
+        "district": "Agder Politidistrikt",
+        "districtId": 205,
+        "category": "Tyveri",
+        "municipality": "Kristiansand",
+        "area": "Tollbodgata",
+        "createdOn": "2026-12-26T23:22:49.7176829+00:00",
+        "updatedOn": "2026-12-26T23:33:08.5269653+00:00",
+        "lastMessageOn": "2026-12-26T23:33:06.7425487+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26t5cf-0",
+            "text": "Vi er på stedet etter at en rutebuss har kjørt inn i et busskur. Ingen personskade.",
+            "createdOn": "2026-12-26T23:22:49.7174132+00:00",
+            "updatedOn": "2026-12-26T23:22:49.7669024+00:00",
+            "hasImage": true,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26t5cf-1",
+            "text": "Vi tar avhør av fører og oppretter sak.",
+            "createdOn": "2026-12-26T23:33:06.7425487+00:00",
+            "updatedOn": "2026-12-26T23:33:06.7425487+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "2648kc",
+        "district": "Øst Politidistrikt",
+        "districtId": 202,
+        "category": "Ro og orden",
+        "municipality": "Lillestrøm",
+        "area": "Sentrum",
+        "createdOn": "2026-12-26T23:30:18.3394907+00:00",
+        "updatedOn": "2026-12-26T23:30:19.9901082+00:00",
+        "lastMessageOn": "2026-12-26T23:30:18.3392853+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "2648kc-0",
+            "text": "Person bortvises fra sentrum etter å ha forstyrret ro og orden inne på utested.",
+            "createdOn": "2026-12-26T23:30:18.3392853+00:00",
+            "updatedOn": "2026-12-26T23:30:18.3853946+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26qw0k",
+        "district": "Troms Politidistrikt",
+        "districtId": 211,
+        "category": "Ro og orden",
+        "municipality": "Senja",
+        "area": "Finnfjordbotn",
+        "createdOn": "2026-12-26T23:17:51.6226588+00:00",
+        "updatedOn": "2026-12-26T23:18:17.8044749+00:00",
+        "lastMessageOn": "2026-12-26T23:17:51.622461+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26qw0k-0",
+            "text": "Mann i midten av 20-årene anmeldes for å ikke etterkomme pålegg gitt av politiet. Bakgrunnen for dette var at vedk. ble bortvist fra et arrangement etter å ha vært uromoment for stedets vektere. Vedk. kom tilbake til arrangementet etter at pålegget om å forlate var gitt.",
+            "createdOn": "2026-12-26T23:17:51.622461+00:00",
+            "updatedOn": "2026-12-26T23:17:51.6716467+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "26dm4c",
         "district": "Møre og Romsdal Politidistrikt",
         "districtId": 208,
@@ -64,9 +165,9 @@
         "municipality": "Surnadal",
         "area": "Surnadalsvegen",
         "createdOn": "2026-12-26T22:13:07.961539+00:00",
-        "updatedOn": "2026-12-26T22:19:19.3429502+00:00",
-        "lastMessageOn": "2026-12-26T22:19:19.3429502+00:00",
-        "isActive": true,
+        "updatedOn": "2026-12-26T23:15:21.5257837+00:00",
+        "lastMessageOn": "2026-12-26T23:14:59.5020315+00:00",
+        "isActive": false,
         "messages": [
           {
             "id": "26dm4c-0",
@@ -94,6 +195,116 @@
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
+          },
+          {
+            "id": "26dm4c-4",
+            "text": "Glatt på stedet. Personer sjekket av ambulanse - ikke meldt om personskade.",
+            "createdOn": "2026-12-26T23:14:28.545577+00:00",
+            "updatedOn": "2026-12-26T23:14:28.545577+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26dm4c-5",
+            "text": "Et kjøretøy var kjørbart og et måtte slepes fra stedet. Det opprettes sak på forholdet.",
+            "createdOn": "2026-12-26T23:14:59.5020315+00:00",
+            "updatedOn": "2026-12-26T23:14:59.5020315+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26cr00",
+        "district": "Øst Politidistrikt",
+        "districtId": 202,
+        "category": "Ro og orden",
+        "municipality": "Indre Østfold",
+        "area": "Askim",
+        "createdOn": "2026-12-26T23:12:32.3964271+00:00",
+        "updatedOn": "2026-12-26T23:12:34.9337741+00:00",
+        "lastMessageOn": "2026-12-26T23:12:32.3962274+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26cr00-0",
+            "text": "Person bortvises fra sentrum etter å ha forstyrret ro og orden inne på utested.",
+            "createdOn": "2026-12-26T23:12:32.3962274+00:00",
+            "updatedOn": "2026-12-26T23:12:32.4417286+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26n1cx",
+        "district": "Øst Politidistrikt",
+        "districtId": 202,
+        "category": "Ro og orden",
+        "municipality": "Moss",
+        "area": "Sentrum",
+        "createdOn": "2026-12-26T23:10:17.7145951+00:00",
+        "updatedOn": "2026-12-26T23:31:47.6634515+00:00",
+        "lastMessageOn": "2026-12-26T23:10:17.7143626+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26n1cx-0",
+            "text": "Person bortvises fra sentrum etter forstyrrelse av ro og orden inne på et utsted. I tillegg har personen slått til en vekter på stedet.",
+            "createdOn": "2026-12-26T23:10:17.7143626+00:00",
+            "updatedOn": "2026-12-26T23:10:17.7640208+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26nk1s",
+        "district": "Møre og Romsdal Politidistrikt",
+        "districtId": 208,
+        "category": "Ro og orden",
+        "municipality": "Kristiansund",
+        "area": "Sentrum",
+        "createdOn": "2026-12-26T22:59:50.103597+00:00",
+        "updatedOn": "2026-12-26T23:15:34.4371481+00:00",
+        "lastMessageOn": "2026-12-26T22:59:50.1034014+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26nk1s-0",
+            "text": "Patrulje stanset et kjøretøy etter melding om vært høy musikk. Fører er pålagt å dempe seg frem til i morgen tidlig.",
+            "createdOn": "2026-12-26T22:59:50.1034014+00:00",
+            "updatedOn": "2026-12-26T22:59:50.1529926+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "268g15",
+        "district": "Møre og Romsdal Politidistrikt",
+        "districtId": 208,
+        "category": "Ro og orden",
+        "municipality": "Kristiansund",
+        "area": "Sentrum",
+        "createdOn": "2026-12-26T22:58:07.6861668+00:00",
+        "updatedOn": "2026-12-26T23:15:26.4632804+00:00",
+        "lastMessageOn": "2026-12-26T22:58:07.6855549+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "268g15-0",
+            "text": "En mann i tenårene anmeldes for urinering på offentlig sted.",
+            "createdOn": "2026-12-26T22:58:07.6855549+00:00",
+            "updatedOn": "2026-12-26T22:58:08.2035003+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
           }
         ]
       },
@@ -105,9 +316,9 @@
         "municipality": "Trondheim",
         "area": "Sentrum",
         "createdOn": "2026-12-26T22:08:23.6302182+00:00",
-        "updatedOn": "2026-12-26T22:08:23.6302182+00:00",
-        "lastMessageOn": "2026-12-26T22:08:23.6300262+00:00",
-        "isActive": true,
+        "updatedOn": "2026-12-26T22:54:10.302114+00:00",
+        "lastMessageOn": "2026-12-26T22:54:05.6860102+00:00",
+        "isActive": false,
         "messages": [
           {
             "id": "260j4s-0",
@@ -117,27 +328,13 @@
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "2675s5",
-        "district": "Møre og Romsdal Politidistrikt",
-        "districtId": 208,
-        "category": "Dyr",
-        "municipality": "Kristiansund",
-        "area": "Frei",
-        "createdOn": "2026-12-26T19:25:55.2442502+00:00",
-        "updatedOn": "2026-12-26T19:25:55.2442502+00:00",
-        "lastMessageOn": "2026-12-26T19:25:55.2314763+00:00",
-        "isActive": true,
-        "messages": [
+          },
           {
-            "id": "2675s5-0",
-            "text": "Noen som kjenner til denne hunden som er funnet på Frei? Ring politiet på 02800 dersom du eier den eller har opplysninger om hvem den tilhører.",
-            "createdOn": "2026-12-26T19:25:55.2314763+00:00",
-            "updatedOn": "2026-12-26T19:25:55.2921158+00:00",
-            "hasImage": true,
+            "id": "260j4s-1",
+            "text": "Politiet har snakket med involverte og vitner. Det er noe uklart forløp, men ingen er skadet og det blir ikke opprettet sak.",
+            "createdOn": "2026-12-26T22:54:05.6860102+00:00",
+            "updatedOn": "2026-12-26T22:54:05.6860102+00:00",
+            "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
           }
@@ -169,6 +366,29 @@
             "text": "Mannen kom tilbake til arrangementet og blir nå anmeldt for brudd på pålegg.",
             "createdOn": "2026-12-26T22:51:49.5816234+00:00",
             "updatedOn": "2026-12-26T22:51:49.5816234+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26zb2k",
+        "district": "Trøndelag Politidistrikt",
+        "districtId": 209,
+        "category": "Ro og orden",
+        "municipality": "Namsos",
+        "area": "Sentrum",
+        "createdOn": "2026-12-26T22:49:48.7074979+00:00",
+        "updatedOn": "2026-12-26T22:54:18.383142+00:00",
+        "lastMessageOn": "2026-12-26T22:49:48.7072981+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26zb2k-0",
+            "text": "Politiet har bortvist en mann i 20 årene fra Namsos etter at vi fikk melding om et slagsmål ved et utested. Det var to personer involvert i slagsmålet. Ingen skal være skadet.",
+            "createdOn": "2026-12-26T22:49:48.7072981+00:00",
+            "updatedOn": "2026-12-26T22:49:48.7552386+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -531,6 +751,29 @@
             "createdOn": "2026-12-26T19:34:28.3443685+00:00",
             "updatedOn": "2026-12-26T19:34:28.3443685+00:00",
             "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "2675s5",
+        "district": "Møre og Romsdal Politidistrikt",
+        "districtId": 208,
+        "category": "Dyr",
+        "municipality": "Kristiansund",
+        "area": "Frei",
+        "createdOn": "2026-12-26T19:25:55.2442502+00:00",
+        "updatedOn": "2026-12-26T23:15:37.6147481+00:00",
+        "lastMessageOn": "2026-12-26T19:25:55.2314763+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "2675s5-0",
+            "text": "Noen som kjenner til denne hunden som er funnet på Frei? Ring politiet på 02800 dersom du eier den eller har opplysninger om hvem den tilhører.",
+            "createdOn": "2026-12-26T19:25:55.2314763+00:00",
+            "updatedOn": "2026-12-26T19:25:55.2921158+00:00",
+            "hasImage": true,
             "previouslyIncludedImage": false,
             "type": "Published"
           }
@@ -2921,308 +3164,16 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "26qkjb",
-        "district": "Vest Politidistrikt",
-        "districtId": 207,
-        "category": "Trafikk",
-        "municipality": "Bergen",
-        "area": "Skagevegen   Blomsterdalen   Bergen Sør",
-        "createdOn": "2026-12-26T01:42:23.9580258+00:00",
-        "updatedOn": "2026-12-26T02:29:36.9165793+00:00",
-        "lastMessageOn": "2026-12-26T02:14:21.5311803+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26qkjb-0",
-            "text": "Kl. 0235:  Bil kjørt ut av vegen og inn i en hage. Truffet et tre. Singelulykke. Kun fører i bilen. Fører ute, våken og bevisst. Ikke opplyst å være personskader. Airbag ikke utløst. El-bil. Samtlige nødetater på veg frem.",
-            "createdOn": "2026-12-26T01:42:23.9578209+00:00",
-            "updatedOn": "2026-12-26T01:42:24.0089929+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26qkjb-1",
-            "text": "Bilberger er rekvirert. Politiet fremme og i dialog med bilfører. Ikke glatt på stedet. Bilfører, mann (19).",
-            "createdOn": "2026-12-26T01:49:38.388638+00:00",
-            "updatedOn": "2026-12-26T01:49:38.388638+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26qkjb-2",
-            "text": "Bil kommet fra Blomsterdalen. Ikke klart svingen. Bil i ferd med å bli fjernet nå. Fører uskadet. Ingen mistanke om påvirkning.",
-            "createdOn": "2026-12-26T02:14:21.5311803+00:00",
-            "updatedOn": "2026-12-26T02:14:21.5311803+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "2678xr",
-        "district": "Øst Politidistrikt",
-        "districtId": 202,
-        "category": "Ro og orden",
-        "municipality": "Lillestrøm",
-        "area": "Sentrum",
-        "createdOn": "2026-12-26T02:08:50.4347209+00:00",
-        "updatedOn": "2026-12-26T02:09:30.1335974+00:00",
-        "lastMessageOn": "2026-12-26T02:08:50.432456+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "2678xr-0",
-            "text": "Person bortvist fra sentrum etter forutgående mindre voldshendelse. Fornærmede oppsøker selv legevakten etter slag mot ansiktet.",
-            "createdOn": "2026-12-26T02:08:50.432456+00:00",
-            "updatedOn": "2026-12-26T02:08:50.4877876+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26pkb3",
-        "district": "Møre og Romsdal Politidistrikt",
-        "districtId": 208,
-        "category": "Brann",
-        "municipality": "Hustadvika",
-        "area": "Elnesvågen",
-        "createdOn": "2026-12-25T21:35:53.4364892+00:00",
-        "updatedOn": "2026-12-26T05:02:10.2889447+00:00",
-        "lastMessageOn": "2026-12-26T02:07:53.3421627+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26pkb3-0",
-            "text": "Melding om brann i bolig. Nødetatene rykker ut. Oppdateres.",
-            "createdOn": "2026-12-25T21:35:53.4362842+00:00",
-            "updatedOn": "2026-12-25T21:35:53.5208392+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26pkb3-3",
-            "text": "Brann i en enhet i en fleremannsbolig.",
-            "createdOn": "2026-12-25T22:09:29.288588+00:00",
-            "updatedOn": "2026-12-25T22:09:29.288588+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26pkb3-4",
-            "text": "Brannen er slukket og det pågår utlufting. Boenhetene rundt er evakuert.",
-            "createdOn": "2026-12-25T22:10:52.751507+00:00",
-            "updatedOn": "2026-12-25T22:10:52.751507+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26pkb3-6",
-            "text": "Enheten det er brent i og enheten over er ubeboelig. De andre enhetene blir beboelig ila kort tid.",
-            "createdOn": "2026-12-25T22:56:48.461256+00:00",
-            "updatedOn": "2026-12-25T22:56:48.461256+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26pkb3-7",
-            "text": "En person ble funnet omkommet i boligen. Det opprettes sak.",
-            "createdOn": "2026-12-26T02:07:53.3421627+00:00",
-            "updatedOn": "2026-12-26T02:07:53.3421627+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26x10j",
-        "district": "Sør-Vest Politidistrikt",
-        "districtId": 206,
-        "category": "Voldshendelse",
-        "municipality": "Strand",
-        "area": "Jørpeland",
-        "createdOn": "2026-12-26T01:28:55.316051+00:00",
-        "updatedOn": "2026-12-26T02:13:23.4376776+00:00",
-        "lastMessageOn": "2026-12-26T02:07:23.4802224+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26x10j-0",
-            "text": "Kl 0208. En patrulje  kom i kontakt med en person som opplyste at han var slått i ansiktet, han er redd nesen kan være knekt.",
-            "createdOn": "2026-12-26T01:28:55.3158581+00:00",
-            "updatedOn": "2026-12-26T01:28:55.3624588+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26x10j-1",
-            "text": "Fornærmede hadde en liten hevelse på den ene siden av nesen. Han ville oppsøke legevakten. Mistenkte er identifisert, og politiet har snakket med han, han hevder at han ikke har slått fornærmede. Politiet har sikret spor på og notert navn på vitner.  Fornærmede vil møte for å anmelde forholdet. Mistenkte ble bortvist fra Jørpeland sentrum til lørdag kl 0800. Politiet oppretter sak.",
-            "createdOn": "2026-12-26T02:07:23.4802224+00:00",
-            "updatedOn": "2026-12-26T02:07:23.4802224+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "264zzs",
-        "district": "Sør-Øst Politidistrikt",
-        "districtId": 204,
-        "category": "Ro og orden",
-        "municipality": "Kragerø",
-        "area": "Sentrum",
-        "createdOn": "2026-12-26T01:56:36.0576065+00:00",
-        "updatedOn": "2026-12-26T01:56:41.3301938+00:00",
-        "lastMessageOn": "2026-12-26T01:56:36.0574023+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "264zzs-0",
-            "text": "Politiet har bortvist en mann i 20-årene fra sentrum som følge av en ordensforstyrrelse. Mannen utagerte mot en vekter på et utested.",
-            "createdOn": "2026-12-26T01:56:36.0574023+00:00",
-            "updatedOn": "2026-12-26T01:56:36.1031235+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26twzb",
-        "district": "Innlandet Politidistrikt",
-        "districtId": 203,
-        "category": "Trafikk",
-        "municipality": "Øystre Slidre",
-        "area": "Fv 51 Beitostølen",
-        "createdOn": "2026-12-26T01:51:38.4722722+00:00",
-        "updatedOn": "2026-12-26T02:02:03.6532601+00:00",
-        "lastMessageOn": "2026-12-26T01:51:38.4720688+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26twzb-0",
-            "text": "Ca kl 0155 stanset en politipatrulje en bilist i trafikk kontroll som blåste over lovlig verdi på politiets alkometer. Bilisten ble fremstilt for bevissikring ved Valdres politistasjon.",
-            "createdOn": "2026-12-26T01:51:38.4720688+00:00",
-            "updatedOn": "2026-12-26T01:51:38.5157809+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26db29",
-        "district": "Øst Politidistrikt",
-        "districtId": 202,
-        "category": "Brann",
-        "municipality": "Fredrikstad",
-        "area": "Rolvsøy",
-        "createdOn": "2026-12-26T00:57:08.7113602+00:00",
-        "updatedOn": "2026-12-26T01:47:34.4617737+00:00",
-        "lastMessageOn": "2026-12-26T01:46:44.3752368+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26db29-0",
-            "text": "Melding om brann i kjøretøy. Nødetatene på vei til stedet.",
-            "createdOn": "2026-12-26T00:57:08.7111594+00:00",
-            "updatedOn": "2026-12-26T00:57:08.76006+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26db29-3",
-            "text": "Nødetatene avslutter på stedet. Relativt udramatisk. Politiet oppretter sak på forholdet.",
-            "createdOn": "2026-12-26T01:46:44.3752368+00:00",
-            "updatedOn": "2026-12-26T01:46:44.3752368+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26k0zp",
-        "district": "Øst Politidistrikt",
-        "districtId": 202,
-        "category": "Ro og orden",
-        "municipality": "Nordre Follo",
-        "area": "Ski",
-        "createdOn": "2026-12-26T01:16:51.8599054+00:00",
-        "updatedOn": "2026-12-26T01:47:45.6945699+00:00",
-        "lastMessageOn": "2026-12-26T01:45:24.3321047+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26k0zp-0",
-            "text": "Melding om slåsskamp på utested i sentrum. Politiet på stedet.",
-            "createdOn": "2026-12-26T01:16:51.8596934+00:00",
-            "updatedOn": "2026-12-26T01:16:51.9381191+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26k0zp-1",
-            "text": "Politiet har god kontroll på stedet. Ikke meldt om noen skadde.",
-            "createdOn": "2026-12-26T01:42:02.2738666+00:00",
-            "updatedOn": "2026-12-26T01:42:02.2738666+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26k0zp-2",
-            "text": "En person blir bortvist fra Ski sentrum.",
-            "createdOn": "2026-12-26T01:45:24.3321047+00:00",
-            "updatedOn": "2026-12-26T01:45:24.3321047+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "262p3f",
-        "district": "Møre og Romsdal Politidistrikt",
-        "districtId": 208,
-        "category": "Ro og orden",
-        "municipality": "Kristiansund",
-        "area": "Sentrum",
-        "createdOn": "2026-12-26T01:44:04.9577804+00:00",
-        "updatedOn": "2026-12-26T01:44:21.7807755+00:00",
-        "lastMessageOn": "2026-12-26T01:44:04.9575267+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "262p3f-0",
-            "text": "Patrulje rykket ut etter melding om utfordringer med en gjest på et utsted. Situasjonen ble ordnet på stedet.",
-            "createdOn": "2026-12-26T01:44:04.9575267+00:00",
-            "updatedOn": "2026-12-26T01:44:05.0649116+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
+    {
+      "title": "Ulykke med to biler og ti personer i Surnadal",
+      "link": "https://www.vg.no/nyheter/i/JnE8OP/ulykke-med-to-biler-og-ti-personer-i-surnadal?utm_medium=rss",
+      "pubDate": "Sat, 26 Dec 2026 22:57:39 GMT"
+    },
     {
       "title": "Politiet: Bolig skal være overtent i Risør",
       "link": "https://www.vg.no/nyheter/i/Lo17MJ/politiet-bolig-skal-vaere-overtent-i-risoer?utm_medium=rss",
@@ -3317,11 +3268,6 @@
       "title": "Ansatt hørte skrik under knivstikking på bensinstasjon: - Det burde ikke ha skjedd",
       "link": "https://www.vg.no/nyheter/i/mM19bq/ansatt-hoerte-skrik-under-knivstikking-paa-bensinstasjon?utm_medium=rss",
       "pubDate": "Sat, 26 Dec 2026 15:41:09 GMT"
-    },
-    {
-      "title": "Vil forlenge forvaringen til Baneheia-dømte Jan Helge Andersen",
-      "link": "https://www.vg.no/nyheter/i/JnE5qj/jan-helge-andersen-doemt-til-forvaring-naa-vil-paatalemyndigheten-at-han-skal-bli-sittende-i-fengsel-i-to-aar-til?utm_medium=rss",
-      "pubDate": "Sat, 26 Dec 2026 15:02:56 GMT"
     }
   ],
   "guardian": [
@@ -3429,15 +3375,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-26T22:52:53.069383+00:00"
+      "updated": "2026-12-26T23:34:20.014356+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-26T22:52:53.519880+00:00"
+      "updated": "2026-12-26T23:34:20.551093+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-26T22:52:53.601961+00:00"
+      "updated": "2026-12-26T23:34:20.613996+00:00"
     }
   }
 }
