@@ -2,56 +2,6 @@
   "police": {
     "messageThreads": [
       {
-        "id": "262d74",
-        "district": "Sør-Øst Politidistrikt",
-        "districtId": 204,
-        "category": "Brann",
-        "municipality": "Hemsedal",
-        "area": "Solheisen Skisenter",
-        "createdOn": "2026-12-26T18:18:32.8512855+00:00",
-        "updatedOn": "2026-12-26T20:12:00.0946415+00:00",
-        "lastMessageOn": "2026-12-26T20:12:00.0946415+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "262d74-0",
-            "text": "Nødetatene rykker ut til utløst brannalarm på Fjellkafeen til Solheisen skisenter. Det skal ikke være folk inne i kafeen. Oppdateres.",
-            "createdOn": "2026-12-26T18:18:32.8510904+00:00",
-            "updatedOn": "2026-12-26T18:18:32.9028556+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "262d74-1",
-            "text": "Det brenner i kjelleretasjen, og brannvesenet jobber med slukking.",
-            "createdOn": "2026-12-26T18:50:25.9452489+00:00",
-            "updatedOn": "2026-12-26T18:50:25.9452489+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "262d74-2",
-            "text": "Brannen er slukket. To ansatte ved skisenteret har pustet inn røyk og ivaretas av helse.",
-            "createdOn": "2026-12-26T19:12:51.1187082+00:00",
-            "updatedOn": "2026-12-26T19:12:51.1187082+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "262d74-3",
-            "text": "Politiet har gjort undersøkelser og oppretter sak. Det er kun mindre materielle skader i kjelleren, og det skal ha begynt å brenne i en skjøteledning.",
-            "createdOn": "2026-12-26T20:12:00.0946415+00:00",
-            "updatedOn": "2026-12-26T20:12:00.0946415+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
         "id": "26995k",
         "district": "Troms Politidistrikt",
         "districtId": 211,
@@ -68,29 +18,6 @@
             "text": "Etter melding om vinglete kjøring rykket politiet ut og fant aktuell bil parkert utenfor en adresse. Bilfører blir siktet for ruspåvirket kjøring i tillegg til kjøring uten gyldig førerkort. Bilen ilegges bruksforbud og tas i forvaring mens reg.nr inndras.",
             "createdOn": "2026-12-26T20:03:12.3919256+00:00",
             "updatedOn": "2026-12-26T20:03:12.4367405+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "2665d6",
-        "district": "Trøndelag Politidistrikt",
-        "districtId": 209,
-        "category": "Trafikk",
-        "municipality": "Steinkjer",
-        "area": "Heggelia",
-        "createdOn": "2026-12-26T19:58:46.5241992+00:00",
-        "updatedOn": "2026-12-26T19:58:46.5241992+00:00",
-        "lastMessageOn": "2026-12-26T19:58:46.5239948+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "2665d6-0",
-            "text": "Patrulje på vei til sammenstøt mellom to biler. Ikke personskade. Bergingsbil på stedet. Patrulje på vei.",
-            "createdOn": "2026-12-26T19:58:46.5239948+00:00",
-            "updatedOn": "2026-12-26T19:58:46.5725533+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -436,6 +363,38 @@
         ]
       },
       {
+        "id": "2665d6",
+        "district": "Trøndelag Politidistrikt",
+        "districtId": 209,
+        "category": "Trafikk",
+        "municipality": "Steinkjer",
+        "area": "Heggelia",
+        "createdOn": "2026-12-26T19:58:46.5241992+00:00",
+        "updatedOn": "2026-12-26T20:32:29.2830953+00:00",
+        "lastMessageOn": "2026-12-26T20:32:25.5938459+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "2665d6-0",
+            "text": "Patrulje på vei til sammenstøt mellom to biler. Ikke personskade. Bergingsbil på stedet. Patrulje på vei.",
+            "createdOn": "2026-12-26T19:58:46.5239948+00:00",
+            "updatedOn": "2026-12-26T19:58:46.5725533+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "2665d6-1",
+            "text": "Politiet har veiledet partene på stedet til å fylle ut skademeldingsskjema.",
+            "createdOn": "2026-12-26T20:32:25.5938459+00:00",
+            "updatedOn": "2026-12-26T20:32:25.5938459+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "26wx64",
         "district": "Oslo Politidistrikt",
         "districtId": 201,
@@ -479,6 +438,56 @@
             "text": "Nødetatene ferdig på stedet. De involverte i bilen er sjekket av ambulanse på stedet, ingen alvorlige personskader. Veien er ryddet og åpen for normal trafikk. Politiet har tatt beslag i førerkortet til fører.",
             "createdOn": "2026-12-26T20:17:46.9978429+00:00",
             "updatedOn": "2026-12-26T20:17:46.9978429+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "262d74",
+        "district": "Sør-Øst Politidistrikt",
+        "districtId": 204,
+        "category": "Brann",
+        "municipality": "Hemsedal",
+        "area": "Solheisen Skisenter",
+        "createdOn": "2026-12-26T18:18:32.8512855+00:00",
+        "updatedOn": "2026-12-26T20:45:51.4441357+00:00",
+        "lastMessageOn": "2026-12-26T20:12:00.0946415+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "262d74-0",
+            "text": "Nødetatene rykker ut til utløst brannalarm på Fjellkafeen til Solheisen skisenter. Det skal ikke være folk inne i kafeen. Oppdateres.",
+            "createdOn": "2026-12-26T18:18:32.8510904+00:00",
+            "updatedOn": "2026-12-26T18:18:32.9028556+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "262d74-1",
+            "text": "Det brenner i kjelleretasjen, og brannvesenet jobber med slukking.",
+            "createdOn": "2026-12-26T18:50:25.9452489+00:00",
+            "updatedOn": "2026-12-26T18:50:25.9452489+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "262d74-2",
+            "text": "Brannen er slukket. To ansatte ved skisenteret har pustet inn røyk og ivaretas av helse.",
+            "createdOn": "2026-12-26T19:12:51.1187082+00:00",
+            "updatedOn": "2026-12-26T19:12:51.1187082+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "262d74-3",
+            "text": "Politiet har gjort undersøkelser og oppretter sak. Det er kun mindre materielle skader i kjelleren, og det skal ha begynt å brenne i en skjøteledning.",
+            "createdOn": "2026-12-26T20:12:00.0946415+00:00",
+            "updatedOn": "2026-12-26T20:12:00.0946415+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -3188,6 +3197,11 @@
   },
   "vg": [
     {
+      "title": "Hvem skal passe på Unni?",
+      "link": "https://www.vg.no/helse/i/g37vQ0/unni-har-alzheimers-og-trenger-hjelp-steigen-har-inntaksstopp-paa-sykehjem?utm_medium=rss",
+      "pubDate": "Sat, 26 Dec 2026 20:46:51 GMT"
+    },
+    {
       "title": "Maratonhåpet løper igjen: – Veldig redd for å få vondt",
       "link": "https://www.vg.no/forbruker/i/R19k7r/marte-maehlum-johansen-loeper-igjen-etter-kneproblemene?utm_medium=rss",
       "pubDate": "Sat, 26 Dec 2026 19:47:18 GMT"
@@ -3281,11 +3295,6 @@
       "title": "Skal vi showe",
       "link": "https://www.vg.no/rampelys/i/qORXEE/anmeldelse-showtime?utm_medium=rss",
       "pubDate": "Sat, 26 Dec 2026 13:48:42 GMT"
-    },
-    {
-      "title": "Milits truer USAs ambassade i Irak – regjeringen lover å svare med «jernhånd»",
-      "link": "https://www.vg.no/nyheter/i/4Eze89/milits-truer-usas-ambassade-i-irak-regjeringen-lover-aa-svare-med-jernhaand?utm_medium=rss",
-      "pubDate": "Sat, 26 Dec 2026 13:36:26 GMT"
     }
   ],
   "guardian": [
@@ -3393,15 +3402,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-26T20:19:29.290374+00:00"
+      "updated": "2026-12-26T20:55:26.561499+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-26T20:19:30.139244+00:00"
+      "updated": "2026-12-26T20:55:27.287327+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-26T20:19:30.196285+00:00"
+      "updated": "2026-12-26T20:55:27.314500+00:00"
     }
   }
 }
