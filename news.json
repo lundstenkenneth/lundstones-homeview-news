@@ -25,6 +25,29 @@
         ]
       },
       {
+        "id": "26wsp4",
+        "district": "Sør-Øst Politidistrikt",
+        "districtId": 204,
+        "category": "Ro og orden",
+        "municipality": "Midt-Telemark",
+        "area": "Bø",
+        "createdOn": "2026-12-26T05:30:37.1830281+00:00",
+        "updatedOn": "2026-12-26T05:30:48.4102915+00:00",
+        "lastMessageOn": "2026-12-26T05:30:37.1828037+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26wsp4-0",
+            "text": "Kl. 02:14 - Politiet rykket ut til melding en beruset, aggressiv og kranglete person, som kranglet med en vekter på utsiden av et serveringssted i Bø sentrum.\n\nPå stedet tok politipatruljen kontroll på en mindreårig gutt i tenårene. Gutten hadde sneket seg inn på stedet, og blitt kastet ut. Gutten opprettholdt den aggressive atferden ovenfor politiet, og fremsatte også trusler mot tjenestepersonene. På bakgrunn av dette ble gutten innbrakt til politiarresten.\n\nGutten anmeldes for ordensforstyrrelse, forulemping av offentlig tjenesteperson og for å ikke ha etterkommet politiets pålegg.\n\nForesatte og barnevernvakten ble varslet.",
+            "createdOn": "2026-12-26T05:30:37.1828037+00:00",
+            "updatedOn": "2026-12-26T05:30:37.2316245+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "26jnpj",
         "district": "Agder Politidistrikt",
         "districtId": 205,
@@ -2997,29 +3020,6 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "26f1np",
-        "district": "Oslo Politidistrikt",
-        "districtId": 201,
-        "category": "Trafikk",
-        "municipality": "Oslo",
-        "area": "Bygdøylokket",
-        "createdOn": "2026-12-25T11:11:05.2708103+00:00",
-        "updatedOn": "2026-12-25T11:11:07.4972604+00:00",
-        "lastMessageOn": "2026-12-25T11:11:05.270617+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26f1np-0",
-            "text": "Politiet har avholdt promillekontroll ved Bygdøylokket. Over en periode på en time ble 129 førere kontrollert og to personer gjorde utslag på lavpromille (altså utslag på promille men under lovlig grense på 0,2). Ingen strafferettslige reaksjoner.\nVi takker alle kontrollerte for godt samarbeid og ønsker alle en gledelig jul videre.",
-            "createdOn": "2026-12-25T11:11:05.270617+00:00",
-            "updatedOn": "2026-12-25T11:11:05.332478+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
@@ -3046,7 +3046,7 @@
       "pubDate": "Sat, 26 Dec 2026 00:23:50 GMT"
     },
     {
-      "title": "Våpenhvilen over – Kyiv angrepet",
+      "title": "Kyiv angrepet minutter etter at våpenhvilen var over",
       "link": "https://www.vg.no/nyheter/i/8PB862/vaapenhvilen-er-over-nytt-angrep-mot-kyiv?utm_medium=rss",
       "pubDate": "Fri, 25 Dec 2026 22:41:34 GMT"
     },
@@ -3153,6 +3153,11 @@
       "pubDate": "Mon, 21 Dec 2026 16:37:32 GMT"
     },
     {
+      "title": "At least 14 die in retirement home fire in Brazil",
+      "link": "https://www.theguardian.com/world/2026/dec/26/deadly-retirement-home-fire-brazil",
+      "pubDate": "Sat, 26 Dec 2026 05:27:33 GMT"
+    },
+    {
       "title": "26 Bolivian miners trapped by El Niño floods rescued after two days underground",
       "link": "https://www.theguardian.com/world/2026/dec/24/bolivian-miners-trapped-by-el-nino-floods-rescued-after-two-days-underground",
       "pubDate": "Thu, 24 Dec 2026 15:23:55 GMT"
@@ -3171,11 +3176,6 @@
       "title": "Santiago governor says Anglo American should lose mining licence over toxic chemical spill",
       "link": "https://www.theguardian.com/business/2026/dec/23/chile-charges-anglo-american-executives-over-copper-mine-spill",
       "pubDate": "Wed, 23 Dec 2026 15:37:13 GMT"
-    },
-    {
-      "title": "US military kills two people in strike on alleged drug boat in Caribbean",
-      "link": "https://www.theguardian.com/us-news/2026/dec/23/us-military-caribbean-drug-boat-strike-pentagon",
-      "pubDate": "Wed, 23 Dec 2026 13:35:13 GMT"
     },
     {
       "title": "Rare all-white panda in China makes ‘amazing’ survival into adulthood",
@@ -3231,15 +3231,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-26T05:29:01.701340+00:00"
+      "updated": "2026-12-26T06:13:01.379089+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-26T05:29:02.270840+00:00"
+      "updated": "2026-12-26T06:13:02.035129+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-26T05:29:02.328960+00:00"
+      "updated": "2026-12-26T06:13:02.113739+00:00"
     }
   }
 }
