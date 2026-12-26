@@ -2,49 +2,22 @@
   "police": {
     "messageThreads": [
       {
-        "id": "26fsqk",
-        "district": "Troms Politidistrikt",
-        "districtId": 211,
-        "category": "Trafikk",
-        "municipality": "Senja",
-        "area": "Medfjordvatnan",
-        "createdOn": "2026-12-26T01:44:24.7071387+00:00",
-        "updatedOn": "2026-12-26T02:24:36.3923836+00:00",
-        "lastMessageOn": "2026-12-26T02:24:36.3923836+00:00",
+        "id": "26g6t3",
+        "district": "Sør-Øst Politidistrikt",
+        "districtId": 204,
+        "category": "Voldshendelse",
+        "municipality": "Drammen",
+        "area": "Amtmand Bloms Gate",
+        "createdOn": "2026-12-26T02:53:02.1279932+00:00",
+        "updatedOn": "2026-12-26T02:53:02.1279932+00:00",
+        "lastMessageOn": "2026-12-26T02:53:02.1277883+00:00",
         "isActive": true,
         "messages": [
           {
-            "id": "26fsqk-0",
-            "text": "Trafikkulykke. En bil har kjørt av veien. Politi og ambulanse er på stedet.",
-            "createdOn": "2026-12-26T01:44:24.7069451+00:00",
-            "updatedOn": "2026-12-26T01:44:24.7509004+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26fsqk-1",
-            "text": "Luftambulanse er sendt til stedet.",
-            "createdOn": "2026-12-26T01:45:30.2181683+00:00",
-            "updatedOn": "2026-12-26T01:45:30.2181683+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26fsqk-3",
-            "text": "Det har vært en bil og en person involvert. Bilfører er skadd. Bilfører blir fraktet til UNN i Tromsø med luftambulanse.",
-            "createdOn": "2026-12-26T02:14:24.0702012+00:00",
-            "updatedOn": "2026-12-26T02:14:24.0702012+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26fsqk-4",
-            "text": "Politiet har iverksatt etterforsking og mistenker promillekjøring.",
-            "createdOn": "2026-12-26T02:24:36.3923836+00:00",
-            "updatedOn": "2026-12-26T02:24:36.3923836+00:00",
+            "id": "26g6t3-0",
+            "text": "Politiet er på stedet etter melding om slagsmål mellom flere parter. Vi har kontroll på stedet. En mann i 40-årene kjøres akuttmottak med foreløpig uavklart skadegrad.\n\nPolitiet jobber med å avklare foranledning og hendelsesforløp.",
+            "createdOn": "2026-12-26T02:53:02.1277883+00:00",
+            "updatedOn": "2026-12-26T02:53:02.1740886+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -143,22 +116,91 @@
         ]
       },
       {
-        "id": "26rf1z",
-        "district": "Finnmark Politidistrikt",
-        "districtId": 212,
+        "id": "26xmsj",
+        "district": "Øst Politidistrikt",
+        "districtId": 202,
         "category": "Ro og orden",
-        "municipality": "Alta",
+        "municipality": "Fredrikstad",
         "area": "Sentrum",
-        "createdOn": "2026-12-26T01:00:17.760337+00:00",
-        "updatedOn": "2026-12-26T02:29:33.8607262+00:00",
-        "lastMessageOn": "2026-12-26T01:00:17.7601276+00:00",
-        "isActive": true,
+        "createdOn": "2026-12-26T03:11:59.2851783+00:00",
+        "updatedOn": "2026-12-26T03:12:08.4370196+00:00",
+        "lastMessageOn": "2026-12-26T03:11:59.2849805+00:00",
+        "isActive": false,
         "messages": [
           {
-            "id": "26rf1z-0",
-            "text": "Politiet har bortvist en overstadig beruset person i tenårene fra sentrum av Alta. Vedkommende anmeldes for urinering på offentlig sted.",
-            "createdOn": "2026-12-26T01:00:17.7601276+00:00",
-            "updatedOn": "2026-12-26T01:00:17.8967138+00:00",
+            "id": "26xmsj-0",
+            "text": "Kl. 02.12 ble en person bortvist fra sentrum etter forutgående ordensforstyrrelse inne på utested.",
+            "createdOn": "2026-12-26T03:11:59.2849805+00:00",
+            "updatedOn": "2026-12-26T03:11:59.3350381+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26kjsz",
+        "district": "Øst Politidistrikt",
+        "districtId": 202,
+        "category": "Ro og orden",
+        "municipality": "Fredrikstad",
+        "area": "Sentrum",
+        "createdOn": "2026-12-26T03:07:49.09389+00:00",
+        "updatedOn": "2026-12-26T03:09:24.5584953+00:00",
+        "lastMessageOn": "2026-12-26T03:07:49.0936821+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26kjsz-0",
+            "text": "Kl. 02:38 ble to personer bortvist fra sentrum etter forutgående slossing inne på utested.",
+            "createdOn": "2026-12-26T03:07:49.0936821+00:00",
+            "updatedOn": "2026-12-26T03:07:49.142167+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "265ftb",
+        "district": "Øst Politidistrikt",
+        "districtId": 202,
+        "category": "Ro og orden",
+        "municipality": "Fredrikstad",
+        "area": "Sentrum",
+        "createdOn": "2026-12-26T03:01:51.7308558+00:00",
+        "updatedOn": "2026-12-26T03:01:59.7396944+00:00",
+        "lastMessageOn": "2026-12-26T03:01:51.7306594+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "265ftb-0",
+            "text": "To personer ble bortvist fra sentrum kl. 03:02 etter forutgående krangling på stedet.",
+            "createdOn": "2026-12-26T03:01:51.7306594+00:00",
+            "updatedOn": "2026-12-26T03:01:51.7799367+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "269cj4",
+        "district": "Sør-Øst Politidistrikt",
+        "districtId": 204,
+        "category": "Trafikk",
+        "municipality": "Drammen",
+        "area": "Rosenkrantzgata",
+        "createdOn": "2026-12-26T02:59:19.9459807+00:00",
+        "updatedOn": "2026-12-26T03:05:48.2503047+00:00",
+        "lastMessageOn": "2026-12-26T02:59:19.9457289+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "269cj4-0",
+            "text": "kl. 02:18 - Politiet stanset en mann i slutten av tenårene på en el-sparkesykkel, som forsøkte å kjøre fra politipatruljen. Mannen var i besittelse av en mindre mengde narkotika og fremstod påvirket av rusmidler. \n\nSparkesykkelen ble målt til å gå i over 40 km/t, og er å anse som en motorvogn. Mannen anmeldes for flere forhold, herunder kjøring i ruspåvirket tilstand, uten gyldig førerkort, og med uregistrert motorvogn. Anmeldes i tillegg for å ikke stanse for politikontroll, samt besittelse av narkotika.\n\nSparkesykkelen er tatt i beslag.",
+            "createdOn": "2026-12-26T02:59:19.9457289+00:00",
+            "updatedOn": "2026-12-26T02:59:20.0035826+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -173,9 +215,9 @@
         "municipality": "Klepp",
         "area": "Klepp Stasjon.",
         "createdOn": "2026-12-26T00:28:45.3720791+00:00",
-        "updatedOn": "2026-12-26T00:28:45.3720791+00:00",
-        "lastMessageOn": "2026-12-26T00:28:45.3718746+00:00",
-        "isActive": true,
+        "updatedOn": "2026-12-26T02:47:22.790243+00:00",
+        "lastMessageOn": "2026-12-26T02:47:15.4114462+00:00",
+        "isActive": false,
         "messages": [
           {
             "id": "267q4q-0",
@@ -185,35 +227,127 @@
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
+          },
+          {
+            "id": "267q4q-1",
+            "text": "Kl 0227. Mistenkte og fornærmede er avhørt. Mistenkte, mann i 30 årene, er bortvist fra stedet . Sak opprettet.",
+            "createdOn": "2026-12-26T02:47:15.4114462+00:00",
+            "updatedOn": "2026-12-26T02:47:15.4114462+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
           }
         ]
       },
       {
-        "id": "26kc7x",
-        "district": "Sør-Vest Politidistrikt",
-        "districtId": 206,
+        "id": "2697pr",
+        "district": "Sør-Øst Politidistrikt",
+        "districtId": 204,
         "category": "Trafikk",
-        "municipality": "Vindafjord",
-        "area": "Skjold",
-        "createdOn": "2026-12-25T23:01:20.1757824+00:00",
-        "updatedOn": "2026-12-25T23:59:57.1836748+00:00",
-        "lastMessageOn": "2026-12-25T23:59:57.1836748+00:00",
-        "isActive": true,
+        "municipality": "Larvik",
+        "area": "Elveveien",
+        "createdOn": "2026-12-26T02:45:23.7974362+00:00",
+        "updatedOn": "2026-12-26T02:47:26.5845023+00:00",
+        "lastMessageOn": "2026-12-26T02:45:23.7972372+00:00",
+        "isActive": false,
         "messages": [
           {
-            "id": "26kc7x-0",
-            "text": "Politiet har gjennomført ruskontroll på E134  i tidsrommet 2250-2350.  Det ble kontrollert 63 bilførere, 1 utslag. En ung mann, i slutten av tenårene, blåste til over lovlig verdi i alkometeret. Han blir fremstilt på legevakten for nødvendige prøver.",
-            "createdOn": "2026-12-25T23:01:20.175583+00:00",
-            "updatedOn": "2026-12-25T23:01:20.2708994+00:00",
+            "id": "2697pr-0",
+            "text": "Politiet fikk melding om en personbil som hadde kjørt inn i en midtrabatt, og punktert. Bilen hadde kjørt videre, og stanset på en bensinstasjon. Politiet tok kontakt med fører, en kvinne i 20-årene. Hun blåste til over lovlig verdi på alkometeret. Nødvendige prøver er sikret. Anmeldes og har fått sitt førerkort beslaglagt.",
+            "createdOn": "2026-12-26T02:45:23.7972372+00:00",
+            "updatedOn": "2026-12-26T02:45:23.8487068+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
-          },
+          }
+        ]
+      },
+      {
+        "id": "26r0vz",
+        "district": "Møre og Romsdal Politidistrikt",
+        "districtId": 208,
+        "category": "Skadeverk",
+        "municipality": "Hustadvika",
+        "area": "Elnesvågen",
+        "createdOn": "2026-12-26T02:43:36.4273171+00:00",
+        "updatedOn": "2026-12-26T02:43:41.734195+00:00",
+        "lastMessageOn": "2026-12-26T02:43:36.4270626+00:00",
+        "isActive": false,
+        "messages": [
           {
-            "id": "26kc7x-1",
-            "text": "Fører ble avhørt og han erkjente straffeskyld for forholdet. Førerkortet hans ble beslaglagt. Sak opprettet.",
-            "createdOn": "2026-12-25T23:59:57.1836748+00:00",
-            "updatedOn": "2026-12-25T23:59:57.1836748+00:00",
+            "id": "26r0vz-0",
+            "text": "En mann i 20-årene er pågrepet mistenkt for å ha utført skadeverk på flere kjøretøy.",
+            "createdOn": "2026-12-26T02:43:36.4270626+00:00",
+            "updatedOn": "2026-12-26T02:43:36.4717282+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26dxvb",
+        "district": "Øst Politidistrikt",
+        "districtId": 202,
+        "category": "Ro og orden",
+        "municipality": "Frogn",
+        "area": "Drøbak",
+        "createdOn": "2026-12-26T02:41:02.8566206+00:00",
+        "updatedOn": "2026-12-26T02:42:08.1940513+00:00",
+        "lastMessageOn": "2026-12-26T02:41:02.8563657+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26dxvb-0",
+            "text": "En person bortvises fra sentrum etter urinering.",
+            "createdOn": "2026-12-26T02:41:02.8563657+00:00",
+            "updatedOn": "2026-12-26T02:41:02.9068222+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "260twr",
+        "district": "Sør-Øst Politidistrikt",
+        "districtId": 204,
+        "category": "Ro og orden",
+        "municipality": "Porsgrunn",
+        "area": "Storgata",
+        "createdOn": "2026-12-26T02:36:29.7218096+00:00",
+        "updatedOn": "2026-12-26T02:36:38.0554025+00:00",
+        "lastMessageOn": "2026-12-26T02:36:29.7216073+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "260twr-0",
+            "text": "Politiet har bortvist tre menn i 20-årene fra et serveringssted. Mennene var involvert i et tilløp til slagsmål, og vektere hadde gått mellom partene ved flere anledninger for å avverge.",
+            "createdOn": "2026-12-26T02:36:29.7216073+00:00",
+            "updatedOn": "2026-12-26T02:36:29.7675016+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26pqw3",
+        "district": "Øst Politidistrikt",
+        "districtId": 202,
+        "category": "Ro og orden",
+        "municipality": "Halden",
+        "area": "Sentrum",
+        "createdOn": "2026-12-26T02:35:08.0574713+00:00",
+        "updatedOn": "2026-12-26T02:35:33.0328805+00:00",
+        "lastMessageOn": "2026-12-26T02:35:08.0572609+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26pqw3-0",
+            "text": "Mindre voldshendelse i sentrum etter forutgående konflikt inne på et utested. En person kjøres av kamerat til legevakta.",
+            "createdOn": "2026-12-26T02:35:08.0572609+00:00",
+            "updatedOn": "2026-12-26T02:35:08.1023022+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -240,6 +374,56 @@
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26fsqk",
+        "district": "Troms Politidistrikt",
+        "districtId": 211,
+        "category": "Trafikk",
+        "municipality": "Senja",
+        "area": "Medfjordvatnan",
+        "createdOn": "2026-12-26T01:44:24.7071387+00:00",
+        "updatedOn": "2026-12-26T02:57:27.9617705+00:00",
+        "lastMessageOn": "2026-12-26T02:24:36.3923836+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26fsqk-0",
+            "text": "Trafikkulykke. En bil har kjørt av veien. Politi og ambulanse er på stedet.",
+            "createdOn": "2026-12-26T01:44:24.7069451+00:00",
+            "updatedOn": "2026-12-26T01:44:24.7509004+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26fsqk-1",
+            "text": "Luftambulanse er sendt til stedet.",
+            "createdOn": "2026-12-26T01:45:30.2181683+00:00",
+            "updatedOn": "2026-12-26T01:45:30.2181683+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26fsqk-3",
+            "text": "Det har vært en bil og en person involvert. Bilfører er skadd. Bilfører blir fraktet til UNN i Tromsø med luftambulanse.",
+            "createdOn": "2026-12-26T02:14:24.0702012+00:00",
+            "updatedOn": "2026-12-26T02:14:24.0702012+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26fsqk-4",
+            "text": "Politiet har iverksatt etterforskning og mistenker promillekjøring.",
+            "createdOn": "2026-12-26T02:24:36.3923836+00:00",
+            "updatedOn": "2026-12-26T02:44:12.83318+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Edited"
           }
         ]
       },
@@ -889,6 +1073,29 @@
         ]
       },
       {
+        "id": "26rf1z",
+        "district": "Finnmark Politidistrikt",
+        "districtId": 212,
+        "category": "Ro og orden",
+        "municipality": "Alta",
+        "area": "Sentrum",
+        "createdOn": "2026-12-26T01:00:17.760337+00:00",
+        "updatedOn": "2026-12-26T02:33:14.3820466+00:00",
+        "lastMessageOn": "2026-12-26T01:00:17.7601276+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26rf1z-0",
+            "text": "Politiet har bortvist en overstadig beruset person i tenårene fra sentrum av Alta. Vedkommende anmeldes for urinering på offentlig sted.",
+            "createdOn": "2026-12-26T01:00:17.7601276+00:00",
+            "updatedOn": "2026-12-26T01:00:17.8967138+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "268l73",
         "district": "Sør-Vest Politidistrikt",
         "districtId": 206,
@@ -1143,6 +1350,38 @@
             "text": "Politiet stanset en mannlig bilfører i 20-årene for kontroll. Mannen fremstod påvirket av rusmidler. Nødvendige prøver er sikret. Han har fått sitt førerkort beslaglagt og anmeldes.",
             "createdOn": "2026-12-26T00:02:20.4894848+00:00",
             "updatedOn": "2026-12-26T00:02:20.5369592+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26kc7x",
+        "district": "Sør-Vest Politidistrikt",
+        "districtId": 206,
+        "category": "Trafikk",
+        "municipality": "Vindafjord",
+        "area": "Skjold",
+        "createdOn": "2026-12-25T23:01:20.1757824+00:00",
+        "updatedOn": "2026-12-26T02:56:22.0389289+00:00",
+        "lastMessageOn": "2026-12-25T23:59:57.1836748+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26kc7x-0",
+            "text": "Politiet har gjennomført ruskontroll på E134  i tidsrommet 2250-2350.  Det ble kontrollert 63 bilførere, 1 utslag. En ung mann, i slutten av tenårene, blåste til over lovlig verdi i alkometeret. Han blir fremstilt på legevakten for nødvendige prøver.",
+            "createdOn": "2026-12-25T23:01:20.175583+00:00",
+            "updatedOn": "2026-12-25T23:01:20.2708994+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26kc7x-1",
+            "text": "Fører ble avhørt og han erkjente straffeskyld for forholdet. Førerkortet hans ble beslaglagt. Sak opprettet.",
+            "createdOn": "2026-12-25T23:59:57.1836748+00:00",
+            "updatedOn": "2026-12-25T23:59:57.1836748+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -2835,281 +3074,6 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "26dms8",
-        "district": "Sør-Vest Politidistrikt",
-        "districtId": 206,
-        "category": "Innbrudd",
-        "municipality": "Stavanger",
-        "area": "Sentrum",
-        "createdOn": "2026-12-25T02:28:04.1118917+00:00",
-        "updatedOn": "2026-12-25T03:10:51.6905901+00:00",
-        "lastMessageOn": "2026-12-25T03:10:34.2793294+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26dms8-0",
-            "text": "Kl 0322. Politiet er på stedet  etter utløst innbruddsalarm i en bedrift. Det er en åpen dør på stedet.",
-            "createdOn": "2026-12-25T02:28:04.1116916+00:00",
-            "updatedOn": "2026-12-25T02:28:04.16063+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26dms8-2",
-            "text": "I tillegg var det knust et vindu på stedet. Det er uvisst om og hva som er stjålet. Vekter sikret bygget og informerer eier.  De lever eventuelt anmeldelse i ettertid.",
-            "createdOn": "2026-12-25T03:10:34.2793294+00:00",
-            "updatedOn": "2026-12-25T03:21:47.0714412+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Edited"
-          }
-        ]
-      },
-      {
-        "id": "263tsh",
-        "district": "Trøndelag Politidistrikt",
-        "districtId": 209,
-        "category": "Tyveri",
-        "municipality": "Melhus",
-        "area": "E6",
-        "createdOn": "2026-12-25T03:01:19.2376703+00:00",
-        "updatedOn": "2026-12-25T04:37:41.7488145+00:00",
-        "lastMessageOn": "2026-12-25T03:01:19.2374651+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "263tsh-0",
-            "text": "Klokken 01.57 kontrollerte politiet en bil på E6 i Melhus kommune. Det viste seg at bilen var stjålet fra en bilbutikk på Tunga. Representant fra bilbutikken er varslet. Fører var en mann i 30-årene. Han ble pågrepet, mistenkt for å ha stjålet denne bilen.",
-            "createdOn": "2026-12-25T03:01:19.2374651+00:00",
-            "updatedOn": "2026-12-25T03:01:19.2877872+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26rqsx",
-        "district": "Øst Politidistrikt",
-        "districtId": 202,
-        "category": "Trafikk",
-        "municipality": "Indre Østfold",
-        "area": "Spydeberg",
-        "createdOn": "2026-12-25T02:44:55.9718878+00:00",
-        "updatedOn": "2026-12-25T02:45:35.7668207+00:00",
-        "lastMessageOn": "2026-12-25T02:44:55.9716847+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26rqsx-0",
-            "text": "Politiet stanser kjøretøy kl. 02:42 der fører blåser alkotest til over lovlig verdi. Anmeldes for forholdet og førerkortet er tatt i beslag.",
-            "createdOn": "2026-12-25T02:44:55.9716847+00:00",
-            "updatedOn": "2026-12-25T02:44:56.0199817+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "260jtp",
-        "district": "Sør-Vest Politidistrikt",
-        "districtId": 206,
-        "category": "Ro og orden",
-        "municipality": "Stavanger",
-        "area": "",
-        "createdOn": "2026-12-25T02:21:55.4967204+00:00",
-        "updatedOn": "2026-12-25T02:38:22.4969616+00:00",
-        "lastMessageOn": "2026-12-25T02:38:20.3954128+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "260jtp-0",
-            "text": "Politiet rykker ut etter melding om krangel og bråk utenfor en adresse. Skal være flere personer involvert.",
-            "createdOn": "2026-12-25T02:21:55.4965153+00:00",
-            "updatedOn": "2026-12-25T02:21:55.5429716+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "260jtp-1",
-            "text": "Politiet er på stedet , de involverte har gått i hver sin retning.",
-            "createdOn": "2026-12-25T02:23:34.1244783+00:00",
-            "updatedOn": "2026-12-25T02:23:34.1244783+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "260jtp-2",
-            "text": "Politiet har vært i kontakt med de involverte,  en mann og en kvinne i 20 årene.  De er beruset og sier at ingenting har skjedd. Politiet avslutter.",
-            "createdOn": "2026-12-25T02:38:20.3954128+00:00",
-            "updatedOn": "2026-12-25T02:38:20.3954128+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "2699th",
-        "district": "Sør-Vest Politidistrikt",
-        "districtId": 206,
-        "category": "Andre hendelser",
-        "municipality": "Sandnes",
-        "area": "",
-        "createdOn": "2026-12-25T01:55:40.8941432+00:00",
-        "updatedOn": "2026-12-25T02:30:21.0210493+00:00",
-        "lastMessageOn": "2026-12-25T02:19:06.9753917+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "2699th-0",
-            "text": "Kl 0220. Politiet rykker ut etter melding om at en person hadde vært inne på en bensinstasjon og hatt med seg noe som er beskrevet som et våpen i en sekk. Det har ikke vært noen trusselsituasjon og ingen er skadet.  Personen har forlatt bensinstasjonen. Politiet er i kontakt med betjeningen på bensinstasjonen.",
-            "createdOn": "2026-12-25T01:55:40.8939442+00:00",
-            "updatedOn": "2026-12-25T02:30:06.2236249+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Edited"
-          },
-          {
-            "id": "2699th-1",
-            "text": "Kl 0256. Politiet er i kontakt med en person, mann i slutten av 30 årene, som har vært på bensinstasjonen. Han var i besittelse av en softgun, den ble beslaglagt. Mistenkte samtykket ikke i destruksjon av denne. Politiet har avsluttet og oppretter sak på ulovlig bevæpning på offentlig sted.",
-            "createdOn": "2026-12-25T02:19:06.9753917+00:00",
-            "updatedOn": "2026-12-25T02:19:06.9753917+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26l2v8",
-        "district": "Sør-Øst Politidistrikt",
-        "districtId": 204,
-        "category": "Trafikk",
-        "municipality": "Drammen",
-        "area": "E18 Sande Nord",
-        "createdOn": "2026-12-25T01:27:06.214403+00:00",
-        "updatedOn": "2026-12-25T01:54:37.3297757+00:00",
-        "lastMessageOn": "2026-12-25T01:36:00.5783921+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26l2v8-0",
-            "text": "Politiet får en rekke nødtelefoner på at det er en bil som kjører sørgående i nordgående kjørefelt på E18. Vi er i kontakt med VTS som har satt ned hastigheten. Bommen ble stengt ved Bjørgetunnelen, men ble ignorert av fører som fortsatte kjøringen sydover i nordgående kjørefelt. Vi har ennå ikke kontroll på aktuell bil eller fører.",
-            "createdOn": "2026-12-25T01:27:06.2142047+00:00",
-            "updatedOn": "2026-12-25T01:27:06.2657768+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26l2v8-1",
-            "text": "Politiet har nå kontroll på riktig kjøretøy og fører av denne. Bilen ble stanset nord for Hanekleiv tunnelen.",
-            "createdOn": "2026-12-25T01:36:00.5783921+00:00",
-            "updatedOn": "2026-12-25T01:36:00.5783921+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "266vp9",
-        "district": "Agder Politidistrikt",
-        "districtId": 205,
-        "category": "Ro og orden",
-        "municipality": "Kristiansand",
-        "area": "Sentrum",
-        "createdOn": "2026-12-25T01:23:41.5324871+00:00",
-        "updatedOn": "2026-12-25T01:23:43.2876019+00:00",
-        "lastMessageOn": "2026-12-25T01:23:41.5322959+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "266vp9-0",
-            "text": "Kl. 0136. Melding om et slagsmål på et utested. Vaktene på stedet har tatt kontroll på en beruset mann. Ender med at mannen blir innbragt til politiet. Ikke meldt at noen er skadet. Politiet oppretter ikke sak.",
-            "createdOn": "2026-12-25T01:23:41.5322959+00:00",
-            "updatedOn": "2026-12-25T01:23:41.5773114+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "264pwx",
-        "district": "Agder Politidistrikt",
-        "districtId": 205,
-        "category": "Trafikk",
-        "municipality": "Kristiansand",
-        "area": "Mjåvann",
-        "createdOn": "2026-12-25T01:00:44.0181413+00:00",
-        "updatedOn": "2026-12-25T01:01:07.8508614+00:00",
-        "lastMessageOn": "2026-12-25T01:00:44.0179452+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "264pwx-0",
-            "text": "Kl. 0057. Melding om mange biler som er samlet på industriområdet. Politiet har vært i området for å forebygge litt. Meldt at det var ca. 50 biler i området som kjørte videre.",
-            "createdOn": "2026-12-25T01:00:44.0179452+00:00",
-            "updatedOn": "2026-12-25T01:00:44.1719068+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26slw8",
-        "district": "Agder Politidistrikt",
-        "districtId": 205,
-        "category": "Andre hendelser",
-        "municipality": "Arendal",
-        "area": "Sentrum",
-        "createdOn": "2026-12-25T00:56:26.3419724+00:00",
-        "updatedOn": "2026-12-25T00:56:27.604129+00:00",
-        "lastMessageOn": "2026-12-25T00:56:26.3417654+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26slw8-0",
-            "text": "Kl. 0114. Melding om mann som oppfører seg ufint i sentrum mot andre. Skal blant annet ha onanert foran andre personer. Mannen blir innbrak til politiet. Anmeldt for seksuelt krenkende adferd samt besittelse av litt narkotika.",
-            "createdOn": "2026-12-25T00:56:26.3417654+00:00",
-            "updatedOn": "2026-12-25T00:56:26.3869076+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26fhxp",
-        "district": "Nordland Politidistrikt",
-        "districtId": 210,
-        "category": "Trafikk",
-        "municipality": "Rana",
-        "area": "Ytteren",
-        "createdOn": "2026-12-25T00:55:37.0014728+00:00",
-        "updatedOn": "2026-12-25T00:55:41.7426665+00:00",
-        "lastMessageOn": "2026-12-25T00:55:37.0011866+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26fhxp-0",
-            "text": "Klokken 00:10 fikk politiet melding om en bil som hadde kjørt i en grøft på Ytteren. En person hadde forlatt bilen og gått fra stedet. Politiet fikk tak i personen som framsto ruspåvirket. Bevissikring er foretatt og førerkortet er tatt i beslag. Sak opprettet.",
-            "createdOn": "2026-12-25T00:55:37.0011866+00:00",
-            "updatedOn": "2026-12-25T00:55:37.0462669+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
@@ -3321,15 +3285,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-26T02:31:27.047768+00:00"
+      "updated": "2026-12-26T03:18:23.143797+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-26T02:31:27.570150+00:00"
+      "updated": "2026-12-26T03:18:23.846130+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-26T02:31:27.593957+00:00"
+      "updated": "2026-12-26T03:18:23.861311+00:00"
     }
   }
 }
