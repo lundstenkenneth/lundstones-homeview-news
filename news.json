@@ -2,22 +2,54 @@
   "police": {
     "messageThreads": [
       {
-        "id": "265kbt",
-        "district": "Innlandet Politidistrikt",
-        "districtId": 203,
-        "category": "Innbrudd",
-        "municipality": "Gjøvik",
-        "area": "",
-        "createdOn": "2026-12-26T10:00:54.7450162+00:00",
-        "updatedOn": "2026-12-26T10:00:54.7450162+00:00",
-        "lastMessageOn": "2026-12-26T10:00:54.7446917+00:00",
+        "id": "26k2kz",
+        "district": "Trøndelag Politidistrikt",
+        "districtId": 209,
+        "category": "Trafikk",
+        "municipality": "Namsskogan",
+        "area": "Trones",
+        "createdOn": "2026-12-26T10:36:08.3665943+00:00",
+        "updatedOn": "2026-12-26T10:36:08.3665943+00:00",
+        "lastMessageOn": "2026-12-26T10:36:08.3663998+00:00",
         "isActive": true,
         "messages": [
           {
-            "id": "265kbt-0",
-            "text": "Kl 0931, innbrudd hos Husfliden, stjålet en bunad fra en utstillingsdukke, Gudbrandsdals herredrakt med hvit jakke og sølje. Politiet er på stedet, foretar åstedsundersøkelse.",
-            "createdOn": "2026-12-26T10:00:54.7446917+00:00",
-            "updatedOn": "2026-12-26T10:00:54.7957137+00:00",
+            "id": "26k2kz-0",
+            "text": "Politi og brannvesenet rykker ut til et trafikkuhell på E6 like nord for Trones. En trailer skal ha kjørt av vegen, og veltet. Skal ikke være snakk om noen trafikkskade. Bilberger er varslet og er på vei til stedet.",
+            "createdOn": "2026-12-26T10:36:08.3663998+00:00",
+            "updatedOn": "2026-12-26T10:36:08.4129918+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "263plk",
+        "district": "Trøndelag Politidistrikt",
+        "districtId": 209,
+        "category": "Trafikk",
+        "municipality": "Orkland",
+        "area": "Gangåsvatnet",
+        "createdOn": "2026-12-26T09:54:54.4987998+00:00",
+        "updatedOn": "2026-12-26T10:33:47.5866367+00:00",
+        "lastMessageOn": "2026-12-26T10:33:47.5866367+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "263plk-0",
+            "text": "Politiet fikk melding om vinglebil på E39 ved Gangåsvatnet. Patrulje fikk stanset bilen, og en mann i 40-årene mistenkes for ruskjøring. Fremstilles lege for bevissikring. Politiet oppretter sak.",
+            "createdOn": "2026-12-26T09:54:54.4985928+00:00",
+            "updatedOn": "2026-12-26T09:54:54.6013716+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "263plk-2",
+            "text": "Førerkortet blir ikke tatt i beslag, men politiet oppretter sak og lokalt politi vil etterforske saken.",
+            "createdOn": "2026-12-26T10:33:47.5866367+00:00",
+            "updatedOn": "2026-12-26T10:33:47.5866367+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -32,8 +64,8 @@
         "municipality": "Hurdal",
         "area": "Rustadhaugvegen",
         "createdOn": "2026-12-26T09:48:11.1970281+00:00",
-        "updatedOn": "2026-12-26T09:58:10.7075299+00:00",
-        "lastMessageOn": "2026-12-26T09:58:10.7075299+00:00",
+        "updatedOn": "2026-12-26T10:28:34.244473+00:00",
+        "lastMessageOn": "2026-12-26T10:28:34.244473+00:00",
         "isActive": true,
         "messages": [
           {
@@ -50,6 +82,38 @@
             "text": "Brannvesenet er fremme på stedet og bekrefter at det ikke er personer i boligen.",
             "createdOn": "2026-12-26T09:58:10.7075299+00:00",
             "updatedOn": "2026-12-26T09:58:10.7075299+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26rllz-4",
+            "text": "Det var totalt 9 personer i boligen da det begynte å brenne. To av diss forsøkte å slukke og har i den forbindelse fått i seg røyk. Den ene av disse, en mann i 40-årene, tas med videre for behandling.",
+            "createdOn": "2026-12-26T10:28:34.244473+00:00",
+            "updatedOn": "2026-12-26T10:28:34.244473+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "265kbt",
+        "district": "Innlandet Politidistrikt",
+        "districtId": 203,
+        "category": "Innbrudd",
+        "municipality": "Gjøvik",
+        "area": "",
+        "createdOn": "2026-12-26T10:00:54.7450162+00:00",
+        "updatedOn": "2026-12-26T10:00:54.7450162+00:00",
+        "lastMessageOn": "2026-12-26T10:00:54.7446917+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "265kbt-0",
+            "text": "Kl 0931, innbrudd hos Husfliden, stjålet en bunad fra en utstillingsdukke, Gudbrandsdals herredrakt med hvit jakke og sølje. Politiet er på stedet, foretar åstedsundersøkelse.",
+            "createdOn": "2026-12-26T10:00:54.7446917+00:00",
+            "updatedOn": "2026-12-26T10:00:54.7957137+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -103,29 +167,6 @@
         ]
       },
       {
-        "id": "263plk",
-        "district": "Trøndelag Politidistrikt",
-        "districtId": 209,
-        "category": "Trafikk",
-        "municipality": "Orkland",
-        "area": "Gangåsvatnet",
-        "createdOn": "2026-12-26T09:54:54.4987998+00:00",
-        "updatedOn": "2026-12-26T09:54:54.4987998+00:00",
-        "lastMessageOn": "2026-12-26T09:54:54.4985928+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "263plk-0",
-            "text": "Politiet fikk melding om vinglebil på E39 ved Gangåsvatnet. Patrulje fikk stanset bilen, og en mann i 40-årene mistenkes for ruskjøring. Fremstilles lege for bevissikring. Politiet oppretter sak.",
-            "createdOn": "2026-12-26T09:54:54.4985928+00:00",
-            "updatedOn": "2026-12-26T09:54:54.6013716+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
         "id": "261nz8",
         "district": "Trøndelag Politidistrikt",
         "districtId": 209,
@@ -151,6 +192,29 @@
             "text": "Brann og politi har nettopp kommet frem til stedet. Meldes om veldig glatte forhold. Bilen står godt utenfor vegbanen og er ikke til hinder for øvrig trafikk. Politiet er i kontakt med de involverte.",
             "createdOn": "2026-12-26T07:47:45.7639941+00:00",
             "updatedOn": "2026-12-26T07:47:45.7639941+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26z6kk",
+        "district": "Sør-Øst Politidistrikt",
+        "districtId": 204,
+        "category": "Trafikk",
+        "municipality": "Hol",
+        "area": "Skurdalen",
+        "createdOn": "2026-12-26T10:45:15.6239132+00:00",
+        "updatedOn": "2026-12-26T10:46:53.4665905+00:00",
+        "lastMessageOn": "2026-12-26T10:45:15.62371+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26z6kk-0",
+            "text": "Klokken 1140:\n\nMelding om at en bil har kjørt av veien på stedet i krysset Dagalivegen og Sør Skurdalen. Ingen personskader.\n\nDet er meldt om glatte veier i området.\n\nVeitrafikksentralen varslet.",
+            "createdOn": "2026-12-26T10:45:15.62371+00:00",
+            "updatedOn": "2026-12-26T10:45:15.719369+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -2902,66 +2966,31 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "26vljq",
-        "district": "Trøndelag Politidistrikt",
-        "districtId": 209,
-        "category": "Dyr",
-        "municipality": "Inderøy",
-        "area": "Sandvollanvegen Ved Nr 160",
-        "createdOn": "2026-12-25T17:45:15.7259145+00:00",
-        "updatedOn": "2026-12-26T00:14:32.5930305+00:00",
-        "lastMessageOn": "2026-12-25T17:45:15.7257099+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26vljq-0",
-            "text": "Påkjørsel av elg, frontrute knust på personbil og ingen personskade. Elgen har et skadet bein, viltnemnda er varslet.",
-            "createdOn": "2026-12-25T17:45:15.7257099+00:00",
-            "updatedOn": "2026-12-25T17:45:15.7707088+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "263djh",
-        "district": "Sør-Vest Politidistrikt",
-        "districtId": 206,
-        "category": "Brann",
-        "municipality": "Stavanger",
-        "area": "Vågsmyrgata",
-        "createdOn": "2026-12-25T16:48:39.4233964+00:00",
-        "updatedOn": "2026-12-25T17:24:14.6241322+00:00",
-        "lastMessageOn": "2026-12-25T17:16:04.9150592+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "263djh-0",
-            "text": "Melding om røyk fra en adr i Vågsmyrgata. Nødetatene på vei til stedet for å sjekke dette.",
-            "createdOn": "2026-12-25T16:48:39.4231395+00:00",
-            "updatedOn": "2026-12-25T16:48:39.4828686+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "263djh-1",
-            "text": "Har vært et branntilløp som er slukket. 2 stykker er tatt med av ambulanse for videre sjekk da de har fått i seg røyk.",
-            "createdOn": "2026-12-25T17:16:04.9150592+00:00",
-            "updatedOn": "2026-12-25T17:16:04.9150592+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
+    {
+      "title": "Denne bunaden er politiet på jakt etter",
+      "link": "https://www.vg.no/nyheter/i/qORgbg/denne-bunaden-er-politiet-paa-jakt-etter?utm_medium=rss",
+      "pubDate": "Sat, 26 Dec 2026 10:39:19 GMT"
+    },
+    {
+      "title": "Følg VM i lyn- og hurtigsjakk 2026",
+      "link": "https://www.vg.no/i/vg_619?utm_medium=rss",
+      "pubDate": "Sat, 26 Dec 2026 10:30:11 GMT"
+    },
+    {
+      "title": "Ida Fladen: Brakk ryggen etter danse-stunt på julebord",
+      "link": "https://www.vg.no/nyheter/i/AR3wqq/ida-fladen-brakk-ryggen-etter-danse-stunt-paa-julebord?utm_medium=rss",
+      "pubDate": "Sat, 26 Dec 2026 10:29:09 GMT"
+    },
+    {
+      "title": "Riiber om prisen for suksessen: – Her ofret man litt vel mye",
+      "link": "https://www.vg.no/sport/i/Xo8KJr/jarl-magnus-riiber-om-livet-etter-karrieren?utm_medium=rss",
+      "pubDate": "Sat, 26 Dec 2026 10:27:51 GMT"
+    },
     {
       "title": "Kjendisapen Julius fyller 47 år",
       "link": "https://www.vg.no/rampelys/i/53ngWE/julius-sjimpansen-fyller-aar-her-er-historien-om-norges-kjaereste-ape?utm_medium=rss",
@@ -3041,26 +3070,6 @@
       "title": "United-slakt: - Har det noen gang eksistert et dårligere fotballag?",
       "link": "https://www.vg.no/sport/i/Vx1w03/manchester-united-i-krise-verdens-femte-dyreste-spillerstall-ligger-sist-i-premier-league?utm_medium=rss",
       "pubDate": "Fri, 25 Dec 2026 18:55:14 GMT"
-    },
-    {
-      "title": "Kong Charles med klar KI-advarsel i juletalen",
-      "link": "https://www.vg.no/nyheter/i/Xo6QPm/kong-charles-advarer-mot-kunstig-intelligens?utm_medium=rss",
-      "pubDate": "Fri, 25 Dec 2026 18:21:15 GMT"
-    },
-    {
-      "title": "AFP: Al Jazeera kastes ut av Pakistan",
-      "link": "https://www.vg.no/nyheter/i/6PkAxQ/afp-al-jazeera-kastes-ut-av-pakistan?utm_medium=rss",
-      "pubDate": "Fri, 25 Dec 2026 18:16:01 GMT"
-    },
-    {
-      "title": "Tenåring siktet for forsøk på terrorhandling",
-      "link": "https://www.vg.no/nyheter/i/wd8jwd/tenaaring-siktet-for-forsoek-paa-terrorhandling?utm_medium=rss",
-      "pubDate": "Fri, 25 Dec 2026 18:02:56 GMT"
-    },
-    {
-      "title": "Landet som forsvant",
-      "link": "https://www.vg.no/rampelys/i/R1yo42/anmeldelse-fatherland?utm_medium=rss",
-      "pubDate": "Fri, 25 Dec 2026 17:51:13 GMT"
     }
   ],
   "guardian": [
@@ -3145,7 +3154,7 @@
       "pubDate": "Sat, 26 Dec 2026 04:12:09 GMT"
     },
     {
-      "title": "Iran designates Australian Navy as terrorist organisation in political retaliation",
+      "title": "Iran designates Australian navy as terrorist organisation in political retaliation",
       "link": "https://www.theguardian.com/australia-news/2026/dec/26/iran-designates-australian-navy-as-terrorist-organisation-in-political-retaliation-ntwnfb",
       "pubDate": "Sat, 26 Dec 2026 02:14:08 GMT"
     },
@@ -3168,15 +3177,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-26T10:19:33.047955+00:00"
+      "updated": "2026-12-26T10:54:48.607632+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-26T10:19:33.643983+00:00"
+      "updated": "2026-12-26T10:54:49.011164+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-26T10:19:33.793263+00:00"
+      "updated": "2026-12-26T10:54:49.055183+00:00"
     }
   }
 }
