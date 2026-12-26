@@ -2,40 +2,95 @@
   "police": {
     "messageThreads": [
       {
-        "id": "26jt6k",
+        "id": "262d74",
         "district": "Sør-Øst Politidistrikt",
         "districtId": 204,
-        "category": "Ro og orden",
-        "municipality": "Tønsberg",
-        "area": "",
-        "createdOn": "2026-12-26T18:57:43.6480281+00:00",
-        "updatedOn": "2026-12-26T19:46:26.0771566+00:00",
-        "lastMessageOn": "2026-12-26T19:46:26.0771566+00:00",
+        "category": "Brann",
+        "municipality": "Hemsedal",
+        "area": "Solheisen Skisenter",
+        "createdOn": "2026-12-26T18:18:32.8512855+00:00",
+        "updatedOn": "2026-12-26T20:12:00.0946415+00:00",
+        "lastMessageOn": "2026-12-26T20:12:00.0946415+00:00",
         "isActive": true,
         "messages": [
           {
-            "id": "26jt6k-0",
-            "text": "Politiet rykker ut til en privat adresse i sentrum, etter flere meldinger fra publikum om slagsmål mellom 3 personer. Oppdateres.",
-            "createdOn": "2026-12-26T18:57:43.6477987+00:00",
-            "updatedOn": "2026-12-26T18:57:43.7638279+00:00",
+            "id": "262d74-0",
+            "text": "Nødetatene rykker ut til utløst brannalarm på Fjellkafeen til Solheisen skisenter. Det skal ikke være folk inne i kafeen. Oppdateres.",
+            "createdOn": "2026-12-26T18:18:32.8510904+00:00",
+            "updatedOn": "2026-12-26T18:18:32.9028556+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
           },
           {
-            "id": "26jt6k-1",
-            "text": "Politiet er på stedet og har kontroll på totalt 4 personer. Ingen er fysisk skadet. Politiet jobber med å skaffe oversikt.",
-            "createdOn": "2026-12-26T19:05:59.2022636+00:00",
-            "updatedOn": "2026-12-26T19:06:09.8420091+00:00",
+            "id": "262d74-1",
+            "text": "Det brenner i kjelleretasjen, og brannvesenet jobber med slukking.",
+            "createdOn": "2026-12-26T18:50:25.9452489+00:00",
+            "updatedOn": "2026-12-26T18:50:25.9452489+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
-            "type": "Edited"
+            "type": "Published"
           },
           {
-            "id": "26jt6k-2",
-            "text": "En mann er i 30 årene er anmeldt av politiet for trusler med en øks. Politiet har bortvist mannen fra adressen og beslaglagt øksen.",
-            "createdOn": "2026-12-26T19:46:26.0771566+00:00",
-            "updatedOn": "2026-12-26T19:46:26.0771566+00:00",
+            "id": "262d74-2",
+            "text": "Brannen er slukket. To ansatte ved skisenteret har pustet inn røyk og ivaretas av helse.",
+            "createdOn": "2026-12-26T19:12:51.1187082+00:00",
+            "updatedOn": "2026-12-26T19:12:51.1187082+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "262d74-3",
+            "text": "Politiet har gjort undersøkelser og oppretter sak. Det er kun mindre materielle skader i kjelleren, og det skal ha begynt å brenne i en skjøteledning.",
+            "createdOn": "2026-12-26T20:12:00.0946415+00:00",
+            "updatedOn": "2026-12-26T20:12:00.0946415+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26995k",
+        "district": "Troms Politidistrikt",
+        "districtId": 211,
+        "category": "Trafikk",
+        "municipality": "Tromsø",
+        "area": "Lunheim",
+        "createdOn": "2026-12-26T20:03:12.3921253+00:00",
+        "updatedOn": "2026-12-26T20:03:12.3921253+00:00",
+        "lastMessageOn": "2026-12-26T20:03:12.3919256+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26995k-0",
+            "text": "Etter melding om vinglete kjøring rykket politiet ut og fant aktuell bil parkert utenfor en adresse. Bilfører blir siktet for ruspåvirket kjøring i tillegg til kjøring uten gyldig førerkort. Bilen ilegges bruksforbud og tas i forvaring mens reg.nr inndras.",
+            "createdOn": "2026-12-26T20:03:12.3919256+00:00",
+            "updatedOn": "2026-12-26T20:03:12.4367405+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "2665d6",
+        "district": "Trøndelag Politidistrikt",
+        "districtId": 209,
+        "category": "Trafikk",
+        "municipality": "Steinkjer",
+        "area": "Heggelia",
+        "createdOn": "2026-12-26T19:58:46.5241992+00:00",
+        "updatedOn": "2026-12-26T19:58:46.5241992+00:00",
+        "lastMessageOn": "2026-12-26T19:58:46.5239948+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "2665d6-0",
+            "text": "Patrulje på vei til sammenstøt mellom to biler. Ikke personskade. Bergingsbil på stedet. Patrulje på vei.",
+            "createdOn": "2026-12-26T19:58:46.5239948+00:00",
+            "updatedOn": "2026-12-26T19:58:46.5725533+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -92,88 +147,6 @@
             "createdOn": "2026-12-26T19:25:55.2314763+00:00",
             "updatedOn": "2026-12-26T19:25:55.2921158+00:00",
             "hasImage": true,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "262d74",
-        "district": "Sør-Øst Politidistrikt",
-        "districtId": 204,
-        "category": "Brann",
-        "municipality": "Hemsedal",
-        "area": "Solheisen Skisenter",
-        "createdOn": "2026-12-26T18:18:32.8512855+00:00",
-        "updatedOn": "2026-12-26T19:12:51.1187082+00:00",
-        "lastMessageOn": "2026-12-26T19:12:51.1187082+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "262d74-0",
-            "text": "Nødetatene rykker ut til utløst brannalarm på Fjellkafeen til Solheisen skisenter. Det skal ikke være folk inne i kafeen. Oppdateres.",
-            "createdOn": "2026-12-26T18:18:32.8510904+00:00",
-            "updatedOn": "2026-12-26T18:18:32.9028556+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "262d74-1",
-            "text": "Det brenner i kjelleretasjen, og brannvesenet jobber med slukking.",
-            "createdOn": "2026-12-26T18:50:25.9452489+00:00",
-            "updatedOn": "2026-12-26T18:50:25.9452489+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "262d74-2",
-            "text": "Brannen er slukket. To ansatte ved skisenteret har pustet inn røyk og ivaretas av helse.",
-            "createdOn": "2026-12-26T19:12:51.1187082+00:00",
-            "updatedOn": "2026-12-26T19:12:51.1187082+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26wx64",
-        "district": "Oslo Politidistrikt",
-        "districtId": 201,
-        "category": "Trafikk",
-        "municipality": "Oslo",
-        "area": "",
-        "createdOn": "2026-12-26T19:01:59.3486947+00:00",
-        "updatedOn": "2026-12-26T19:09:51.4760472+00:00",
-        "lastMessageOn": "2026-12-26T19:09:51.4760472+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26wx64-0",
-            "text": "Nødetatene er på vei til Folkvangveien etter melding om en bil som har kjørt ut av veien på stedet. Det er 1 bil involvert og det er uvisst skadeomfang.",
-            "createdOn": "2026-12-26T19:01:59.3484956+00:00",
-            "updatedOn": "2026-12-26T19:01:59.3978969+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26wx64-1",
-            "text": "Dette medfører at ett felt i Folkvangveien er sperret, i retning Karihaugen. Det skal ha vært 4 personer i bilen og disse har gått ut av bilen.",
-            "createdOn": "2026-12-26T19:04:55.9870559+00:00",
-            "updatedOn": "2026-12-26T19:04:55.9870559+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26wx64-2",
-            "text": "Nødetatene er på stedet. Det meldes at det ikke ser ut ser ut som det er alvorlige skader, men at det medfører en del trafikale problemer.",
-            "createdOn": "2026-12-26T19:09:51.4760472+00:00",
-            "updatedOn": "2026-12-26T19:09:51.4760472+00:00",
-            "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
           }
@@ -456,6 +429,97 @@
             "text": "De to involverte, en mann og en kvinne i 20-årene kjøres til Namsos sykehus for undersøkelser. Bilberger er rekvirert. Bilen ligger i grøfta 10 meter utenfor vegbanen. Politiet oppretter sak. Vegen er fortsatt stengt.",
             "createdOn": "2026-12-26T13:18:45.4473942+00:00",
             "updatedOn": "2026-12-26T13:18:45.4473942+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26wx64",
+        "district": "Oslo Politidistrikt",
+        "districtId": 201,
+        "category": "Trafikk",
+        "municipality": "Oslo",
+        "area": "",
+        "createdOn": "2026-12-26T19:01:59.3486947+00:00",
+        "updatedOn": "2026-12-26T20:18:36.9479617+00:00",
+        "lastMessageOn": "2026-12-26T20:17:46.9978429+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26wx64-0",
+            "text": "Nødetatene er på vei til Folkvangveien etter melding om en bil som har kjørt ut av veien på stedet. Det er 1 bil involvert og det er uvisst skadeomfang.",
+            "createdOn": "2026-12-26T19:01:59.3484956+00:00",
+            "updatedOn": "2026-12-26T19:01:59.3978969+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26wx64-1",
+            "text": "Dette medfører at ett felt i Folkvangveien er sperret, i retning Karihaugen. Det skal ha vært 4 personer i bilen og disse har gått ut av bilen.",
+            "createdOn": "2026-12-26T19:04:55.9870559+00:00",
+            "updatedOn": "2026-12-26T19:04:55.9870559+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26wx64-2",
+            "text": "Nødetatene er på stedet. Det meldes at det ikke ser ut ser ut som det er alvorlige skader, men at det medfører en del trafikale problemer.",
+            "createdOn": "2026-12-26T19:09:51.4760472+00:00",
+            "updatedOn": "2026-12-26T19:09:51.4760472+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26wx64-3",
+            "text": "Nødetatene ferdig på stedet. De involverte i bilen er sjekket av ambulanse på stedet, ingen alvorlige personskader. Veien er ryddet og åpen for normal trafikk. Politiet har tatt beslag i førerkortet til fører.",
+            "createdOn": "2026-12-26T20:17:46.9978429+00:00",
+            "updatedOn": "2026-12-26T20:17:46.9978429+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26jt6k",
+        "district": "Sør-Øst Politidistrikt",
+        "districtId": 204,
+        "category": "Ro og orden",
+        "municipality": "Tønsberg",
+        "area": "",
+        "createdOn": "2026-12-26T18:57:43.6480281+00:00",
+        "updatedOn": "2026-12-26T20:11:11.6577866+00:00",
+        "lastMessageOn": "2026-12-26T19:46:26.0771566+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26jt6k-0",
+            "text": "Politiet rykker ut til en privat adresse i sentrum, etter flere meldinger fra publikum om slagsmål mellom 3 personer. Oppdateres.",
+            "createdOn": "2026-12-26T18:57:43.6477987+00:00",
+            "updatedOn": "2026-12-26T18:57:43.7638279+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26jt6k-1",
+            "text": "Politiet er på stedet og har kontroll på totalt 4 personer. Ingen er fysisk skadet. Politiet jobber med å skaffe oversikt.",
+            "createdOn": "2026-12-26T19:05:59.2022636+00:00",
+            "updatedOn": "2026-12-26T19:06:09.8420091+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Edited"
+          },
+          {
+            "id": "26jt6k-2",
+            "text": "En mann er i 30 årene er anmeldt av politiet for trusler med en øks. Politiet har bortvist mannen fra adressen og beslaglagt øksen.",
+            "createdOn": "2026-12-26T19:46:26.0771566+00:00",
+            "updatedOn": "2026-12-26T19:46:26.0771566+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -3118,70 +3182,6 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "26z3zm",
-        "district": "Vest Politidistrikt",
-        "districtId": 207,
-        "category": "Ro og orden",
-        "municipality": "Kinn",
-        "area": "Måløy",
-        "createdOn": "2026-12-26T00:37:08.8037266+00:00",
-        "updatedOn": "2026-12-26T00:37:33.3839127+00:00",
-        "lastMessageOn": "2026-12-26T00:37:08.8022684+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26z3zm-0",
-            "text": "Kl. 0045: Ordensforstyrrelse. Beruset mann i 20-årene kranglet med vaktene på serveringsstedet \"Jibben\". Uønsket på stedet. Politiet bistod, og fikk sendt vedkommende bort m/pålegg. Ny melding kl 0105 at vedkommende hadde returnert. Politiet fjernet vedkommende, og han vil bli anmeldt for brudd på pålegg-.",
-            "createdOn": "2026-12-26T00:37:08.8022684+00:00",
-            "updatedOn": "2026-12-26T00:37:08.8511516+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26f65q",
-        "district": "Sør-Vest Politidistrikt",
-        "districtId": 206,
-        "category": "Brann",
-        "municipality": "Sola",
-        "area": "Tananger",
-        "createdOn": "2026-12-25T23:58:33.0938625+00:00",
-        "updatedOn": "2026-12-26T00:36:12.4115318+00:00",
-        "lastMessageOn": "2026-12-26T00:35:59.7493386+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26f65q-0",
-            "text": "Kl 0053. Politiet og brannvesenet rykker ut etter melding om kraftig svilukt  i en bedrift. Det er ikke observert røyk eller flammer.",
-            "createdOn": "2026-12-25T23:58:33.0936286+00:00",
-            "updatedOn": "2026-12-25T23:58:33.1429422+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26f65q-2",
-            "text": "Kl 0104. Politiet og brannvesenet er i området , de forsøker  å lokalisere riktig sted.",
-            "createdOn": "2026-12-26T00:23:00.0446816+00:00",
-            "updatedOn": "2026-12-26T00:23:00.0446816+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26f65q-3",
-            "text": "Kl 0127. Brann har lokalisert en sensor, ikke tegn til røyk eller flammer. Nødetatene avslutter på stedet, ingen sak.",
-            "createdOn": "2026-12-26T00:35:59.7493386+00:00",
-            "updatedOn": "2026-12-26T00:35:59.7493386+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
@@ -3393,15 +3393,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-26T19:51:48.156500+00:00"
+      "updated": "2026-12-26T20:19:29.290374+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-26T19:51:48.589348+00:00"
+      "updated": "2026-12-26T20:19:30.139244+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-26T19:51:48.807426+00:00"
+      "updated": "2026-12-26T20:19:30.196285+00:00"
     }
   }
 }
