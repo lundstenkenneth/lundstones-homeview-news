@@ -2,6 +2,47 @@
   "police": {
     "messageThreads": [
       {
+        "id": "261dt6",
+        "district": "Vest Politidistrikt",
+        "districtId": 207,
+        "category": "Trafikk",
+        "municipality": "Sogndal",
+        "area": "Fardal",
+        "createdOn": "2026-12-27T09:58:52.7008871+00:00",
+        "updatedOn": "2026-12-27T10:01:49.5077867+00:00",
+        "lastMessageOn": "2026-12-27T10:01:49.5077867+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "261dt6-0",
+            "text": "RV 13 #Norafjordvegen kl 1043: melding om bil som har kjørt ut i Norafjorden. Ambulansen er akkurat kommet på stedet og melder at en person har kommet seg på land. Det er en person til i vannet som de jobber med å få berget på land. Det er ikke meldt om flere personer i bilen. Begge personen er våkne og tilsnakkenes. Politi og brannvesenet er straks på stedet.",
+            "createdOn": "2026-12-27T09:58:52.7006878+00:00",
+            "updatedOn": "2026-12-27T09:58:52.8000713+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "261dt6-1",
+            "text": "Politi og brannvesenet er på stedet.",
+            "createdOn": "2026-12-27T10:00:15.0851258+00:00",
+            "updatedOn": "2026-12-27T10:00:15.0851258+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "261dt6-2",
+            "text": "Begge pasientene er i ambulanse og blir ivaretatt av helsepersonell.",
+            "createdOn": "2026-12-27T10:01:49.5077867+00:00",
+            "updatedOn": "2026-12-27T10:01:49.5077867+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "267w0t",
         "district": "Trøndelag Politidistrikt",
         "districtId": 209,
@@ -50,6 +91,52 @@
             "text": "Politiet fikk melding om en trusselsituasjon i Indre Fosen. En mann i 20 årene var involvert og politiet gjorde et søk etter han. Etter hvert kom patruljen over han i en bil. Han ville ikke stanse, men stanset etter hvert ved en liten krasj. Han ble ikke skadet. Han er nå pågrepet og blir anmeldt for trusler, kjøring i beruset tilstand og vold mot politiet.",
             "createdOn": "2026-12-27T04:26:18.5640941+00:00",
             "updatedOn": "2026-12-27T04:26:18.6142123+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26dhf9",
+        "district": "Sør-Øst Politidistrikt",
+        "districtId": 204,
+        "category": "Trafikk",
+        "municipality": "Gol",
+        "area": "Rv 52",
+        "createdOn": "2026-12-27T10:12:10.9187129+00:00",
+        "updatedOn": "2026-12-27T10:20:54.5160758+00:00",
+        "lastMessageOn": "2026-12-27T10:12:10.9185219+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26dhf9-0",
+            "text": "10:11 Patruljene har hatt kontroll. 53 kontrollerte. Ingen reaksjoner.",
+            "createdOn": "2026-12-27T10:12:10.9185219+00:00",
+            "updatedOn": "2026-12-27T10:12:10.9663429+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26p862",
+        "district": "Innlandet Politidistrikt",
+        "districtId": 203,
+        "category": "Trafikk",
+        "municipality": "Vestre Toten",
+        "area": "Eina",
+        "createdOn": "2026-12-27T09:48:52.2414768+00:00",
+        "updatedOn": "2026-12-27T09:49:43.6731275+00:00",
+        "lastMessageOn": "2026-12-27T09:48:52.2412778+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26p862-0",
+            "text": "Kl 0947, RV 4, personbil har kjørt ut av vegen, ligger på taket, fører er kjørt til Gjøvik sykehus for undersøkelse, fremstår som uskadd. Annen trafikk kan passere som normalt.",
+            "createdOn": "2026-12-27T09:48:52.2412778+00:00",
+            "updatedOn": "2026-12-27T09:48:52.2903685+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -2555,75 +2642,6 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "26s9xm",
-        "district": "Møre og Romsdal Politidistrikt",
-        "districtId": 208,
-        "category": "Ro og orden",
-        "municipality": "Ørsta",
-        "area": "",
-        "createdOn": "2026-12-26T23:58:18.6153544+00:00",
-        "updatedOn": "2026-12-27T00:06:19.0896623+00:00",
-        "lastMessageOn": "2026-12-26T23:58:18.6151258+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26s9xm-0",
-            "text": "En gutt i tenårene er bortvist fra sentrum frem til søndag morgen etter en voldshendelse. Foresatte er varslet.",
-            "createdOn": "2026-12-26T23:58:18.6151258+00:00",
-            "updatedOn": "2026-12-26T23:58:18.6648335+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26d6xc",
-        "district": "Trøndelag Politidistrikt",
-        "districtId": 209,
-        "category": "Trafikk",
-        "municipality": "Frøya",
-        "area": "",
-        "createdOn": "2026-12-26T23:56:55.2302833+00:00",
-        "updatedOn": "2026-12-27T00:55:24.0577856+00:00",
-        "lastMessageOn": "2026-12-26T23:56:55.2300831+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26d6xc-0",
-            "text": "Politiet har stanset en bil hvor fører mistenkes for ruskjøring. Det er sikret blodprøve av en mann i 20 årene. Bilen er også avskiltet pga. bruksforbud.",
-            "createdOn": "2026-12-26T23:56:55.2300831+00:00",
-            "updatedOn": "2026-12-26T23:56:55.2792414+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "2612xs",
-        "district": "Nordland Politidistrikt",
-        "districtId": 210,
-        "category": "Trafikk",
-        "municipality": "Vestvågøy",
-        "area": "",
-        "createdOn": "2026-12-26T23:56:20.8781458+00:00",
-        "updatedOn": "2026-12-27T01:02:51.3040616+00:00",
-        "lastMessageOn": "2026-12-26T23:56:20.8779499+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "2612xs-0",
-            "text": "Politiet kom over to personer på el-sparkesykler hvor det ble reagert på hastigheten. Ved kontroll viste det seg at begge el-sparkesyklene gikk over lovlig hastighet. El-syklene ble tatt i beslag, og politiet oppretter sak på forholdet. Foreldrene til de mindreårige el-sparkesyklistene er varslet om hendelsen.",
-            "createdOn": "2026-12-26T23:56:20.8779499+00:00",
-            "updatedOn": "2026-12-26T23:56:20.9269713+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
@@ -2835,15 +2853,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-27T09:41:40.878295+00:00"
+      "updated": "2026-12-27T10:21:44.872657+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-27T09:41:41.337028+00:00"
+      "updated": "2026-12-27T10:21:45.445951+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-27T09:41:41.353420+00:00"
+      "updated": "2026-12-27T10:21:45.503910+00:00"
     }
   }
 }
