@@ -2,6 +2,70 @@
   "police": {
     "messageThreads": [
       {
+        "id": "26tmlf",
+        "district": "Agder Politidistrikt",
+        "districtId": 205,
+        "category": "Brann",
+        "municipality": "Arendal",
+        "area": "Gårdsveien",
+        "createdOn": "2026-12-27T18:23:10.2771812+00:00",
+        "updatedOn": "2026-12-27T18:57:52.5907684+00:00",
+        "lastMessageOn": "2026-12-27T18:57:52.5907684+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26tmlf-0",
+            "text": "Politiet har fått melding om brann i bygning. Bygget skal være overtent. Nødetater er på vei til stedet.",
+            "createdOn": "2026-12-27T18:23:10.2769787+00:00",
+            "updatedOn": "2026-12-27T18:23:10.3241216+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26tmlf-1",
+            "text": "Nødetater er på stedet. Brann har startet slukking.",
+            "createdOn": "2026-12-27T18:30:26.4039872+00:00",
+            "updatedOn": "2026-12-27T18:30:26.4039872+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26tmlf-2",
+            "text": "Brannen har spredd seg til tilhørende bygningsmasse. Det arbeides med å hindre videre skade. Bygningsmassen som har brent ned er trolig et lager eller låvebygning. Det er ikke meldt om at det skal bo personer på stedet.",
+            "createdOn": "2026-12-27T18:57:52.5907684+00:00",
+            "updatedOn": "2026-12-27T18:57:52.5907684+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "2670kv",
+        "district": "Troms Politidistrikt",
+        "districtId": 211,
+        "category": "Ro og orden",
+        "municipality": "Tromsø",
+        "area": "Sentrum",
+        "createdOn": "2026-12-27T18:57:46.3522616+00:00",
+        "updatedOn": "2026-12-27T18:57:46.3522616+00:00",
+        "lastMessageOn": "2026-12-27T18:57:46.3520644+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "2670kv-0",
+            "text": "Politiet tilkalt til et hotell da turister, en familie på to voksne og et barn, forsøkte å sjekke inn. Far var så beruset og forulempende i sin adferd mot ansatte at politiet bortviste han fra hotellet.",
+            "createdOn": "2026-12-27T18:57:46.3520644+00:00",
+            "updatedOn": "2026-12-27T18:57:46.3960077+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "26nnvr",
         "district": "Nordland Politidistrikt",
         "districtId": 210,
@@ -9,8 +73,8 @@
         "municipality": "Hattfjelldal",
         "area": "Fv 73, Kruttfjellveien, Granli",
         "createdOn": "2026-12-27T16:56:35.0268317+00:00",
-        "updatedOn": "2026-12-27T18:21:32.1839844+00:00",
-        "lastMessageOn": "2026-12-27T18:21:32.1839844+00:00",
+        "updatedOn": "2026-12-27T18:53:15.1061138+00:00",
+        "lastMessageOn": "2026-12-27T18:53:15.1061138+00:00",
         "isActive": true,
         "messages": [
           {
@@ -30,6 +94,93 @@
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
+          },
+          {
+            "id": "26nnvr-4",
+            "text": "Politiet er ferdig på stedet og oppretter sak.",
+            "createdOn": "2026-12-27T18:53:15.1061138+00:00",
+            "updatedOn": "2026-12-27T18:53:15.1061138+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26xzk7",
+        "district": "Trøndelag Politidistrikt",
+        "districtId": 209,
+        "category": "Innbrudd",
+        "municipality": "Stjørdal",
+        "area": "Stjørdal Sentrum/ Torget",
+        "createdOn": "2026-12-27T18:42:34.7909037+00:00",
+        "updatedOn": "2026-12-27T18:42:34.7909037+00:00",
+        "lastMessageOn": "2026-12-27T18:42:34.790674+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26xzk7-0",
+            "text": "Politiet har fått melding fra vekter og en av innehaverne om innbrudd i boder utenfor Torgkvartalet. Gjerningspersonen har stjålet penger. Forholdet blir anmeldt. Politiet har vært på stedet for å se om det var noen spor å sikre.",
+            "createdOn": "2026-12-27T18:42:34.790674+00:00",
+            "updatedOn": "2026-12-27T18:42:34.8424363+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26ghlv",
+        "district": "Vest Politidistrikt",
+        "districtId": 207,
+        "category": "Trafikk",
+        "municipality": "Bergen",
+        "area": "Godviksvingene",
+        "createdOn": "2026-12-27T18:22:08.390838+00:00",
+        "updatedOn": "2026-12-27T18:41:52.6114148+00:00",
+        "lastMessageOn": "2026-12-27T18:41:52.6114148+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26ghlv-0",
+            "text": "Vi er på vei frem til Godviksvingene ved Storavatnet terminal.  Båt som har falt av henger. Sperrer begge kjørefelt. Ikke meldt om personskader.",
+            "createdOn": "2026-12-27T18:22:08.3906347+00:00",
+            "updatedOn": "2026-12-27T18:22:08.4525231+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26ghlv-1",
+            "text": "Vi er på stedet. Trafikken går forbi.",
+            "createdOn": "2026-12-27T18:41:52.6114148+00:00",
+            "updatedOn": "2026-12-27T18:41:52.6114148+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26jtkm",
+        "district": "Møre og Romsdal Politidistrikt",
+        "districtId": 208,
+        "category": "Trafikk",
+        "municipality": "Molde",
+        "area": "",
+        "createdOn": "2026-12-27T18:41:20.3001186+00:00",
+        "updatedOn": "2026-12-27T18:41:20.3001186+00:00",
+        "lastMessageOn": "2026-12-27T18:41:20.2999151+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26jtkm-0",
+            "text": "Politiet mottok flere meldinger fra publikum om en bilfører med avvikende kjøreatferd. Patruljen fikk stanset og kontrollert kjøretøyet. Føreren ble pålagt midlertidig innlevering av førerkortet, jf. vegtrafikkloven § 34. Forholdet følges opp med bekymringsmelding vedrørende førerens kjøreegnethet. Det var ingen mistanke om ruspåvirkning. ",
+            "createdOn": "2026-12-27T18:41:20.2999151+00:00",
+            "updatedOn": "2026-12-27T18:49:12.9293448+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Edited"
           }
         ]
       },
@@ -41,8 +192,8 @@
         "municipality": "Sortland",
         "area": "Vesterålsgata",
         "createdOn": "2026-12-27T18:04:09.954779+00:00",
-        "updatedOn": "2026-12-27T18:18:28.2195218+00:00",
-        "lastMessageOn": "2026-12-27T18:18:28.2195218+00:00",
+        "updatedOn": "2026-12-27T18:38:29.6054523+00:00",
+        "lastMessageOn": "2026-12-27T18:38:29.6054523+00:00",
         "isActive": true,
         "messages": [
           {
@@ -59,6 +210,38 @@
             "text": "Politiet er på stedet. Fører var alene i bilen og blir undersøkt av ambulanse. Et kjørefelt er sperret.",
             "createdOn": "2026-12-27T18:18:28.2195218+00:00",
             "updatedOn": "2026-12-27T18:18:28.2195218+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "262dm7-2",
+            "text": "Lyktestolpen på stedet er brukket og kablene er eksponert. Publikum må utvise forsiktighet i området. Entreprenør er på vei til stedet.",
+            "createdOn": "2026-12-27T18:38:29.6054523+00:00",
+            "updatedOn": "2026-12-27T18:38:29.6054523+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "265ql0",
+        "district": "Vest Politidistrikt",
+        "districtId": 207,
+        "category": "Ro og orden",
+        "municipality": "Bergen",
+        "area": "Mannsverk",
+        "createdOn": "2026-12-27T18:24:41.5931894+00:00",
+        "updatedOn": "2026-12-27T18:24:41.5931894+00:00",
+        "lastMessageOn": "2026-12-27T18:24:41.5929864+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "265ql0-0",
+            "text": "Vi har tatt hånd om en ruset og sint mann i 30-årene. Havnet i krangel med beboere i et nabolag. Lite samarbeidsvillig med politiet. Har ingen tilhørighet til stedet. Mannen tas med inn til arrest.",
+            "createdOn": "2026-12-27T18:24:41.5929864+00:00",
+            "updatedOn": "2026-12-27T18:24:41.6727779+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -2954,167 +3137,16 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "26mvhd",
-        "district": "Øst Politidistrikt",
-        "districtId": 202,
-        "category": "Trafikk",
-        "municipality": "Nordre Follo",
-        "area": "Ski",
-        "createdOn": "2026-12-27T02:01:59.3581362+00:00",
-        "updatedOn": "2026-12-27T02:29:25.3702451+00:00",
-        "lastMessageOn": "2026-12-27T02:01:59.3578867+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26mvhd-0",
-            "text": "Politiet stanset mopedbil i sentrum der fører kjørte mot innkjøring forbudt skilt samt mot påbudt kjøreretning. Ilagt et forenklet forelegg på kroner 12975.",
-            "createdOn": "2026-12-27T02:01:59.3578867+00:00",
-            "updatedOn": "2026-12-27T02:01:59.4086872+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "267rht",
-        "district": "Møre og Romsdal Politidistrikt",
-        "districtId": 208,
-        "category": "Ro og orden",
-        "municipality": "Molde",
-        "area": "Sentrum",
-        "createdOn": "2026-12-27T01:56:28.4411882+00:00",
-        "updatedOn": "2026-12-27T02:01:50.304365+00:00",
-        "lastMessageOn": "2026-12-27T01:56:28.4409858+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "267rht-0",
-            "text": "En mann i 20-årene er bortvist fra sentrum grunnet ordensforstyrrelse.",
-            "createdOn": "2026-12-27T01:56:28.4409858+00:00",
-            "updatedOn": "2026-12-27T01:56:28.4864078+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26xmh5",
-        "district": "Møre og Romsdal Politidistrikt",
-        "districtId": 208,
-        "category": "Ro og orden",
-        "municipality": "Molde",
-        "area": "Sentrum",
-        "createdOn": "2026-12-27T01:54:05.8134423+00:00",
-        "updatedOn": "2026-12-27T02:01:48.0565931+00:00",
-        "lastMessageOn": "2026-12-27T01:54:05.8132134+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26xmh5-0",
-            "text": "To menn i 20- og 30-årene er bortvist fra sentrum grunnet ordensforstyrrelse.",
-            "createdOn": "2026-12-27T01:54:05.8132134+00:00",
-            "updatedOn": "2026-12-27T01:54:05.8590963+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26zhll",
-        "district": "Nordland Politidistrikt",
-        "districtId": 210,
-        "category": "Ro og orden",
-        "municipality": "Narvik",
-        "area": "Trappa Restaurant og Bar",
-        "createdOn": "2026-12-27T01:25:44.7987839+00:00",
-        "updatedOn": "2026-12-27T01:51:35.1171216+00:00",
-        "lastMessageOn": "2026-12-27T01:51:32.1583834+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26zhll-0",
-            "text": "Politiet rykker ut til Trappa Restaurant og Bar etter melding om slagsmål på stedet. Oppdateres.",
-            "createdOn": "2026-12-27T01:25:44.7983736+00:00",
-            "updatedOn": "2026-12-27T01:25:44.8477078+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26zhll-1",
-            "text": "Patruljen framme på stedet. Rolig på stedet, patruljen undersøker hva som har skjedd.",
-            "createdOn": "2026-12-27T01:28:41.4309352+00:00",
-            "updatedOn": "2026-12-27T01:28:41.4309352+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26zhll-2",
-            "text": "Skal ha vært opphetet stemning som nesten førte til slagsmål. Politiet har avsluttet på stedet.",
-            "createdOn": "2026-12-27T01:51:32.1583834+00:00",
-            "updatedOn": "2026-12-27T01:51:32.1583834+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "264fj9",
-        "district": "Møre og Romsdal Politidistrikt",
-        "districtId": 208,
-        "category": "Skadeverk",
-        "municipality": "Sykkylven",
-        "area": "",
-        "createdOn": "2026-12-27T01:43:19.5863114+00:00",
-        "updatedOn": "2026-12-27T01:43:22.6490478+00:00",
-        "lastMessageOn": "2026-12-27T01:43:19.586111+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "264fj9-0",
-            "text": "En mann i 20-åra anmeldes for skadeverk på en bygning. To ruter er knust.",
-            "createdOn": "2026-12-27T01:43:19.586111+00:00",
-            "updatedOn": "2026-12-27T01:43:19.6321857+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26t9jd",
-        "district": "Sør-Øst Politidistrikt",
-        "districtId": 204,
-        "category": "Ro og orden",
-        "municipality": "Drammen",
-        "area": "Bragernes Torg",
-        "createdOn": "2026-12-27T01:42:27.2847063+00:00",
-        "updatedOn": "2026-12-27T01:42:29.6130888+00:00",
-        "lastMessageOn": "2026-12-27T01:42:27.2845055+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26t9jd-0",
-            "text": "kl 02:14 Patrulje ble kontaktet av vekter på utested da det hadde vært et slagsmål hvor fornærmede ble dyttet og slo hodet i bakken. \nMistenkte er en mann i 30 årene og han ble bortvist fra sentrum. Fornærmede, en mann i 30 årene, fremsto uskadd, men ble sjekket av helse. Sak opprettes.",
-            "createdOn": "2026-12-27T01:42:27.2845055+00:00",
-            "updatedOn": "2026-12-27T01:42:27.3316715+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
+    {
+      "title": "Etterlengtet Manchester United-opptur: – En stor lettelse",
+      "link": "https://www.vg.no/sport/i/2v37GG/premier-league-manchester-united-knuste-nottingham-forest?utm_medium=rss",
+      "pubDate": "Sun, 27 Dec 2026 18:23:27 GMT"
+    },
     {
       "title": "Tolv drept i nye russiske angrep i Ukraina",
       "link": "https://www.vg.no/nyheter/i/R1y7yr/tolv-drept-i-nye-russiske-angrep-i-ukraina?utm_medium=rss",
@@ -3209,11 +3241,6 @@
       "title": "Fotballdrømmen ble et mareritt – nå drar han nytte av det",
       "link": "https://www.vg.no/sport/i/Oy3naq/erik-arnebrott-ga-opp-fotballkarrieren-i-viking-naa-er-han-ledertalent?utm_medium=rss",
       "pubDate": "Sun, 27 Dec 2026 11:12:57 GMT"
-    },
-    {
-      "title": "Slind står over Tour de Ski",
-      "link": "https://www.vg.no/sport/i/Oy3d9E/astrid-oeyre-slind-dropper-tour-de-ski?utm_medium=rss",
-      "pubDate": "Sun, 27 Dec 2026 10:44:24 GMT"
     }
   ],
   "guardian": [
@@ -3321,15 +3348,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-27T18:21:36.556587+00:00"
+      "updated": "2026-12-27T19:11:25.902141+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-27T18:21:37.007857+00:00"
+      "updated": "2026-12-27T19:11:26.784600+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-27T18:21:37.124721+00:00"
+      "updated": "2026-12-27T19:11:26.827016+00:00"
     }
   }
 }
