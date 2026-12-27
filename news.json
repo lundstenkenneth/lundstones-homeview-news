@@ -9,8 +9,8 @@
         "municipality": "Midtre Gauldal",
         "area": "E6 Ler",
         "createdOn": "2026-12-27T08:06:41.5568445+00:00",
-        "updatedOn": "2026-12-27T08:06:41.5568445+00:00",
-        "lastMessageOn": "2026-12-27T08:06:41.5566469+00:00",
+        "updatedOn": "2026-12-27T08:44:40.7194222+00:00",
+        "lastMessageOn": "2026-12-27T08:44:40.7194222+00:00",
         "isActive": true,
         "messages": [
           {
@@ -21,6 +21,15 @@
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
+          },
+          {
+            "id": "267w0t-1",
+            "text": "Politiet er på stedet. Lastebilen har kjørt ned en lyktestolpe. Bilberger er på vei til stedet, men er ikke til hinder for trafikken. Fører, en mann i 40-årene blir anmeldt og førerkortet blir tatt i beslag.",
+            "createdOn": "2026-12-27T08:44:40.7194222+00:00",
+            "updatedOn": "2026-12-27T08:51:39.6306722+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Edited"
           }
         ]
       },
@@ -41,6 +50,52 @@
             "text": "Politiet fikk melding om en trusselsituasjon i Indre Fosen. En mann i 20 årene var involvert og politiet gjorde et søk etter han. Etter hvert kom patruljen over han i en bil. Han ville ikke stanse, men stanset etter hvert ved en liten krasj. Han ble ikke skadet. Han er nå pågrepet og blir anmeldt for trusler, kjøring i beruset tilstand og vold mot politiet.",
             "createdOn": "2026-12-27T04:26:18.5640941+00:00",
             "updatedOn": "2026-12-27T04:26:18.6142123+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26b5ml",
+        "district": "Nordland Politidistrikt",
+        "districtId": 210,
+        "category": "Trafikk",
+        "municipality": "Fauske",
+        "area": "Ankerske, E6",
+        "createdOn": "2026-12-27T09:01:26.4512063+00:00",
+        "updatedOn": "2026-12-27T09:01:32.6799449+00:00",
+        "lastMessageOn": "2026-12-27T09:01:26.4510119+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26b5ml-0",
+            "text": "Patruljen har gjennomført en promillekontroll. Det ble kontrollert 39 førere, ingen reaksjoner.",
+            "createdOn": "2026-12-27T09:01:26.4510119+00:00",
+            "updatedOn": "2026-12-27T09:01:26.5017808+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "2620wj",
+        "district": "Oslo Politidistrikt",
+        "districtId": 201,
+        "category": "Tyveri",
+        "municipality": "Oslo",
+        "area": "Oslo Sentrum",
+        "createdOn": "2026-12-27T08:51:09.0633553+00:00",
+        "updatedOn": "2026-12-27T08:51:11.0502725+00:00",
+        "lastMessageOn": "2026-12-27T08:51:09.063147+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "2620wj-0",
+            "text": "En tysk turist i Norge for å feire jul ble frastjålet sin el-sykkel. Turisten fikk sporing på sykkelen via app og en av våre patruljer fikk lokalisert sykkelen parkert utenfor an adresse. Lykkelig turist får tilbakelevert sykkel på Oslo S rett før han går på toget hjem til Tyskland.",
+            "createdOn": "2026-12-27T08:51:09.063147+00:00",
+            "updatedOn": "2026-12-27T08:51:09.1214819+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -2569,57 +2624,21 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "26pz59",
-        "district": "Møre og Romsdal Politidistrikt",
-        "districtId": 208,
-        "category": "Ro og orden",
-        "municipality": "Ulstein",
-        "area": "",
-        "createdOn": "2026-12-26T23:52:40.0976649+00:00",
-        "updatedOn": "2026-12-26T23:54:38.968666+00:00",
-        "lastMessageOn": "2026-12-26T23:52:40.0974619+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26pz59-0",
-            "text": "En mann i 40-åra og en kvinne i 70-årene er pålagt å ikke ta kontakt med hverandre frem til kl 0800 grunnet ordensforstyrrelse. ",
-            "createdOn": "2026-12-26T23:52:40.0974619+00:00",
-            "updatedOn": "2026-12-26T23:54:20.1877036+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Edited"
-          }
-        ]
-      },
-      {
-        "id": "26jm62",
-        "district": "Møre og Romsdal Politidistrikt",
-        "districtId": 208,
-        "category": "Trafikk",
-        "municipality": "Ålesund",
-        "area": "Hatlasvingen",
-        "createdOn": "2026-12-26T23:51:12.7237924+00:00",
-        "updatedOn": "2026-12-26T23:55:38.3914196+00:00",
-        "lastMessageOn": "2026-12-26T23:51:12.7235935+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26jm62-0",
-            "text": "En gutt i tenårene mistenkes for kjøring av elsparkesykkel i beruset tilstand. Det er sikret utåndingsprøve og verge er varslet. Det opprettes sak.",
-            "createdOn": "2026-12-26T23:51:12.7235935+00:00",
-            "updatedOn": "2026-12-26T23:51:12.8225702+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
+    {
+      "title": "Nye barselråd: Agnes (36) skjønte at noe var galt",
+      "link": "https://www.vg.no/forbruker/i/Pv3lQb/barsel-tobarnsmor-agnes-stueflaten-vil-ha-bedre-oppfoelging?utm_medium=rss",
+      "pubDate": "Sun, 27 Dec 2026 08:55:10 GMT"
+    },
+    {
+      "title": "Rykket ut til feststøy – fant bål i stua",
+      "link": "https://www.vg.no/nyheter/i/Qrxz2R/rykket-ut-til-feststoey-fant-baal-i-stua?utm_medium=rss",
+      "pubDate": "Sun, 27 Dec 2026 08:33:43 GMT"
+    },
     {
       "title": "Skal du bytte julegaven? Her er ekspertenes råd",
       "link": "https://www.vg.no/nyheter/i/Xo613o/skal-du-bytte-julegaven-her-er-ekspertenes-raad?utm_medium=rss",
@@ -2709,16 +2728,6 @@
       "title": "USA samler militære styrker nær Cuba",
       "link": "https://www.vg.no/nyheter/i/2v3xEG/usa-samler-militaere-styrker-naer-cuba?utm_medium=rss",
       "pubDate": "Sat, 26 Dec 2026 21:55:37 GMT"
-    },
-    {
-      "title": "Israel hevder å ha drept Hizbollah-topp i Libanon",
-      "link": "https://www.vg.no/nyheter/i/6PkQ6r/israel-hevder-aa-ha-drept-hizbollah-topp-i-libanon?utm_medium=rss",
-      "pubDate": "Sat, 26 Dec 2026 21:08:16 GMT"
-    },
-    {
-      "title": "Hvem skal passe på Unni?",
-      "link": "https://www.vg.no/helse/i/g37vQ0/unni-har-alzheimers-og-trenger-hjelp-steigen-har-inntaksstopp-paa-sykehjem?utm_medium=rss",
-      "pubDate": "Sat, 26 Dec 2026 20:46:51 GMT"
     }
   ],
   "guardian": [
@@ -2826,15 +2835,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-27T08:18:59.716420+00:00"
+      "updated": "2026-12-27T09:03:14.373165+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-27T08:19:00.198247+00:00"
+      "updated": "2026-12-27T09:03:15.076754+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-27T08:19:00.303808+00:00"
+      "updated": "2026-12-27T09:03:15.255759+00:00"
     }
   }
 }
