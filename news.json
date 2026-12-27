@@ -2,6 +2,70 @@
   "police": {
     "messageThreads": [
       {
+        "id": "26nnvr",
+        "district": "Nordland Politidistrikt",
+        "districtId": 210,
+        "category": "Trafikk",
+        "municipality": "Hattfjelldal",
+        "area": "Fv 73, Kruttfjellveien, Granli",
+        "createdOn": "2026-12-27T16:56:35.0268317+00:00",
+        "updatedOn": "2026-12-27T18:21:32.1839844+00:00",
+        "lastMessageOn": "2026-12-27T18:21:32.1839844+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26nnvr-0",
+            "text": "Melding om trafikkulykke, en bil som har kjørt utfor veien. Nødetater på vei til stedet.",
+            "createdOn": "2026-12-27T16:56:35.0266239+00:00",
+            "updatedOn": "2026-12-27T16:56:35.0739033+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26nnvr-3",
+            "text": "Politiet er på stedet og gjør undersøkelser. Det var to personer i bilen og begge er fraktet til legevakt. Bilen har kjørt utfor veien og rullet rundt på taket.",
+            "createdOn": "2026-12-27T18:21:32.1839844+00:00",
+            "updatedOn": "2026-12-27T18:21:32.1839844+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "262dm7",
+        "district": "Nordland Politidistrikt",
+        "districtId": 210,
+        "category": "Trafikk",
+        "municipality": "Sortland",
+        "area": "Vesterålsgata",
+        "createdOn": "2026-12-27T18:04:09.954779+00:00",
+        "updatedOn": "2026-12-27T18:18:28.2195218+00:00",
+        "lastMessageOn": "2026-12-27T18:18:28.2195218+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "262dm7-0",
+            "text": "Melding om trafikkulykke. En bil som har kjørt i en lyktestolpe. Nødetater er på vei til stedet.",
+            "createdOn": "2026-12-27T18:04:09.9545765+00:00",
+            "updatedOn": "2026-12-27T18:04:09.9993125+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "262dm7-1",
+            "text": "Politiet er på stedet. Fører var alene i bilen og blir undersøkt av ambulanse. Et kjørefelt er sperret.",
+            "createdOn": "2026-12-27T18:18:28.2195218+00:00",
+            "updatedOn": "2026-12-27T18:18:28.2195218+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "26r9mm",
         "district": "Øst Politidistrikt",
         "districtId": 202,
@@ -41,52 +105,6 @@
             "text": "Kl 1504: Politiet rykket ut etter mistanke om ruspåvirket kjøring. Fører og bil ble lokalisert og tatt med for prøvetaking. Han var synlig ruset. Sak opprettet og førerkort beslaglagt.",
             "createdOn": "2026-12-27T17:18:34.7253333+00:00",
             "updatedOn": "2026-12-27T17:18:34.7763932+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "2602mf",
-        "district": "Vest Politidistrikt",
-        "districtId": 207,
-        "category": "Trafikk",
-        "municipality": "Bergen",
-        "area": "Nyborg",
-        "createdOn": "2026-12-27T17:06:05.9913706+00:00",
-        "updatedOn": "2026-12-27T17:06:05.9913706+00:00",
-        "lastMessageOn": "2026-12-27T17:06:05.9911627+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "2602mf-0",
-            "text": "Vi er på stedet etter melding om et mindre trafikkuhell. Kun materielle skader. Uhellet skjedd inne på parkeringsplass ifbm øvelseskjøring.",
-            "createdOn": "2026-12-27T17:06:05.9911627+00:00",
-            "updatedOn": "2026-12-27T17:06:06.0853102+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26nnvr",
-        "district": "Nordland Politidistrikt",
-        "districtId": 210,
-        "category": "Trafikk",
-        "municipality": "Hattfjelldal",
-        "area": "Fv 73, Kruttfjellveien, Granli",
-        "createdOn": "2026-12-27T16:56:35.0268317+00:00",
-        "updatedOn": "2026-12-27T16:56:35.0268317+00:00",
-        "lastMessageOn": "2026-12-27T16:56:35.0266239+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26nnvr-0",
-            "text": "Melding om trafikkulykke, en bil som har kjørt utfor veien. Nødetater på vei til stedet.",
-            "createdOn": "2026-12-27T16:56:35.0266239+00:00",
-            "updatedOn": "2026-12-27T16:56:35.0739033+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -311,6 +329,38 @@
             "text": "Politiet fikk melding om en trusselsituasjon i Indre Fosen. En mann i 20 årene var involvert og politiet gjorde et søk etter han. Etter hvert kom patruljen over han i en bil. Han ville ikke stanse, men stanset etter hvert ved en liten krasj. Han ble ikke skadet. Han er nå pågrepet og blir anmeldt for trusler, kjøring i beruset tilstand og vold mot politiet.",
             "createdOn": "2026-12-27T04:26:18.5640941+00:00",
             "updatedOn": "2026-12-27T04:26:18.6142123+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "2602mf",
+        "district": "Vest Politidistrikt",
+        "districtId": 207,
+        "category": "Trafikk",
+        "municipality": "Bergen",
+        "area": "Nyborg",
+        "createdOn": "2026-12-27T17:06:05.9913706+00:00",
+        "updatedOn": "2026-12-27T18:19:18.5765045+00:00",
+        "lastMessageOn": "2026-12-27T18:19:16.2493353+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "2602mf-0",
+            "text": "Vi er på stedet etter melding om et mindre trafikkuhell. Kun materielle skader. Uhellet skjedd inne på parkeringsplass ifbm øvelseskjøring.",
+            "createdOn": "2026-12-27T17:06:05.9911627+00:00",
+            "updatedOn": "2026-12-27T17:06:06.0853102+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "2602mf-1",
+            "text": "Vi har avsluttet på stedet og oppretter en sak. En lysstolpe som er knekt, eier varslet. Bilen er hentet av bilberger.",
+            "createdOn": "2026-12-27T18:19:16.2493353+00:00",
+            "updatedOn": "2026-12-27T18:19:16.2493353+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -3060,29 +3110,6 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "26f6js",
-        "district": "Øst Politidistrikt",
-        "districtId": 202,
-        "category": "Ro og orden",
-        "municipality": "Ullensaker",
-        "area": "Jessheim",
-        "createdOn": "2026-12-27T01:41:14.5994189+00:00",
-        "updatedOn": "2026-12-27T01:41:31.3099078+00:00",
-        "lastMessageOn": "2026-12-27T01:41:14.5988864+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26f6js-0",
-            "text": "Tre personer bortvises fra sentrum etter forutgående mindre voldshendelse.",
-            "createdOn": "2026-12-27T01:41:14.5988864+00:00",
-            "updatedOn": "2026-12-27T01:41:14.6434445+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
@@ -3134,7 +3161,7 @@
       "pubDate": "Sun, 27 Dec 2026 15:10:11 GMT"
     },
     {
-      "title": "Mann angrep buss med jernstang: – Skremmende",
+      "title": "Mann angrep buss med gjenstand: – Skremmende",
       "link": "https://www.vg.no/nyheter/i/3B60rM/fredrikstad-bilfoerer-skal-ha-knust-bussrute-med-jernstang?utm_medium=rss",
       "pubDate": "Sun, 27 Dec 2026 14:50:50 GMT"
     },
@@ -3294,15 +3321,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-27T17:51:02.113624+00:00"
+      "updated": "2026-12-27T18:21:36.556587+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-27T17:51:02.685606+00:00"
+      "updated": "2026-12-27T18:21:37.007857+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-27T17:51:02.729114+00:00"
+      "updated": "2026-12-27T18:21:37.124721+00:00"
     }
   }
 }
