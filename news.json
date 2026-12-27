@@ -2,31 +2,45 @@
   "police": {
     "messageThreads": [
       {
-        "id": "26zsnm",
-        "district": "Oslo Politidistrikt",
-        "districtId": 201,
+        "id": "2602mf",
+        "district": "Vest Politidistrikt",
+        "districtId": 207,
         "category": "Trafikk",
-        "municipality": "Asker",
-        "area": "",
-        "createdOn": "2026-12-27T16:05:32.4046537+00:00",
-        "updatedOn": "2026-12-27T16:23:16.9577705+00:00",
-        "lastMessageOn": "2026-12-27T16:23:16.9577705+00:00",
+        "municipality": "Bergen",
+        "area": "Nyborg",
+        "createdOn": "2026-12-27T17:06:05.9913706+00:00",
+        "updatedOn": "2026-12-27T17:06:05.9913706+00:00",
+        "lastMessageOn": "2026-12-27T17:06:05.9911627+00:00",
         "isActive": true,
         "messages": [
           {
-            "id": "26zsnm-0",
-            "text": "Nødetatene er på vei til Slependen etter melding om ett trafikkuhell mellom 2 biler. Det skal være store skader på bilene, men ikke meldt om personskade. Dette har skjedd i rundkjøringen etter avkjøringen fra E18 i retning Drammen.",
-            "createdOn": "2026-12-27T16:05:32.4044524+00:00",
-            "updatedOn": "2026-12-27T16:05:32.4539703+00:00",
+            "id": "2602mf-0",
+            "text": "Vi er på stedet etter melding om et mindre trafikkuhell. Kun materielle skader. Uhellet skjedd inne på parkeringsplass ifbm øvelseskjøring.",
+            "createdOn": "2026-12-27T17:06:05.9911627+00:00",
+            "updatedOn": "2026-12-27T17:06:06.0853102+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
-          },
+          }
+        ]
+      },
+      {
+        "id": "26nnvr",
+        "district": "Nordland Politidistrikt",
+        "districtId": 210,
+        "category": "Trafikk",
+        "municipality": "Hattfjelldal",
+        "area": "Fv 73, Kruttfjellveien, Granli",
+        "createdOn": "2026-12-27T16:56:35.0268317+00:00",
+        "updatedOn": "2026-12-27T16:56:35.0268317+00:00",
+        "lastMessageOn": "2026-12-27T16:56:35.0266239+00:00",
+        "isActive": true,
+        "messages": [
           {
-            "id": "26zsnm-1",
-            "text": "Det meldes om at trafikken flyter greit på stedet. En person har noe smerter, men tar seg selv til legevakt. 2 biler vil bli tauet vekk fra stedet.",
-            "createdOn": "2026-12-27T16:23:16.9577705+00:00",
-            "updatedOn": "2026-12-27T16:23:16.9577705+00:00",
+            "id": "26nnvr-0",
+            "text": "Melding om trafikkulykke, en bil som har kjørt utfor veien. Nødetater på vei til stedet.",
+            "createdOn": "2026-12-27T16:56:35.0266239+00:00",
+            "updatedOn": "2026-12-27T16:56:35.0739033+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -89,47 +103,6 @@
         ]
       },
       {
-        "id": "266lpf",
-        "district": "Troms Politidistrikt",
-        "districtId": 211,
-        "category": "Brann",
-        "municipality": "Ibestad",
-        "area": "Sørrollnes",
-        "createdOn": "2026-12-27T15:17:14.5891102+00:00",
-        "updatedOn": "2026-12-27T15:54:35.2623054+00:00",
-        "lastMessageOn": "2026-12-27T15:54:35.2623054+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "266lpf-0",
-            "text": "Melding om røykutvikling på ferge. Den ligger til kai og evakueres nå. Ingen personer er skadet. Vinden driver røyken mot land. Røyken kan være giftig og personer som oppholder seg på Sørrollnes oppfordres til å holde vinduer lukket og unngå å oppholde seg utendørs. Både AMK, HRS, 110- sentralen og politiet er involvert.  Meldingen oppdateres så snart ny info foreligger. Det er sendt nødvarsel til personer i området.",
-            "createdOn": "2026-12-27T15:17:14.5889176+00:00",
-            "updatedOn": "2026-12-27T15:17:14.6377608+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "266lpf-2",
-            "text": "Fergen er evakuert for passasjerer. Mannskaper er igjen ombord og monitorerer situasjonen.  Kommunen er varslet og forbereder seg på en mulig evakuering av bebyggelse.",
-            "createdOn": "2026-12-27T15:33:48.7562231+00:00",
-            "updatedOn": "2026-12-27T15:33:48.7562231+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "266lpf-3",
-            "text": "Situasjonen nå er at røykdykkere fra brannvesenet entrer rommet med røykutvikling. Rommet er det samme som batteripakken er lokalisert. Denne fergen er en hybridferge med både diesel og batteri-drift.",
-            "createdOn": "2026-12-27T15:54:35.2623054+00:00",
-            "updatedOn": "2026-12-27T15:54:35.2623054+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
         "id": "26vgpv",
         "district": "Trøndelag Politidistrikt",
         "districtId": 209,
@@ -173,61 +146,6 @@
             "text": "Brannvesenet har nå funnet brannårsak, et askebeger som er tømt i søppelbøtte som har antent plastikk.",
             "createdOn": "2026-12-27T15:33:13.6857312+00:00",
             "updatedOn": "2026-12-27T15:33:13.6857312+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26d1qf",
-        "district": "Sør-Øst Politidistrikt",
-        "districtId": 204,
-        "category": "Trafikk",
-        "municipality": "Vinje",
-        "area": "Totakvegen",
-        "createdOn": "2026-12-27T14:50:22.9742106+00:00",
-        "updatedOn": "2026-12-27T15:26:15.5188136+00:00",
-        "lastMessageOn": "2026-12-27T15:26:15.5188136+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26d1qf-0",
-            "text": "15:36 Nødetatene er på vei etter melding om påkjørsel av barn på akebrett. Barnet i barneskolealder er våkent og bevisst. Foreldrene er på stedet.",
-            "createdOn": "2026-12-27T14:50:22.9740162+00:00",
-            "updatedOn": "2026-12-27T14:50:23.0242405+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26d1qf-2",
-            "text": "Nødetatene er fremme. Barnet kjøres sykehus i ambulanse. Ukjent skadegrad. Politiet undersøker hendelsesforløpet og tar i mot vitneforklaringer.",
-            "createdOn": "2026-12-27T15:26:15.5188136+00:00",
-            "updatedOn": "2026-12-27T15:26:15.5188136+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26pwr6",
-        "district": "Troms Politidistrikt",
-        "districtId": 211,
-        "category": "Trafikk",
-        "municipality": "Harstad",
-        "area": "Tjeldsundbrua",
-        "createdOn": "2026-12-27T14:37:16.7060832+00:00",
-        "updatedOn": "2026-12-27T14:37:16.7060832+00:00",
-        "lastMessageOn": "2026-12-27T14:37:16.7058448+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26pwr6-0",
-            "text": "Melding om trafikkulykke rett ved rundkjøringa ved Tjeldsundbrua på Hinnøysiden. Nødetatene er på tur til stedet. Det skal være en bil med to turister som har mistet kontroll og kjørt i en fjellvegg. Bilen står på tvers på vegen. Skal være mulig å passere. Begge er ute av bilen og gående, uvisst om skadet. Oppdateres.",
-            "createdOn": "2026-12-27T14:37:16.7058448+00:00",
-            "updatedOn": "2026-12-27T14:37:16.7550228+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -347,6 +265,170 @@
             "text": "Politiet fikk melding om en trusselsituasjon i Indre Fosen. En mann i 20 årene var involvert og politiet gjorde et søk etter han. Etter hvert kom patruljen over han i en bil. Han ville ikke stanse, men stanset etter hvert ved en liten krasj. Han ble ikke skadet. Han er nå pågrepet og blir anmeldt for trusler, kjøring i beruset tilstand og vold mot politiet.",
             "createdOn": "2026-12-27T04:26:18.5640941+00:00",
             "updatedOn": "2026-12-27T04:26:18.6142123+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26pwr6",
+        "district": "Troms Politidistrikt",
+        "districtId": 211,
+        "category": "Trafikk",
+        "municipality": "Harstad",
+        "area": "Tjeldsundbrua",
+        "createdOn": "2026-12-27T14:37:16.7060832+00:00",
+        "updatedOn": "2026-12-27T17:06:11.328927+00:00",
+        "lastMessageOn": "2026-12-27T17:04:52.6609082+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26pwr6-0",
+            "text": "Melding om trafikkulykke rett ved rundkjøringa ved Tjeldsundbrua på Hinnøysiden. Nødetatene er på tur til stedet. Det skal være en bil med to turister som har mistet kontroll og kjørt i en fjellvegg. Bilen står på tvers på vegen. Skal være mulig å passere. Begge er ute av bilen og gående, uvisst om skadet. Oppdateres.",
+            "createdOn": "2026-12-27T14:37:16.7058448+00:00",
+            "updatedOn": "2026-12-27T14:37:16.7550228+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26pwr6-1",
+            "text": "De involverte fremsto uskadd, men ble likevel kjørt til legevakt i Tjeldsund for sjekk. Politiet har vært på stedet og undersøkt forholdene. Det var svært glatt på stedet og bilfører har tilpasset farten etter forholdene, men var uvant med norske vinterveger. Det er ikke straffbart å være en dårlig sjåfør, og siden ingen ble skadet opprettes ikke sak.",
+            "createdOn": "2026-12-27T17:04:52.6609082+00:00",
+            "updatedOn": "2026-12-27T17:04:52.6609082+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "266lpf",
+        "district": "Troms Politidistrikt",
+        "districtId": 211,
+        "category": "Brann",
+        "municipality": "Ibestad",
+        "area": "Sørrollnes",
+        "createdOn": "2026-12-27T15:17:14.5891102+00:00",
+        "updatedOn": "2026-12-27T17:06:31.7313481+00:00",
+        "lastMessageOn": "2026-12-27T16:58:15.7953221+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "266lpf-0",
+            "text": "Melding om røykutvikling på ferge. Den ligger til kai og evakueres nå. Ingen personer er skadet. Vinden driver røyken mot land. Røyken kan være giftig og personer som oppholder seg på Sørrollnes oppfordres til å holde vinduer lukket og unngå å oppholde seg utendørs. Både AMK, HRS, 110- sentralen og politiet er involvert.  Meldingen oppdateres så snart ny info foreligger. Det er sendt nødvarsel til personer i området.",
+            "createdOn": "2026-12-27T15:17:14.5889176+00:00",
+            "updatedOn": "2026-12-27T15:17:14.6377608+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "266lpf-2",
+            "text": "Fergen er evakuert for passasjerer. Mannskaper er igjen ombord og monitorerer situasjonen.  Kommunen er varslet og forbereder seg på en mulig evakuering av bebyggelse.",
+            "createdOn": "2026-12-27T15:33:48.7562231+00:00",
+            "updatedOn": "2026-12-27T15:33:48.7562231+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "266lpf-3",
+            "text": "Situasjonen nå er at røykdykkere fra brannvesenet entrer rommet med røykutvikling. Rommet er det samme som batteripakken er lokalisert. Denne fergen er en hybridferge med både diesel og batteri-drift.",
+            "createdOn": "2026-12-27T15:54:35.2623054+00:00",
+            "updatedOn": "2026-12-27T15:54:35.2623054+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "266lpf-4",
+            "text": "Situasjonen er nå avklart og faren er over. Politiet vil etterforske hva som har skjedd da det ikke er kjent.",
+            "createdOn": "2026-12-27T16:58:15.7953221+00:00",
+            "updatedOn": "2026-12-27T16:58:15.7953221+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26zsnm",
+        "district": "Oslo Politidistrikt",
+        "districtId": 201,
+        "category": "Trafikk",
+        "municipality": "Asker",
+        "area": "",
+        "createdOn": "2026-12-27T16:05:32.4046537+00:00",
+        "updatedOn": "2026-12-27T17:08:20.1833576+00:00",
+        "lastMessageOn": "2026-12-27T16:54:24.2614092+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26zsnm-0",
+            "text": "Nødetatene er på vei til Slependen etter melding om ett trafikkuhell mellom 2 biler. Det skal være store skader på bilene, men ikke meldt om personskade. Dette har skjedd i rundkjøringen etter avkjøringen fra E18 i retning Drammen.",
+            "createdOn": "2026-12-27T16:05:32.4044524+00:00",
+            "updatedOn": "2026-12-27T16:05:32.4539703+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26zsnm-1",
+            "text": "Det meldes om at trafikken flyter greit på stedet. En person har noe smerter, men tar seg selv til legevakt. 2 biler vil bli tauet vekk fra stedet.",
+            "createdOn": "2026-12-27T16:23:16.9577705+00:00",
+            "updatedOn": "2026-12-27T16:23:16.9577705+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26zsnm-2",
+            "text": "Det mistenkes at den ene føreren har vært ruset på narkotika. Dette var en mann i 40-årene som vil bli anmeldt.",
+            "createdOn": "2026-12-27T16:54:24.2614092+00:00",
+            "updatedOn": "2026-12-27T16:54:24.2614092+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26d1qf",
+        "district": "Sør-Øst Politidistrikt",
+        "districtId": 204,
+        "category": "Trafikk",
+        "municipality": "Vinje",
+        "area": "Totakvegen",
+        "createdOn": "2026-12-27T14:50:22.9742106+00:00",
+        "updatedOn": "2026-12-27T16:40:40.0115956+00:00",
+        "lastMessageOn": "2026-12-27T16:40:06.4255336+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26d1qf-0",
+            "text": "15:36 Nødetatene er på vei etter melding om påkjørsel av barn på akebrett. Barnet i barneskolealder er våkent og bevisst. Foreldrene er på stedet.",
+            "createdOn": "2026-12-27T14:50:22.9740162+00:00",
+            "updatedOn": "2026-12-27T14:50:23.0242405+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26d1qf-2",
+            "text": "Nødetatene er fremme. Barnet kjøres sykehus i ambulanse. Ukjent skadegrad. Politiet undersøker hendelsesforløpet og tar i mot vitneforklaringer.",
+            "createdOn": "2026-12-27T15:26:15.5188136+00:00",
+            "updatedOn": "2026-12-27T15:26:15.5188136+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26d1qf-3",
+            "text": "Nødetatene er ferdige på stedet. Bilisten er en mann i 40-åra. Sak opprettes, men det er ikke besluttet førerkortbeslag.",
+            "createdOn": "2026-12-27T16:40:06.4255336+00:00",
+            "updatedOn": "2026-12-27T16:40:06.4255336+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -3001,57 +3083,16 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "26cxkd",
-        "district": "Finnmark Politidistrikt",
-        "districtId": 212,
-        "category": "Ro og orden",
-        "municipality": "Porsanger",
-        "area": "Lakselv, Verdde Hotell",
-        "createdOn": "2026-12-27T01:36:23.026047+00:00",
-        "updatedOn": "2026-12-27T01:47:17.6468833+00:00",
-        "lastMessageOn": "2026-12-27T01:36:23.025856+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26cxkd-0",
-            "text": "Politiet rykket ut til stedet etter melding om amper stemning, tilløp til slagsmål.",
-            "createdOn": "2026-12-27T01:36:23.025856+00:00",
-            "updatedOn": "2026-12-27T01:36:23.1204002+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26tld9",
-        "district": "Møre og Romsdal Politidistrikt",
-        "districtId": 208,
-        "category": "Voldshendelse",
-        "municipality": "Sula",
-        "area": "Sentrum",
-        "createdOn": "2026-12-27T01:34:46.5894416+00:00",
-        "updatedOn": "2026-12-27T01:34:58.0815621+00:00",
-        "lastMessageOn": "2026-12-27T01:34:46.5892189+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26tld9-0",
-            "text": "Melding om en voldshendelse der to personer var involvert. Patrulje har tatt opp forklaring av partene og det opprettes sak. En person innbringes til arresten.",
-            "createdOn": "2026-12-27T01:34:46.5892189+00:00",
-            "updatedOn": "2026-12-27T01:34:46.6329584+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
+    {
+      "title": "Hilary Swank (52) har født sitt tredje barn",
+      "link": "https://www.vg.no/rampelys/i/0v4de2/hilary-swank-har-blitt-mor-igjen-som-52-aaring?utm_medium=rss",
+      "pubDate": "Sun, 27 Dec 2026 16:48:52 GMT"
+    },
     {
       "title": "Junior-VM i ishockey: Sveits-Norge",
       "link": "https://tv.vg.no/video/421173/sveits-norge?utm_medium=rss",
@@ -3088,7 +3129,7 @@
       "pubDate": "Sun, 27 Dec 2026 15:10:11 GMT"
     },
     {
-      "title": "Bilfører knuste bussrute med jernstang",
+      "title": "Mann angrep buss med jernstang: – Skremmende",
       "link": "https://www.vg.no/nyheter/i/3B60rM/fredrikstad-bilfoerer-skal-ha-knust-bussrute-med-jernstang?utm_medium=rss",
       "pubDate": "Sun, 27 Dec 2026 14:50:50 GMT"
     },
@@ -3146,14 +3187,14 @@
       "title": "Sykkelulykke i Frogn",
       "link": "https://www.vg.no/nyheter/i/WmqMKK/alvorlig-trafikkulykke-i-frogn-luftambulanse-paa-vei?utm_medium=rss",
       "pubDate": "Sun, 27 Dec 2026 10:30:36 GMT"
-    },
-    {
-      "title": "Nye barselråd: Agnes (36) skjønte at noe var galt",
-      "link": "https://www.vg.no/forbruker/i/Pv3lQb/barsel-tobarnsmor-agnes-stueflaten-vil-ha-bedre-oppfoelging?utm_medium=rss",
-      "pubDate": "Sun, 27 Dec 2026 08:55:10 GMT"
     }
   ],
   "guardian": [
+    {
+      "title": "At least 21 killed in stadium crush before French rapper’s Cameroon show",
+      "link": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon",
+      "pubDate": "Sun, 27 Dec 2026 16:48:23 GMT"
+    },
     {
       "title": "Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election",
       "link": "https://www.theguardian.com/world/2026/dec/26/nigera-election-economic-hardship-bola-tinubu",
@@ -3173,11 +3214,6 @@
       "title": "A 3.7bn-year-old continental core in Botswana is rewriting plate tectonics",
       "link": "https://www.theguardian.com/science/2026/dec/23/a-37bn-year-old-continental-core-in-botswana-is-rewriting-plate-tectonics",
       "pubDate": "Wed, 23 Dec 2026 06:00:25 GMT"
-    },
-    {
-      "title": "US homeland security orders Somali refugees to leave country or be deported",
-      "link": "https://www.theguardian.com/us-news/2026/dec/22/homeland-security-somali-refugees-leave-or-be-deported",
-      "pubDate": "Wed, 23 Dec 2026 00:55:17 GMT"
     },
     {
       "title": "Miami’s Cuban exiles pin hopes on Marco Rubio as speculation grows over 2028 run",
@@ -3258,15 +3294,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-27T16:38:48.452864+00:00"
+      "updated": "2026-12-27T17:16:43.970470+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-27T16:38:49.039116+00:00"
+      "updated": "2026-12-27T17:16:44.542821+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-27T16:38:49.258326+00:00"
+      "updated": "2026-12-27T17:16:44.602123+00:00"
     }
   }
 }
