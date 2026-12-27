@@ -2,6 +2,98 @@
   "police": {
     "messageThreads": [
       {
+        "id": "26pfj7",
+        "district": "Øst Politidistrikt",
+        "districtId": 202,
+        "category": "Tyveri",
+        "municipality": "Nordre Follo",
+        "area": "",
+        "createdOn": "2026-12-27T19:38:01.1958104+00:00",
+        "updatedOn": "2026-12-27T19:38:01.1958104+00:00",
+        "lastMessageOn": "2026-12-27T19:38:01.1956068+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26pfj7-0",
+            "text": "Meldt fra bensinstasjon på Langhus at de har blokkert inne en varebil. Mener at kjøretøy er benyttet til å stjele drivstoff ved flere anledninger. Patrulje er på vei.",
+            "createdOn": "2026-12-27T19:38:01.1956068+00:00",
+            "updatedOn": "2026-12-27T19:38:01.2406759+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26bbjn",
+        "district": "Øst Politidistrikt",
+        "districtId": 202,
+        "category": "Brann",
+        "municipality": "Lørenskog",
+        "area": "Skårer",
+        "createdOn": "2026-12-27T19:36:08.6451639+00:00",
+        "updatedOn": "2026-12-27T19:36:08.6451639+00:00",
+        "lastMessageOn": "2026-12-27T19:36:08.6449512+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26bbjn-0",
+            "text": "Meldt om en bil som delvis brenner. Mulig at det brenner i et dekk.",
+            "createdOn": "2026-12-27T19:36:08.6449512+00:00",
+            "updatedOn": "2026-12-27T19:36:08.6937017+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "266j08",
+        "district": "Møre og Romsdal Politidistrikt",
+        "districtId": 208,
+        "category": "Trafikk",
+        "municipality": "Molde",
+        "area": "",
+        "createdOn": "2026-12-27T19:33:48.705918+00:00",
+        "updatedOn": "2026-12-27T19:33:48.705918+00:00",
+        "lastMessageOn": "2026-12-27T19:33:48.7056766+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "266j08-0",
+            "text": "Fører av personbil anmeldes for kjøring i ruspåvirket tilstand. Tas med for prøvetaking. Førerkortet beslaglegges.",
+            "createdOn": "2026-12-27T19:33:48.7056766+00:00",
+            "updatedOn": "2026-12-27T19:33:48.7566388+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26m3jf",
+        "district": "Troms Politidistrikt",
+        "districtId": 211,
+        "category": "Brann",
+        "municipality": "Tromsø",
+        "area": "Kvaløya",
+        "createdOn": "2026-12-27T19:25:49.7859151+00:00",
+        "updatedOn": "2026-12-27T19:25:49.7859151+00:00",
+        "lastMessageOn": "2026-12-27T19:25:49.7857128+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26m3jf-0",
+            "text": "Melding om brann i en bil, ca 2 km nordøst av Sandnessundbrua. Observert av forbipasserende. Bilen står parkert. Innringer sier at bilen har stått på samme sted i flere mnd. Nødetatene er på tur til stedet.",
+            "createdOn": "2026-12-27T19:25:49.7857128+00:00",
+            "updatedOn": "2026-12-27T19:25:49.8335839+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "26tmlf",
         "district": "Agder Politidistrikt",
         "districtId": 205,
@@ -9,8 +101,8 @@
         "municipality": "Arendal",
         "area": "Gårdsveien",
         "createdOn": "2026-12-27T18:23:10.2771812+00:00",
-        "updatedOn": "2026-12-27T18:57:52.5907684+00:00",
-        "lastMessageOn": "2026-12-27T18:57:52.5907684+00:00",
+        "updatedOn": "2026-12-27T19:16:49.5492689+00:00",
+        "lastMessageOn": "2026-12-27T19:16:49.5492689+00:00",
         "isActive": true,
         "messages": [
           {
@@ -36,6 +128,15 @@
             "text": "Brannen har spredd seg til tilhørende bygningsmasse. Det arbeides med å hindre videre skade. Bygningsmassen som har brent ned er trolig et lager eller låvebygning. Det er ikke meldt om at det skal bo personer på stedet.",
             "createdOn": "2026-12-27T18:57:52.5907684+00:00",
             "updatedOn": "2026-12-27T18:57:52.5907684+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26tmlf-3",
+            "text": "Brann melder at de nå har kontroll på brannen.",
+            "createdOn": "2026-12-27T19:16:49.5492689+00:00",
+            "updatedOn": "2026-12-27T19:16:49.5492689+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -162,29 +263,6 @@
         ]
       },
       {
-        "id": "26jtkm",
-        "district": "Møre og Romsdal Politidistrikt",
-        "districtId": 208,
-        "category": "Trafikk",
-        "municipality": "Molde",
-        "area": "",
-        "createdOn": "2026-12-27T18:41:20.3001186+00:00",
-        "updatedOn": "2026-12-27T18:41:20.3001186+00:00",
-        "lastMessageOn": "2026-12-27T18:41:20.2999151+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26jtkm-0",
-            "text": "Politiet mottok flere meldinger fra publikum om en bilfører med avvikende kjøreatferd. Patruljen fikk stanset og kontrollert kjøretøyet. Føreren ble pålagt midlertidig innlevering av førerkortet, jf. vegtrafikkloven § 34. Forholdet følges opp med bekymringsmelding vedrørende førerens kjøreegnethet. Det var ingen mistanke om ruspåvirkning. ",
-            "createdOn": "2026-12-27T18:41:20.2999151+00:00",
-            "updatedOn": "2026-12-27T18:49:12.9293448+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Edited"
-          }
-        ]
-      },
-      {
         "id": "262dm7",
         "district": "Nordland Politidistrikt",
         "districtId": 210,
@@ -249,29 +327,6 @@
         ]
       },
       {
-        "id": "26r9mm",
-        "district": "Øst Politidistrikt",
-        "districtId": 202,
-        "category": "Tyveri",
-        "municipality": "Nannestad",
-        "area": "",
-        "createdOn": "2026-12-27T17:27:07.6458128+00:00",
-        "updatedOn": "2026-12-27T17:27:07.6458128+00:00",
-        "lastMessageOn": "2026-12-27T17:27:07.6456138+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26r9mm-0",
-            "text": "Bil som sto med nøkkel i, har blitt stjålet fra Nannestad ungdomsskole ca kl 18. Bilen er en Volvo V60 2013 mod hybrid med reg nr KB47962. Grå farge.",
-            "createdOn": "2026-12-27T17:27:07.6456138+00:00",
-            "updatedOn": "2026-12-27T17:27:07.7221026+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
         "id": "26c5m0",
         "district": "Troms Politidistrikt",
         "districtId": 211,
@@ -288,61 +343,6 @@
             "text": "Kl 1504: Politiet rykket ut etter mistanke om ruspåvirket kjøring. Fører og bil ble lokalisert og tatt med for prøvetaking. Han var synlig ruset. Sak opprettet og førerkort beslaglagt.",
             "createdOn": "2026-12-27T17:18:34.7253333+00:00",
             "updatedOn": "2026-12-27T17:18:34.7763932+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26hcq6",
-        "district": "Øst Politidistrikt",
-        "districtId": 202,
-        "category": "Savnet",
-        "municipality": "Indre Østfold",
-        "area": "Askim",
-        "createdOn": "2026-12-27T14:58:23.5264973+00:00",
-        "updatedOn": "2026-12-27T16:20:13.3882449+00:00",
-        "lastMessageOn": "2026-12-27T16:20:13.3882449+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26hcq6-0",
-            "text": "Politiet leter etter en 18 år gammel gutt med Downs syndrom som er savnet fra en bolig i Askim sentrum. Han er av asiatisk opprinnelse, er ikledd beige genser, blå caps og er ca 155 cm høy.",
-            "createdOn": "2026-12-27T14:58:23.5262833+00:00",
-            "updatedOn": "2026-12-27T14:58:23.6385336+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26hcq6-1",
-            "text": "Gutten er til rette og i god behold.",
-            "createdOn": "2026-12-27T16:20:13.3882449+00:00",
-            "updatedOn": "2026-12-27T16:20:13.3882449+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "269xn7",
-        "district": "Møre og Romsdal Politidistrikt",
-        "districtId": 208,
-        "category": "Trafikk",
-        "municipality": "Kristiansund",
-        "area": "",
-        "createdOn": "2026-12-27T16:08:49.4282217+00:00",
-        "updatedOn": "2026-12-27T16:08:49.4282217+00:00",
-        "lastMessageOn": "2026-12-27T16:08:49.4280011+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "269xn7-0",
-            "text": "Eldre kvinne anmeldes for kjøring uten gyldig førerkort. Sak opprettes av politiet.",
-            "createdOn": "2026-12-27T16:08:49.4280011+00:00",
-            "updatedOn": "2026-12-27T16:08:49.4818039+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -519,6 +519,29 @@
         ]
       },
       {
+        "id": "26jtkm",
+        "district": "Møre og Romsdal Politidistrikt",
+        "districtId": 208,
+        "category": "Trafikk",
+        "municipality": "Molde",
+        "area": "",
+        "createdOn": "2026-12-27T18:41:20.3001186+00:00",
+        "updatedOn": "2026-12-27T19:31:48.0190568+00:00",
+        "lastMessageOn": "2026-12-27T18:41:20.2999151+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26jtkm-0",
+            "text": "Politiet mottok flere meldinger fra publikum om en bilfører med avvikende kjøreatferd. Patruljen fikk stanset og kontrollert kjøretøyet. Føreren ble pålagt midlertidig innlevering av førerkortet, jf. vegtrafikkloven § 34. Forholdet følges opp med bekymringsmelding vedrørende førerens kjøreegnethet. Det var ingen mistanke om ruspåvirkning. ",
+            "createdOn": "2026-12-27T18:41:20.2999151+00:00",
+            "updatedOn": "2026-12-27T18:49:12.9293448+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Edited"
+          }
+        ]
+      },
+      {
         "id": "2602mf",
         "district": "Vest Politidistrikt",
         "districtId": 207,
@@ -544,6 +567,29 @@
             "text": "Vi har avsluttet på stedet og oppretter en sak. En lysstolpe som er knekt, eier varslet. Bilen er hentet av bilberger.",
             "createdOn": "2026-12-27T18:19:16.2493353+00:00",
             "updatedOn": "2026-12-27T18:19:16.2493353+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26r9mm",
+        "district": "Øst Politidistrikt",
+        "districtId": 202,
+        "category": "Tyveri",
+        "municipality": "Nannestad",
+        "area": "",
+        "createdOn": "2026-12-27T17:27:07.6458128+00:00",
+        "updatedOn": "2026-12-27T19:34:35.8517352+00:00",
+        "lastMessageOn": "2026-12-27T17:27:07.6456138+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26r9mm-0",
+            "text": "Bil som sto med nøkkel i, har blitt stjålet fra Nannestad ungdomsskole ca kl 18. Bilen er en Volvo V60 2013 mod hybrid med reg nr KB47962. Grå farge.",
+            "createdOn": "2026-12-27T17:27:07.6456138+00:00",
+            "updatedOn": "2026-12-27T17:27:07.7221026+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -715,6 +761,38 @@
         ]
       },
       {
+        "id": "26hcq6",
+        "district": "Øst Politidistrikt",
+        "districtId": 202,
+        "category": "Savnet",
+        "municipality": "Indre Østfold",
+        "area": "Askim",
+        "createdOn": "2026-12-27T14:58:23.5264973+00:00",
+        "updatedOn": "2026-12-27T19:34:39.8314103+00:00",
+        "lastMessageOn": "2026-12-27T16:20:13.3882449+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26hcq6-0",
+            "text": "Politiet leter etter en 18 år gammel gutt med Downs syndrom som er savnet fra en bolig i Askim sentrum. Han er av asiatisk opprinnelse, er ikledd beige genser, blå caps og er ca 155 cm høy.",
+            "createdOn": "2026-12-27T14:58:23.5262833+00:00",
+            "updatedOn": "2026-12-27T14:58:23.6385336+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26hcq6-1",
+            "text": "Gutten er til rette og i god behold.",
+            "createdOn": "2026-12-27T16:20:13.3882449+00:00",
+            "updatedOn": "2026-12-27T16:20:13.3882449+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "26brrm",
         "district": "Øst Politidistrikt",
         "districtId": 202,
@@ -740,6 +818,29 @@
             "text": "Politiet oppretter sak.",
             "createdOn": "2026-12-27T16:11:54.7165049+00:00",
             "updatedOn": "2026-12-27T16:11:54.7165049+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "269xn7",
+        "district": "Møre og Romsdal Politidistrikt",
+        "districtId": 208,
+        "category": "Trafikk",
+        "municipality": "Kristiansund",
+        "area": "",
+        "createdOn": "2026-12-27T16:08:49.4282217+00:00",
+        "updatedOn": "2026-12-27T19:31:45.4324351+00:00",
+        "lastMessageOn": "2026-12-27T16:08:49.4280011+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "269xn7-0",
+            "text": "Eldre kvinne anmeldes for kjøring uten gyldig førerkort. Sak opprettes av politiet.",
+            "createdOn": "2026-12-27T16:08:49.4280011+00:00",
+            "updatedOn": "2026-12-27T16:08:49.4818039+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -3027,121 +3128,16 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "26sgf0",
-        "district": "Oslo Politidistrikt",
-        "districtId": 201,
-        "category": "Voldshendelse",
-        "municipality": "Oslo",
-        "area": "Sentrum",
-        "createdOn": "2026-12-27T02:13:38.3113633+00:00",
-        "updatedOn": "2026-12-27T02:50:51.8448332+00:00",
-        "lastMessageOn": "2026-12-27T02:13:38.3111531+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26sgf0-0",
-            "text": "En person kjøres legevakt etter en voldshendelse i sentrum. Vi tar avhør av vitner. Ingen er pågrepet per nå.",
-            "createdOn": "2026-12-27T02:13:38.3111531+00:00",
-            "updatedOn": "2026-12-27T02:13:38.3788029+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26kdmw",
-        "district": "Nordland Politidistrikt",
-        "districtId": 210,
-        "category": "Ro og orden",
-        "municipality": "Vefsn",
-        "area": "Fru Haugans Hotell",
-        "createdOn": "2026-12-27T01:23:58.5258685+00:00",
-        "updatedOn": "2026-12-27T02:12:11.4627553+00:00",
-        "lastMessageOn": "2026-12-27T02:12:09.9157649+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26kdmw-0",
-            "text": "Politiet er på vei til Fru Haugans hotell etter melding om ordensforstyrrelse på stedet. En person skal ha spyttet på en ansatt på stedet. Oppdateres.",
-            "createdOn": "2026-12-27T01:23:58.5256582+00:00",
-            "updatedOn": "2026-12-27T01:23:58.5752523+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26kdmw-1",
-            "text": "Politiet i kontakt med mistenkte. Personen fikk et pålegg fra politiet om å forlate stedet, noe vedkommende nektet å gjøre. Blir videre tatt med i arresten.",
-            "createdOn": "2026-12-27T01:48:30.8212943+00:00",
-            "updatedOn": "2026-12-27T01:48:30.8212943+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26kdmw-2",
-            "text": "Vedkommende satt i arrest og blir anmeldt for brudd på politiets pålegg.",
-            "createdOn": "2026-12-27T02:12:09.9157649+00:00",
-            "updatedOn": "2026-12-27T02:12:09.9157649+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "2617ft",
-        "district": "Finnmark Politidistrikt",
-        "districtId": 212,
-        "category": "Trafikk",
-        "municipality": "Hammerfest",
-        "area": "Baksalen",
-        "createdOn": "2026-12-27T02:07:57.2275435+00:00",
-        "updatedOn": "2026-12-27T02:08:30.5282559+00:00",
-        "lastMessageOn": "2026-12-27T02:07:57.2270176+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "2617ft-0",
-            "text": "Kl 0134. Politiet har tatt kontroll på en aktuell bil etter tips fra publikum om sladding på kunstgressbanen. Fører av bilen fremstod ruset og er fremstilt lege for bevissikring. Fører anmeldes for kjøring i påvirket tilstand og førerkortet er beslaglagt på stedet.",
-            "createdOn": "2026-12-27T02:07:57.2270176+00:00",
-            "updatedOn": "2026-12-27T02:07:57.313323+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26p4g5",
-        "district": "Møre og Romsdal Politidistrikt",
-        "districtId": 208,
-        "category": "Ro og orden",
-        "municipality": "Ålesund",
-        "area": "Moa",
-        "createdOn": "2026-12-27T02:07:44.7778045+00:00",
-        "updatedOn": "2026-12-27T02:07:47.3661768+00:00",
-        "lastMessageOn": "2026-12-27T02:07:44.7774901+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26p4g5-0",
-            "text": "En mann blir innbragt til arresten grunnen ordensforstyrrelse. Mannen blir også anmeld for ikke å oppgi personalia til politiet.",
-            "createdOn": "2026-12-27T02:07:44.7774901+00:00",
-            "updatedOn": "2026-12-27T02:07:44.8271642+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
+    {
+      "title": "To russiske fly fløy inn i norsk luftrom",
+      "link": "https://www.vg.no/nyheter/i/mM12Bp/forsvaret-bekrefter-to-russiske-krenkelser-kampflyutrykninger-mer-enn-doblet?utm_medium=rss",
+      "pubDate": "Sun, 27 Dec 2026 19:13:45 GMT"
+    },
     {
       "title": "Etterlengtet Manchester United-opptur: – En stor lettelse",
       "link": "https://www.vg.no/sport/i/2v37GG/premier-league-manchester-united-knuste-nottingham-forest?utm_medium=rss",
@@ -3193,7 +3189,7 @@
       "pubDate": "Sun, 27 Dec 2026 15:10:11 GMT"
     },
     {
-      "title": "Mann angrep buss med gjenstand: – Skremmende",
+      "title": "Mann angrep buss midt på E6: – Skremmende",
       "link": "https://www.vg.no/nyheter/i/3B60rM/fredrikstad-bilfoerer-skal-ha-knust-bussrute-med-jernstang?utm_medium=rss",
       "pubDate": "Sun, 27 Dec 2026 14:50:50 GMT"
     },
@@ -3236,11 +3232,6 @@
       "title": "Mann kritisk skadet etter at bil havnet i vannet",
       "link": "https://www.vg.no/nyheter/i/8PBMME/mann-kritisk-skadet-etter-at-bil-havnet-i-vannet?utm_medium=rss",
       "pubDate": "Sun, 27 Dec 2026 11:13:32 GMT"
-    },
-    {
-      "title": "Fotballdrømmen ble et mareritt – nå drar han nytte av det",
-      "link": "https://www.vg.no/sport/i/Oy3naq/erik-arnebrott-ga-opp-fotballkarrieren-i-viking-naa-er-han-ledertalent?utm_medium=rss",
-      "pubDate": "Sun, 27 Dec 2026 11:12:57 GMT"
     }
   ],
   "guardian": [
@@ -3348,15 +3339,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-27T19:11:25.902141+00:00"
+      "updated": "2026-12-27T19:54:03.791205+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-27T19:11:26.784600+00:00"
+      "updated": "2026-12-27T19:54:04.338818+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-27T19:11:26.827016+00:00"
+      "updated": "2026-12-27T19:54:04.517165+00:00"
     }
   }
 }
