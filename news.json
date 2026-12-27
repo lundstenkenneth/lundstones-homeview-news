@@ -2,6 +2,93 @@
   "police": {
     "messageThreads": [
       {
+        "id": "26zsnm",
+        "district": "Oslo Politidistrikt",
+        "districtId": 201,
+        "category": "Trafikk",
+        "municipality": "Asker",
+        "area": "",
+        "createdOn": "2026-12-27T16:05:32.4046537+00:00",
+        "updatedOn": "2026-12-27T16:23:16.9577705+00:00",
+        "lastMessageOn": "2026-12-27T16:23:16.9577705+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26zsnm-0",
+            "text": "Nødetatene er på vei til Slependen etter melding om ett trafikkuhell mellom 2 biler. Det skal være store skader på bilene, men ikke meldt om personskade. Dette har skjedd i rundkjøringen etter avkjøringen fra E18 i retning Drammen.",
+            "createdOn": "2026-12-27T16:05:32.4044524+00:00",
+            "updatedOn": "2026-12-27T16:05:32.4539703+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26zsnm-1",
+            "text": "Det meldes om at trafikken flyter greit på stedet. En person har noe smerter, men tar seg selv til legevakt. 2 biler vil bli tauet vekk fra stedet.",
+            "createdOn": "2026-12-27T16:23:16.9577705+00:00",
+            "updatedOn": "2026-12-27T16:23:16.9577705+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26hcq6",
+        "district": "Øst Politidistrikt",
+        "districtId": 202,
+        "category": "Savnet",
+        "municipality": "Indre Østfold",
+        "area": "Askim",
+        "createdOn": "2026-12-27T14:58:23.5264973+00:00",
+        "updatedOn": "2026-12-27T16:20:13.3882449+00:00",
+        "lastMessageOn": "2026-12-27T16:20:13.3882449+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26hcq6-0",
+            "text": "Politiet leter etter en 18 år gammel gutt med Downs syndrom som er savnet fra en bolig i Askim sentrum. Han er av asiatisk opprinnelse, er ikledd beige genser, blå caps og er ca 155 cm høy.",
+            "createdOn": "2026-12-27T14:58:23.5262833+00:00",
+            "updatedOn": "2026-12-27T14:58:23.6385336+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26hcq6-1",
+            "text": "Gutten er til rette og i god behold.",
+            "createdOn": "2026-12-27T16:20:13.3882449+00:00",
+            "updatedOn": "2026-12-27T16:20:13.3882449+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "269xn7",
+        "district": "Møre og Romsdal Politidistrikt",
+        "districtId": 208,
+        "category": "Trafikk",
+        "municipality": "Kristiansund",
+        "area": "",
+        "createdOn": "2026-12-27T16:08:49.4282217+00:00",
+        "updatedOn": "2026-12-27T16:08:49.4282217+00:00",
+        "lastMessageOn": "2026-12-27T16:08:49.4280011+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "269xn7-0",
+            "text": "Eldre kvinne anmeldes for kjøring uten gyldig førerkort. Sak opprettes av politiet.",
+            "createdOn": "2026-12-27T16:08:49.4280011+00:00",
+            "updatedOn": "2026-12-27T16:08:49.4818039+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "266lpf",
         "district": "Troms Politidistrikt",
         "districtId": 211,
@@ -36,38 +123,6 @@
             "text": "Situasjonen nå er at røykdykkere fra brannvesenet entrer rommet med røykutvikling. Rommet er det samme som batteripakken er lokalisert. Denne fergen er en hybridferge med både diesel og batteri-drift.",
             "createdOn": "2026-12-27T15:54:35.2623054+00:00",
             "updatedOn": "2026-12-27T15:54:35.2623054+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26ns0l",
-        "district": "Innlandet Politidistrikt",
-        "districtId": 203,
-        "category": "Trafikk",
-        "municipality": "Lesja",
-        "area": "Lesjaverk",
-        "createdOn": "2026-12-27T14:29:33.1240297+00:00",
-        "updatedOn": "2026-12-27T15:44:14.9543247+00:00",
-        "lastMessageOn": "2026-12-27T15:44:14.9543247+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26ns0l-0",
-            "text": "Kl 1457, E 136, trafikkuhell, 3 personbiler og 10 personer involvert, 1 person formentlig lettere skadet, vegen er midlertidig stengt. Glatt veg på stedet.",
-            "createdOn": "2026-12-27T14:29:33.1238364+00:00",
-            "updatedOn": "2026-12-27T14:29:33.2108885+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26ns0l-1",
-            "text": "Bilberger er på stedet og har startet arbeidet med åpning av vegen.",
-            "createdOn": "2026-12-27T15:44:14.9543247+00:00",
-            "updatedOn": "2026-12-27T15:44:14.9543247+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -157,52 +212,6 @@
         ]
       },
       {
-        "id": "26hcq6",
-        "district": "Øst Politidistrikt",
-        "districtId": 202,
-        "category": "Savnet",
-        "municipality": "Indre Østfold",
-        "area": "Askim",
-        "createdOn": "2026-12-27T14:58:23.5264973+00:00",
-        "updatedOn": "2026-12-27T14:58:23.5264973+00:00",
-        "lastMessageOn": "2026-12-27T14:58:23.5262833+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26hcq6-0",
-            "text": "Politiet leter etter en 18 år gammel gutt med Downs syndrom som er savnet fra en bolig i Askim sentrum. Han er av asiatisk opprinnelse, er ikledd beige genser, blå caps og er ca 155 cm høy.",
-            "createdOn": "2026-12-27T14:58:23.5262833+00:00",
-            "updatedOn": "2026-12-27T14:58:23.6385336+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "261rvx",
-        "district": "Øst Politidistrikt",
-        "districtId": 202,
-        "category": "Trafikk",
-        "municipality": "Aurskog-Høland",
-        "area": "Hølandsveien",
-        "createdOn": "2026-12-27T14:39:25.1874734+00:00",
-        "updatedOn": "2026-12-27T14:39:25.1874734+00:00",
-        "lastMessageOn": "2026-12-27T14:39:25.1872749+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "261rvx-0",
-            "text": "Singelulykke. Bil truffet fjellside. Store skader i front. Patruljer fremme til en bil som er forlatt. Trolig blitt kjørt til lokal legevakt av andre. Fått beskrevet fra vitne at en voksen og to barn var i bilen. \n\nMeldes fra patrujen om svært glatte veier. Vitne anslo hastighet før utforkjørsel som  lav.",
-            "createdOn": "2026-12-27T14:39:25.1872749+00:00",
-            "updatedOn": "2026-12-27T14:39:25.2343409+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
         "id": "26pwr6",
         "district": "Troms Politidistrikt",
         "districtId": 211,
@@ -219,29 +228,6 @@
             "text": "Melding om trafikkulykke rett ved rundkjøringa ved Tjeldsundbrua på Hinnøysiden. Nødetatene er på tur til stedet. Det skal være en bil med to turister som har mistet kontroll og kjørt i en fjellvegg. Bilen står på tvers på vegen. Skal være mulig å passere. Begge er ute av bilen og gående, uvisst om skadet. Oppdateres.",
             "createdOn": "2026-12-27T14:37:16.7058448+00:00",
             "updatedOn": "2026-12-27T14:37:16.7550228+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26brrm",
-        "district": "Øst Politidistrikt",
-        "districtId": 202,
-        "category": "Voldshendelse",
-        "municipality": "Fredrikstad",
-        "area": "E6 V Årum",
-        "createdOn": "2026-12-27T14:35:23.2939754+00:00",
-        "updatedOn": "2026-12-27T14:35:23.2939754+00:00",
-        "lastMessageOn": "2026-12-27T14:35:23.2937828+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26brrm-0",
-            "text": "Meldt om buss og personbil som hadde kollidert. Fører av bil hadde reagert med å knuse frontvindu på buss med en jernstang. Patrulje var raskt fremme. Da hadde aktuell bil forsvunnet. Patrulje innhenter video filmet fra buss og forklaringer fra bussjåfør og passasjerer. Bussjåfør må en tur på legevakta pga glasskår i ansiktet.",
-            "createdOn": "2026-12-27T14:35:23.2937828+00:00",
-            "updatedOn": "2026-12-27T14:35:23.3424475+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -368,6 +354,38 @@
         ]
       },
       {
+        "id": "26brrm",
+        "district": "Øst Politidistrikt",
+        "districtId": 202,
+        "category": "Voldshendelse",
+        "municipality": "Fredrikstad",
+        "area": "E6 V Årum",
+        "createdOn": "2026-12-27T14:35:23.2939754+00:00",
+        "updatedOn": "2026-12-27T16:12:06.0510283+00:00",
+        "lastMessageOn": "2026-12-27T16:11:54.7165049+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26brrm-0",
+            "text": "Meldt om buss og personbil som hadde kollidert. Fører av bil hadde reagert med å knuse frontvindu på buss med en jernstang. Patrulje var raskt fremme. Da hadde aktuell bil forsvunnet. Patrulje innhenter video filmet fra buss og forklaringer fra bussjåfør og passasjerer. Bussjåfør må en tur på legevakta pga glasskår i ansiktet.",
+            "createdOn": "2026-12-27T14:35:23.2937828+00:00",
+            "updatedOn": "2026-12-27T14:35:23.3424475+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26brrm-1",
+            "text": "Politiet oppretter sak.",
+            "createdOn": "2026-12-27T16:11:54.7165049+00:00",
+            "updatedOn": "2026-12-27T16:11:54.7165049+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "26mksf",
         "district": "Innlandet Politidistrikt",
         "districtId": 203,
@@ -425,6 +443,47 @@
             "text": "Pasienten er en mann i 20-åra. Han er kjørt til sykehus for videre behandling. Politiet har undersøkt ulykkesstedet og følger opp saken.",
             "createdOn": "2026-12-27T15:51:15.9528169+00:00",
             "updatedOn": "2026-12-27T15:51:15.9528169+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26ns0l",
+        "district": "Innlandet Politidistrikt",
+        "districtId": 203,
+        "category": "Trafikk",
+        "municipality": "Lesja",
+        "area": "Lesjaverk",
+        "createdOn": "2026-12-27T14:29:33.1240297+00:00",
+        "updatedOn": "2026-12-27T16:09:39.9350808+00:00",
+        "lastMessageOn": "2026-12-27T15:44:14.9543247+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26ns0l-0",
+            "text": "Kl 1457, E 136, trafikkuhell, 3 personbiler og 10 personer involvert, 1 person formentlig lettere skadet, vegen er midlertidig stengt. Glatt veg på stedet.",
+            "createdOn": "2026-12-27T14:29:33.1238364+00:00",
+            "updatedOn": "2026-12-27T14:29:33.2108885+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26ns0l-1",
+            "text": "Bilberger er på stedet og har startet arbeidet med åpning av vegen.",
+            "createdOn": "2026-12-27T15:44:14.9543247+00:00",
+            "updatedOn": "2026-12-27T15:44:14.9543247+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26ns0l-2",
+            "text": "Politiet oppretter sak på forholdet.",
+            "createdOn": "2026-12-27T16:09:40.9184367+00:00",
+            "updatedOn": "2026-12-27T16:09:40.9184367+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -557,6 +616,29 @@
             "text": "Politiet er ferdig på stedet. Vi oppretter sak.",
             "createdOn": "2026-12-27T14:42:27.5379868+00:00",
             "updatedOn": "2026-12-27T14:42:27.5379868+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "261rvx",
+        "district": "Øst Politidistrikt",
+        "districtId": 202,
+        "category": "Trafikk",
+        "municipality": "Aurskog-Høland",
+        "area": "Hølandsveien",
+        "createdOn": "2026-12-27T14:39:25.1874734+00:00",
+        "updatedOn": "2026-12-27T16:13:05.4797216+00:00",
+        "lastMessageOn": "2026-12-27T14:39:25.1872749+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "261rvx-0",
+            "text": "Singelulykke. Bil truffet fjellside. Store skader i front. Patruljer fremme til en bil som er forlatt. Trolig blitt kjørt til lokal legevakt av andre. Fått beskrevet fra vitne at en voksen og to barn var i bilen. \n\nMeldes fra patrujen om svært glatte veier. Vitne anslo hastighet før utforkjørsel som  lav.",
+            "createdOn": "2026-12-27T14:39:25.1872749+00:00",
+            "updatedOn": "2026-12-27T14:39:25.2343409+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -2965,73 +3047,33 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "26nqls",
-        "district": "Møre og Romsdal Politidistrikt",
-        "districtId": 208,
-        "category": "Ro og orden",
-        "municipality": "Ålesund",
-        "area": "Sentrum",
-        "createdOn": "2026-12-27T01:29:45.1040331+00:00",
-        "updatedOn": "2026-12-27T01:29:48.3893032+00:00",
-        "lastMessageOn": "2026-12-27T01:29:45.1038343+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26nqls-0",
-            "text": "En mann i 20-årene er pågrepet for brudd på oppholdsforbud i Ålesund sentrum.",
-            "createdOn": "2026-12-27T01:29:45.1038343+00:00",
-            "updatedOn": "2026-12-27T01:29:45.1506628+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26cqs3",
-        "district": "Sør-Øst Politidistrikt",
-        "districtId": 204,
-        "category": "Ro og orden",
-        "municipality": "Gol",
-        "area": "Sentrumsvegen",
-        "createdOn": "2026-12-27T00:55:15.6218462+00:00",
-        "updatedOn": "2026-12-27T01:27:08.8910152+00:00",
-        "lastMessageOn": "2026-12-27T01:27:06.3919332+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26cqs3-0",
-            "text": "kl 01:31 melding fra vekter på utested om slagsmål mellom flere personer. Patrulje ble sendt til stedet, men ingen aktive parter på stedet da de ankom. Patruljen meldte videre om amper stemning i området. Politiet forebygger i området med flere patruljer.",
-            "createdOn": "2026-12-27T00:55:15.621644+00:00",
-            "updatedOn": "2026-12-27T00:55:15.6734002+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26cqs3-1",
-            "text": "kl 02:19 patrulje tok kontroll på en av de aktive partene. Mannen i slutten av tenårene ble bortvist fra sentrum.",
-            "createdOn": "2026-12-27T01:27:06.3919332+00:00",
-            "updatedOn": "2026-12-27T01:27:06.3919332+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
     {
+      "title": "Junior-VM i ishockey: Sveits-Norge",
+      "link": "https://tv.vg.no/video/421173/sveits-norge?utm_medium=rss",
+      "pubDate": "Sun, 27 Dec 2026 16:27:37 GMT"
+    },
+    {
+      "title": "Magnus Carlsen reddet remis i siste parti – deler ledelsen i hurtigsjakk-VM",
+      "link": "https://www.vg.no/sport/i/0v48EG/magnus-carlsen-reddet-remis-i-siste-parti-deler-ledelsen-i-hurtigsjakk-vm?utm_medium=rss",
+      "pubDate": "Sun, 27 Dec 2026 16:14:56 GMT"
+    },
+    {
+      "title": "Pedro-hattrick i Chelsea-seier: – Jeg er tilbake",
+      "link": "https://www.vg.no/sport/i/Lo1RpP/pedro-tilbake-med-hat-trick-i-chelsea-seier?utm_medium=rss",
+      "pubDate": "Sun, 27 Dec 2026 15:55:49 GMT"
+    },
+    {
       "title": "Sykehjem evakuert i Trondheim – mye røyk på stedet",
       "link": "https://www.vg.no/nyheter/i/kM3V49/brann-i-sykehjem-paa-tiller-i-trondheim?utm_medium=rss",
       "pubDate": "Sun, 27 Dec 2026 15:26:18 GMT"
     },
     {
-      "title": "Dekker med sensasjonell seier: – Forbausende",
+      "title": "Dekker med sensasjonell seier: – Noen må stoppe meg",
       "link": "https://www.vg.no/sport/i/2v3zQv/cor-dekker-slo-kevin-doets-i-dart-vm?utm_medium=rss",
       "pubDate": "Sun, 27 Dec 2026 15:23:37 GMT"
     },
@@ -3046,7 +3088,7 @@
       "pubDate": "Sun, 27 Dec 2026 15:10:11 GMT"
     },
     {
-      "title": "Bilfører skal ha knust bussrute med jernstang",
+      "title": "Bilfører knuste bussrute med jernstang",
       "link": "https://www.vg.no/nyheter/i/3B60rM/fredrikstad-bilfoerer-skal-ha-knust-bussrute-med-jernstang?utm_medium=rss",
       "pubDate": "Sun, 27 Dec 2026 14:50:50 GMT"
     },
@@ -3109,21 +3151,6 @@
       "title": "Nye barselråd: Agnes (36) skjønte at noe var galt",
       "link": "https://www.vg.no/forbruker/i/Pv3lQb/barsel-tobarnsmor-agnes-stueflaten-vil-ha-bedre-oppfoelging?utm_medium=rss",
       "pubDate": "Sun, 27 Dec 2026 08:55:10 GMT"
-    },
-    {
-      "title": "Rykket ut til feststøy – fant bål i stua",
-      "link": "https://www.vg.no/nyheter/i/Qrxz2R/rykket-ut-til-feststoey-fant-baal-i-stua?utm_medium=rss",
-      "pubDate": "Sun, 27 Dec 2026 08:33:43 GMT"
-    },
-    {
-      "title": "Skal du bytte julegaven? Her er ekspertenes råd",
-      "link": "https://www.vg.no/nyheter/i/Xo613o/skal-du-bytte-julegaven-her-er-ekspertenes-raad?utm_medium=rss",
-      "pubDate": "Sun, 27 Dec 2026 08:05:34 GMT"
-    },
-    {
-      "title": "3. juledag er julens verste dag for bilskader",
-      "link": "https://www.vg.no/nyheter/i/GPQRKB/3-juledag-er-julens-verste-dag-for-bilskader?utm_medium=rss",
-      "pubDate": "Sun, 27 Dec 2026 07:14:38 GMT"
     }
   ],
   "guardian": [
@@ -3231,15 +3258,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-27T15:54:40.734129+00:00"
+      "updated": "2026-12-27T16:38:48.452864+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-27T15:54:41.112675+00:00"
+      "updated": "2026-12-27T16:38:49.039116+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-27T15:54:41.171899+00:00"
+      "updated": "2026-12-27T16:38:49.258326+00:00"
     }
   }
 }
