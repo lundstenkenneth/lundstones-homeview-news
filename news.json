@@ -2,31 +2,118 @@
   "police": {
     "messageThreads": [
       {
-        "id": "26srh0",
-        "district": "Sør-Vest Politidistrikt",
-        "districtId": 206,
-        "category": "Brann",
-        "municipality": "Stavanger",
-        "area": "Schives Gate",
-        "createdOn": "2026-12-27T21:02:20.7230664+00:00",
-        "updatedOn": "2026-12-27T21:32:41.793369+00:00",
-        "lastMessageOn": "2026-12-27T21:32:41.793369+00:00",
+        "id": "26zcfn",
+        "district": "Møre og Romsdal Politidistrikt",
+        "districtId": 208,
+        "category": "Ulykke",
+        "municipality": "Ålesund",
+        "area": "Sentrum",
+        "createdOn": "2026-12-27T22:10:23.2648219+00:00",
+        "updatedOn": "2026-12-27T22:38:44.5940817+00:00",
+        "lastMessageOn": "2026-12-27T22:38:44.5940817+00:00",
         "isActive": true,
         "messages": [
           {
-            "id": "26srh0-0",
-            "text": "Brann og politi rykket ut til melding om røykutvikling fra en el-bil på lading. Melder tilbake om mulig brann, en del røyk, men ser ikke flammer ennå. Det skal ikke være fare for spredning, oppdateres.",
-            "createdOn": "2026-12-27T21:02:20.7228715+00:00",
-            "updatedOn": "2026-12-27T21:02:20.7735822+00:00",
+            "id": "26zcfn-0",
+            "text": "Melding om trafikkulykke. Et kjøretøy skal være involvert.  Nødetater på veg til stedet. Oppdateres.",
+            "createdOn": "2026-12-27T22:10:23.2646283+00:00",
+            "updatedOn": "2026-12-27T22:10:23.3141595+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
           },
           {
-            "id": "26srh0-2",
-            "text": "Politi reiser fra stedet. Sannsynligvis ikke hovedbatteri som har varmgang. Brannvesenet blir igjen og håndterer dette videre.",
-            "createdOn": "2026-12-27T21:32:41.793369+00:00",
-            "updatedOn": "2026-12-27T21:32:41.793369+00:00",
+            "id": "26zcfn-1",
+            "text": "Politiet på stedet. Fremstår som om personen er uskadd.",
+            "createdOn": "2026-12-27T22:15:26.3100788+00:00",
+            "updatedOn": "2026-12-27T22:15:26.3100788+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26zcfn-4",
+            "text": "En person skal ha hatt et sammenstøt med et kjøretøy. Bilen skal ha hatt lav hastighet og vært i ferd med å parker.",
+            "createdOn": "2026-12-27T22:20:20.2859045+00:00",
+            "updatedOn": "2026-12-27T22:20:20.2859045+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26zcfn-5",
+            "text": "Det opprettes ikke sak.",
+            "createdOn": "2026-12-27T22:38:44.5940817+00:00",
+            "updatedOn": "2026-12-27T22:38:44.5940817+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26l7f0",
+        "district": "Trøndelag Politidistrikt",
+        "districtId": 209,
+        "category": "Trafikk",
+        "municipality": "Verdal",
+        "area": "Stiklestad",
+        "createdOn": "2026-12-27T22:06:55.3841586+00:00",
+        "updatedOn": "2026-12-27T22:06:55.3841586+00:00",
+        "lastMessageOn": "2026-12-27T22:06:55.3839642+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26l7f0-0",
+            "text": "Politiet oppretter sak på et kjøretøy som har truffet en lyktestolpe. Lyktestolpen har veltet og Vegtrafikksentralen har sendt entreprenør til stedet.  Skal ikke være snakk om personskade på fører som er en ung mann i slutten av tenårene. Bilen er berget.",
+            "createdOn": "2026-12-27T22:06:55.3839642+00:00",
+            "updatedOn": "2026-12-27T22:06:55.4507781+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "2664ff",
+        "district": "Innlandet Politidistrikt",
+        "districtId": 203,
+        "category": "Ulykke",
+        "municipality": "Ringebu",
+        "area": "Randklevsvegen",
+        "createdOn": "2026-12-27T22:03:19.2169708+00:00",
+        "updatedOn": "2026-12-27T22:03:19.2169708+00:00",
+        "lastMessageOn": "2026-12-27T22:03:19.2167698+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "2664ff-0",
+            "text": "Ca kl 2200 rykket nødetatene ut til en trafikkulykke med ATV på Randklevsvegen i Ringebu. To involverte personer. Fører er kjørt til sykehus med ukjent skadeomfang, passasjer fremstår uskadd.",
+            "createdOn": "2026-12-27T22:03:19.2167698+00:00",
+            "updatedOn": "2026-12-27T22:03:19.3052536+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26v1gv",
+        "district": "Trøndelag Politidistrikt",
+        "districtId": 209,
+        "category": "Trafikk",
+        "municipality": "Orkland",
+        "area": "Vollen",
+        "createdOn": "2026-12-27T22:01:22.0459909+00:00",
+        "updatedOn": "2026-12-27T22:01:22.0459909+00:00",
+        "lastMessageOn": "2026-12-27T22:01:22.0453209+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26v1gv-0",
+            "text": "Melder inn til politiet har kommet over et kjøretøy som ligger i grøfta, fører er ikke i bilen. Patrulje er sendt til stedet.",
+            "createdOn": "2026-12-27T22:01:22.0453209+00:00",
+            "updatedOn": "2026-12-27T22:01:22.0959218+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -96,29 +183,6 @@
             "text": "Meldt om en bil som delvis brenner. Mulig at det brenner i et dekk.",
             "createdOn": "2026-12-27T19:36:08.6449512+00:00",
             "updatedOn": "2026-12-27T19:36:08.6937017+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "266j08",
-        "district": "Møre og Romsdal Politidistrikt",
-        "districtId": 208,
-        "category": "Trafikk",
-        "municipality": "Molde",
-        "area": "",
-        "createdOn": "2026-12-27T19:33:48.705918+00:00",
-        "updatedOn": "2026-12-27T19:33:48.705918+00:00",
-        "lastMessageOn": "2026-12-27T19:33:48.7056766+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "266j08-0",
-            "text": "Fører av personbil anmeldes for kjøring i ruspåvirket tilstand. Tas med for prøvetaking. Førerkortet beslaglegges.",
-            "createdOn": "2026-12-27T19:33:48.7056766+00:00",
-            "updatedOn": "2026-12-27T19:33:48.7566388+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -311,6 +375,38 @@
             "text": "Politiet fikk melding om en trusselsituasjon i Indre Fosen. En mann i 20 årene var involvert og politiet gjorde et søk etter han. Etter hvert kom patruljen over han i en bil. Han ville ikke stanse, men stanset etter hvert ved en liten krasj. Han ble ikke skadet. Han er nå pågrepet og blir anmeldt for trusler, kjøring i beruset tilstand og vold mot politiet.",
             "createdOn": "2026-12-27T04:26:18.5640941+00:00",
             "updatedOn": "2026-12-27T04:26:18.6142123+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26srh0",
+        "district": "Sør-Vest Politidistrikt",
+        "districtId": 206,
+        "category": "Brann",
+        "municipality": "Stavanger",
+        "area": "Schives Gate",
+        "createdOn": "2026-12-27T21:02:20.7230664+00:00",
+        "updatedOn": "2026-12-27T21:57:32.7444438+00:00",
+        "lastMessageOn": "2026-12-27T21:32:41.793369+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26srh0-0",
+            "text": "Brann og politi rykket ut til melding om røykutvikling fra en el-bil på lading. Melder tilbake om mulig brann, en del røyk, men ser ikke flammer ennå. Det skal ikke være fare for spredning, oppdateres.",
+            "createdOn": "2026-12-27T21:02:20.7228715+00:00",
+            "updatedOn": "2026-12-27T21:02:20.7735822+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26srh0-2",
+            "text": "Politi reiser fra stedet. Sannsynligvis ikke hovedbatteri som har varmgang. Brannvesenet blir igjen og håndterer dette videre.",
+            "createdOn": "2026-12-27T21:32:41.793369+00:00",
+            "updatedOn": "2026-12-27T21:32:41.793369+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -571,6 +667,29 @@
             "text": "Politiet er ferdige på stedet. Brann blir igjen for etterslukking. Brannårsaken er ukjent.",
             "createdOn": "2026-12-27T20:12:09.8963086+00:00",
             "updatedOn": "2026-12-27T20:12:09.8963086+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "266j08",
+        "district": "Møre og Romsdal Politidistrikt",
+        "districtId": 208,
+        "category": "Trafikk",
+        "municipality": "Molde",
+        "area": "",
+        "createdOn": "2026-12-27T19:33:48.705918+00:00",
+        "updatedOn": "2026-12-27T21:55:16.5633522+00:00",
+        "lastMessageOn": "2026-12-27T19:33:48.7056766+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "266j08-0",
+            "text": "Fører av personbil anmeldes for kjøring i ruspåvirket tilstand. Tas med for prøvetaking. Førerkortet beslaglegges.",
+            "createdOn": "2026-12-27T19:33:48.7056766+00:00",
+            "updatedOn": "2026-12-27T19:33:48.7566388+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -3045,139 +3164,26 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "2674qs",
-        "district": "Nordland Politidistrikt",
-        "districtId": 210,
-        "category": "Ulykke",
-        "municipality": "Gildeskål",
-        "area": "Mårnes",
-        "createdOn": "2026-12-27T00:42:34.5272912+00:00",
-        "updatedOn": "2026-12-27T07:32:30.3758986+00:00",
-        "lastMessageOn": "2026-12-27T02:31:35.0663686+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "2674qs-0",
-            "text": "Nødetatene rykker ut til en trafikkulykke på Fv 7438 ved Mårnes, Gildeskål. Enslig kjøretøy skal ha kjørt ut og gått rundt på taket. Fører er bevisst og fremstår som lettere skadet. Oppdateres.",
-            "createdOn": "2026-12-27T00:42:34.526879+00:00",
-            "updatedOn": "2026-12-27T00:42:34.5805877+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "2674qs-1",
-            "text": "Redningshelikopter er sendt til stedet etter nye vurderinger av pasient. Nødetatene straks framme på stedet.",
-            "createdOn": "2026-12-27T01:20:26.0909839+00:00",
-            "updatedOn": "2026-12-27T01:20:26.0909839+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "2674qs-2",
-            "text": "Pasienten er hentet av SAR Queen og fløyet til sykehus for undersøkelser. Ett kjørefelt er stengt på stedet pr nå. Politiet avhører vitner på stedet.",
-            "createdOn": "2026-12-27T01:57:26.0589353+00:00",
-            "updatedOn": "2026-12-27T01:57:26.0589353+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "2674qs-3",
-            "text": "Bilberger er på plass og politiet avslutter undersøkelsene på stedet. Politiet oppretter sak.",
-            "createdOn": "2026-12-27T02:31:35.0663686+00:00",
-            "updatedOn": "2026-12-27T02:31:35.0663686+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26n8bt",
-        "district": "Øst Politidistrikt",
-        "districtId": 202,
-        "category": "Ro og orden",
-        "municipality": "Nordre Follo",
-        "area": "Ski",
-        "createdOn": "2026-12-27T02:30:55.5156252+00:00",
-        "updatedOn": "2026-12-27T02:31:06.3565506+00:00",
-        "lastMessageOn": "2026-12-27T02:30:55.5154349+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26n8bt-0",
-            "text": "Person bortvises fra sentrum grunnet forstyrrelse av ro og orden.",
-            "createdOn": "2026-12-27T02:30:55.5154349+00:00",
-            "updatedOn": "2026-12-27T02:30:55.564774+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26vrdt",
-        "district": "Vest Politidistrikt",
-        "districtId": 207,
-        "category": "Voldshendelse",
-        "municipality": "Bergen",
-        "area": "Sentrum",
-        "createdOn": "2026-12-27T02:18:21.5468653+00:00",
-        "updatedOn": "2026-12-27T02:27:10.7368079+00:00",
-        "lastMessageOn": "2026-12-27T02:27:09.4064865+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26vrdt-0",
-            "text": "Melding om slagsmål i Vestre Torggate. Flere personer involvert. Politiet kontroll på stedet. En mistenkt anmeldt for forholdet.",
-            "createdOn": "2026-12-27T02:18:21.5466715+00:00",
-            "updatedOn": "2026-12-27T02:18:21.6326806+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26vrdt-1",
-            "text": "En person til Bergen legevakt. En person har blitt siktet for forholdet og innsatt i fengslig forvaring - varetekt.",
-            "createdOn": "2026-12-27T02:27:09.4064865+00:00",
-            "updatedOn": "2026-12-27T02:27:09.4064865+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26z1cl",
-        "district": "Møre og Romsdal Politidistrikt",
-        "districtId": 208,
-        "category": "Voldshendelse",
-        "municipality": "Ørsta",
-        "area": "Sentrum",
-        "createdOn": "2026-12-27T02:26:12.3115511+00:00",
-        "updatedOn": "2026-12-27T02:26:16.5455407+00:00",
-        "lastMessageOn": "2026-12-27T02:26:12.3113578+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26z1cl-0",
-            "text": "En gutt i tenårene er utsatt for vold. Han skal ha blitt slått i ansiktet. Verge varslet og ivaretar gutten. Det opprettes sak på forholdet.",
-            "createdOn": "2026-12-27T02:26:12.3113578+00:00",
-            "updatedOn": "2026-12-27T02:26:12.4060588+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
+    {
+      "title": "Advarer om glatt føre: – Aldri opplevd maken",
+      "link": "https://www.vg.no/nyheter/i/1v74qG/vaervarsel-kan-bli-glatt-paa-oestlandet-mandag-kveld?utm_medium=rss",
+      "pubDate": "Sun, 27 Dec 2026 22:00:02 GMT"
+    },
+    {
+      "title": "Frank Ocean overrasker med ny låt",
+      "link": "https://www.vg.no/rampelys/i/Br3Pbv/frank-ocean-overrasker-med-ny-laat?utm_medium=rss",
+      "pubDate": "Sun, 27 Dec 2026 21:58:56 GMT"
+    },
+    {
+      "title": "Trump snur om ny lov: – Unødvendig",
+      "link": "https://www.vg.no/nyheter/i/Lo1RjJ/donald-trump-vil-ikke-signere-ny-lovgivning-mot-kina?utm_medium=rss",
+      "pubDate": "Sun, 27 Dec 2026 21:53:45 GMT"
+    },
     {
       "title": "Nyttårsaften: Disse kan bli værvinnerne",
       "link": "https://www.vg.no/nyheter/i/JnE8e8/nyttaarsvaeret-fyrverkeriopplevelsen-i-fare?utm_medium=rss",
@@ -3262,21 +3268,6 @@
       "title": "Dekker med sensasjonell seier: – Merket at han ga opp",
       "link": "https://www.vg.no/sport/i/2v3zQv/cor-dekker-slo-kevin-doets-i-dart-vm?utm_medium=rss",
       "pubDate": "Sun, 27 Dec 2026 15:23:37 GMT"
-    },
-    {
-      "title": "Brann på ferge i Ibestad",
-      "link": "https://www.vg.no/nyheter/i/g30lgL/brann-paa-ferge-i-ibestad?utm_medium=rss",
-      "pubDate": "Sun, 27 Dec 2026 15:23:34 GMT"
-    },
-    {
-      "title": "ADHD-bølge forklares med for få diagnoser tidligere",
-      "link": "https://www.vg.no/helse/i/Ebprz3/forskere-adhd-og-autisme-kan-vaere-historisk-underdiagnostisert?utm_medium=rss",
-      "pubDate": "Sun, 27 Dec 2026 15:10:11 GMT"
-    },
-    {
-      "title": "Mann angrep buss midt på E6: – Skremmende",
-      "link": "https://www.vg.no/nyheter/i/3B60rM/fredrikstad-bilfoerer-skal-ha-knust-bussrute-med-jernstang?utm_medium=rss",
-      "pubDate": "Sun, 27 Dec 2026 14:50:50 GMT"
     }
   ],
   "guardian": [
@@ -3306,9 +3297,9 @@
       "pubDate": "Wed, 23 Dec 2026 06:00:25 GMT"
     },
     {
-      "title": "Caribbean countries offer to mediate talks between Cuba and the US",
+      "title": "‘We have a chance to free Cuba,’ Trump says amid warnings from US lawmakers",
       "link": "https://www.theguardian.com/world/2026/dec/27/caribbean-countries-mediate-talks-cuba-us",
-      "pubDate": "Sun, 27 Dec 2026 19:52:14 GMT"
+      "pubDate": "Sun, 27 Dec 2026 21:47:29 GMT"
     },
     {
       "title": "Miami’s Cuban exiles pin hopes on Marco Rubio as speculation grows over 2028 run",
@@ -3384,15 +3375,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-27T21:53:40.478665+00:00"
+      "updated": "2026-12-27T22:38:46.439840+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-27T21:53:41.040068+00:00"
+      "updated": "2026-12-27T22:38:46.829418+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-27T21:53:41.137635+00:00"
+      "updated": "2026-12-27T22:38:46.901886+00:00"
     }
   }
 }
