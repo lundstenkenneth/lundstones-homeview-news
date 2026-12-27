@@ -2,61 +2,6 @@
   "police": {
     "messageThreads": [
       {
-        "id": "26nv3t",
-        "district": "Øst Politidistrikt",
-        "districtId": 202,
-        "category": "Trafikk",
-        "municipality": "Moss",
-        "area": "Sentrum",
-        "createdOn": "2026-12-27T04:28:22.6582688+00:00",
-        "updatedOn": "2026-12-27T04:28:22.6582688+00:00",
-        "lastMessageOn": "2026-12-27T04:28:22.6580504+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26nv3t-0",
-            "text": "Bilfører stanset, mistanke om kjøring i alkoholpåvirket tilstand.",
-            "createdOn": "2026-12-27T04:28:22.6580504+00:00",
-            "updatedOn": "2026-12-27T04:28:22.7048511+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26zn3m",
-        "district": "Vest Politidistrikt",
-        "districtId": 207,
-        "category": "Brann",
-        "municipality": "Sunnfjord",
-        "area": "Førde",
-        "createdOn": "2026-12-27T04:21:39.0072299+00:00",
-        "updatedOn": "2026-12-27T04:26:29.8713201+00:00",
-        "lastMessageOn": "2026-12-27T04:26:29.8713201+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26zn3m-0",
-            "text": "Avstandsmeldinger om brann i Føre sentrum - industriområde på Øyrane. Politi og brann rykker ut.",
-            "createdOn": "2026-12-27T04:21:39.0070355+00:00",
-            "updatedOn": "2026-12-27T04:21:39.0542686+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26zn3m-1",
-            "text": "Politi og brann på stedet. Brann melder om brann i 3-4 lastebiler på stedet. Sikkerhetsavstand er satt til 100 meter. Brann har påbegynt slukking med vannkanoner og røykdykkere.",
-            "createdOn": "2026-12-27T04:26:29.8713201+00:00",
-            "updatedOn": "2026-12-27T04:26:29.8713201+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
         "id": "268r36",
         "district": "Trøndelag Politidistrikt",
         "districtId": 209,
@@ -224,6 +169,148 @@
             "text": "En av partene innbringes politiarresten, etterkommer ikke politiets pålegg. Anmeldes for ordensforstyrrelse på offentlig sted.",
             "createdOn": "2026-12-27T02:12:52.6910688+00:00",
             "updatedOn": "2026-12-27T02:12:52.6910688+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26zn3m",
+        "district": "Vest Politidistrikt",
+        "districtId": 207,
+        "category": "Brann",
+        "municipality": "Sunnfjord",
+        "area": "Førde",
+        "createdOn": "2026-12-27T04:21:39.0072299+00:00",
+        "updatedOn": "2026-12-27T05:22:34.8887353+00:00",
+        "lastMessageOn": "2026-12-27T05:21:54.1668908+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26zn3m-0",
+            "text": "Avstandsmeldinger om brann i Føre sentrum - industriområde på Øyrane. Politi og brann rykker ut.",
+            "createdOn": "2026-12-27T04:21:39.0070355+00:00",
+            "updatedOn": "2026-12-27T04:21:39.0542686+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26zn3m-1",
+            "text": "Politi og brann på stedet. Brann melder om brann i 3-4 lastebiler på stedet. Sikkerhetsavstand er satt til 100 meter. Brann har påbegynt slukking med vannkanoner og røykdykkere.",
+            "createdOn": "2026-12-27T04:26:29.8713201+00:00",
+            "updatedOn": "2026-12-27T04:26:29.8713201+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26zn3m-2",
+            "text": "Brann melder om kontroll på brannen, men det gjenstår en del slukkearbeid.",
+            "createdOn": "2026-12-27T04:34:58.6725418+00:00",
+            "updatedOn": "2026-12-27T04:34:58.6725418+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26zn3m-3",
+            "text": "Brannen er nå meldt slukket. Brannvesenet vil være på stedet og drive etterslukking. Politiet oppretter sak på forholdet, og politiets kriminalteknikere vil trolig rykke ut for tekniske undersøkelser når åstedet har blitt avkjølt. Området vil være avsperret til politiet har gjort ferdige de nødvendige undersøkelsene.",
+            "createdOn": "2026-12-27T05:21:54.1668908+00:00",
+            "updatedOn": "2026-12-27T05:21:54.1668908+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "262726",
+        "district": "Øst Politidistrikt",
+        "districtId": 202,
+        "category": "Trafikk",
+        "municipality": "Moss",
+        "area": "Sentrum",
+        "createdOn": "2026-12-27T04:40:57.3471867+00:00",
+        "updatedOn": "2026-12-27T04:47:03.6487307+00:00",
+        "lastMessageOn": "2026-12-27T04:40:57.3469715+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "262726-0",
+            "text": "Politiet stanset kjøretøy der fører er påvirket av alkohol. Anmeldes og førerkort tatt i beslag.",
+            "createdOn": "2026-12-27T04:40:57.3469715+00:00",
+            "updatedOn": "2026-12-27T04:40:57.3962405+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26q42m",
+        "district": "Vest Politidistrikt",
+        "districtId": 207,
+        "category": "Trafikk",
+        "municipality": "Tysnes",
+        "area": "",
+        "createdOn": "2026-12-27T04:39:09.6446585+00:00",
+        "updatedOn": "2026-12-27T04:39:18.6268846+00:00",
+        "lastMessageOn": "2026-12-27T04:39:09.6444341+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26q42m-0",
+            "text": "Melding om farlig kjøring av en personbil. En person mistenkt for promillekjøring. Mistenkte blir kjørt til legevakt for blodprøve. Politiet oppretter sak på forholdet og førerkort blir midlertidig beslaglagt.",
+            "createdOn": "2026-12-27T04:39:09.6444341+00:00",
+            "updatedOn": "2026-12-27T04:39:09.6942991+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26c120",
+        "district": "Sør-Vest Politidistrikt",
+        "districtId": 206,
+        "category": "Andre hendelser",
+        "municipality": "Sør-Vest politidistrikt",
+        "area": "",
+        "createdOn": "2026-12-27T04:36:58.536289+00:00",
+        "updatedOn": "2026-12-27T04:37:17.496307+00:00",
+        "lastMessageOn": "2026-12-27T04:36:58.5359785+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26c120-0",
+            "text": "Det har vært en relativt \"vanlig\" natt til søndag. Stort sett har det handlet om ordensforstyrrelser, slagsmål, og bortvisninger fra de ulike sentrumsområdene i politidistriktet. Det er ikke registrert hendelser med alvorlig personskade.",
+            "createdOn": "2026-12-27T04:36:58.5359785+00:00",
+            "updatedOn": "2026-12-27T04:36:58.5817352+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26nv3t",
+        "district": "Øst Politidistrikt",
+        "districtId": 202,
+        "category": "Trafikk",
+        "municipality": "Moss",
+        "area": "Sentrum",
+        "createdOn": "2026-12-27T04:28:22.6582688+00:00",
+        "updatedOn": "2026-12-27T04:45:56.8720513+00:00",
+        "lastMessageOn": "2026-12-27T04:28:22.6580504+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26nv3t-0",
+            "text": "Bilfører stanset, mistanke om kjøring i alkoholpåvirket tilstand.",
+            "createdOn": "2026-12-27T04:28:22.6580504+00:00",
+            "updatedOn": "2026-12-27T04:28:22.7048511+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -2537,116 +2624,16 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "26f1sb",
-        "district": "Innlandet Politidistrikt",
-        "districtId": 203,
-        "category": "Ro og orden",
-        "municipality": "Gjøvik",
-        "area": "Sentrum",
-        "createdOn": "2026-12-26T23:21:00.187572+00:00",
-        "updatedOn": "2026-12-27T00:25:05.4205638+00:00",
-        "lastMessageOn": "2026-12-26T23:21:00.1873761+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26f1sb-0",
-            "text": "Ca kl 2340 fikk politiet flere meldinger om full slåsskamp ved et utested i Gjøvik sentrum. Vi har ikke full oversikt, men en vekter ble kjørt til legevakt for en sjekk. En person ble bortvist fra Gjøvik sentrum resten av helgen. Mulig vekter anmelder forholdet i ettertid.",
-            "createdOn": "2026-12-26T23:21:00.1873761+00:00",
-            "updatedOn": "2026-12-26T23:21:00.2871373+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26qw0k",
-        "district": "Troms Politidistrikt",
-        "districtId": 211,
-        "category": "Ro og orden",
-        "municipality": "Senja",
-        "area": "Finnfjordbotn",
-        "createdOn": "2026-12-26T23:17:51.6226588+00:00",
-        "updatedOn": "2026-12-26T23:18:17.8044749+00:00",
-        "lastMessageOn": "2026-12-26T23:17:51.622461+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26qw0k-0",
-            "text": "Mann i midten av 20-årene anmeldes for å ikke etterkomme pålegg gitt av politiet. Bakgrunnen for dette var at vedk. ble bortvist fra et arrangement etter å ha vært uromoment for stedets vektere. Vedk. kom tilbake til arrangementet etter at pålegget om å forlate var gitt.",
-            "createdOn": "2026-12-26T23:17:51.622461+00:00",
-            "updatedOn": "2026-12-26T23:17:51.6716467+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26dm4c",
-        "district": "Møre og Romsdal Politidistrikt",
-        "districtId": 208,
-        "category": "Ulykke",
-        "municipality": "Surnadal",
-        "area": "Surnadalsvegen",
-        "createdOn": "2026-12-26T22:13:07.961539+00:00",
-        "updatedOn": "2026-12-26T23:15:21.5257837+00:00",
-        "lastMessageOn": "2026-12-26T23:14:59.5020315+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26dm4c-0",
-            "text": "Melding om trafikkulykke. Nødetater til stedet. Oppdateres.",
-            "createdOn": "2026-12-26T22:13:07.9612786+00:00",
-            "updatedOn": "2026-12-26T22:13:08.0129581+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26dm4c-1",
-            "text": "To kjøretøy og 10 personer involvert.",
-            "createdOn": "2026-12-26T22:17:13.8060975+00:00",
-            "updatedOn": "2026-12-26T22:17:13.8060975+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26dm4c-2",
-            "text": "Vegbanene er sperret av de to bilene på stedet. VTS er varslet.",
-            "createdOn": "2026-12-26T22:19:19.3429502+00:00",
-            "updatedOn": "2026-12-26T22:19:19.3429502+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26dm4c-4",
-            "text": "Glatt på stedet. Personer sjekket av ambulanse - ikke meldt om personskade.",
-            "createdOn": "2026-12-26T23:14:28.545577+00:00",
-            "updatedOn": "2026-12-26T23:14:28.545577+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26dm4c-5",
-            "text": "Et kjøretøy var kjørbart og et måtte slepes fra stedet. Det opprettes sak på forholdet.",
-            "createdOn": "2026-12-26T23:14:59.5020315+00:00",
-            "updatedOn": "2026-12-26T23:14:59.5020315+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
+    {
+      "title": "Østbergs tydelige beskjed: – De beste må være der",
+      "link": "https://www.vg.no/sport/i/9BEVGl/ingvild-flugstad-oestbergs-tydelige-beskjed-de-beste-maa-vaere-der?utm_medium=rss",
+      "pubDate": "Sun, 27 Dec 2026 05:08:14 GMT"
+    },
     {
       "title": "Politiet: Påkjørsel i Oslo – sjåfør stakk av",
       "link": "https://www.vg.no/nyheter/i/M51GEr/paakjoersel-i-oslo-sjaafoer-stakk-av?utm_medium=rss",
@@ -2741,11 +2728,6 @@
       "title": "Frank Løkes datter ble alvorlig syk: – Livet er urettferdig",
       "link": "https://www.vg.no/sport/i/nLwxpJ/frank-loekes-datter-ada-20-ble-alvorlig-syk-livet-er-urettferdig?utm_medium=rss",
       "pubDate": "Sat, 26 Dec 2026 19:03:35 GMT"
-    },
-    {
-      "title": "Carlsen i tetsjiktet i hurtigsjakk-VM",
-      "link": "https://www.vg.no/sport/i/1v79gl/magnus-carlsen-i-tetsjiktet-i-hurtigsjakk-vm?utm_medium=rss",
-      "pubDate": "Sat, 26 Dec 2026 18:28:49 GMT"
     }
   ],
   "guardian": [
@@ -2825,9 +2807,9 @@
       "pubDate": "Wed, 23 Dec 2026 10:30:22 GMT"
     },
     {
-      "title": "Electrolux reveals 18,000 online shoppers’ credit card details may have been exposed in cyber breach",
+      "title": "Bunnings warns all online customers they may have been affected in cyber-attack",
       "link": "https://www.theguardian.com/australia-news/2026/dec/27/electrolux-online-payments-restored-on-australian-websites-after-malicious-script-discovered-in-cyber-attack",
-      "pubDate": "Sun, 27 Dec 2026 01:57:17 GMT"
+      "pubDate": "Sun, 27 Dec 2026 04:26:39 GMT"
     },
     {
       "title": "First cyclone of the season heads for Queensland as Victoria and SA brace for catastrophic bushfire danger",
@@ -2853,15 +2835,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-27T04:29:49.626486+00:00"
+      "updated": "2026-12-27T05:22:44.339074+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-27T04:29:50.143920+00:00"
+      "updated": "2026-12-27T05:22:44.880287+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-27T04:29:50.273354+00:00"
+      "updated": "2026-12-27T05:22:44.925133+00:00"
     }
   }
 }
