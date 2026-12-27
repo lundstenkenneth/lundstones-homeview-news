@@ -2,6 +2,29 @@
   "police": {
     "messageThreads": [
       {
+        "id": "26csd1",
+        "district": "Oslo Politidistrikt",
+        "districtId": 201,
+        "category": "Trafikk",
+        "municipality": "Oslo",
+        "area": "Mortensrud",
+        "createdOn": "2026-12-27T23:48:57.7508143+00:00",
+        "updatedOn": "2026-12-27T23:48:57.7508143+00:00",
+        "lastMessageOn": "2026-12-27T23:48:57.7506179+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26csd1-0",
+            "text": "Vi er på Mortensrud etter at en buss har kjørt av veien. Kun sjåføren var i bussen, han fremstår fysisk uskadd.",
+            "createdOn": "2026-12-27T23:48:57.7506179+00:00",
+            "updatedOn": "2026-12-27T23:48:57.8033344+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "26l7f0",
         "district": "Trøndelag Politidistrikt",
         "districtId": 209,
@@ -3132,47 +3155,6 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "26zghl",
-        "district": "Innlandet Politidistrikt",
-        "districtId": 203,
-        "category": "Ulykke",
-        "municipality": "Tynset",
-        "area": "Rv 3 Tynset",
-        "createdOn": "2026-12-27T02:02:40.0140348+00:00",
-        "updatedOn": "2026-12-27T03:22:44.0524222+00:00",
-        "lastMessageOn": "2026-12-27T02:45:17.1306258+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26zghl-0",
-            "text": "Nødetatene rykker ut til en trafikkulykke på rv 3 litt nord for Tynset. Skal være en personbil som har kjørt ut av vegen, tre personer i bilen. Ukjent skadeomfang. Oppdateres.",
-            "createdOn": "2026-12-27T02:02:40.0138266+00:00",
-            "updatedOn": "2026-12-27T02:02:40.0646049+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26zghl-1",
-            "text": "Alle de involverte er ute av bilen og sjekkes av ambulansepersonell. Fremstår ikke som alvorlige skader.",
-            "createdOn": "2026-12-27T02:22:46.491421+00:00",
-            "updatedOn": "2026-12-27T02:22:46.491421+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26zghl-3",
-            "text": "Alle tre fraktes for videre helsesjekk på hhv Tynset sykehus og legevakt.",
-            "createdOn": "2026-12-27T02:45:17.1306258+00:00",
-            "updatedOn": "2026-12-27T02:45:17.1306258+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
@@ -3274,7 +3256,7 @@
       "pubDate": "Sun, 27 Dec 2026 15:26:18 GMT"
     },
     {
-      "title": "Dekker med sensasjonell seier: – Merket at han ga opp",
+      "title": "Møter verdenseneren i åttedelsfinalen: – Jeg bryr meg ikke",
       "link": "https://www.vg.no/sport/i/2v3zQv/cor-dekker-slo-kevin-doets-i-dart-vm?utm_medium=rss",
       "pubDate": "Sun, 27 Dec 2026 15:23:37 GMT"
     }
@@ -3384,15 +3366,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-27T23:16:25.592121+00:00"
+      "updated": "2026-12-27T23:51:04.606051+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-27T23:16:26.348113+00:00"
+      "updated": "2026-12-27T23:51:04.913291+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-27T23:16:26.484418+00:00"
+      "updated": "2026-12-27T23:51:04.976198+00:00"
     }
   }
 }
