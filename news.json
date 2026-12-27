@@ -2,6 +2,29 @@
   "police": {
     "messageThreads": [
       {
+        "id": "268r36",
+        "district": "Trøndelag Politidistrikt",
+        "districtId": 209,
+        "category": "Andre hendelser",
+        "municipality": "Indre Fosen",
+        "area": "",
+        "createdOn": "2026-12-27T04:26:18.5643792+00:00",
+        "updatedOn": "2026-12-27T07:09:13.5138258+00:00",
+        "lastMessageOn": "2026-12-27T04:26:18.5640941+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "268r36-0",
+            "text": "Politiet fikk melding om en trusselsituasjon i Indre Fosen. En mann i 20 årene var involvert og politiet gjorde et søk etter han. Etter hvert kom patruljen over han i en bil. Han ville ikke stanse, men stanset etter hvert ved en liten krasj. Han ble ikke skadet. Han er nå pågrepet og blir anmeldt for trusler, kjøring i beruset tilstand og vold mot politiet.",
+            "createdOn": "2026-12-27T04:26:18.5640941+00:00",
+            "updatedOn": "2026-12-27T04:26:18.6142123+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "2674qs",
         "district": "Nordland Politidistrikt",
         "districtId": 210,
@@ -265,29 +288,6 @@
             "text": "Bilfører stanset, mistanke om kjøring i alkoholpåvirket tilstand.",
             "createdOn": "2026-12-27T04:28:22.6580504+00:00",
             "updatedOn": "2026-12-27T04:28:22.7048511+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "268r36",
-        "district": "Trøndelag Politidistrikt",
-        "districtId": 209,
-        "category": "Andre hendelser",
-        "municipality": "Indre Fosen",
-        "area": "",
-        "createdOn": "2026-12-27T04:26:18.5643792+00:00",
-        "updatedOn": "2026-12-27T05:31:32.5320966+00:00",
-        "lastMessageOn": "2026-12-27T04:26:18.5640941+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "268r36-0",
-            "text": "Politiet fikk melding om en trusselsituasjon i Indre Fosen. En mann i 20 årene var involvert og politiet gjorde et søk etter han. Etter hvert kom patruljen over han i en bil. Han ville ikke stanse, men stanset etter hvert ved en liten krasj. Han ble ikke skadet. Han er nå pågrepet og blir anmeldt for trusler, kjøring i beruset tilstand og vold mot politiet.",
-            "createdOn": "2026-12-27T04:26:18.5640941+00:00",
-            "updatedOn": "2026-12-27T04:26:18.6142123+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -2621,6 +2621,16 @@
   },
   "vg": [
     {
+      "title": "– Trump ser på oss som avskum",
+      "link": "https://www.vg.no/nyheter/i/j3Boon/trump-ser-paa-oss-som-avskum?utm_medium=rss",
+      "pubDate": "Sun, 27 Dec 2026 06:51:27 GMT"
+    },
+    {
+      "title": "Hizbollah bekrefter at gruppens militære stabssjef er drept i israelsk angrep",
+      "link": "https://www.vg.no/nyheter/i/3B60o0/hizbollah-bekrefter-at-gruppens-militaere-stabssjef-er-drept-i-israelsk-angrep?utm_medium=rss",
+      "pubDate": "Sun, 27 Dec 2026 06:13:55 GMT"
+    },
+    {
       "title": "To skutt og drept i Stockholm",
       "link": "https://www.vg.no/nyheter/i/j3z2rb/to-skutt-og-drept-i-stockholm?utm_medium=rss",
       "pubDate": "Sun, 27 Dec 2026 05:26:24 GMT"
@@ -2709,16 +2719,6 @@
       "title": "Ella Marie Hætta Isaksen har blitt mamma",
       "link": "https://www.vg.no/rampelys/i/QrxzlR/ella-marie-haetta-isaksen-har-faatt-sitt-foerste-barn?utm_medium=rss",
       "pubDate": "Sat, 26 Dec 2026 19:31:11 GMT"
-    },
-    {
-      "title": "Liverpool-raseri: – Fullstendig latterlig",
-      "link": "https://www.vg.no/sport/i/qORg21/liverpool-hull-se-alexis-mac-allister-scoret?utm_medium=rss",
-      "pubDate": "Sat, 26 Dec 2026 19:23:53 GMT"
-    },
-    {
-      "title": "Norge blir trolig formannskapsland i OSSE",
-      "link": "https://www.vg.no/nyheter/i/7P5vn8/norge-blir-trolig-formannskapsland-i-osse?utm_medium=rss",
-      "pubDate": "Sat, 26 Dec 2026 19:19:40 GMT"
     }
   ],
   "guardian": [
@@ -2798,6 +2798,11 @@
       "pubDate": "Wed, 23 Dec 2026 10:30:22 GMT"
     },
     {
+      "title": "First cyclone of the season heads for Queensland as Victoria and SA brace for catastrophic bushfire danger",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/27/first-cyclone-of-the-season-heads-for-queensland-as-victoria-and-sa-brace-for-catastrophic-bushfire-danger",
+      "pubDate": "Sun, 27 Dec 2026 06:21:25 GMT"
+    },
+    {
       "title": "Up to $88 a swim: Victorian council latest to consider closing or scaling back public pools over cost",
       "link": "https://www.theguardian.com/australia-news/2026/dec/27/up-to-88-per-swim-victorian-council-latest-to-consider-closing-or-scaling-back-public-pools-over-cost",
       "pubDate": "Sun, 27 Dec 2026 05:12:28 GMT"
@@ -2806,11 +2811,6 @@
       "title": "Bunnings warns all online customers they may have been affected in cyber-attack",
       "link": "https://www.theguardian.com/australia-news/2026/dec/27/electrolux-online-payments-restored-on-australian-websites-after-malicious-script-discovered-in-cyber-attack",
       "pubDate": "Sun, 27 Dec 2026 04:26:39 GMT"
-    },
-    {
-      "title": "First cyclone of the season heads for Queensland as Victoria and SA brace for catastrophic bushfire danger",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/27/first-cyclone-of-the-season-heads-for-queensland-as-victoria-and-sa-brace-for-catastrophic-bushfire-danger",
-      "pubDate": "Sun, 27 Dec 2026 01:28:23 GMT"
     },
     {
       "title": "More wild weather on way for Australia’s south-east as Queensland braces for cyclone",
@@ -2826,15 +2826,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-27T06:15:28.948846+00:00"
+      "updated": "2026-12-27T07:24:58.624104+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-27T06:15:29.348894+00:00"
+      "updated": "2026-12-27T07:24:59.492262+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-27T06:15:29.389836+00:00"
+      "updated": "2026-12-27T07:24:59.670872+00:00"
     }
   }
 }
