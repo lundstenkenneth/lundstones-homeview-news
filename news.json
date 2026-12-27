@@ -2,6 +2,61 @@
   "police": {
     "messageThreads": [
       {
+        "id": "26srh0",
+        "district": "Sør-Vest Politidistrikt",
+        "districtId": 206,
+        "category": "Brann",
+        "municipality": "Stavanger",
+        "area": "Schives Gate",
+        "createdOn": "2026-12-27T21:02:20.7230664+00:00",
+        "updatedOn": "2026-12-27T21:02:20.7230664+00:00",
+        "lastMessageOn": "2026-12-27T21:02:20.7228715+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26srh0-0",
+            "text": "Brann og politi rykket ut til melding om røykutvikling fra en el-bil på lading. Melder tilbake om mulig brann, en del røyk, men ser ikke flammer ennå. Det skal ikke være fare for spredning, oppdateres.",
+            "createdOn": "2026-12-27T21:02:20.7228715+00:00",
+            "updatedOn": "2026-12-27T21:02:20.7735822+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "261jhv",
+        "district": "Øst Politidistrikt",
+        "districtId": 202,
+        "category": "Brann",
+        "municipality": "Gjerdrum",
+        "area": "Hellenvegen",
+        "createdOn": "2026-12-27T20:17:09.107755+00:00",
+        "updatedOn": "2026-12-27T20:40:04.3088058+00:00",
+        "lastMessageOn": "2026-12-27T20:40:04.3088058+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "261jhv-0",
+            "text": "Meldt om bilbrann. Bilen skal ha vært i bruk da det begynte å brenne. Alle ute av bil. Nødetater er på vei.",
+            "createdOn": "2026-12-27T20:17:09.1075568+00:00",
+            "updatedOn": "2026-12-27T20:17:09.1528478+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "261jhv-1",
+            "text": "Trolig opphav i en bensinlekkasje som har oppstått.",
+            "createdOn": "2026-12-27T20:40:04.3088058+00:00",
+            "updatedOn": "2026-12-27T20:40:04.3088058+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "262dm7",
         "district": "Nordland Politidistrikt",
         "districtId": 210,
@@ -52,38 +107,6 @@
         ]
       },
       {
-        "id": "26m3jf",
-        "district": "Troms Politidistrikt",
-        "districtId": 211,
-        "category": "Brann",
-        "municipality": "Tromsø",
-        "area": "Kvaløya",
-        "createdOn": "2026-12-27T19:25:49.7859151+00:00",
-        "updatedOn": "2026-12-27T20:23:58.8502797+00:00",
-        "lastMessageOn": "2026-12-27T20:23:58.8502797+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26m3jf-0",
-            "text": "Melding om brann i en bil, ca 2 km nordøst av Sandnessundbrua. Observert av forbipasserende. Bilen står parkert. Innringer sier at bilen har stått på samme sted i flere mnd. Nødetatene er på tur til stedet.",
-            "createdOn": "2026-12-27T19:25:49.7857128+00:00",
-            "updatedOn": "2026-12-27T19:25:49.8335839+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26m3jf-1",
-            "text": "Brannen er slukket og brannvesenet har forlatt. Årsaken er ikke kjent, men bilen var ikke i bruk. Politiet har startet etterforskning og foretar avhør på stedet.",
-            "createdOn": "2026-12-27T20:23:58.8502797+00:00",
-            "updatedOn": "2026-12-27T20:23:58.8502797+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
         "id": "26dnhf",
         "district": "Øst Politidistrikt",
         "districtId": 202,
@@ -100,29 +123,6 @@
             "text": "Vi er på Lillestrøm stasjon etter melding om slåssing. Kontroll på ene part i 30 årene. Andre part har tatt toget mot Oslo.",
             "createdOn": "2026-12-27T20:20:23.4472037+00:00",
             "updatedOn": "2026-12-27T20:20:23.5023212+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "261jhv",
-        "district": "Øst Politidistrikt",
-        "districtId": 202,
-        "category": "Brann",
-        "municipality": "Gjerdrum",
-        "area": "Hellenvegen",
-        "createdOn": "2026-12-27T20:17:09.107755+00:00",
-        "updatedOn": "2026-12-27T20:17:09.107755+00:00",
-        "lastMessageOn": "2026-12-27T20:17:09.1075568+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "261jhv-0",
-            "text": "Meldt om bilbrann. Bilen skal ha vært i bruk da det begynte å brenne. Alle ute av bil. Nødetater er på vei.",
-            "createdOn": "2026-12-27T20:17:09.1075568+00:00",
-            "updatedOn": "2026-12-27T20:17:09.1528478+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -199,29 +199,6 @@
         ]
       },
       {
-        "id": "2670kv",
-        "district": "Troms Politidistrikt",
-        "districtId": 211,
-        "category": "Ro og orden",
-        "municipality": "Tromsø",
-        "area": "Sentrum",
-        "createdOn": "2026-12-27T18:57:46.3522616+00:00",
-        "updatedOn": "2026-12-27T18:57:46.3522616+00:00",
-        "lastMessageOn": "2026-12-27T18:57:46.3520644+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "2670kv-0",
-            "text": "Politiet tilkalt til et hotell da turister, en familie på to voksne og et barn, forsøkte å sjekke inn. Far var så beruset og forulempende i sin adferd mot ansatte at politiet bortviste han fra hotellet.",
-            "createdOn": "2026-12-27T18:57:46.3520644+00:00",
-            "updatedOn": "2026-12-27T18:57:46.3960077+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
         "id": "26xzk7",
         "district": "Trøndelag Politidistrikt",
         "districtId": 209,
@@ -270,52 +247,6 @@
             "text": "Vi er på stedet. Trafikken går forbi.",
             "createdOn": "2026-12-27T18:41:52.6114148+00:00",
             "updatedOn": "2026-12-27T18:41:52.6114148+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "265ql0",
-        "district": "Vest Politidistrikt",
-        "districtId": 207,
-        "category": "Ro og orden",
-        "municipality": "Bergen",
-        "area": "Mannsverk",
-        "createdOn": "2026-12-27T18:24:41.5931894+00:00",
-        "updatedOn": "2026-12-27T18:24:41.5931894+00:00",
-        "lastMessageOn": "2026-12-27T18:24:41.5929864+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "265ql0-0",
-            "text": "Vi har tatt hånd om en ruset og sint mann i 30-årene. Havnet i krangel med beboere i et nabolag. Lite samarbeidsvillig med politiet. Har ingen tilhørighet til stedet. Mannen tas med inn til arrest.",
-            "createdOn": "2026-12-27T18:24:41.5929864+00:00",
-            "updatedOn": "2026-12-27T18:24:41.6727779+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26c5m0",
-        "district": "Troms Politidistrikt",
-        "districtId": 211,
-        "category": "Trafikk",
-        "municipality": "Tromsø",
-        "area": "Nordbotn",
-        "createdOn": "2026-12-27T17:18:34.7255334+00:00",
-        "updatedOn": "2026-12-27T17:18:34.7255334+00:00",
-        "lastMessageOn": "2026-12-27T17:18:34.7253333+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26c5m0-0",
-            "text": "Kl 1504: Politiet rykket ut etter mistanke om ruspåvirket kjøring. Fører og bil ble lokalisert og tatt med for prøvetaking. Han var synlig ruset. Sak opprettet og førerkort beslaglagt.",
-            "createdOn": "2026-12-27T17:18:34.7253333+00:00",
-            "updatedOn": "2026-12-27T17:18:34.7763932+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -492,6 +423,38 @@
         ]
       },
       {
+        "id": "26m3jf",
+        "district": "Troms Politidistrikt",
+        "districtId": 211,
+        "category": "Brann",
+        "municipality": "Tromsø",
+        "area": "Kvaløya",
+        "createdOn": "2026-12-27T19:25:49.7859151+00:00",
+        "updatedOn": "2026-12-27T21:12:25.1421986+00:00",
+        "lastMessageOn": "2026-12-27T20:23:58.8502797+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26m3jf-0",
+            "text": "Melding om brann i en bil, ca 2 km nordøst av Sandnessundbrua. Observert av forbipasserende. Bilen står parkert. Innringer sier at bilen har stått på samme sted i flere mnd. Nødetatene er på tur til stedet.",
+            "createdOn": "2026-12-27T19:25:49.7857128+00:00",
+            "updatedOn": "2026-12-27T19:25:49.8335839+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26m3jf-1",
+            "text": "Brannen er slukket og brannvesenet har forlatt. Årsaken er ikke kjent, men bilen var ikke i bruk. Politiet har startet etterforskning og foretar avhør på stedet.",
+            "createdOn": "2026-12-27T20:23:58.8502797+00:00",
+            "updatedOn": "2026-12-27T20:23:58.8502797+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "26tmlf",
         "district": "Agder Politidistrikt",
         "districtId": 205,
@@ -544,6 +507,29 @@
             "text": "Politiet er ferdige på stedet. Brann blir igjen for etterslukking. Brannårsaken er ukjent.",
             "createdOn": "2026-12-27T20:12:09.8963086+00:00",
             "updatedOn": "2026-12-27T20:12:09.8963086+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "2670kv",
+        "district": "Troms Politidistrikt",
+        "districtId": 211,
+        "category": "Ro og orden",
+        "municipality": "Tromsø",
+        "area": "Sentrum",
+        "createdOn": "2026-12-27T18:57:46.3522616+00:00",
+        "updatedOn": "2026-12-27T21:12:35.1987905+00:00",
+        "lastMessageOn": "2026-12-27T18:57:46.3520644+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "2670kv-0",
+            "text": "Politiet tilkalt til et hotell da turister, en familie på to voksne og et barn, forsøkte å sjekke inn. Far var så beruset og forulempende i sin adferd mot ansatte at politiet bortviste han fra hotellet.",
+            "createdOn": "2026-12-27T18:57:46.3520644+00:00",
+            "updatedOn": "2026-12-27T18:57:46.3960077+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -615,6 +601,29 @@
         ]
       },
       {
+        "id": "265ql0",
+        "district": "Vest Politidistrikt",
+        "districtId": 207,
+        "category": "Ro og orden",
+        "municipality": "Bergen",
+        "area": "Mannsverk",
+        "createdOn": "2026-12-27T18:24:41.5931894+00:00",
+        "updatedOn": "2026-12-27T21:14:12.3872635+00:00",
+        "lastMessageOn": "2026-12-27T18:24:41.5929864+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "265ql0-0",
+            "text": "Vi har tatt hånd om en ruset og sint mann i 30-årene. Havnet i krangel med beboere i et nabolag. Lite samarbeidsvillig med politiet. Har ingen tilhørighet til stedet. Mannen tas med inn til arrest.",
+            "createdOn": "2026-12-27T18:24:41.5929864+00:00",
+            "updatedOn": "2026-12-27T18:24:41.6727779+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "2602mf",
         "district": "Vest Politidistrikt",
         "districtId": 207,
@@ -663,6 +672,29 @@
             "text": "Bil som sto med nøkkel i, har blitt stjålet fra Nannestad ungdomsskole ca kl 18. Bilen er en Volvo V60 2013 mod hybrid med reg nr KB47962. Grå farge.",
             "createdOn": "2026-12-27T17:27:07.6456138+00:00",
             "updatedOn": "2026-12-27T17:27:07.7221026+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26c5m0",
+        "district": "Troms Politidistrikt",
+        "districtId": 211,
+        "category": "Trafikk",
+        "municipality": "Tromsø",
+        "area": "Nordbotn",
+        "createdOn": "2026-12-27T17:18:34.7255334+00:00",
+        "updatedOn": "2026-12-27T21:12:31.6642892+00:00",
+        "lastMessageOn": "2026-12-27T17:18:34.7253333+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26c5m0-0",
+            "text": "Kl 1504: Politiet rykket ut etter mistanke om ruspåvirket kjøring. Fører og bil ble lokalisert og tatt med for prøvetaking. Han var synlig ruset. Sak opprettet og førerkort beslaglagt.",
+            "createdOn": "2026-12-27T17:18:34.7253333+00:00",
+            "updatedOn": "2026-12-27T17:18:34.7763932+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -3123,43 +3155,21 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "26b0gl",
-        "district": "Innlandet Politidistrikt",
-        "districtId": 203,
-        "category": "Voldshendelse",
-        "municipality": "Ringsaker",
-        "area": "Brumunddal",
-        "createdOn": "2026-12-27T02:07:31.0180191+00:00",
-        "updatedOn": "2026-12-27T02:45:21.6857468+00:00",
-        "lastMessageOn": "2026-12-27T02:20:18.0695011+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26b0gl-0",
-            "text": "Ca kl 0240 fikk politiet melding om en voldshendelse i Brumunddal sentrum. En person skal ha vært utsatt for vold fra en eller flere personer. Innledningsvis ble det meldt om at en person var bevisstløs etter volden. Vedkommende er tatt under behandling av ambulanse. Politiet er på stedet og gjennomfører etterforskningsskritt. Oppdateres.",
-            "createdOn": "2026-12-27T02:07:31.0178201+00:00",
-            "updatedOn": "2026-12-27T02:07:31.0666364+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26b0gl-1",
-            "text": "En person kjøres til Hamar sykehus. Hendelsesforløpet er noe uklart. De involverte partene er beruset. Politiet oppretter sak som vil bli etterforsket videre.",
-            "createdOn": "2026-12-27T02:20:18.0695011+00:00",
-            "updatedOn": "2026-12-27T02:20:18.0695011+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
+    {
+      "title": "Arsenal-smell mot tabelljumboen: – Hva har skjedd?",
+      "link": "https://www.vg.no/sport/i/GPQ9xQ/arsenal-crystal-palace-i-premier-league?utm_medium=rss",
+      "pubDate": "Sun, 27 Dec 2026 20:52:35 GMT"
+    },
+    {
+      "title": "Studentfavoritt ligger an til å vinne i Serbia: – Det kan bli veldig stygt",
+      "link": "https://www.vg.no/nyheter/i/dJmE4w/radomir-saicic-ser-ut-til-aa-vinne-presidentvalget-i-serbia?utm_medium=rss",
+      "pubDate": "Sun, 27 Dec 2026 20:51:16 GMT"
+    },
     {
       "title": "Økende uro i Kongressen for angrep på Cuba",
       "link": "https://www.vg.no/nyheter/i/kM3gMB/oekende-uro-i-kongressen-for-angrep-paa-cuba?utm_medium=rss",
@@ -3249,16 +3259,6 @@
       "title": "Datainnbrudd hos DNB: – Tar hendelsen svært alvorlig",
       "link": "https://www.vg.no/nyheter/i/Br39a9/datainnbrudd-hos-dnb-tar-hendelsen-svaert-alvorlig?utm_medium=rss",
       "pubDate": "Sun, 27 Dec 2026 12:31:27 GMT"
-    },
-    {
-      "title": "Influencer Stina Bakken er gravid igjen",
-      "link": "https://www.vg.no/rampelys/i/bkzxPg/influencer-stina-bakken-er-gravid-igjen?utm_medium=rss",
-      "pubDate": "Sun, 27 Dec 2026 12:16:00 GMT"
-    },
-    {
-      "title": "Ishockeytalentet Casper Kjølmoen (18) alvorlig skadet etter skrekktakling: – Viser små tegn til fremgang",
-      "link": "https://www.vg.no/sport/i/nLw77J/hockeytalent-til-sykehus-vi-krysser-det-vi-har?utm_medium=rss",
-      "pubDate": "Sun, 27 Dec 2026 12:02:47 GMT"
     }
   ],
   "guardian": [
@@ -3366,15 +3366,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-27T20:37:52.917541+00:00"
+      "updated": "2026-12-27T21:17:34.068484+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-27T20:37:53.498220+00:00"
+      "updated": "2026-12-27T21:17:34.789063+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-27T20:37:53.580843+00:00"
+      "updated": "2026-12-27T21:17:34.960332+00:00"
     }
   }
 }
