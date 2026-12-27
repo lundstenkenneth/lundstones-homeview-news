@@ -2,6 +2,79 @@
   "police": {
     "messageThreads": [
       {
+        "id": "266zfv",
+        "district": "Sør-Øst Politidistrikt",
+        "districtId": 204,
+        "category": "Trafikk",
+        "municipality": "Hole",
+        "area": "E16 - Øvre Nes",
+        "createdOn": "2026-12-27T11:38:33.3729291+00:00",
+        "updatedOn": "2026-12-27T11:38:33.3729291+00:00",
+        "lastMessageOn": "2026-12-27T11:38:33.3727346+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "266zfv-0",
+            "text": "12:29 Melding om trafikkulykke. 3 biler er involvert, alle  er ute av bilene og det skal ikke være alvorlig. Det er trafikal problemer og kø.",
+            "createdOn": "2026-12-27T11:38:33.3727346+00:00",
+            "updatedOn": "2026-12-27T11:38:33.4250358+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "263qzm",
+        "district": "Øst Politidistrikt",
+        "districtId": 202,
+        "category": "Trafikk",
+        "municipality": "Frogn",
+        "area": "Drøbak",
+        "createdOn": "2026-12-27T10:28:57.8079425+00:00",
+        "updatedOn": "2026-12-27T11:37:37.1349942+00:00",
+        "lastMessageOn": "2026-12-27T11:37:37.1349942+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "263qzm-0",
+            "text": "Nødetatene har rykket ut til alvorlig trafikkulykke, hvor syklist er påkjørt av bil. Syklisten er bevistløs. Bilen fortsatt på stedet. Luftambulanse er sendt.",
+            "createdOn": "2026-12-27T10:28:57.8076883+00:00",
+            "updatedOn": "2026-12-27T10:28:57.8551519+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "263qzm-2",
+            "text": "Ambulanse på stedet. Syklisten er våken. \n\nDet viser seg å ikke være en bil som har kjørt på syklist, men to sykler i følge som har sklidd på vått underlag.",
+            "createdOn": "2026-12-27T10:31:00.4039816+00:00",
+            "updatedOn": "2026-12-27T10:31:00.4039816+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "263qzm-3",
+            "text": "Begge syklistene er våkne.",
+            "createdOn": "2026-12-27T10:33:14.0847695+00:00",
+            "updatedOn": "2026-12-27T10:33:14.0847695+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "263qzm-4",
+            "text": "det viser seg å være totalt tre syklister innblandet i uhellet. To av dem har fått lettere behandling på stedet. Den tredje, en mann i slutten av 40-årene, er kjørt til Ullevål sykehus med antatt alvorlige skader.",
+            "createdOn": "2026-12-27T11:37:37.1349942+00:00",
+            "updatedOn": "2026-12-27T11:37:37.1349942+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "26vxzt",
         "district": "Innlandet Politidistrikt",
         "districtId": 203,
@@ -109,47 +182,6 @@
             "text": "Den andre pasienten blir fraktet til sykehus med ambulanse.",
             "createdOn": "2026-12-27T10:44:50.7218315+00:00",
             "updatedOn": "2026-12-27T10:44:50.7218315+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "263qzm",
-        "district": "Øst Politidistrikt",
-        "districtId": 202,
-        "category": "Trafikk",
-        "municipality": "Frogn",
-        "area": "Drøbak",
-        "createdOn": "2026-12-27T10:28:57.8079425+00:00",
-        "updatedOn": "2026-12-27T10:33:14.0847695+00:00",
-        "lastMessageOn": "2026-12-27T10:33:14.0847695+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "263qzm-0",
-            "text": "Nødetatene har rykket ut til alvorlig trafikkulykke, hvor syklist er påkjørt av bil. Syklisten er bevistløs. Bilen fortsatt på stedet. Luftambulanse er sendt.",
-            "createdOn": "2026-12-27T10:28:57.8076883+00:00",
-            "updatedOn": "2026-12-27T10:28:57.8551519+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "263qzm-2",
-            "text": "Ambulanse på stedet. Syklisten er våken. \n\nDet viser seg å ikke være en bil som har kjørt på syklist, men to sykler i følge som har sklidd på vått underlag.",
-            "createdOn": "2026-12-27T10:31:00.4039816+00:00",
-            "updatedOn": "2026-12-27T10:31:00.4039816+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "263qzm-3",
-            "text": "Begge syklistene er våkne.",
-            "createdOn": "2026-12-27T10:33:14.0847695+00:00",
-            "updatedOn": "2026-12-27T10:33:14.0847695+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -2637,59 +2669,28 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "26pf44",
-        "district": "Agder Politidistrikt",
-        "districtId": 205,
-        "category": "Brann",
-        "municipality": "Risør",
-        "area": "Søndeled",
-        "createdOn": "2026-12-26T22:00:57.7456543+00:00",
-        "updatedOn": "2026-12-27T00:03:49.3844701+00:00",
-        "lastMessageOn": "2026-12-27T00:03:47.4233091+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26pf44-0",
-            "text": "Politiet har fått melding om brann i bolig. Boligen skal være overtent. Nødetater er på vei til stedet.",
-            "createdOn": "2026-12-26T22:00:57.7454492+00:00",
-            "updatedOn": "2026-12-26T22:00:57.8006579+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26pf44-1",
-            "text": "Brann og politi er på stedet og melder at bygget har rast sammen. Foreløpige opplysninger gitt til politiet tilsier at det skal ikke ha vært personer tilstede i bygningen.",
-            "createdOn": "2026-12-26T22:30:48.8962388+00:00",
-            "updatedOn": "2026-12-26T22:30:48.8962388+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26pf44-2",
-            "text": "Vi drar fra stedet, mens BRANN blir igjen utover natta for etterslukking. Brannårsak er ikke klarlagt, vi oppretter sak som vil bli etterforsket videre.",
-            "createdOn": "2026-12-27T00:03:47.4233091+00:00",
-            "updatedOn": "2026-12-27T00:03:47.4233091+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
     {
+      "title": "Mann kritisk skadet etter at bil havnet i vannet",
+      "link": "https://www.vg.no/nyheter/i/8PBMME/mann-kritisk-skadet-etter-at-bil-havnet-i-vannet?utm_medium=rss",
+      "pubDate": "Sun, 27 Dec 2026 11:13:32 GMT"
+    },
+    {
+      "title": "Fotballdrømmen ble et mareritt – nå drar han nytte av det",
+      "link": "https://www.vg.no/sport/i/Oy3naq/erik-arnebrott-ga-opp-fotballkarrieren-i-viking-naa-er-han-ledertalent?utm_medium=rss",
+      "pubDate": "Sun, 27 Dec 2026 11:12:57 GMT"
+    },
+    {
       "title": "Slind står over Tour de Ski",
       "link": "https://www.vg.no/sport/i/Oy3d9E/astrid-oeyre-slind-dropper-tour-de-ski?utm_medium=rss",
       "pubDate": "Sun, 27 Dec 2026 10:44:24 GMT"
     },
     {
-      "title": "Alvorlig trafikkulykke i Frogn - luftambulanse på vei",
+      "title": "Sykkelulykke i Frogn",
       "link": "https://www.vg.no/nyheter/i/WmqMKK/alvorlig-trafikkulykke-i-frogn-luftambulanse-paa-vei?utm_medium=rss",
       "pubDate": "Sun, 27 Dec 2026 10:30:36 GMT"
     },
@@ -2772,23 +2773,13 @@
       "title": "Nina (88) reddet av robot fra frontlinjen",
       "link": "https://www.vg.no/nyheter/i/6PkRRO/nina-88-reddet-av-robot-fra-frontlinjen?utm_medium=rss",
       "pubDate": "Sat, 26 Dec 2026 23:53:25 GMT"
-    },
-    {
-      "title": "Ulykke med to biler og ti personer i Surnadal",
-      "link": "https://www.vg.no/nyheter/i/JnE8OP/ulykke-med-to-biler-og-ti-personer-i-surnadal?utm_medium=rss",
-      "pubDate": "Sat, 26 Dec 2026 22:57:39 GMT"
-    },
-    {
-      "title": "Bolig brente ned i Risør",
-      "link": "https://www.vg.no/nyheter/i/Lo17MJ/politiet-bolig-skal-vaere-overtent-i-risoer?utm_medium=rss",
-      "pubDate": "Sat, 26 Dec 2026 22:10:14 GMT"
     }
   ],
   "guardian": [
     {
       "title": "Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election",
       "link": "https://www.theguardian.com/world/2026/dec/26/nigera-election-economic-hardship-bola-tinubu",
-      "pubDate": "Sat, 26 Dec 2026 12:00:22 GMT"
+      "pubDate": "Sun, 27 Dec 2026 11:27:19 GMT"
     },
     {
       "title": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
@@ -2889,15 +2880,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-27T10:56:45.975916+00:00"
+      "updated": "2026-12-27T11:41:31.331497+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-27T10:56:46.862467+00:00"
+      "updated": "2026-12-27T11:41:31.881585+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-27T10:56:46.920383+00:00"
+      "updated": "2026-12-27T11:41:31.944965+00:00"
     }
   }
 }
