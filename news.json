@@ -2,6 +2,134 @@
   "police": {
     "messageThreads": [
       {
+        "id": "262dm7",
+        "district": "Nordland Politidistrikt",
+        "districtId": 210,
+        "category": "Trafikk",
+        "municipality": "Sortland",
+        "area": "Vesterålsgata",
+        "createdOn": "2026-12-27T18:04:09.954779+00:00",
+        "updatedOn": "2026-12-27T20:34:03.8462661+00:00",
+        "lastMessageOn": "2026-12-27T20:34:03.8462661+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "262dm7-0",
+            "text": "Melding om trafikkulykke. En bil som har kjørt i en lyktestolpe. Nødetater er på vei til stedet.",
+            "createdOn": "2026-12-27T18:04:09.9545765+00:00",
+            "updatedOn": "2026-12-27T18:04:09.9993125+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "262dm7-1",
+            "text": "Politiet er på stedet. Fører var alene i bilen og blir undersøkt av ambulanse. Et kjørefelt er sperret.",
+            "createdOn": "2026-12-27T18:18:28.2195218+00:00",
+            "updatedOn": "2026-12-27T18:18:28.2195218+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "262dm7-2",
+            "text": "Lyktestolpen på stedet er brukket og kablene er eksponert. Publikum må utvise forsiktighet i området. Entreprenør er på vei til stedet.",
+            "createdOn": "2026-12-27T18:38:29.6054523+00:00",
+            "updatedOn": "2026-12-27T18:38:29.6054523+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "262dm7-3",
+            "text": "Politiet er ferdig på stedet og oppretter sak.",
+            "createdOn": "2026-12-27T20:34:03.8462661+00:00",
+            "updatedOn": "2026-12-27T20:34:03.8462661+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26m3jf",
+        "district": "Troms Politidistrikt",
+        "districtId": 211,
+        "category": "Brann",
+        "municipality": "Tromsø",
+        "area": "Kvaløya",
+        "createdOn": "2026-12-27T19:25:49.7859151+00:00",
+        "updatedOn": "2026-12-27T20:23:58.8502797+00:00",
+        "lastMessageOn": "2026-12-27T20:23:58.8502797+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26m3jf-0",
+            "text": "Melding om brann i en bil, ca 2 km nordøst av Sandnessundbrua. Observert av forbipasserende. Bilen står parkert. Innringer sier at bilen har stått på samme sted i flere mnd. Nødetatene er på tur til stedet.",
+            "createdOn": "2026-12-27T19:25:49.7857128+00:00",
+            "updatedOn": "2026-12-27T19:25:49.8335839+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26m3jf-1",
+            "text": "Brannen er slukket og brannvesenet har forlatt. Årsaken er ikke kjent, men bilen var ikke i bruk. Politiet har startet etterforskning og foretar avhør på stedet.",
+            "createdOn": "2026-12-27T20:23:58.8502797+00:00",
+            "updatedOn": "2026-12-27T20:23:58.8502797+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26dnhf",
+        "district": "Øst Politidistrikt",
+        "districtId": 202,
+        "category": "Voldshendelse",
+        "municipality": "Lillestrøm",
+        "area": "",
+        "createdOn": "2026-12-27T20:20:23.4474144+00:00",
+        "updatedOn": "2026-12-27T20:20:23.4474144+00:00",
+        "lastMessageOn": "2026-12-27T20:20:23.4472037+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26dnhf-0",
+            "text": "Vi er på Lillestrøm stasjon etter melding om slåssing. Kontroll på ene part i 30 årene. Andre part har tatt toget mot Oslo.",
+            "createdOn": "2026-12-27T20:20:23.4472037+00:00",
+            "updatedOn": "2026-12-27T20:20:23.5023212+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "261jhv",
+        "district": "Øst Politidistrikt",
+        "districtId": 202,
+        "category": "Brann",
+        "municipality": "Gjerdrum",
+        "area": "Hellenvegen",
+        "createdOn": "2026-12-27T20:17:09.107755+00:00",
+        "updatedOn": "2026-12-27T20:17:09.107755+00:00",
+        "lastMessageOn": "2026-12-27T20:17:09.1075568+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "261jhv-0",
+            "text": "Meldt om bilbrann. Bilen skal ha vært i bruk da det begynte å brenne. Alle ute av bil. Nødetater er på vei.",
+            "createdOn": "2026-12-27T20:17:09.1075568+00:00",
+            "updatedOn": "2026-12-27T20:17:09.1528478+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "26pfj7",
         "district": "Øst Politidistrikt",
         "districtId": 202,
@@ -71,79 +199,6 @@
         ]
       },
       {
-        "id": "26m3jf",
-        "district": "Troms Politidistrikt",
-        "districtId": 211,
-        "category": "Brann",
-        "municipality": "Tromsø",
-        "area": "Kvaløya",
-        "createdOn": "2026-12-27T19:25:49.7859151+00:00",
-        "updatedOn": "2026-12-27T19:25:49.7859151+00:00",
-        "lastMessageOn": "2026-12-27T19:25:49.7857128+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26m3jf-0",
-            "text": "Melding om brann i en bil, ca 2 km nordøst av Sandnessundbrua. Observert av forbipasserende. Bilen står parkert. Innringer sier at bilen har stått på samme sted i flere mnd. Nødetatene er på tur til stedet.",
-            "createdOn": "2026-12-27T19:25:49.7857128+00:00",
-            "updatedOn": "2026-12-27T19:25:49.8335839+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26tmlf",
-        "district": "Agder Politidistrikt",
-        "districtId": 205,
-        "category": "Brann",
-        "municipality": "Arendal",
-        "area": "Gårdsveien",
-        "createdOn": "2026-12-27T18:23:10.2771812+00:00",
-        "updatedOn": "2026-12-27T19:16:49.5492689+00:00",
-        "lastMessageOn": "2026-12-27T19:16:49.5492689+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26tmlf-0",
-            "text": "Politiet har fått melding om brann i bygning. Bygget skal være overtent. Nødetater er på vei til stedet.",
-            "createdOn": "2026-12-27T18:23:10.2769787+00:00",
-            "updatedOn": "2026-12-27T18:23:10.3241216+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26tmlf-1",
-            "text": "Nødetater er på stedet. Brann har startet slukking.",
-            "createdOn": "2026-12-27T18:30:26.4039872+00:00",
-            "updatedOn": "2026-12-27T18:30:26.4039872+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26tmlf-2",
-            "text": "Brannen har spredd seg til tilhørende bygningsmasse. Det arbeides med å hindre videre skade. Bygningsmassen som har brent ned er trolig et lager eller låvebygning. Det er ikke meldt om at det skal bo personer på stedet.",
-            "createdOn": "2026-12-27T18:57:52.5907684+00:00",
-            "updatedOn": "2026-12-27T18:57:52.5907684+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26tmlf-3",
-            "text": "Brann melder at de nå har kontroll på brannen.",
-            "createdOn": "2026-12-27T19:16:49.5492689+00:00",
-            "updatedOn": "2026-12-27T19:16:49.5492689+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
         "id": "2670kv",
         "district": "Troms Politidistrikt",
         "districtId": 211,
@@ -160,47 +215,6 @@
             "text": "Politiet tilkalt til et hotell da turister, en familie på to voksne og et barn, forsøkte å sjekke inn. Far var så beruset og forulempende i sin adferd mot ansatte at politiet bortviste han fra hotellet.",
             "createdOn": "2026-12-27T18:57:46.3520644+00:00",
             "updatedOn": "2026-12-27T18:57:46.3960077+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26nnvr",
-        "district": "Nordland Politidistrikt",
-        "districtId": 210,
-        "category": "Trafikk",
-        "municipality": "Hattfjelldal",
-        "area": "Fv 73, Kruttfjellveien, Granli",
-        "createdOn": "2026-12-27T16:56:35.0268317+00:00",
-        "updatedOn": "2026-12-27T18:53:15.1061138+00:00",
-        "lastMessageOn": "2026-12-27T18:53:15.1061138+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26nnvr-0",
-            "text": "Melding om trafikkulykke, en bil som har kjørt utfor veien. Nødetater på vei til stedet.",
-            "createdOn": "2026-12-27T16:56:35.0266239+00:00",
-            "updatedOn": "2026-12-27T16:56:35.0739033+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26nnvr-3",
-            "text": "Politiet er på stedet og gjør undersøkelser. Det var to personer i bilen og begge er fraktet til legevakt. Bilen har kjørt utfor veien og rullet rundt på taket.",
-            "createdOn": "2026-12-27T18:21:32.1839844+00:00",
-            "updatedOn": "2026-12-27T18:21:32.1839844+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26nnvr-4",
-            "text": "Politiet er ferdig på stedet og oppretter sak.",
-            "createdOn": "2026-12-27T18:53:15.1061138+00:00",
-            "updatedOn": "2026-12-27T18:53:15.1061138+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -256,47 +270,6 @@
             "text": "Vi er på stedet. Trafikken går forbi.",
             "createdOn": "2026-12-27T18:41:52.6114148+00:00",
             "updatedOn": "2026-12-27T18:41:52.6114148+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "262dm7",
-        "district": "Nordland Politidistrikt",
-        "districtId": 210,
-        "category": "Trafikk",
-        "municipality": "Sortland",
-        "area": "Vesterålsgata",
-        "createdOn": "2026-12-27T18:04:09.954779+00:00",
-        "updatedOn": "2026-12-27T18:38:29.6054523+00:00",
-        "lastMessageOn": "2026-12-27T18:38:29.6054523+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "262dm7-0",
-            "text": "Melding om trafikkulykke. En bil som har kjørt i en lyktestolpe. Nødetater er på vei til stedet.",
-            "createdOn": "2026-12-27T18:04:09.9545765+00:00",
-            "updatedOn": "2026-12-27T18:04:09.9993125+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "262dm7-1",
-            "text": "Politiet er på stedet. Fører var alene i bilen og blir undersøkt av ambulanse. Et kjørefelt er sperret.",
-            "createdOn": "2026-12-27T18:18:28.2195218+00:00",
-            "updatedOn": "2026-12-27T18:18:28.2195218+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "262dm7-2",
-            "text": "Lyktestolpen på stedet er brukket og kablene er eksponert. Publikum må utvise forsiktighet i området. Entreprenør er på vei til stedet.",
-            "createdOn": "2026-12-27T18:38:29.6054523+00:00",
-            "updatedOn": "2026-12-27T18:38:29.6054523+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -512,6 +485,106 @@
             "text": "Politiet fikk melding om en trusselsituasjon i Indre Fosen. En mann i 20 årene var involvert og politiet gjorde et søk etter han. Etter hvert kom patruljen over han i en bil. Han ville ikke stanse, men stanset etter hvert ved en liten krasj. Han ble ikke skadet. Han er nå pågrepet og blir anmeldt for trusler, kjøring i beruset tilstand og vold mot politiet.",
             "createdOn": "2026-12-27T04:26:18.5640941+00:00",
             "updatedOn": "2026-12-27T04:26:18.6142123+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26tmlf",
+        "district": "Agder Politidistrikt",
+        "districtId": 205,
+        "category": "Brann",
+        "municipality": "Arendal",
+        "area": "Gårdsveien",
+        "createdOn": "2026-12-27T18:23:10.2771812+00:00",
+        "updatedOn": "2026-12-27T20:12:19.2337098+00:00",
+        "lastMessageOn": "2026-12-27T20:12:09.8963086+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26tmlf-0",
+            "text": "Politiet har fått melding om brann i bygning. Bygget skal være overtent. Nødetater er på vei til stedet.",
+            "createdOn": "2026-12-27T18:23:10.2769787+00:00",
+            "updatedOn": "2026-12-27T18:23:10.3241216+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26tmlf-1",
+            "text": "Nødetater er på stedet. Brann har startet slukking.",
+            "createdOn": "2026-12-27T18:30:26.4039872+00:00",
+            "updatedOn": "2026-12-27T18:30:26.4039872+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26tmlf-2",
+            "text": "Brannen har spredd seg til tilhørende bygningsmasse. Det arbeides med å hindre videre skade. Bygningsmassen som har brent ned er trolig et lager eller låvebygning. Det er ikke meldt om at det skal bo personer på stedet.",
+            "createdOn": "2026-12-27T18:57:52.5907684+00:00",
+            "updatedOn": "2026-12-27T18:57:52.5907684+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26tmlf-3",
+            "text": "Brann melder at de nå har kontroll på brannen.",
+            "createdOn": "2026-12-27T19:16:49.5492689+00:00",
+            "updatedOn": "2026-12-27T19:16:49.5492689+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26tmlf-4",
+            "text": "Politiet er ferdige på stedet. Brann blir igjen for etterslukking. Brannårsaken er ukjent.",
+            "createdOn": "2026-12-27T20:12:09.8963086+00:00",
+            "updatedOn": "2026-12-27T20:12:09.8963086+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26nnvr",
+        "district": "Nordland Politidistrikt",
+        "districtId": 210,
+        "category": "Trafikk",
+        "municipality": "Hattfjelldal",
+        "area": "Fv 73, Kruttfjellveien, Granli",
+        "createdOn": "2026-12-27T16:56:35.0268317+00:00",
+        "updatedOn": "2026-12-27T20:32:32.7601414+00:00",
+        "lastMessageOn": "2026-12-27T18:53:15.1061138+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26nnvr-0",
+            "text": "Melding om trafikkulykke, en bil som har kjørt utfor veien. Nødetater på vei til stedet.",
+            "createdOn": "2026-12-27T16:56:35.0266239+00:00",
+            "updatedOn": "2026-12-27T16:56:35.0739033+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26nnvr-3",
+            "text": "Politiet er på stedet og gjør undersøkelser. Det var to personer i bilen og begge er fraktet til legevakt. Bilen har kjørt utfor veien og rullet rundt på taket.",
+            "createdOn": "2026-12-27T18:21:32.1839844+00:00",
+            "updatedOn": "2026-12-27T18:21:32.1839844+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26nnvr-4",
+            "text": "Politiet er ferdig på stedet og oppretter sak.",
+            "createdOn": "2026-12-27T18:53:15.1061138+00:00",
+            "updatedOn": "2026-12-27T18:53:15.1061138+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -3082,64 +3155,28 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "26hnd5",
-        "district": "Nordland Politidistrikt",
-        "districtId": 210,
-        "category": "Skadeverk",
-        "municipality": "Vestvågøy",
-        "area": "Leknes",
-        "createdOn": "2026-12-27T02:16:36.8027296+00:00",
-        "updatedOn": "2026-12-27T02:18:41.4078913+00:00",
-        "lastMessageOn": "2026-12-27T02:16:36.8025286+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26hnd5-0",
-            "text": "En person er tatt hånd om av politiet etter at han slo i stykker et taksameter i en taxi. Personen er kjørt hjem av politiet og det vil komme en anmeldelse på skadeverket.",
-            "createdOn": "2026-12-27T02:16:36.8025286+00:00",
-            "updatedOn": "2026-12-27T02:16:36.8521739+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "263kdl",
-        "district": "Oslo Politidistrikt",
-        "districtId": 201,
-        "category": "Voldshendelse",
-        "municipality": "Oslo",
-        "area": "Solli Plass",
-        "createdOn": "2026-12-27T02:15:31.1095536+00:00",
-        "updatedOn": "2026-12-27T02:37:25.1278853+00:00",
-        "lastMessageOn": "2026-12-27T02:15:31.1093593+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "263kdl-0",
-            "text": "En person innbringes arresten etter vedkommende kom i klammeri med en dørvakt på et utested. Vedkommende nektet også oppgi personalia til politiet.",
-            "createdOn": "2026-12-27T02:15:31.1093593+00:00",
-            "updatedOn": "2026-12-27T02:15:31.1569199+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
     {
+      "title": "Økende uro i Kongressen for angrep på Cuba",
+      "link": "https://www.vg.no/nyheter/i/kM3gMB/oekende-uro-i-kongressen-for-angrep-paa-cuba?utm_medium=rss",
+      "pubDate": "Sun, 27 Dec 2026 20:18:07 GMT"
+    },
+    {
+      "title": "Sudan beskylder Etiopia for aggresjon",
+      "link": "https://www.vg.no/nyheter/i/aGWnO5/sudan-beskylder-etiopia-for-aggresjon?utm_medium=rss",
+      "pubDate": "Sun, 27 Dec 2026 19:58:23 GMT"
+    },
+    {
       "title": "To russiske fly fløy inn i norsk luftrom",
       "link": "https://www.vg.no/nyheter/i/mM12Bp/forsvaret-bekrefter-to-russiske-krenkelser-kampflyutrykninger-mer-enn-doblet?utm_medium=rss",
       "pubDate": "Sun, 27 Dec 2026 19:13:45 GMT"
     },
     {
-      "title": "Etterlengtet Manchester United-opptur: – En stor lettelse",
+      "title": "Rashford hylles etter United-opptur: – Veldig spesiell spiller",
       "link": "https://www.vg.no/sport/i/2v37GG/premier-league-manchester-united-knuste-nottingham-forest?utm_medium=rss",
       "pubDate": "Sun, 27 Dec 2026 18:23:27 GMT"
     },
@@ -3174,7 +3211,7 @@
       "pubDate": "Sun, 27 Dec 2026 15:26:18 GMT"
     },
     {
-      "title": "Dekker med sensasjonell seier: – Noen må stoppe meg",
+      "title": "Dekker med sensasjonell seier: – Merket at han ga opp",
       "link": "https://www.vg.no/sport/i/2v3zQv/cor-dekker-slo-kevin-doets-i-dart-vm?utm_medium=rss",
       "pubDate": "Sun, 27 Dec 2026 15:23:37 GMT"
     },
@@ -3222,16 +3259,6 @@
       "title": "Ishockeytalentet Casper Kjølmoen (18) alvorlig skadet etter skrekktakling: – Viser små tegn til fremgang",
       "link": "https://www.vg.no/sport/i/nLw77J/hockeytalent-til-sykehus-vi-krysser-det-vi-har?utm_medium=rss",
       "pubDate": "Sun, 27 Dec 2026 12:02:47 GMT"
-    },
-    {
-      "title": "Brakkerigg uten vann i flere dager: – Ser helt jævlig ut",
-      "link": "https://www.vg.no/nyheter/i/0v4dxB/brakkerigg-uten-vann-i-flere-dager-ser-helt-jaevlig-ut?utm_medium=rss",
-      "pubDate": "Sun, 27 Dec 2026 11:41:24 GMT"
-    },
-    {
-      "title": "Mann kritisk skadet etter at bil havnet i vannet",
-      "link": "https://www.vg.no/nyheter/i/8PBMME/mann-kritisk-skadet-etter-at-bil-havnet-i-vannet?utm_medium=rss",
-      "pubDate": "Sun, 27 Dec 2026 11:13:32 GMT"
     }
   ],
   "guardian": [
@@ -3261,6 +3288,11 @@
       "pubDate": "Wed, 23 Dec 2026 06:00:25 GMT"
     },
     {
+      "title": "Caribbean countries offer to mediate talks between Cuba and the US",
+      "link": "https://www.theguardian.com/world/2026/dec/27/caribbean-countries-mediate-talks-cuba-us",
+      "pubDate": "Sun, 27 Dec 2026 19:52:14 GMT"
+    },
+    {
       "title": "Miami’s Cuban exiles pin hopes on Marco Rubio as speculation grows over 2028 run",
       "link": "https://www.theguardian.com/us-news/2026/dec/26/miami-cuban-exiles-marco-rubio",
       "pubDate": "Sat, 26 Dec 2026 11:00:21 GMT"
@@ -3279,11 +3311,6 @@
       "title": "At least 14 die in retirement home fire in Brazil",
       "link": "https://www.theguardian.com/world/2026/dec/26/deadly-retirement-home-fire-brazil",
       "pubDate": "Sat, 26 Dec 2026 05:27:33 GMT"
-    },
-    {
-      "title": "26 Bolivian miners trapped by El Niño floods rescued after two days underground",
-      "link": "https://www.theguardian.com/world/2026/dec/24/bolivian-miners-trapped-by-el-nino-floods-rescued-after-two-days-underground",
-      "pubDate": "Thu, 24 Dec 2026 15:23:55 GMT"
     },
     {
       "title": "China hopes boosting childcare will address looming demographic crisis",
@@ -3339,15 +3366,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-27T19:54:03.791205+00:00"
+      "updated": "2026-12-27T20:37:52.917541+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-27T19:54:04.338818+00:00"
+      "updated": "2026-12-27T20:37:53.498220+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-27T19:54:04.517165+00:00"
+      "updated": "2026-12-27T20:37:53.580843+00:00"
     }
   }
 }
