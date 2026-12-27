@@ -2,6 +2,29 @@
   "police": {
     "messageThreads": [
       {
+        "id": "267w0t",
+        "district": "Trøndelag Politidistrikt",
+        "districtId": 209,
+        "category": "Trafikk",
+        "municipality": "Midtre Gauldal",
+        "area": "E6 Ler",
+        "createdOn": "2026-12-27T08:06:41.5568445+00:00",
+        "updatedOn": "2026-12-27T08:06:41.5568445+00:00",
+        "lastMessageOn": "2026-12-27T08:06:41.5566469+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "267w0t-0",
+            "text": "Politiet rykker ut til E6 Ler ved Korea etter melding om en lastebil som har kjørt av veien. Ikke meldt om personskade og lastebilen står ikke til hinder for trafikken.",
+            "createdOn": "2026-12-27T08:06:41.5566469+00:00",
+            "updatedOn": "2026-12-27T08:06:41.6123067+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "268r36",
         "district": "Trøndelag Politidistrikt",
         "districtId": 209,
@@ -25,56 +48,6 @@
         ]
       },
       {
-        "id": "2674qs",
-        "district": "Nordland Politidistrikt",
-        "districtId": 210,
-        "category": "Ulykke",
-        "municipality": "Gildeskål",
-        "area": "Mårnes",
-        "createdOn": "2026-12-27T00:42:34.5272912+00:00",
-        "updatedOn": "2026-12-27T02:31:35.0663686+00:00",
-        "lastMessageOn": "2026-12-27T02:31:35.0663686+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "2674qs-0",
-            "text": "Nødetatene rykker ut til en trafikkulykke på Fv 7438 ved Mårnes, Gildeskål. Enslig kjøretøy skal ha kjørt ut og gått rundt på taket. Fører er bevisst og fremstår som lettere skadet. Oppdateres.",
-            "createdOn": "2026-12-27T00:42:34.526879+00:00",
-            "updatedOn": "2026-12-27T00:42:34.5805877+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "2674qs-1",
-            "text": "Redningshelikopter er sendt til stedet etter nye vurderinger av pasient. Nødetatene straks framme på stedet.",
-            "createdOn": "2026-12-27T01:20:26.0909839+00:00",
-            "updatedOn": "2026-12-27T01:20:26.0909839+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "2674qs-2",
-            "text": "Pasienten er hentet av SAR Queen og fløyet til sykehus for undersøkelser. Ett kjørefelt er stengt på stedet pr nå. Politiet avhører vitner på stedet.",
-            "createdOn": "2026-12-27T01:57:26.0589353+00:00",
-            "updatedOn": "2026-12-27T01:57:26.0589353+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "2674qs-3",
-            "text": "Bilberger er på plass og politiet avslutter undersøkelsene på stedet. Politiet oppretter sak.",
-            "createdOn": "2026-12-27T02:31:35.0663686+00:00",
-            "updatedOn": "2026-12-27T02:31:35.0663686+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
         "id": "26jjhl",
         "district": "Finnmark Politidistrikt",
         "districtId": 212,
@@ -82,9 +55,9 @@
         "municipality": "Alta",
         "area": "Raus & Tåkt",
         "createdOn": "2026-12-27T01:44:23.3826321+00:00",
-        "updatedOn": "2026-12-27T02:12:52.6910688+00:00",
-        "lastMessageOn": "2026-12-27T02:12:52.6910688+00:00",
-        "isActive": true,
+        "updatedOn": "2026-12-27T08:17:37.5632291+00:00",
+        "lastMessageOn": "2026-12-27T08:17:33.1033449+00:00",
+        "isActive": false,
         "messages": [
           {
             "id": "26jjhl-0",
@@ -100,6 +73,84 @@
             "text": "En av partene innbringes politiarresten, etterkommer ikke politiets pålegg. Anmeldes for ordensforstyrrelse på offentlig sted.",
             "createdOn": "2026-12-27T02:12:52.6910688+00:00",
             "updatedOn": "2026-12-27T02:12:52.6910688+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26jjhl-2",
+            "text": "den innbragte er dimittert fra arrest. Sak opprettes overfor han.",
+            "createdOn": "2026-12-27T08:17:33.1033449+00:00",
+            "updatedOn": "2026-12-27T08:17:33.1033449+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26m0ds",
+        "district": "Øst Politidistrikt",
+        "districtId": 202,
+        "category": "Brann",
+        "municipality": "Indre Østfold",
+        "area": "Askim",
+        "createdOn": "2026-12-27T08:14:58.1138086+00:00",
+        "updatedOn": "2026-12-27T08:15:00.0106771+00:00",
+        "lastMessageOn": "2026-12-27T08:14:58.1135791+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26m0ds-0",
+            "text": "Politiet ble kl. 06:37 kontaktet om feststøy i et nabolag i Askim. Da patruljen ankom stedet var det rolig, men mannen som bor i leiligheten hadde tent opp bål i stua, som var slukket. Politiet har opprettet straffesak. Ingen kom til skade og mistenkte fikk pålegg om å holde volumet lavt de neste 24 timene.",
+            "createdOn": "2026-12-27T08:14:58.1135791+00:00",
+            "updatedOn": "2026-12-27T08:14:58.1602928+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26xs06",
+        "district": "Finnmark Politidistrikt",
+        "districtId": 212,
+        "category": "Trafikk",
+        "municipality": "Alta",
+        "area": "",
+        "createdOn": "2026-12-27T07:58:52.1568091+00:00",
+        "updatedOn": "2026-12-27T07:58:58.9574213+00:00",
+        "lastMessageOn": "2026-12-27T07:58:52.1566144+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26xs06-0",
+            "text": "kl. 0830: Politiet har gjennomført ruskontroll i Alta sentrum. 24 bilister kontrollerte. Ingen reaksjoner.",
+            "createdOn": "2026-12-27T07:58:52.1566144+00:00",
+            "updatedOn": "2026-12-27T07:58:52.2539381+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26jp0m",
+        "district": "Oslo Politidistrikt",
+        "districtId": 201,
+        "category": "Trafikk",
+        "municipality": "Oslo",
+        "area": "E6 Utgående Skulleruddumpa",
+        "createdOn": "2026-12-27T07:51:03.9233602+00:00",
+        "updatedOn": "2026-12-27T07:51:07.0873172+00:00",
+        "lastMessageOn": "2026-12-27T07:51:03.9231675+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26jp0m-0",
+            "text": "En bil med stans E6 utgående i Skulleruddumpa. Vaktbilen til vegtrafikksentralen er på stedet og varsler.",
+            "createdOn": "2026-12-27T07:51:03.9231675+00:00",
+            "updatedOn": "2026-12-27T07:51:04.0154918+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -971,6 +1022,56 @@
             "text": "To menn anmelde for brudd på pålegg og er innbragt til arresten.",
             "createdOn": "2026-12-27T02:38:51.8274709+00:00",
             "updatedOn": "2026-12-27T02:38:51.8767029+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "2674qs",
+        "district": "Nordland Politidistrikt",
+        "districtId": 210,
+        "category": "Ulykke",
+        "municipality": "Gildeskål",
+        "area": "Mårnes",
+        "createdOn": "2026-12-27T00:42:34.5272912+00:00",
+        "updatedOn": "2026-12-27T07:32:30.3758986+00:00",
+        "lastMessageOn": "2026-12-27T02:31:35.0663686+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "2674qs-0",
+            "text": "Nødetatene rykker ut til en trafikkulykke på Fv 7438 ved Mårnes, Gildeskål. Enslig kjøretøy skal ha kjørt ut og gått rundt på taket. Fører er bevisst og fremstår som lettere skadet. Oppdateres.",
+            "createdOn": "2026-12-27T00:42:34.526879+00:00",
+            "updatedOn": "2026-12-27T00:42:34.5805877+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "2674qs-1",
+            "text": "Redningshelikopter er sendt til stedet etter nye vurderinger av pasient. Nødetatene straks framme på stedet.",
+            "createdOn": "2026-12-27T01:20:26.0909839+00:00",
+            "updatedOn": "2026-12-27T01:20:26.0909839+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "2674qs-2",
+            "text": "Pasienten er hentet av SAR Queen og fløyet til sykehus for undersøkelser. Ett kjørefelt er stengt på stedet pr nå. Politiet avhører vitner på stedet.",
+            "createdOn": "2026-12-27T01:57:26.0589353+00:00",
+            "updatedOn": "2026-12-27T01:57:26.0589353+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "2674qs-3",
+            "text": "Bilberger er på plass og politiet avslutter undersøkelsene på stedet. Politiet oppretter sak.",
+            "createdOn": "2026-12-27T02:31:35.0663686+00:00",
+            "updatedOn": "2026-12-27T02:31:35.0663686+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -2514,112 +2615,21 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "26lpcm",
-        "district": "Nordland Politidistrikt",
-        "districtId": 210,
-        "category": "Ro og orden",
-        "municipality": "Bodø",
-        "area": "Sentrum",
-        "createdOn": "2026-12-26T23:43:52.487912+00:00",
-        "updatedOn": "2026-12-27T01:02:45.9767615+00:00",
-        "lastMessageOn": "2026-12-26T23:43:52.4875673+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26lpcm-0",
-            "text": "En mann i 20 årene er anmeldt for urinering utenfor et utested. Han ble observert av politiet, men nektet for forholdet. Han ble gitt pålegg om å forlate sentrum, noe han ikke forholdt seg til. Han måtte fraktes ut av sentrum og blir også anmeldt for brudd på pålegg fra politiet. Vedkommende fikk nytt pålegg før han ble sluppet av.",
-            "createdOn": "2026-12-26T23:43:52.4875673+00:00",
-            "updatedOn": "2026-12-26T23:43:52.5322685+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "267lsw",
-        "district": "Troms Politidistrikt",
-        "districtId": 211,
-        "category": "Ro og orden",
-        "municipality": "Tromsø",
-        "area": "Sentrum",
-        "createdOn": "2026-12-26T23:43:36.899625+00:00",
-        "updatedOn": "2026-12-27T00:19:06.6422711+00:00",
-        "lastMessageOn": "2026-12-26T23:43:36.8994254+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "267lsw-0",
-            "text": "Mann i slutten av tenårene innbragt og satt i arrest etter å ha vært i klammeri med vekterne til en av byens utesteder.",
-            "createdOn": "2026-12-26T23:43:36.8994254+00:00",
-            "updatedOn": "2026-12-26T23:43:36.9431123+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "262057",
-        "district": "Møre og Romsdal Politidistrikt",
-        "districtId": 208,
-        "category": "Ro og orden",
-        "municipality": "Molde",
-        "area": "",
-        "createdOn": "2026-12-26T23:19:57.7623129+00:00",
-        "updatedOn": "2026-12-26T23:36:23.1668169+00:00",
-        "lastMessageOn": "2026-12-26T23:36:19.8102092+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "262057-0",
-            "text": "Patrulje rykket ut til en bolig etter melding om at festdeltakere nektet å forlate stedet etter oppfordring. Oppdateres.",
-            "createdOn": "2026-12-26T23:19:57.7621188+00:00",
-            "updatedOn": "2026-12-26T23:19:57.8107522+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "262057-1",
-            "text": "Patruljene har fått personene ut av boligen og avslutter på stedet.",
-            "createdOn": "2026-12-26T23:36:19.8102092+00:00",
-            "updatedOn": "2026-12-26T23:36:19.8102092+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26jckn",
-        "district": "Møre og Romsdal Politidistrikt",
-        "districtId": 208,
-        "category": "Andre hendelser",
-        "municipality": "Ålesund",
-        "area": "Sentrum",
-        "createdOn": "2026-12-26T23:35:35.787068+00:00",
-        "updatedOn": "2026-12-26T23:35:39.1133064+00:00",
-        "lastMessageOn": "2026-12-26T23:35:35.7866411+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26jckn-0",
-            "text": "Patruljen rykket ut etter melding om en beruset person som lå på bakken. En mann i tenårene ble kjørt til legevakt for ivaretakelse.",
-            "createdOn": "2026-12-26T23:35:35.7866411+00:00",
-            "updatedOn": "2026-12-26T23:35:35.8807476+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
+    {
+      "title": "Skal du bytte julegaven? Her er ekspertenes råd",
+      "link": "https://www.vg.no/nyheter/i/Xo613o/skal-du-bytte-julegaven-her-er-ekspertenes-raad?utm_medium=rss",
+      "pubDate": "Sun, 27 Dec 2026 08:05:34 GMT"
+    },
+    {
+      "title": "3. juledag er julens verste dag for bilskader",
+      "link": "https://www.vg.no/nyheter/i/GPQRKB/3-juledag-er-julens-verste-dag-for-bilskader?utm_medium=rss",
+      "pubDate": "Sun, 27 Dec 2026 07:14:38 GMT"
+    },
     {
       "title": "– Trump ser på oss som avskum",
       "link": "https://www.vg.no/nyheter/i/j3Boon/trump-ser-paa-oss-som-avskum?utm_medium=rss",
@@ -2709,16 +2719,6 @@
       "title": "Hvem skal passe på Unni?",
       "link": "https://www.vg.no/helse/i/g37vQ0/unni-har-alzheimers-og-trenger-hjelp-steigen-har-inntaksstopp-paa-sykehjem?utm_medium=rss",
       "pubDate": "Sat, 26 Dec 2026 20:46:51 GMT"
-    },
-    {
-      "title": "Maratonhåpet løper igjen: – Veldig redd for å få vondt",
-      "link": "https://www.vg.no/forbruker/i/R19k7r/marte-maehlum-johansen-loeper-igjen-etter-kneproblemene?utm_medium=rss",
-      "pubDate": "Sat, 26 Dec 2026 19:47:18 GMT"
-    },
-    {
-      "title": "Ella Marie Hætta Isaksen har blitt mamma",
-      "link": "https://www.vg.no/rampelys/i/QrxzlR/ella-marie-haetta-isaksen-har-faatt-sitt-foerste-barn?utm_medium=rss",
-      "pubDate": "Sat, 26 Dec 2026 19:31:11 GMT"
     }
   ],
   "guardian": [
@@ -2826,15 +2826,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-27T07:24:58.624104+00:00"
+      "updated": "2026-12-27T08:18:59.716420+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-27T07:24:59.492262+00:00"
+      "updated": "2026-12-27T08:19:00.198247+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-27T07:24:59.670872+00:00"
+      "updated": "2026-12-27T08:19:00.303808+00:00"
     }
   }
 }
