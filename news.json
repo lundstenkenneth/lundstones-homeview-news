@@ -243,6 +243,61 @@
         ]
       },
       {
+        "id": "26p0rc",
+        "district": "Møre og Romsdal Politidistrikt",
+        "districtId": 208,
+        "category": "Ulykke",
+        "municipality": "Stranda",
+        "area": "Langedalsvegen",
+        "createdOn": "2026-12-28T20:00:20.1053579+00:00",
+        "updatedOn": "2026-12-28T20:14:33.7133287+00:00",
+        "lastMessageOn": "2026-12-28T20:14:33.7133287+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26p0rc-0",
+            "text": "Melding om enslig bil som ligger på siden etter å ha kjørt i grøfta. Kun fører i bilen. Klager over noe smerter i rygg og nakke, men er oppegående og tilsnakkende. Nødetatene på vei til stedet. Oppdateres.",
+            "createdOn": "2026-12-28T20:00:20.1051297+00:00",
+            "updatedOn": "2026-12-28T20:00:20.1635561+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26p0rc-1",
+            "text": "Enhet fra brann framme på stedet. Fremstår udramatisk.",
+            "createdOn": "2026-12-28T20:14:33.7133287+00:00",
+            "updatedOn": "2026-12-28T20:14:59.3179824+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Edited"
+          }
+        ]
+      },
+      {
+        "id": "26b5bp",
+        "district": "Sør-Øst Politidistrikt",
+        "districtId": 204,
+        "category": "Ro og orden",
+        "municipality": "Notodden",
+        "area": "Thon Hotell",
+        "createdOn": "2026-12-28T23:23:38.9354704+00:00",
+        "updatedOn": "2026-12-28T23:24:28.8724522+00:00",
+        "lastMessageOn": "2026-12-28T23:23:38.9352539+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26b5bp-0",
+            "text": "Klokken 0002:\n\nPolitipatrulje fra Notodden har vært på stedet og bortvist en person som hadde problemer med å oppføre seg i beruset tilstand.\n\nHan forstod alvoret da politiet tok kontroll på han og fikk et muntlig pålegg om ikke å oppsøke hotellet frem til 0900 tirsdag morgen, dette hadde han til hensikt å etterkomme.\n\nPolitiet er ferdig på stedet.",
+            "createdOn": "2026-12-28T23:23:38.9352539+00:00",
+            "updatedOn": "2026-12-28T23:23:38.9820614+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "26lkh2",
         "district": "Sør-Øst Politidistrikt",
         "districtId": 204,
@@ -250,9 +305,9 @@
         "municipality": "Nesbyen",
         "area": "Rukkedalen",
         "createdOn": "2026-12-28T19:37:37.7802097+00:00",
-        "updatedOn": "2026-12-28T20:21:55.0934882+00:00",
-        "lastMessageOn": "2026-12-28T20:21:55.0934882+00:00",
-        "isActive": true,
+        "updatedOn": "2026-12-28T23:11:33.2159877+00:00",
+        "lastMessageOn": "2026-12-28T23:03:46.3119171+00:00",
+        "isActive": false,
         "messages": [
           {
             "id": "26lkh2-0",
@@ -289,38 +344,15 @@
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26p0rc",
-        "district": "Møre og Romsdal Politidistrikt",
-        "districtId": 208,
-        "category": "Ulykke",
-        "municipality": "Stranda",
-        "area": "Langedalsvegen",
-        "createdOn": "2026-12-28T20:00:20.1053579+00:00",
-        "updatedOn": "2026-12-28T20:14:33.7133287+00:00",
-        "lastMessageOn": "2026-12-28T20:14:33.7133287+00:00",
-        "isActive": true,
-        "messages": [
+          },
           {
-            "id": "26p0rc-0",
-            "text": "Melding om enslig bil som ligger på siden etter å ha kjørt i grøfta. Kun fører i bilen. Klager over noe smerter i rygg og nakke, men er oppegående og tilsnakkende. Nødetatene på vei til stedet. Oppdateres.",
-            "createdOn": "2026-12-28T20:00:20.1051297+00:00",
-            "updatedOn": "2026-12-28T20:00:20.1635561+00:00",
+            "id": "26lkh2-4",
+            "text": "Klokken 0005:\n\nPolitiet har tatt avhør på stedet, og en av de som var i bilen har gjort det klart at det var han som var fører av bilen og blir fremstilt for blodprøve.\n\nNødvendige blodprøver er sikret og fører er uten førerkort fra nå.\n\nPolitiet oppretter sak på forholdet.",
+            "createdOn": "2026-12-28T23:03:46.3119171+00:00",
+            "updatedOn": "2026-12-28T23:03:46.3119171+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
-          },
-          {
-            "id": "26p0rc-1",
-            "text": "Enhet fra brann framme på stedet. Fremstår udramatisk.",
-            "createdOn": "2026-12-28T20:14:33.7133287+00:00",
-            "updatedOn": "2026-12-28T20:14:59.3179824+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Edited"
           }
         ]
       },
@@ -3303,43 +3335,16 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "262c73",
-        "district": "Innlandet Politidistrikt",
-        "districtId": 203,
-        "category": "Brann",
-        "municipality": "Tynset",
-        "area": "Kvikne",
-        "createdOn": "2026-12-28T00:33:06.1122779+00:00",
-        "updatedOn": "2026-12-28T06:19:59.2188499+00:00",
-        "lastMessageOn": "2026-12-28T01:23:15.3028536+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "262c73-0",
-            "text": "Nødetatene rykker ut til melding om brann i en hytte. Det skal være full fyr i hytta. En mann har evakuert seg selv etter å ha blitt vekket av en røykvarsler. Han skal ha blitt eksponert for noe røyk. Ingen flere personer i hytta. Oppdateres.",
-            "createdOn": "2026-12-28T00:33:06.1120754+00:00",
-            "updatedOn": "2026-12-28T00:33:06.2073536+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "262c73-2",
-            "text": "Mannen kjøres Tynset legevakt for helseoppfølging. Brannmannskap fra Trøndelag bistår i slukkeinnsatsen. Hytta ser ut til å bli totalskadet. Politiet vil iverksette etterforskning for om mulig å finne brannårsaken.",
-            "createdOn": "2026-12-28T01:23:15.3028536+00:00",
-            "updatedOn": "2026-12-28T01:23:15.3028536+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
+    {
+      "title": "Mann døde etter skyting ved sikh-tempel i USA",
+      "link": "https://www.vg.no/nyheter/i/oM6ooB/mann-doede-etter-skyting-ved-sikh-tempel-i-usa?utm_medium=rss",
+      "pubDate": "Mon, 28 Dec 2026 23:30:58 GMT"
+    },
     {
       "title": "Ronaldo røper beskjed fra kona: – Da får du mer tid med meg",
       "link": "https://www.vg.no/sport/i/Br3aK7/konas-fleip-til-ronaldo-saa-legger-du-opp?utm_medium=rss",
@@ -3434,11 +3439,6 @@
       "title": "Sejersted slo tilbake i OL-bakken",
       "link": "https://www.vg.no/sport/i/pMpRq1/sejersted-slo-tilbake-i-ol-bakken?utm_medium=rss",
       "pubDate": "Mon, 28 Dec 2026 13:20:37 GMT"
-    },
-    {
-      "title": "Tenåring varetektsfengslet etter bekymringsmelding",
-      "link": "https://www.vg.no/nyheter/i/53n7qz/terrorsiktet-tenaaring?utm_medium=rss",
-      "pubDate": "Mon, 28 Dec 2026 12:28:58 GMT"
     }
   ],
   "guardian": [
@@ -3468,6 +3468,11 @@
       "pubDate": "Sat, 26 Dec 2026 07:15:27 GMT"
     },
     {
+      "title": "Albanese says Australia doesn’t support Donald Trump’s strikes on Cuba: ‘We do not want to see another war’",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/29/donald-trump-cuba-strikes-havana-australia-doesnt-support-albanese-says",
+      "pubDate": "Mon, 28 Dec 2026 22:24:45 GMT"
+    },
+    {
       "title": "US ‘may go all the way’ says Trump as world leaders condemn strikes on Cuba",
       "link": "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike",
       "pubDate": "Mon, 28 Dec 2026 21:19:24 GMT"
@@ -3486,11 +3491,6 @@
       "title": "Trump claims Cuban drones posed a threat to the US. Not everyone is convinced",
       "link": "https://www.theguardian.com/world/2026/dec/28/trump-justification-cuba-strike-danger-us-analysis",
       "pubDate": "Mon, 28 Dec 2026 19:30:29 GMT"
-    },
-    {
-      "title": "Cuban Americans in Miami hail Trump and celebrate US strikes on the island",
-      "link": "https://www.theguardian.com/us-news/2026/dec/28/cuban-americans-miami-strike-reaction",
-      "pubDate": "Mon, 28 Dec 2026 18:20:10 GMT"
     },
     {
       "title": "Extreme snowfall kills at least nine in Kashmir region",
@@ -3518,14 +3518,19 @@
       "pubDate": "Wed, 23 Dec 2026 17:14:53 GMT"
     },
     {
+      "title": "Hawthorn AFL player Jarman Impey missing after boat capsizes on Murray River",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/29/missing-man-boat-capsize-murray-river-torrumbarry-victoria-nsw-border-ntwnfb",
+      "pubDate": "Mon, 28 Dec 2026 23:14:29 GMT"
+    },
+    {
+      "title": "Catastrophic fire danger in Victoria and South Australia as Melbourne forecast to hit 41C",
+      "link": "https://www.theguardian.com/environment/2026/dec/29/fire-victoria-south-australia-catastrophic-danger-hot-windy-conditions",
+      "pubDate": "Mon, 28 Dec 2026 22:54:30 GMT"
+    },
+    {
       "title": "Two arrested after man and teenage girl die in jetski incident at Melbourne beach",
       "link": "https://www.theguardian.com/australia-news/2026/dec/28/arrest-made-after-man-and-girl-die-in-jetski-collision-at-melbourne-beach-ntnfb",
       "pubDate": "Mon, 28 Dec 2026 22:36:53 GMT"
-    },
-    {
-      "title": "Search for missing man after boat capsizes on Murray River on NSW-Victoria border",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/29/missing-man-boat-capsize-murray-river-torrumbarry-victoria-nsw-border-ntwnfb",
-      "pubDate": "Mon, 28 Dec 2026 22:29:52 GMT"
     },
     {
       "title": "Man charged with murder after body found in freezer in NSW Snowy Mountains",
@@ -3536,25 +3541,20 @@
       "title": "Queensland union boss calls for fresh Labor team, adding to pressure on Steven Miles",
       "link": "https://www.theguardian.com/australia-news/2026/dec/29/queensland-union-pressures-labor-leadership-team-steven-miles",
       "pubDate": "Mon, 28 Dec 2026 14:00:21 GMT"
-    },
-    {
-      "title": "Bakers bemoan impossible cake designs inspired by AI",
-      "link": "https://www.theguardian.com/food/2026/dec/28/bakers-bemoan-impossible-cake-designs-inspired-by-ai",
-      "pubDate": "Mon, 28 Dec 2026 12:00:19 GMT"
     }
   ],
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-28T22:59:16.126594+00:00"
+      "updated": "2026-12-28T23:42:34.067103+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-28T22:59:16.479622+00:00"
+      "updated": "2026-12-28T23:42:34.703160+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-28T22:59:16.498640+00:00"
+      "updated": "2026-12-28T23:42:34.979880+00:00"
     }
   }
 }
