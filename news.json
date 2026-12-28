@@ -9,8 +9,8 @@
         "municipality": "Østre Toten",
         "area": "Skreia",
         "createdOn": "2026-12-28T21:47:24.9004555+00:00",
-        "updatedOn": "2026-12-28T22:00:40.0924743+00:00",
-        "lastMessageOn": "2026-12-28T22:00:40.0924743+00:00",
+        "updatedOn": "2026-12-28T22:53:40.6026567+00:00",
+        "lastMessageOn": "2026-12-28T22:53:40.6026567+00:00",
         "isActive": true,
         "messages": [
           {
@@ -27,6 +27,15 @@
             "text": "Brann er på stedet og melder at de har slukket brannen.",
             "createdOn": "2026-12-28T22:00:40.0924743+00:00",
             "updatedOn": "2026-12-28T22:00:40.0924743+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26mchn-2",
+            "text": "Bilen er utbrent. Det skal ha vært en uregistrert bil som ble benyttet som dele bil.\nBrannårsaken er ukjent.\nPolitiet oppretter sak.",
+            "createdOn": "2026-12-28T22:53:40.6026567+00:00",
+            "updatedOn": "2026-12-28T22:53:40.6026567+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -3464,7 +3473,7 @@
       "pubDate": "Mon, 28 Dec 2026 21:19:24 GMT"
     },
     {
-      "title": "Pro-Cuba rallies planned across Australia and calls to end Aukus after US strikes on Havana",
+      "title": "Protest rallies planned across Australia and calls to end Aukus after US strikes on Cuba",
       "link": "https://www.theguardian.com/australia-news/2026/dec/28/pro-cuba-rallies-planned-across-australia-after-us-strikes-on-havana-amid-calls-to-end-aukus-in-retaliation",
       "pubDate": "Mon, 28 Dec 2026 20:02:43 GMT"
     },
@@ -3509,14 +3518,19 @@
       "pubDate": "Wed, 23 Dec 2026 17:14:53 GMT"
     },
     {
+      "title": "Two arrested after man and teenage girl die in jetski incident at Melbourne beach",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/28/arrest-made-after-man-and-girl-die-in-jetski-collision-at-melbourne-beach-ntnfb",
+      "pubDate": "Mon, 28 Dec 2026 22:36:53 GMT"
+    },
+    {
+      "title": "Search for missing man after boat capsizes on Murray River on NSW-Victoria border",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/29/missing-man-boat-capsize-murray-river-torrumbarry-victoria-nsw-border-ntwnfb",
+      "pubDate": "Mon, 28 Dec 2026 22:29:52 GMT"
+    },
+    {
       "title": "Man charged with murder after body found in freezer in NSW Snowy Mountains",
       "link": "https://www.theguardian.com/australia-news/2026/dec/29/cooma-man-charged-murder-body-found-freezer-nsw-police-say-ntwnfb",
       "pubDate": "Mon, 28 Dec 2026 21:19:55 GMT"
-    },
-    {
-      "title": "Two arrested after man and teenage girl die in jetski incident at Melbourne beach",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/28/arrest-made-after-man-and-girl-die-in-jetski-collision-at-melbourne-beach-ntnfb",
-      "pubDate": "Mon, 28 Dec 2026 16:16:31 GMT"
     },
     {
       "title": "Queensland union boss calls for fresh Labor team, adding to pressure on Steven Miles",
@@ -3527,25 +3541,20 @@
       "title": "Bakers bemoan impossible cake designs inspired by AI",
       "link": "https://www.theguardian.com/food/2026/dec/28/bakers-bemoan-impossible-cake-designs-inspired-by-ai",
       "pubDate": "Mon, 28 Dec 2026 12:00:19 GMT"
-    },
-    {
-      "title": "Extreme heat and catastrophic fire danger forecast in parts of Australia with Melbourne to hit 40C",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/28/extreme-heat-catastrophic-fire-danger-weather-forecast-australia",
-      "pubDate": "Mon, 28 Dec 2026 09:07:05 GMT"
     }
   ],
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-28T22:15:34.474918+00:00"
+      "updated": "2026-12-28T22:59:16.126594+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-28T22:15:34.955767+00:00"
+      "updated": "2026-12-28T22:59:16.479622+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-28T22:15:34.980637+00:00"
+      "updated": "2026-12-28T22:59:16.498640+00:00"
     }
   }
 }
