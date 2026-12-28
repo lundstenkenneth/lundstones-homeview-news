@@ -2,6 +2,70 @@
   "police": {
     "messageThreads": [
       {
+        "id": "26qqk8",
+        "district": "Oslo Politidistrikt",
+        "districtId": 201,
+        "category": "Brann",
+        "municipality": "Bærum",
+        "area": "Høvik",
+        "createdOn": "2026-12-28T17:41:20.4404563+00:00",
+        "updatedOn": "2026-12-28T18:15:36.8519993+00:00",
+        "lastMessageOn": "2026-12-28T18:15:36.8519993+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26qqk8-0",
+            "text": "Nødetatene rykker ut til melding om mulig branntilløp i Snoveien på Høvik. Per nå er omstendighetene ukjent.",
+            "createdOn": "2026-12-28T17:41:20.4402645+00:00",
+            "updatedOn": "2026-12-28T17:41:20.5478302+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26qqk8-1",
+            "text": "Nødetatene på stedet. Viser seg å være et bål på utsiden og ikke brann i bygningsmassen. Undersøker omstendighetene.",
+            "createdOn": "2026-12-28T17:54:06.2208545+00:00",
+            "updatedOn": "2026-12-28T17:54:06.2208545+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26qqk8-3",
+            "text": "Nødetatene er straks ferdig på stedet. Sak opprettes.",
+            "createdOn": "2026-12-28T18:15:36.8519993+00:00",
+            "updatedOn": "2026-12-28T18:15:36.8519993+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "261vkw",
+        "district": "Nordland Politidistrikt",
+        "districtId": 210,
+        "category": "Trafikk",
+        "municipality": "Sørfold",
+        "area": "",
+        "createdOn": "2026-12-28T18:03:10.177202+00:00",
+        "updatedOn": "2026-12-28T18:03:10.177202+00:00",
+        "lastMessageOn": "2026-12-28T18:03:10.1770038+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "261vkw-0",
+            "text": "Politiet har rykket ut til en trafikkulykke sør for Løkthaugentunellen.\nFører ringte selv inn til politiets operasjonssentral og fortalte at han hadde krasjet i fjellveggen pga glatt kjørebane.\nFører hevdet seg uskadd, men at bilen hadde store materielle skader i fronten.\nPolitiet er på stedet sammen med ambulanse.\nAmbulansen har sjekket til fører.\nIngen mistanke om ruspåvirket kjøring.",
+            "createdOn": "2026-12-28T18:03:10.1770038+00:00",
+            "updatedOn": "2026-12-28T18:03:10.2211157+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "2689mw",
         "district": "Sør-Øst Politidistrikt",
         "districtId": 204,
@@ -9,8 +73,8 @@
         "municipality": "Drangedal",
         "area": "Sønderkil",
         "createdOn": "2026-12-28T17:02:23.9051321+00:00",
-        "updatedOn": "2026-12-28T17:22:43.8526532+00:00",
-        "lastMessageOn": "2026-12-28T17:22:43.8526532+00:00",
+        "updatedOn": "2026-12-28T17:51:59.4579175+00:00",
+        "lastMessageOn": "2026-12-28T17:51:59.4579175+00:00",
         "isActive": true,
         "messages": [
           {
@@ -45,6 +109,70 @@
             "text": "kl 18:21 - Veien er midlertidig stengt. Det jobbes med å fremskaffe ny transport til hestene og rydde skadestedet.",
             "createdOn": "2026-12-28T17:22:43.8526532+00:00",
             "updatedOn": "2026-12-28T17:22:43.8526532+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "2689mw-4",
+            "text": "kl 18:30 - Det  varebil med hestehenger har kjørt retning Sannidal og en personbil har kjørt i retning Drangedal. Det fremstår som personbilen ført av en mann i 60 årene har kommet over i motgående kjørefelt og truffet hjulet på tilhengeren. Ytterligere en bil er truffet av deler fra sammenstøtet. Det fremstår videre som det kun er materielle skader. Fører av personbilen har ikke gyldig førerkort. Han anmeldes for forholdene. Bergningsbil er på vei til stedet.",
+            "createdOn": "2026-12-28T17:35:18.1630453+00:00",
+            "updatedOn": "2026-12-28T17:35:18.1630453+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "2689mw-5",
+            "text": "kl 18:50 - Veien er delvis ryddet, øvrig trafikk dirigeres manuelt i et felt. Hestene er lastet om i ny transport.",
+            "createdOn": "2026-12-28T17:51:59.4579175+00:00",
+            "updatedOn": "2026-12-28T17:51:59.4579175+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26bmlp",
+        "district": "Trøndelag Politidistrikt",
+        "districtId": 209,
+        "category": "Andre hendelser",
+        "municipality": "Stjørdal",
+        "area": "",
+        "createdOn": "2026-12-28T17:38:35.1199831+00:00",
+        "updatedOn": "2026-12-28T17:38:35.1199831+00:00",
+        "lastMessageOn": "2026-12-28T17:38:35.1197859+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26bmlp-0",
+            "text": "Politiet fikk melding fra tårnet på Værnes om en drone som fløy i et nabolag på Stjørdal som ikke var meldt inn til dem. Dronen hadde vært over en makshøyde på 120 meter. Politiet ønsket å sjekke ut hvem dette var, men fant ikke noen dronepilot. Dronen hadde landet.",
+            "createdOn": "2026-12-28T17:38:35.1197859+00:00",
+            "updatedOn": "2026-12-28T17:38:35.5054995+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26jl21",
+        "district": "Finnmark Politidistrikt",
+        "districtId": 212,
+        "category": "Ulykke",
+        "municipality": "Vardø",
+        "area": "",
+        "createdOn": "2026-12-28T17:31:22.931576+00:00",
+        "updatedOn": "2026-12-28T17:31:22.931576+00:00",
+        "lastMessageOn": "2026-12-28T17:31:22.9313528+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26jl21-0",
+            "text": "kl. 1818: melding om en buss som har kjørt av veien på Domen. Kraftig vindkast på stedet. Det er en turistbuss med 30-40 passasjerer. Ingen i bussen skal være skadd. Det er mulig i sitte i bussen til annen buss henter passasjerene. Nødetatene rykker ut. Bussen står på alle hjulene.",
+            "createdOn": "2026-12-28T17:31:22.9313528+00:00",
+            "updatedOn": "2026-12-28T17:31:22.9756158+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -95,93 +223,6 @@
             "text": "det er ingen mistanke om promillekjøring for noen av partene. De involverte blir tatt med til legevakta for nærmere sjekk. Politiet vil opprette sak grunnet ulykken. Vi jobber på stedet med å åpne veien igjen.",
             "createdOn": "2026-12-28T17:09:24.5239932+00:00",
             "updatedOn": "2026-12-28T17:09:24.5239932+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26x6m8",
-        "district": "Troms Politidistrikt",
-        "districtId": 211,
-        "category": "Brann",
-        "municipality": "Tromsø",
-        "area": "Sentrum",
-        "createdOn": "2026-12-28T17:01:51.6350766+00:00",
-        "updatedOn": "2026-12-28T17:09:15.0842865+00:00",
-        "lastMessageOn": "2026-12-28T17:09:15.0842865+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26x6m8-0",
-            "text": "Brann i et søppelrom i en bedrift i Tromsø sentrum. Røykutvikling på stedet. Det er startet evakuering av bygget.",
-            "createdOn": "2026-12-28T17:01:51.6348271+00:00",
-            "updatedOn": "2026-12-28T17:01:51.6814048+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26x6m8-2",
-            "text": "Hendelsen har skjedd på McDonalds. Lokalene er evakuert. Ikke meldt om personskader.",
-            "createdOn": "2026-12-28T17:09:15.0842865+00:00",
-            "updatedOn": "2026-12-28T17:10:02.075222+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Edited"
-          }
-        ]
-      },
-      {
-        "id": "26mdlg",
-        "district": "Sør-Øst Politidistrikt",
-        "districtId": 204,
-        "category": "Trafikk",
-        "municipality": "Lier",
-        "area": "Kjellstad",
-        "createdOn": "2026-12-28T17:06:45.8624662+00:00",
-        "updatedOn": "2026-12-28T17:06:45.8624662+00:00",
-        "lastMessageOn": "2026-12-28T17:06:45.8622651+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26mdlg-0",
-            "text": "kl 17:33 - E18 Sørgående kjøreretning - En politipatrulje observerte en bil som hadde vinglete kjøring. Patruljen forsøkte å stanse bilen. Bilen stoppet etter noen få minutter i nærheten av en rundkjøring. Politiet har kontroll på bilfører og undersøker nærmere.",
-            "createdOn": "2026-12-28T17:06:45.8622651+00:00",
-            "updatedOn": "2026-12-28T17:06:45.9792852+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "262pn8",
-        "district": "Innlandet Politidistrikt",
-        "districtId": 203,
-        "category": "Trafikk",
-        "municipality": "Kongsvinger",
-        "area": "Fv1988 Skotterud",
-        "createdOn": "2026-12-28T15:30:32.1368713+00:00",
-        "updatedOn": "2026-12-28T16:26:02.4355225+00:00",
-        "lastMessageOn": "2026-12-28T16:26:02.4355225+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "262pn8-0",
-            "text": "Kl. 1622, meldt om trafikkulykke med front mot front. Ikke meldt om noen skadde, men noen skal være i sjokk. Nødetater på vei. Ett kjørefelt åpent.",
-            "createdOn": "2026-12-28T15:30:32.13666+00:00",
-            "updatedOn": "2026-12-28T15:30:32.1811646+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "262pn8-1",
-            "text": "2 personer kjørt Kongsvinger sykehus for sjekk. Totalt 3 biler involvert.",
-            "createdOn": "2026-12-28T16:26:02.4355225+00:00",
-            "updatedOn": "2026-12-28T16:26:02.4355225+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -274,6 +315,129 @@
             "text": "Kl.1437: Melding om en bil som har kjørt ut i grøfta på E6 v/Fiskemsfossen. Da patruljen kom frem viste det seg at bilen var påsatt fire sommerdekk, og at den har krysset motgående kjørefelt før utforkjøringen. Det er is, snø og slaps på stedet og det er ikke forhold for sommerdekk. Ingen er skadd og ingen mistanke om kjøring i påvirket tilstand. Fører som er en mann i 40 åra, sier at han har kjørt fra Belgia. Politiet beslaglegger førerkortet og oppretter sak.",
             "createdOn": "2026-12-28T14:40:22.3691445+00:00",
             "updatedOn": "2026-12-28T14:40:22.4175707+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "262pn8",
+        "district": "Innlandet Politidistrikt",
+        "districtId": 203,
+        "category": "Trafikk",
+        "municipality": "Kongsvinger",
+        "area": "Fv1988 Skotterud",
+        "createdOn": "2026-12-28T15:30:32.1368713+00:00",
+        "updatedOn": "2026-12-28T18:09:21.4557321+00:00",
+        "lastMessageOn": "2026-12-28T18:08:06.6068014+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "262pn8-0",
+            "text": "Kl. 1622, meldt om trafikkulykke med front mot front. Ikke meldt om noen skadde, men noen skal være i sjokk. Nødetater på vei. Ett kjørefelt åpent.",
+            "createdOn": "2026-12-28T15:30:32.13666+00:00",
+            "updatedOn": "2026-12-28T15:30:32.1811646+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "262pn8-1",
+            "text": "2 personer kjørt Kongsvinger sykehus for sjekk. Totalt 3 biler involvert.",
+            "createdOn": "2026-12-28T16:26:02.4355225+00:00",
+            "updatedOn": "2026-12-28T16:26:02.4355225+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "262pn8-2",
+            "text": "Bilene er berget og politiet oppretter sak på forholdet.",
+            "createdOn": "2026-12-28T18:08:06.6068014+00:00",
+            "updatedOn": "2026-12-28T18:08:06.6068014+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26mdlg",
+        "district": "Sør-Øst Politidistrikt",
+        "districtId": 204,
+        "category": "Trafikk",
+        "municipality": "Lier",
+        "area": "Kjellstad",
+        "createdOn": "2026-12-28T17:06:45.8624662+00:00",
+        "updatedOn": "2026-12-28T18:01:07.1635939+00:00",
+        "lastMessageOn": "2026-12-28T18:00:56.5056032+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26mdlg-0",
+            "text": "kl 17:33 - E18 Sørgående kjøreretning - En politipatrulje observerte en bil som hadde vinglete kjøring. Patruljen forsøkte å stanse bilen. Bilen stoppet etter noen få minutter i nærheten av en rundkjøring. Politiet har kontroll på bilfører og undersøker nærmere.",
+            "createdOn": "2026-12-28T17:06:45.8622651+00:00",
+            "updatedOn": "2026-12-28T17:06:45.9792852+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26mdlg-1",
+            "text": "kl 18:30 - Bilen har ikke gyldig trafikkforsikring og blir avskiltet på stedet.",
+            "createdOn": "2026-12-28T17:53:20.6698034+00:00",
+            "updatedOn": "2026-12-28T17:53:20.6698034+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26mdlg-2",
+            "text": "kl 18:57 - Bilfører er en utenlandsk kvinne. Hun har ingen gyldig reise/id dokument med seg og blir innbragt til politistasjon for ytterligere kontroll.",
+            "createdOn": "2026-12-28T18:00:56.5056032+00:00",
+            "updatedOn": "2026-12-28T18:00:56.5056032+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26x6m8",
+        "district": "Troms Politidistrikt",
+        "districtId": 211,
+        "category": "Brann",
+        "municipality": "Tromsø",
+        "area": "Sentrum",
+        "createdOn": "2026-12-28T17:01:51.6350766+00:00",
+        "updatedOn": "2026-12-28T17:33:12.9550588+00:00",
+        "lastMessageOn": "2026-12-28T17:32:39.077682+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26x6m8-0",
+            "text": "Brann i et søppelrom i en bedrift i Tromsø sentrum. Røykutvikling på stedet. Det er startet evakuering av bygget.",
+            "createdOn": "2026-12-28T17:01:51.6348271+00:00",
+            "updatedOn": "2026-12-28T17:01:51.6814048+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26x6m8-2",
+            "text": "Hendelsen har skjedd på McDonalds. Lokalene er evakuert. Ikke meldt om personskader.",
+            "createdOn": "2026-12-28T17:09:15.0842865+00:00",
+            "updatedOn": "2026-12-28T17:10:02.075222+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Edited"
+          },
+          {
+            "id": "26x6m8-3",
+            "text": "Det har mest sannsynlig vært røykutvikling i en motor i en pappresse.\nDet er normalt drift på stedet og kundene har sluppet inn.",
+            "createdOn": "2026-12-28T17:32:39.077682+00:00",
+            "updatedOn": "2026-12-28T17:32:39.077682+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -3018,103 +3182,16 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "26pfj7",
-        "district": "Øst Politidistrikt",
-        "districtId": 202,
-        "category": "Tyveri",
-        "municipality": "Nordre Follo",
-        "area": "",
-        "createdOn": "2026-12-27T19:38:01.1958104+00:00",
-        "updatedOn": "2026-12-28T04:01:03.9077886+00:00",
-        "lastMessageOn": "2026-12-27T19:38:01.1956068+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26pfj7-0",
-            "text": "Meldt fra bensinstasjon på Langhus at de har blokkert inne en varebil. Mener at kjøretøy er benyttet til å stjele drivstoff ved flere anledninger. Patrulje er på vei.",
-            "createdOn": "2026-12-27T19:38:01.1956068+00:00",
-            "updatedOn": "2026-12-27T19:38:01.2406759+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26bbjn",
-        "district": "Øst Politidistrikt",
-        "districtId": 202,
-        "category": "Brann",
-        "municipality": "Lørenskog",
-        "area": "Skårer",
-        "createdOn": "2026-12-27T19:36:08.6451639+00:00",
-        "updatedOn": "2026-12-28T04:00:46.6465207+00:00",
-        "lastMessageOn": "2026-12-27T19:36:08.6449512+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26bbjn-0",
-            "text": "Meldt om en bil som delvis brenner. Mulig at det brenner i et dekk.",
-            "createdOn": "2026-12-27T19:36:08.6449512+00:00",
-            "updatedOn": "2026-12-27T19:36:08.6937017+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "266j08",
-        "district": "Møre og Romsdal Politidistrikt",
-        "districtId": 208,
-        "category": "Trafikk",
-        "municipality": "Molde",
-        "area": "",
-        "createdOn": "2026-12-27T19:33:48.705918+00:00",
-        "updatedOn": "2026-12-27T21:55:16.5633522+00:00",
-        "lastMessageOn": "2026-12-27T19:33:48.7056766+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "266j08-0",
-            "text": "Fører av personbil anmeldes for kjøring i ruspåvirket tilstand. Tas med for prøvetaking. Førerkortet beslaglegges.",
-            "createdOn": "2026-12-27T19:33:48.7056766+00:00",
-            "updatedOn": "2026-12-27T19:33:48.7566388+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "2670kv",
-        "district": "Troms Politidistrikt",
-        "districtId": 211,
-        "category": "Ro og orden",
-        "municipality": "Tromsø",
-        "area": "Sentrum",
-        "createdOn": "2026-12-27T18:57:46.3522616+00:00",
-        "updatedOn": "2026-12-27T21:12:35.1987905+00:00",
-        "lastMessageOn": "2026-12-27T18:57:46.3520644+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "2670kv-0",
-            "text": "Politiet tilkalt til et hotell da turister, en familie på to voksne og et barn, forsøkte å sjekke inn. Far var så beruset og forulempende i sin adferd mot ansatte at politiet bortviste han fra hotellet.",
-            "createdOn": "2026-12-27T18:57:46.3520644+00:00",
-            "updatedOn": "2026-12-27T18:57:46.3960077+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
+    {
+      "title": "Øyenvitne i Cuba til VG: – Hørte et kraftig drønn",
+      "link": "https://www.vg.no/nyheter/i/EbwPrA/usa-angrep-cuba-vitner-forteller-om-eksplosjoner-og-risting?utm_medium=rss",
+      "pubDate": "Mon, 28 Dec 2026 17:22:36 GMT"
+    },
     {
       "title": "Så du opp? Himmelfenomen danset over hele landet",
       "link": "https://www.vg.no/nyheter/i/7P5a34/saa-du-opp-himmelfenomen-danset-over-hele-landet?utm_medium=rss",
@@ -3209,11 +3286,6 @@
       "title": "Reagerer etter Ødegaard-assist – etterlyser flere VAR-kameraer",
       "link": "https://www.vg.no/sport/i/WmqzGa/arsenal-crystal-palace-thomas-frank-vil-ha-flere-var-kameraer?utm_medium=rss",
       "pubDate": "Mon, 28 Dec 2026 07:18:22 GMT"
-    },
-    {
-      "title": "USA har angrepet Cuba",
-      "link": "https://www.vg.no/nyheter/i/Ebwr85/usa-har-angrepet-cuba?utm_medium=rss",
-      "pubDate": "Mon, 28 Dec 2026 07:09:45 GMT"
     }
   ],
   "guardian": [
@@ -3243,6 +3315,16 @@
       "pubDate": "Sat, 26 Dec 2026 07:15:27 GMT"
     },
     {
+      "title": "Brazil leads leftwing Latin America in denouncing Trump’s Cuba attack",
+      "link": "https://www.theguardian.com/world/2026/dec/28/brazil-leftwing-latin-america-denounce-trump-cuba-attack",
+      "pubDate": "Mon, 28 Dec 2026 18:00:26 GMT"
+    },
+    {
+      "title": "US ‘may go all the way’ says Trump as world leaders condemn strikes on Cuba",
+      "link": "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike",
+      "pubDate": "Mon, 28 Dec 2026 17:40:38 GMT"
+    },
+    {
       "title": "Why has the US attacked Cuba, and what might happen next?",
       "link": "https://www.theguardian.com/world/2026/dec/28/why-has-the-us-attacked-cuba-and-what-might-happen-next",
       "pubDate": "Mon, 28 Dec 2026 16:58:45 GMT"
@@ -3256,16 +3338,6 @@
       "title": "Democratic ‘gang of eight’ members say they weren’t briefed before Cuba strikes",
       "link": "https://www.theguardian.com/world/2026/dec/28/cuba-military-strike-us-congress-reaction",
       "pubDate": "Mon, 28 Dec 2026 15:54:02 GMT"
-    },
-    {
-      "title": "Cuban Americans in Miami hail Trump and celebrate US strikes on the island",
-      "link": "https://www.theguardian.com/us-news/2026/dec/28/cuban-americans-miami-strike-reaction",
-      "pubDate": "Mon, 28 Dec 2026 15:49:51 GMT"
-    },
-    {
-      "title": "‘Finally the Americans came – and I slept through it’: limited attack baffles and angers Cubans",
-      "link": "https://www.theguardian.com/world/2026/dec/28/us-limited-attack-baffles-cubans",
-      "pubDate": "Mon, 28 Dec 2026 15:38:45 GMT"
     },
     {
       "title": "Extreme snowfall kills at least nine in Kashmir region",
@@ -3321,15 +3393,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-28T17:23:44.746496+00:00"
+      "updated": "2026-12-28T18:16:25.673281+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-28T17:23:45.520179+00:00"
+      "updated": "2026-12-28T18:16:26.212622+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-28T17:23:45.624302+00:00"
+      "updated": "2026-12-28T18:16:26.254181+00:00"
     }
   }
 }
