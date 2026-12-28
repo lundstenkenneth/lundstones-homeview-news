@@ -9,8 +9,8 @@
         "municipality": "Larvik",
         "area": "Steinsholt",
         "createdOn": "2026-12-28T06:09:12.85378+00:00",
-        "updatedOn": "2026-12-28T06:37:22.3559936+00:00",
-        "lastMessageOn": "2026-12-28T06:37:22.3559936+00:00",
+        "updatedOn": "2026-12-28T07:14:39.6632052+00:00",
+        "lastMessageOn": "2026-12-28T07:14:39.6632052+00:00",
         "isActive": true,
         "messages": [
           {
@@ -27,6 +27,15 @@
             "text": "De første patruljene fra brannvesen og politi har ankommet stedet. Brannvesenet har startet slukkingsarbeidet.  Det skal ikke være noen beboere inne på adressen.",
             "createdOn": "2026-12-28T06:37:22.3559936+00:00",
             "updatedOn": "2026-12-28T06:37:22.3559936+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26cb41-2",
+            "text": "Det er ikke kontroll på brannen og fortsatt røykutvikling fra taket på boligen.",
+            "createdOn": "2026-12-28T07:14:39.6632052+00:00",
+            "updatedOn": "2026-12-28T07:14:39.6632052+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -50,29 +59,6 @@
             "text": "Nødetatene har rykket ut til Bjerregaards gate etter melding om en brannalarm og observert røyk i en oppgang. Ved vår ankomst hadde omtrent 60 beboere evakuert seg selv. Heldigvis fremkom det raskt at det ikke var brann, men det luktet kraftig sigarettrøyk. De evakuerte kan gå tilbake til sine leiligheter og det luftes ut i trappehuset. Ingen personer er skadd.",
             "createdOn": "2026-12-28T06:02:55.922929+00:00",
             "updatedOn": "2026-12-28T06:02:55.9706685+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26n45v",
-        "district": "Øst Politidistrikt",
-        "districtId": 202,
-        "category": "Trafikk",
-        "municipality": "Rakkestad",
-        "area": "Mysenveien",
-        "createdOn": "2026-12-28T05:54:19.2301157+00:00",
-        "updatedOn": "2026-12-28T05:54:19.2301157+00:00",
-        "lastMessageOn": "2026-12-28T05:54:19.2298825+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26n45v-0",
-            "text": "Politiet rykker ut til melding om trafikkuhell med en mopedbil på Mysenveien i Rakkestad. Det er ikke meldt om personskade. Kjøretøyet skal stå utenfor veibanen, og ikke være til hinder for trafikk.",
-            "createdOn": "2026-12-28T05:54:19.2298825+00:00",
-            "updatedOn": "2026-12-28T05:54:19.274086+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -220,6 +206,29 @@
             "text": "En bil med turister har sklidd ut av vegen på FV7862 (Kaperdalsveien). Ingen personskader men de trenger assistanse for å komme seg opp på veien igjen. Vi har varslet bilberger som vil rykke ut til stedet for å bistå.",
             "createdOn": "2026-12-28T06:41:48.0457046+00:00",
             "updatedOn": "2026-12-28T06:41:48.0957843+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26n45v",
+        "district": "Øst Politidistrikt",
+        "districtId": 202,
+        "category": "Trafikk",
+        "municipality": "Rakkestad",
+        "area": "Mysenveien",
+        "createdOn": "2026-12-28T05:54:19.2301157+00:00",
+        "updatedOn": "2026-12-28T08:07:00.4742265+00:00",
+        "lastMessageOn": "2026-12-28T05:54:19.2298825+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26n45v-0",
+            "text": "Politiet rykker ut til melding om trafikkuhell med en mopedbil på Mysenveien i Rakkestad. Det er ikke meldt om personskade. Kjøretøyet skal stå utenfor veibanen, og ikke være til hinder for trafikk.",
+            "createdOn": "2026-12-28T05:54:19.2298825+00:00",
+            "updatedOn": "2026-12-28T05:54:19.274086+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -3152,6 +3161,36 @@
   },
   "vg": [
     {
+      "title": "Eksperter om Cuba-angrepet: – De er ingen trussel",
+      "link": "https://www.vg.no/nyheter/i/Pvy8k5/eksperter-om-cuba-angrepet-de-er-ingen-trussel?utm_medium=rss",
+      "pubDate": "Mon, 28 Dec 2026 08:09:22 GMT"
+    },
+    {
+      "title": "Reagerer etter Ødegaard-assist – etterlyser flere VAR-kameraer",
+      "link": "https://www.vg.no/sport/i/WmqzGa/arsenal-crystal-palace-thomas-frank-vil-ha-flere-var-kameraer?utm_medium=rss",
+      "pubDate": "Mon, 28 Dec 2026 07:18:22 GMT"
+    },
+    {
+      "title": "Trump: USA har angrepet Cuba",
+      "link": "https://www.vg.no/nyheter/i/Ebwr85/usa-har-angrepet-cuba?utm_medium=rss",
+      "pubDate": "Mon, 28 Dec 2026 07:09:45 GMT"
+    },
+    {
+      "title": "Hadia Tajiks nye liv",
+      "link": "https://www.vg.no/nyheter/i/yzRPvA/hadia-tajiks-nye-liv-klar-for-nm-i-benkpress?utm_medium=rss",
+      "pubDate": "Mon, 28 Dec 2026 07:07:33 GMT"
+    },
+    {
+      "title": "Sheikh Hasina har ankommet grensa til Bangladesh",
+      "link": "https://www.vg.no/nyheter/i/wd8zzM/sheikh-hasina-har-ankommet-grensa-til-bangladesh?utm_medium=rss",
+      "pubDate": "Mon, 28 Dec 2026 06:49:52 GMT"
+    },
+    {
+      "title": "Elleve savnet etter at boligblokk raste i Tyskland",
+      "link": "https://www.vg.no/nyheter/i/2v377l/elleve-savnet-etter-at-boligblokk-raste-i-tyskland?utm_medium=rss",
+      "pubDate": "Mon, 28 Dec 2026 06:46:08 GMT"
+    },
+    {
       "title": "Fant kroppsdeler i mistenkelig pakke",
       "link": "https://www.vg.no/nyheter/i/R1yeW2/fant-kroppsdeler-i-mistenkelig-pakke?utm_medium=rss",
       "pubDate": "Mon, 28 Dec 2026 06:40:31 GMT"
@@ -3220,36 +3259,6 @@
       "title": "Advarer om glatt føre: – Aldri opplevd maken",
       "link": "https://www.vg.no/nyheter/i/1v74qG/vaervarsel-kan-bli-glatt-paa-oestlandet-mandag-kveld?utm_medium=rss",
       "pubDate": "Sun, 27 Dec 2026 22:00:02 GMT"
-    },
-    {
-      "title": "Frank Ocean overrasker med ny låt",
-      "link": "https://www.vg.no/rampelys/i/Br3Pbv/frank-ocean-overrasker-med-ny-laat?utm_medium=rss",
-      "pubDate": "Sun, 27 Dec 2026 21:58:56 GMT"
-    },
-    {
-      "title": "Trump snur om ny lov: – Unødvendig",
-      "link": "https://www.vg.no/nyheter/i/Lo1RjJ/donald-trump-vil-ikke-signere-ny-lovgivning-mot-kina?utm_medium=rss",
-      "pubDate": "Sun, 27 Dec 2026 21:53:45 GMT"
-    },
-    {
-      "title": "Nyttårsaften: Disse kan bli værvinnerne",
-      "link": "https://www.vg.no/nyheter/i/JnE8e8/nyttaarsvaeret-fyrverkeriopplevelsen-i-fare?utm_medium=rss",
-      "pubDate": "Sun, 27 Dec 2026 21:43:10 GMT"
-    },
-    {
-      "title": "Iran: USA har bedt om direkte samtaler",
-      "link": "https://www.vg.no/nyheter/i/pMp8n6/iran-usa-har-bedt-om-direkte-samtaler?utm_medium=rss",
-      "pubDate": "Sun, 27 Dec 2026 21:22:57 GMT"
-    },
-    {
-      "title": "Israel drepte Hizbollah-topp: – Nok et slag",
-      "link": "https://www.vg.no/nyheter/i/9BEwvw/hizbollahs-kommandant-bilal-abu-issa-drept-i-israelsk-angrep?utm_medium=rss",
-      "pubDate": "Sun, 27 Dec 2026 21:17:23 GMT"
-    },
-    {
-      "title": "Casper Ruud røk for verdenseneren – ute av lukrativ stjerneturnering",
-      "link": "https://www.vg.no/sport/i/M51lPK/casper-ruud-roek-for-verdenseneren-ute-av-lukrativ-stjerneturnering?utm_medium=rss",
-      "pubDate": "Sun, 27 Dec 2026 21:11:03 GMT"
     }
   ],
   "guardian": [
@@ -3357,15 +3366,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-28T06:44:50.970518+00:00"
+      "updated": "2026-12-28T08:15:03.926655+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-28T06:44:51.450283+00:00"
+      "updated": "2026-12-28T08:15:04.476111+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-28T06:44:51.553473+00:00"
+      "updated": "2026-12-28T08:15:04.521076+00:00"
     }
   }
 }
