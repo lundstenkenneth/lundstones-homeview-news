@@ -2,6 +2,125 @@
   "police": {
     "messageThreads": [
       {
+        "id": "262pn8",
+        "district": "Innlandet Politidistrikt",
+        "districtId": 203,
+        "category": "Trafikk",
+        "municipality": "Kongsvinger",
+        "area": "Fv1988 Skotterud",
+        "createdOn": "2026-12-28T15:30:32.1368713+00:00",
+        "updatedOn": "2026-12-28T16:26:02.4355225+00:00",
+        "lastMessageOn": "2026-12-28T16:26:02.4355225+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "262pn8-0",
+            "text": "Kl. 1622, meldt om trafikkulykke med front mot front. Ikke meldt om noen skadde, men noen skal være i sjokk. Nødetater på vei. Ett kjørefelt åpent.",
+            "createdOn": "2026-12-28T15:30:32.13666+00:00",
+            "updatedOn": "2026-12-28T15:30:32.1811646+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "262pn8-1",
+            "text": "2 personer kjørt Kongsvinger sykehus for sjekk. Totalt 3 biler involvert.",
+            "createdOn": "2026-12-28T16:26:02.4355225+00:00",
+            "updatedOn": "2026-12-28T16:26:02.4355225+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26j3mp",
+        "district": "Innlandet Politidistrikt",
+        "districtId": 203,
+        "category": "Tyveri",
+        "municipality": "Dovre",
+        "area": "Hjerkinn-Dombås",
+        "createdOn": "2026-12-28T16:24:04.728777+00:00",
+        "updatedOn": "2026-12-28T16:24:04.728777+00:00",
+        "lastMessageOn": "2026-12-28T16:24:04.7285766+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26j3mp-0",
+            "text": "En mann av utenlands opprinnelse er pågrepet på Dombås, mistenk for innbrudd og tyveri i Dombås. Hytteeiere som har hytta langs E6 mellom Hjerkinn og Dombås oppfordres til å sjekke om de har hatt innbrudd siste to døgn.",
+            "createdOn": "2026-12-28T16:24:04.7285766+00:00",
+            "updatedOn": "2026-12-28T16:24:04.7745678+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "265n2j",
+        "district": "Finnmark Politidistrikt",
+        "districtId": 212,
+        "category": "Ulykke",
+        "municipality": "Alta",
+        "area": "",
+        "createdOn": "2026-12-28T16:22:45.5316267+00:00",
+        "updatedOn": "2026-12-28T16:22:45.5316267+00:00",
+        "lastMessageOn": "2026-12-28T16:22:45.5314268+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "265n2j-0",
+            "text": "kl. 1719: melding om trafikkulykke på E6 retning Rafsnes, nord av Alta. 2 biler er involvert. Nødetatene rykker ut. Kommer tilbake med oppdatering når vi er på stedet.",
+            "createdOn": "2026-12-28T16:22:45.5314268+00:00",
+            "updatedOn": "2026-12-28T16:22:45.57534+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26chp2",
+        "district": "Sør-Øst Politidistrikt",
+        "districtId": 204,
+        "category": "Ulykke",
+        "municipality": "Drangedal",
+        "area": "Vrålstad",
+        "createdOn": "2026-12-28T15:22:47.6869756+00:00",
+        "updatedOn": "2026-12-28T16:17:59.035169+00:00",
+        "lastMessageOn": "2026-12-28T16:17:59.035169+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26chp2-0",
+            "text": "kl 16:15 - Nødetater er på vei til Tørdalsveien, FV38 etter melding om trafikkulykke. En enslig bil skal ha kjørt av veien. Det er 4 personer involvert, og hendelsen er varslet som en e-call.",
+            "createdOn": "2026-12-28T15:22:47.6867312+00:00",
+            "updatedOn": "2026-12-28T15:22:47.8132588+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26chp2-1",
+            "text": "kl 16:37 - Ambulanse og brannvesen er fremme og sikrer skadestedet. De fire involvere er ute av bilen og undersøkes av ambulanse.",
+            "createdOn": "2026-12-28T15:38:34.7379945+00:00",
+            "updatedOn": "2026-12-28T15:38:34.7379945+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26chp2-2",
+            "text": "kl 17:16 - Det er glatt på stedet. De involverte er sjekket at av ambulanse. Bilberger er på vei.",
+            "createdOn": "2026-12-28T16:17:59.035169+00:00",
+            "updatedOn": "2026-12-28T16:17:59.035169+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "260dpg",
         "district": "Øst Politidistrikt",
         "districtId": 202,
@@ -9,8 +128,8 @@
         "municipality": "Nesodden",
         "area": "",
         "createdOn": "2026-12-28T15:21:10.4504693+00:00",
-        "updatedOn": "2026-12-28T15:31:29.8534482+00:00",
-        "lastMessageOn": "2026-12-28T15:31:29.8534482+00:00",
+        "updatedOn": "2026-12-28T16:10:51.6001009+00:00",
+        "lastMessageOn": "2026-12-28T16:10:51.6001009+00:00",
         "isActive": true,
         "messages": [
           {
@@ -30,26 +149,67 @@
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
+          },
+          {
+            "id": "260dpg-2",
+            "text": "Bil med pizza bud kommet over i motgående kjørefelt,  der bilen kolliderte i siden på en møtende bil. Mindre materielle skader på begge bilene.",
+            "createdOn": "2026-12-28T16:10:51.6001009+00:00",
+            "updatedOn": "2026-12-28T16:10:51.6001009+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
           }
         ]
       },
       {
-        "id": "262pn8",
-        "district": "Innlandet Politidistrikt",
-        "districtId": 203,
-        "category": "Trafikk",
-        "municipality": "Kongsvinger",
-        "area": "Fv1988 Skotterud",
-        "createdOn": "2026-12-28T15:30:32.1368713+00:00",
-        "updatedOn": "2026-12-28T15:30:32.1368713+00:00",
-        "lastMessageOn": "2026-12-28T15:30:32.13666+00:00",
+        "id": "26gtnw",
+        "district": "Trøndelag Politidistrikt",
+        "districtId": 209,
+        "category": "Brann",
+        "municipality": "Åfjord",
+        "area": "Kråkfjorden",
+        "createdOn": "2026-12-28T15:45:59.9562353+00:00",
+        "updatedOn": "2026-12-28T15:45:59.9562353+00:00",
+        "lastMessageOn": "2026-12-28T15:45:59.9560318+00:00",
         "isActive": true,
         "messages": [
           {
-            "id": "262pn8-0",
-            "text": "Kl. 1622, meldt om trafikkulykke med front mot front. Ikke meldt om noen skadde, men noen skal være i sjokk. Nødetater på vei. Ett kjørefelt åpent.",
-            "createdOn": "2026-12-28T15:30:32.13666+00:00",
-            "updatedOn": "2026-12-28T15:30:32.1811646+00:00",
+            "id": "26gtnw-0",
+            "text": "Politiet mottok melding via brannvesenet om at det hadde vært brann i en panelovn på en adresse ved Kråkfjorden i Åfjord kommune. Brannen var slukket av beboerne selv, men det var en del røyk i huset. Det er 4 beboere på adressen, 2 voksne og 2 barn. Ambulansen er også på stedet og undersøker beboerne om det er noen som har fått i seg noe røyk. Politiet oppretter sak.",
+            "createdOn": "2026-12-28T15:45:59.9560318+00:00",
+            "updatedOn": "2026-12-28T15:46:00.0045363+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26n8qw",
+        "district": "Sør-Øst Politidistrikt",
+        "districtId": 204,
+        "category": "Ulykke",
+        "municipality": "Kongsberg",
+        "area": "Lifjell",
+        "createdOn": "2026-12-28T15:01:27.0850773+00:00",
+        "updatedOn": "2026-12-28T15:41:14.086177+00:00",
+        "lastMessageOn": "2026-12-28T15:41:14.086177+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26n8qw-0",
+            "text": "kl 15:56 - Nødetater er på vei til Liaveien i nærheten av Lisetra etter melding om trafikkulykke. En bil skal ha skildd på en en person. Personen er tatt hånd om og er inne i en bil i påvente at nødetater skal ankomme.",
+            "createdOn": "2026-12-28T15:01:27.0848697+00:00",
+            "updatedOn": "2026-12-28T15:01:27.1345424+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26n8qw-1",
+            "text": "kl 16:38 - Politi og ambulanse er fremme på stedet. Involvert person, en kvinne i 80 årene undersøkes av ambulanse. Politiet er i kontakt med bilfører, en mann i 90 årene og undersøker hendelsesforløp.",
+            "createdOn": "2026-12-28T15:41:14.086177+00:00",
+            "updatedOn": "2026-12-28T15:41:14.086177+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -80,22 +240,22 @@
         ]
       },
       {
-        "id": "26chp2",
-        "district": "Sør-Øst Politidistrikt",
-        "districtId": 204,
-        "category": "Ulykke",
-        "municipality": "Drangedal",
-        "area": "Vrålstad",
-        "createdOn": "2026-12-28T15:22:47.6869756+00:00",
-        "updatedOn": "2026-12-28T15:22:47.6869756+00:00",
-        "lastMessageOn": "2026-12-28T15:22:47.6867312+00:00",
+        "id": "26mwdd",
+        "district": "Trøndelag Politidistrikt",
+        "districtId": 209,
+        "category": "Trafikk",
+        "municipality": "Grong",
+        "area": "",
+        "createdOn": "2026-12-28T14:40:22.3693479+00:00",
+        "updatedOn": "2026-12-28T14:40:22.3693479+00:00",
+        "lastMessageOn": "2026-12-28T14:40:22.3691445+00:00",
         "isActive": true,
         "messages": [
           {
-            "id": "26chp2-0",
-            "text": "kl 16:15 - Nødetater er på vei til Tørdalsveien, FV38 etter melding om trafikkulykke. En enslig bil skal ha kjørt av veien. Det er 4 personer involvert, og hendelsen er varslet som en e-call.",
-            "createdOn": "2026-12-28T15:22:47.6867312+00:00",
-            "updatedOn": "2026-12-28T15:22:47.8132588+00:00",
+            "id": "26mwdd-0",
+            "text": "Kl.1437: Melding om en bil som har kjørt ut i grøfta på E6 v/Fiskemsfossen. Da patruljen kom frem viste det seg at bilen var påsatt fire sommerdekk, og at den har krysset motgående kjørefelt før utforkjøringen. Det er is, snø og slaps på stedet og det er ikke forhold for sommerdekk. Ingen er skadd og ingen mistanke om kjøring i påvirket tilstand. Fører som er en mann i 40 åra, sier at han har kjørt fra Belgia. Politiet beslaglegger førerkortet og oppretter sak.",
+            "createdOn": "2026-12-28T14:40:22.3691445+00:00",
+            "updatedOn": "2026-12-28T14:40:22.4175707+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -103,22 +263,40 @@
         ]
       },
       {
-        "id": "26n8qw",
+        "id": "26txng",
         "district": "Sør-Øst Politidistrikt",
         "districtId": 204,
-        "category": "Ulykke",
-        "municipality": "Kongsberg",
-        "area": "Lifjell",
-        "createdOn": "2026-12-28T15:01:27.0850773+00:00",
-        "updatedOn": "2026-12-28T15:01:27.0850773+00:00",
-        "lastMessageOn": "2026-12-28T15:01:27.0848697+00:00",
-        "isActive": true,
+        "category": "Ro og orden",
+        "municipality": "Holmestrand",
+        "area": "Sande",
+        "createdOn": "2026-12-28T15:48:56.956477+00:00",
+        "updatedOn": "2026-12-28T15:57:49.1250295+00:00",
+        "lastMessageOn": "2026-12-28T15:57:44.4442113+00:00",
+        "isActive": false,
         "messages": [
           {
-            "id": "26n8qw-0",
-            "text": "kl 15:56 - Nødetater er på vei til Liaveien i nærheten av Lisetra etter melding om trafikkulykke. En bil skal ha skildd på en en person. Personen er tatt hånd om og er inne i en bil i påvente at nødetater skal ankomme.",
-            "createdOn": "2026-12-28T15:01:27.0848697+00:00",
-            "updatedOn": "2026-12-28T15:01:27.1345424+00:00",
+            "id": "26txng-0",
+            "text": "kl 16:17 - Publikum meldte om en mann som hylte og skrek i Sande sentrum.",
+            "createdOn": "2026-12-28T15:48:56.956271+00:00",
+            "updatedOn": "2026-12-28T15:48:57.0019534+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26txng-1",
+            "text": "kl 16:48 - Politiet er fremme på stedet. Involvert person er ikke på stedet.",
+            "createdOn": "2026-12-28T15:50:05.2107674+00:00",
+            "updatedOn": "2026-12-28T15:50:05.2107674+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26txng-2",
+            "text": "kl 16:57 - Politiet har søkt i sentrum uten å finne noen person som passet til beskrivelsen. Patruljen avslutter på stedet.",
+            "createdOn": "2026-12-28T15:57:44.4442113+00:00",
+            "updatedOn": "2026-12-28T15:57:44.4442113+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -133,9 +311,9 @@
         "municipality": "Sirdal",
         "area": "Fv450 Hunnevatn",
         "createdOn": "2026-12-28T13:48:36.2315269+00:00",
-        "updatedOn": "2026-12-28T14:52:11.8564139+00:00",
-        "lastMessageOn": "2026-12-28T14:52:11.8564139+00:00",
-        "isActive": true,
+        "updatedOn": "2026-12-28T15:52:00.7113082+00:00",
+        "lastMessageOn": "2026-12-28T15:37:28.3267046+00:00",
+        "isActive": false,
         "messages": [
           {
             "id": "26hnr8-0",
@@ -163,26 +341,12 @@
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26mwdd",
-        "district": "Trøndelag Politidistrikt",
-        "districtId": 209,
-        "category": "Trafikk",
-        "municipality": "Grong",
-        "area": "",
-        "createdOn": "2026-12-28T14:40:22.3693479+00:00",
-        "updatedOn": "2026-12-28T14:40:22.3693479+00:00",
-        "lastMessageOn": "2026-12-28T14:40:22.3691445+00:00",
-        "isActive": true,
-        "messages": [
+          },
           {
-            "id": "26mwdd-0",
-            "text": "Kl.1437: Melding om en bil som har kjørt ut i grøfta på E6 v/Fiskemsfossen. Da patruljen kom frem viste det seg at bilen var påsatt fire sommerdekk, og at den har krysset motgående kjørefelt før utforkjøringen. Det er is, snø og slaps på stedet og det er ikke forhold for sommerdekk. Ingen er skadd og ingen mistanke om kjøring i påvirket tilstand. Fører som er en mann i 40 åra, sier at han har kjørt fra Belgia. Politiet beslaglegger førerkortet og oppretter sak.",
-            "createdOn": "2026-12-28T14:40:22.3691445+00:00",
-            "updatedOn": "2026-12-28T14:40:22.4175707+00:00",
+            "id": "26hnr8-3",
+            "text": "Nødetatene er ferdig på stedet etter trafikkulykken. En bil har kommet over i motgående kjørefelt. Det er trolig glatt kjørebane som var årsaken til ulykken.\n\nTo personer er fraktet med ambulanse for videre undersøkelser. \nPolitiet oppretter sak på forholdet.",
+            "createdOn": "2026-12-28T15:37:28.3267046+00:00",
+            "updatedOn": "2026-12-28T15:37:28.3267046+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -2874,114 +3038,18 @@
             "type": "Edited"
           }
         ]
-      },
-      {
-        "id": "265ql0",
-        "district": "Vest Politidistrikt",
-        "districtId": 207,
-        "category": "Ro og orden",
-        "municipality": "Bergen",
-        "area": "Mannsverk",
-        "createdOn": "2026-12-27T18:24:41.5931894+00:00",
-        "updatedOn": "2026-12-27T21:14:12.3872635+00:00",
-        "lastMessageOn": "2026-12-27T18:24:41.5929864+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "265ql0-0",
-            "text": "Vi har tatt hånd om en ruset og sint mann i 30-årene. Havnet i krangel med beboere i et nabolag. Lite samarbeidsvillig med politiet. Har ingen tilhørighet til stedet. Mannen tas med inn til arrest.",
-            "createdOn": "2026-12-27T18:24:41.5929864+00:00",
-            "updatedOn": "2026-12-27T18:24:41.6727779+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "2602mf",
-        "district": "Vest Politidistrikt",
-        "districtId": 207,
-        "category": "Trafikk",
-        "municipality": "Bergen",
-        "area": "Nyborg",
-        "createdOn": "2026-12-27T17:06:05.9913706+00:00",
-        "updatedOn": "2026-12-27T18:19:18.5765045+00:00",
-        "lastMessageOn": "2026-12-27T18:19:16.2493353+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "2602mf-0",
-            "text": "Vi er på stedet etter melding om et mindre trafikkuhell. Kun materielle skader. Uhellet skjedd inne på parkeringsplass ifbm øvelseskjøring.",
-            "createdOn": "2026-12-27T17:06:05.9911627+00:00",
-            "updatedOn": "2026-12-27T17:06:06.0853102+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "2602mf-1",
-            "text": "Vi har avsluttet på stedet og oppretter en sak. En lysstolpe som er knekt, eier varslet. Bilen er hentet av bilberger.",
-            "createdOn": "2026-12-27T18:19:16.2493353+00:00",
-            "updatedOn": "2026-12-27T18:19:16.2493353+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26r9mm",
-        "district": "Øst Politidistrikt",
-        "districtId": 202,
-        "category": "Tyveri",
-        "municipality": "Nannestad",
-        "area": "",
-        "createdOn": "2026-12-27T17:27:07.6458128+00:00",
-        "updatedOn": "2026-12-27T19:34:35.8517352+00:00",
-        "lastMessageOn": "2026-12-27T17:27:07.6456138+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26r9mm-0",
-            "text": "Bil som sto med nøkkel i, har blitt stjålet fra Nannestad ungdomsskole ca kl 18. Bilen er en Volvo V60 2013 mod hybrid med reg nr KB47962. Grå farge.",
-            "createdOn": "2026-12-27T17:27:07.6456138+00:00",
-            "updatedOn": "2026-12-27T17:27:07.7221026+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26c5m0",
-        "district": "Troms Politidistrikt",
-        "districtId": 211,
-        "category": "Trafikk",
-        "municipality": "Tromsø",
-        "area": "Nordbotn",
-        "createdOn": "2026-12-27T17:18:34.7255334+00:00",
-        "updatedOn": "2026-12-27T21:12:31.6642892+00:00",
-        "lastMessageOn": "2026-12-27T17:18:34.7253333+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26c5m0-0",
-            "text": "Kl 1504: Politiet rykket ut etter mistanke om ruspåvirket kjøring. Fører og bil ble lokalisert og tatt med for prøvetaking. Han var synlig ruset. Sak opprettet og førerkort beslaglagt.",
-            "createdOn": "2026-12-27T17:18:34.7253333+00:00",
-            "updatedOn": "2026-12-27T17:18:34.7763932+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
     {
-      "title": "Putin innrømmer teknisk feil",
+      "title": "Eirin Maria Kvandal til topps i historisk hoppukerenn: – Ubeskrivelig",
+      "link": "https://www.vg.no/sport/i/53naEW/eirin-maria-kvandal-vant-historisk-hoppukerenn?utm_medium=rss",
+      "pubDate": "Mon, 28 Dec 2026 15:39:21 GMT"
+    },
+    {
+      "title": "Missil­hendelsen i Finland: Putin peker på teknisk feil",
       "link": "https://www.vg.no/nyheter/i/0v4a4o/putin-forklarer-missilet-med-teknisk-feil?utm_medium=rss",
       "pubDate": "Mon, 28 Dec 2026 15:15:11 GMT"
     },
@@ -3074,11 +3142,6 @@
       "title": "Boligblokk raste i Tyskland: Én død og flere skadede",
       "link": "https://www.vg.no/nyheter/i/2v377l/elleve-savnet-etter-at-boligblokk-raste-i-tyskland?utm_medium=rss",
       "pubDate": "Mon, 28 Dec 2026 06:46:08 GMT"
-    },
-    {
-      "title": "Fant kroppsdeler i mistenkelig pakke",
-      "link": "https://www.vg.no/nyheter/i/R1yeW2/fant-kroppsdeler-i-mistenkelig-pakke?utm_medium=rss",
-      "pubDate": "Mon, 28 Dec 2026 06:40:31 GMT"
     }
   ],
   "guardian": [
@@ -3108,9 +3171,19 @@
       "pubDate": "Sat, 26 Dec 2026 07:15:27 GMT"
     },
     {
+      "title": "Democratic ‘gang of eight’ members say they weren’t briefed before Cuba strikes",
+      "link": "https://www.theguardian.com/world/2026/dec/28/cuba-military-strike-us-congress-reaction",
+      "pubDate": "Mon, 28 Dec 2026 15:54:02 GMT"
+    },
+    {
       "title": "Cuban Americans in Miami hail Trump and celebrate US strikes on the island",
       "link": "https://www.theguardian.com/us-news/2026/dec/28/cuban-americans-miami-strike-reaction",
-      "pubDate": "Mon, 28 Dec 2026 15:13:59 GMT"
+      "pubDate": "Mon, 28 Dec 2026 15:49:51 GMT"
+    },
+    {
+      "title": "‘Finally the Americans came – and I slept through it’: limited attack baffles and angers Cubans",
+      "link": "https://www.theguardian.com/world/2026/dec/28/us-limited-attack-baffles-cubans",
+      "pubDate": "Mon, 28 Dec 2026 15:38:45 GMT"
     },
     {
       "title": "Trump claims Cuban drones posed a threat to the US. Not everyone is convinced",
@@ -3118,19 +3191,9 @@
       "pubDate": "Mon, 28 Dec 2026 15:06:29 GMT"
     },
     {
-      "title": "Democratic and Republican lawmakers condemn ‘unprovoked’ US airstrikes on Cuba",
-      "link": "https://www.theguardian.com/world/2026/dec/28/cuba-military-strike-us-congress-reaction",
-      "pubDate": "Mon, 28 Dec 2026 14:04:17 GMT"
-    },
-    {
       "title": "Cuba’s president accuses US of ‘unjustified’ attack as world leaders condemn strike",
       "link": "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike",
       "pubDate": "Mon, 28 Dec 2026 13:51:09 GMT"
-    },
-    {
-      "title": "Why has the US attacked Cuba, and what might happen next?",
-      "link": "https://www.theguardian.com/world/2026/dec/28/why-has-the-us-attacked-cuba-and-what-might-happen-next",
-      "pubDate": "Mon, 28 Dec 2026 12:15:53 GMT"
     },
     {
       "title": "Extreme snowfall kills at least nine in Kashmir region",
@@ -3158,14 +3221,14 @@
       "pubDate": "Wed, 23 Dec 2026 17:14:53 GMT"
     },
     {
+      "title": "Two arrested after man and teenage girl die in jetski incident at Melbourne beach",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/28/arrest-made-after-man-and-girl-die-in-jetski-collision-at-melbourne-beach-ntnfb",
+      "pubDate": "Mon, 28 Dec 2026 16:16:31 GMT"
+    },
+    {
       "title": "Pro-Cuba rallies planned across Australia after US strikes on Havana amid calls to end Aukus in retaliation",
       "link": "https://www.theguardian.com/australia-news/2026/dec/28/pro-cuba-rallies-planned-across-australia-after-us-strikes-on-havana-amid-calls-to-end-aukus-in-retaliation",
       "pubDate": "Mon, 28 Dec 2026 12:18:18 GMT"
-    },
-    {
-      "title": "Arrest made as man and girl die after being hit by jetski at Melbourne beach",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/28/arrest-made-after-man-and-girl-die-in-jetski-collision-at-melbourne-beach-ntnfb",
-      "pubDate": "Mon, 28 Dec 2026 12:07:33 GMT"
     },
     {
       "title": "Bakers bemoan impossible cake designs inspired by AI",
@@ -3186,15 +3249,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-28T15:33:13.787066+00:00"
+      "updated": "2026-12-28T16:27:10.322832+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-28T15:33:14.182312+00:00"
+      "updated": "2026-12-28T16:27:10.792528+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-28T15:33:14.371217+00:00"
+      "updated": "2026-12-28T16:27:10.822109+00:00"
     }
   }
 }
