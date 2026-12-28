@@ -2,6 +2,29 @@
   "police": {
     "messageThreads": [
       {
+        "id": "26rwcn",
+        "district": "Vest Politidistrikt",
+        "districtId": 207,
+        "category": "Redning",
+        "municipality": "Alver",
+        "area": "Frekhaug",
+        "createdOn": "2026-12-28T00:12:11.0158154+00:00",
+        "updatedOn": "2026-12-28T00:12:11.0158154+00:00",
+        "lastMessageOn": "2026-12-28T00:12:11.01562+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26rwcn-0",
+            "text": "Kl 0051 meldt om savnet eldre kvinne fra privat adresse på Frekhaug.\nSavnede beskrevet som liten av vekst, mørkt kort hår.\n\nVed observasjoner av personer som kan passe beskrivelsen ber vi om at politiet kontaktes på 02800/112.",
+            "createdOn": "2026-12-28T00:12:11.01562+00:00",
+            "updatedOn": "2026-12-28T00:12:11.1110898+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "26csd1",
         "district": "Oslo Politidistrikt",
         "districtId": 201,
@@ -3132,34 +3155,16 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "26fs9t",
-        "district": "Sør-Øst Politidistrikt",
-        "districtId": 204,
-        "category": "Ro og orden",
-        "municipality": "Ringerike",
-        "area": "Sentrumskvartalet",
-        "createdOn": "2026-12-27T02:48:54.0101586+00:00",
-        "updatedOn": "2026-12-27T02:49:57.0074131+00:00",
-        "lastMessageOn": "2026-12-27T02:48:54.0099475+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26fs9t-0",
-            "text": "kl 03:22 en mann i slutten av tenårene er bortvist fra sentrum etter å ha sparket i lyktestolper og yppet til bråk med to gjester på utested.",
-            "createdOn": "2026-12-27T02:48:54.0099475+00:00",
-            "updatedOn": "2026-12-27T02:48:54.0564078+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
+    {
+      "title": "Ektepar dømt for drap på utleier i Luleå",
+      "link": "https://www.vg.no/nyheter/i/nLwxqa/ektepar-doemt-etter-avsloerende-opptak?utm_medium=rss",
+      "pubDate": "Mon, 28 Dec 2026 00:03:49 GMT"
+    },
     {
       "title": "Advarer om glatt føre: – Aldri opplevd maken",
       "link": "https://www.vg.no/nyheter/i/1v74qG/vaervarsel-kan-bli-glatt-paa-oestlandet-mandag-kveld?utm_medium=rss",
@@ -3254,11 +3259,6 @@
       "title": "Sykehjem evakuert i Trondheim – mye røyk på stedet",
       "link": "https://www.vg.no/nyheter/i/kM3V49/brann-i-sykehjem-paa-tiller-i-trondheim?utm_medium=rss",
       "pubDate": "Sun, 27 Dec 2026 15:26:18 GMT"
-    },
-    {
-      "title": "Møter verdenseneren i åttedelsfinalen: – Jeg bryr meg ikke",
-      "link": "https://www.vg.no/sport/i/2v3zQv/cor-dekker-slo-kevin-doets-i-dart-vm?utm_medium=rss",
-      "pubDate": "Sun, 27 Dec 2026 15:23:37 GMT"
     }
   ],
   "guardian": [
@@ -3338,6 +3338,11 @@
       "pubDate": "Wed, 23 Dec 2026 10:30:22 GMT"
     },
     {
+      "title": "Queensland tropical low downgraded and now ‘unlikely’ to form first cyclone of season",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/28/queensland-tropical-low-downgraded-cyclone-unlikely-weather",
+      "pubDate": "Sun, 27 Dec 2026 23:39:54 GMT"
+    },
+    {
       "title": "There were dark clouds over Australia’s economy this year. Will the sun finally break through in 2027?",
       "link": "https://www.theguardian.com/business/2026/dec/28/dark-clouds-australian-economy-questions-2027-outlook",
       "pubDate": "Sun, 27 Dec 2026 14:00:56 GMT"
@@ -3356,25 +3361,20 @@
       "title": "Bunnings warns all online customers they may have been affected in cyber-attack",
       "link": "https://www.theguardian.com/australia-news/2026/dec/27/electrolux-online-payments-restored-on-australian-websites-after-malicious-script-discovered-in-cyber-attack",
       "pubDate": "Sun, 27 Dec 2026 04:26:39 GMT"
-    },
-    {
-      "title": "More wild weather on way for Australia’s south-east as Queensland braces for cyclone",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/26/more-wild-weather-on-way-for-australias-south-east-as-queensland-braces-for-cyclone",
-      "pubDate": "Sat, 26 Dec 2026 04:12:09 GMT"
     }
   ],
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-27T23:51:04.606051+00:00"
+      "updated": "2026-12-28T00:27:47.652324+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-27T23:51:04.913291+00:00"
+      "updated": "2026-12-28T00:27:48.209493+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-27T23:51:04.976198+00:00"
+      "updated": "2026-12-28T00:27:48.283369+00:00"
     }
   }
 }
