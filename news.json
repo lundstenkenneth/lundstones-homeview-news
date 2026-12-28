@@ -2,6 +2,29 @@
   "police": {
     "messageThreads": [
       {
+        "id": "26p875",
+        "district": "Møre og Romsdal Politidistrikt",
+        "districtId": 208,
+        "category": "Ro og orden",
+        "municipality": "Ålesund",
+        "area": "Sentrum",
+        "createdOn": "2026-12-28T02:59:43.2806758+00:00",
+        "updatedOn": "2026-12-28T02:59:43.2806758+00:00",
+        "lastMessageOn": "2026-12-28T02:59:43.2804495+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26p875-0",
+            "text": "En mann i 20-årene nektet, ca kl 01:45, å forlate et utested. Han ble bortvist av patruljen frem til kl 0800.",
+            "createdOn": "2026-12-28T02:59:43.2804495+00:00",
+            "updatedOn": "2026-12-28T02:59:43.3400068+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "26mp9f",
         "district": "Trøndelag Politidistrikt",
         "districtId": 209,
@@ -126,29 +149,6 @@
         ]
       },
       {
-        "id": "26csd1",
-        "district": "Oslo Politidistrikt",
-        "districtId": 201,
-        "category": "Trafikk",
-        "municipality": "Oslo",
-        "area": "Mortensrud",
-        "createdOn": "2026-12-27T23:48:57.7508143+00:00",
-        "updatedOn": "2026-12-27T23:48:57.7508143+00:00",
-        "lastMessageOn": "2026-12-27T23:48:57.7506179+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26csd1-0",
-            "text": "Vi er på Mortensrud etter at en buss har kjørt av veien. Kun sjåføren var i bussen, han fremstår fysisk uskadd.",
-            "createdOn": "2026-12-27T23:48:57.7506179+00:00",
-            "updatedOn": "2026-12-27T23:48:57.8033344+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
         "id": "26hzg7",
         "district": "Øst Politidistrikt",
         "districtId": 202,
@@ -211,6 +211,102 @@
             "text": "Meldt om en bil som delvis brenner. Mulig at det brenner i et dekk.",
             "createdOn": "2026-12-27T19:36:08.6449512+00:00",
             "updatedOn": "2026-12-27T19:36:08.6937017+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26bx8n",
+        "district": "Vest Politidistrikt",
+        "districtId": 207,
+        "category": "Voldshendelse",
+        "municipality": "Bergen",
+        "area": "Byparken",
+        "createdOn": "2026-12-28T02:45:11.9826336+00:00",
+        "updatedOn": "2026-12-28T02:55:42.2645312+00:00",
+        "lastMessageOn": "2026-12-28T02:55:37.881332+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26bx8n-0",
+            "text": "Kl 0340 meldt om slagsmål ved Bybanestoppet i Byparken.\nVi er på vei til stedet.",
+            "createdOn": "2026-12-28T02:45:11.982425+00:00",
+            "updatedOn": "2026-12-28T02:45:12.029701+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26bx8n-1",
+            "text": "Vi er fremme og i kontakt med involverte. \nIkke meldt om personskade.\nVi søker etter en gjerningsperson som har forlatt stedet.",
+            "createdOn": "2026-12-28T02:50:07.621304+00:00",
+            "updatedOn": "2026-12-28T02:50:07.621304+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26bx8n-2",
+            "text": "Fornærmede ønsker ikke selv å anmelde forholdet.\nVi avslutter søk etter gjerningsperson uten resultat.\nPolitiet oppretter ikke sak.",
+            "createdOn": "2026-12-28T02:55:37.881332+00:00",
+            "updatedOn": "2026-12-28T02:55:37.881332+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26t91x",
+        "district": "Møre og Romsdal Politidistrikt",
+        "districtId": 208,
+        "category": "Ro og orden",
+        "municipality": "Ålesund",
+        "area": "Sentrum",
+        "createdOn": "2026-12-28T02:42:59.4700573+00:00",
+        "updatedOn": "2026-12-28T02:47:40.7220649+00:00",
+        "lastMessageOn": "2026-12-28T02:42:59.4698577+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26t91x-0",
+            "text": "En mann i 20-årene ble ca. kl 0200 bortvist frem til kl 0800 grunnet en ordensforstyrrelse.",
+            "createdOn": "2026-12-28T02:42:59.4698577+00:00",
+            "updatedOn": "2026-12-28T02:42:59.5148524+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26csd1",
+        "district": "Oslo Politidistrikt",
+        "districtId": 201,
+        "category": "Trafikk",
+        "municipality": "Oslo",
+        "area": "Mortensrud",
+        "createdOn": "2026-12-27T23:48:57.7508143+00:00",
+        "updatedOn": "2026-12-28T02:36:49.8757693+00:00",
+        "lastMessageOn": "2026-12-28T02:36:38.7800325+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26csd1-0",
+            "text": "Vi er på Mortensrud etter at en buss har kjørt av veien. Kun sjåføren var i bussen, han fremstår fysisk uskadd.",
+            "createdOn": "2026-12-27T23:48:57.7506179+00:00",
+            "updatedOn": "2026-12-27T23:48:57.8033344+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26csd1-1",
+            "text": "Bussen er berget. Fører er kjørt legevakt for sjekk. Sak opprettes.",
+            "createdOn": "2026-12-28T02:36:38.7800325+00:00",
+            "updatedOn": "2026-12-28T02:36:38.7800325+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -3077,80 +3173,21 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "26dz6d",
-        "district": "Sør-Øst Politidistrikt",
-        "districtId": 204,
-        "category": "Ro og orden",
-        "municipality": "Drammen",
-        "area": "Bragernes Torg",
-        "createdOn": "2026-12-27T03:57:56.3338322+00:00",
-        "updatedOn": "2026-12-27T04:04:31.7036642+00:00",
-        "lastMessageOn": "2026-12-27T03:57:56.3336368+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26dz6d-0",
-            "text": "kl 04:00 melding om en mann i 60 årene som skal ha slått en ansatt på utested. Da patruljen ankom var mannen utagerende og truende og måtte tas kontroll på. \nDa mannen var på vei inn i arresten satte han seg opp og fremstod truende mot patruljen. \nMannen var beruset og anmeldes for trusler mot politiet.",
-            "createdOn": "2026-12-27T03:57:56.3336368+00:00",
-            "updatedOn": "2026-12-27T03:57:56.4347027+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "261t6t",
-        "district": "Oslo Politidistrikt",
-        "districtId": 201,
-        "category": "Trafikk",
-        "municipality": "Oslo",
-        "area": "Sentrum",
-        "createdOn": "2026-12-27T03:39:03.7527331+00:00",
-        "updatedOn": "2026-12-27T04:02:07.456106+00:00",
-        "lastMessageOn": "2026-12-27T03:39:03.7525461+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "261t6t-0",
-            "text": "En person kjøres legevakt etter å ha blitt påkjørt i Karl Johans gate. Bilen stakk fra stedet rett etter hendelsen. Vi har avhørt vitner og oppretter sak. Om bilfører kjenner på en dårlig samvittighet så er det bare å ringe oss på 02800.",
-            "createdOn": "2026-12-27T03:39:03.7525461+00:00",
-            "updatedOn": "2026-12-27T03:39:03.7964183+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26bm6m",
-        "district": "Trøndelag Politidistrikt",
-        "districtId": 209,
-        "category": "Ro og orden",
-        "municipality": "Steinkjer",
-        "area": "",
-        "createdOn": "2026-12-27T03:37:58.1136271+00:00",
-        "updatedOn": "2026-12-27T05:31:27.0008182+00:00",
-        "lastMessageOn": "2026-12-27T03:37:58.1134181+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26bm6m-0",
-            "text": "En mann i 20 årene blir bortvist etter å ha vært involvert i en uoverensstemmelse på et utested i Steinkjer.",
-            "createdOn": "2026-12-27T03:37:58.1134181+00:00",
-            "updatedOn": "2026-12-27T03:37:58.179472+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
+    {
+      "title": "Frykter hundedrama i Downing Street",
+      "link": "https://www.vg.no/nyheter/i/yz7wyE/frykter-hundedrama-i-downing-street?utm_medium=rss",
+      "pubDate": "Mon, 28 Dec 2026 03:05:27 GMT"
+    },
+    {
+      "title": "Eksplosjoner sør i Libanons hovedstad",
+      "link": "https://www.vg.no/nyheter/i/8PB07x/eksplosjoner-soer-i-libanons-hovedstad?utm_medium=rss",
+      "pubDate": "Mon, 28 Dec 2026 02:56:02 GMT"
+    },
     {
       "title": "U20-gutta sliter i ishockey-VM – tapte for Sveits på overtid",
       "link": "https://www.vg.no/sport/i/yz7wba/u20-gutta-sliter-i-ishockey-vm-tapte-for-sveits-paa-overtid?utm_medium=rss",
@@ -3240,16 +3277,6 @@
       "title": "Hilary Swank (52) har født sitt tredje barn",
       "link": "https://www.vg.no/rampelys/i/0v4de2/hilary-swank-har-blitt-mor-igjen-som-52-aaring?utm_medium=rss",
       "pubDate": "Sun, 27 Dec 2026 16:48:52 GMT"
-    },
-    {
-      "title": "Junior-VM i ishockey: Sveits-Norge",
-      "link": "https://tv.vg.no/video/421173/sveits-norge?utm_medium=rss",
-      "pubDate": "Sun, 27 Dec 2026 16:27:37 GMT"
-    },
-    {
-      "title": "Magnus Carlsen reddet remis i siste parti – deler ledelsen i hurtigsjakk-VM",
-      "link": "https://www.vg.no/sport/i/0v48EG/magnus-carlsen-reddet-remis-i-siste-parti-deler-ledelsen-i-hurtigsjakk-vm?utm_medium=rss",
-      "pubDate": "Sun, 27 Dec 2026 16:14:56 GMT"
     }
   ],
   "guardian": [
@@ -3357,15 +3384,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-28T02:36:33.577895+00:00"
+      "updated": "2026-12-28T03:31:26.012025+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-28T02:36:33.984229+00:00"
+      "updated": "2026-12-28T03:31:26.428961+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-28T02:36:34.132568+00:00"
+      "updated": "2026-12-28T03:31:26.505789+00:00"
     }
   }
 }
