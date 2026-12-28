@@ -2,52 +2,6 @@
   "police": {
     "messageThreads": [
       {
-        "id": "266q6g",
-        "district": "Øst Politidistrikt",
-        "districtId": 202,
-        "category": "Trafikk",
-        "municipality": "Ullensaker",
-        "area": "Gardermoen",
-        "createdOn": "2026-12-28T04:40:43.9348683+00:00",
-        "updatedOn": "2026-12-28T04:40:43.9348683+00:00",
-        "lastMessageOn": "2026-12-28T04:40:43.9346695+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "266q6g-0",
-            "text": "Politiet stanser kjøretøy der fører ikke innehar førerrett. Anmeldes for forholdet.",
-            "createdOn": "2026-12-28T04:40:43.9346695+00:00",
-            "updatedOn": "2026-12-28T04:40:43.980917+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26wm6v",
-        "district": "Agder Politidistrikt",
-        "districtId": 205,
-        "category": "Trafikk",
-        "municipality": "Evje og Hornnes",
-        "area": "Fv 42 Sveindalsvegen - Steinsland",
-        "createdOn": "2026-12-28T04:37:07.7918306+00:00",
-        "updatedOn": "2026-12-28T04:37:07.7918306+00:00",
-        "lastMessageOn": "2026-12-28T04:37:07.7916327+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26wm6v-0",
-            "text": "Sammen med AMB er vi på vei til stedet etter melding om et trafikkuhell. Enslig bil med tilhenger som har kjørt ut av veien. En person i bilen, ingen personskade. Bilen står delvis ute i veibanen. Det er glatt på stedet. VTS er varslet om dette. Vi har bestilt bilberger.",
-            "createdOn": "2026-12-28T04:37:07.7916327+00:00",
-            "updatedOn": "2026-12-28T04:37:07.8894863+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
         "id": "267l9v",
         "district": "Trøndelag Politidistrikt",
         "districtId": 209,
@@ -220,6 +174,84 @@
             "text": "Byggeier som meldte om innbrudd i et næringsbygg. Kom over en mann og dame i 30 årene som nettopp hadde brutt seg inn i lagerlokaler. Ble dyttet og gjerningspersoner kom seg unna. \nBeskrivelse; mann, lys i huden, briller og kort lysebrunt hår. Kvinne hadde kort lysebrunt hår. Lå igjen en blå GIANT tråsykkel. \nDe to stakk av på en el-sparkesykkel.",
             "createdOn": "2026-12-27T21:25:28.6883532+00:00",
             "updatedOn": "2026-12-27T21:25:28.7404505+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26wm6v",
+        "district": "Agder Politidistrikt",
+        "districtId": 205,
+        "category": "Trafikk",
+        "municipality": "Evje og Hornnes",
+        "area": "Fv 42 Sveindalsvegen - Steinsland",
+        "createdOn": "2026-12-28T04:37:07.7918306+00:00",
+        "updatedOn": "2026-12-28T04:49:36.6286944+00:00",
+        "lastMessageOn": "2026-12-28T04:49:31.1583477+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26wm6v-0",
+            "text": "Sammen med AMB er vi på vei til stedet etter melding om et trafikkuhell. Enslig bil med tilhenger som har kjørt ut av veien. En person i bilen, ingen personskade. Bilen står delvis ute i veibanen. Det er glatt på stedet. VTS er varslet om dette. Vi har bestilt bilberger.",
+            "createdOn": "2026-12-28T04:37:07.7916327+00:00",
+            "updatedOn": "2026-12-28T04:37:07.8894863+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26wm6v-1",
+            "text": "Ambulanse og strøbil er ankommet stedet. De ivaretar trafikkdirigering og det er ikke behov for politiet. Bilberger har kjørt fra Evje og er på stedet om kort tid.",
+            "createdOn": "2026-12-28T04:49:31.1583477+00:00",
+            "updatedOn": "2026-12-28T04:49:31.1583477+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26lv61",
+        "district": "Øst Politidistrikt",
+        "districtId": 202,
+        "category": "Trafikk",
+        "municipality": "Halden",
+        "area": "Sentrum",
+        "createdOn": "2026-12-28T04:46:01.3095064+00:00",
+        "updatedOn": "2026-12-28T04:47:16.3143582+00:00",
+        "lastMessageOn": "2026-12-28T04:46:01.309297+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26lv61-0",
+            "text": "Politipatrulje stanser kjøretøy der fører fremstår påvirket at rusmidler. Kjøres lokal legevakt for blodprøve.",
+            "createdOn": "2026-12-28T04:46:01.309297+00:00",
+            "updatedOn": "2026-12-28T04:46:01.3555157+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "266q6g",
+        "district": "Øst Politidistrikt",
+        "districtId": 202,
+        "category": "Trafikk",
+        "municipality": "Ullensaker",
+        "area": "Gardermoen",
+        "createdOn": "2026-12-28T04:40:43.9348683+00:00",
+        "updatedOn": "2026-12-28T04:41:43.5583896+00:00",
+        "lastMessageOn": "2026-12-28T04:40:43.9346695+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "266q6g-0",
+            "text": "Politiet stanser kjøretøy der fører ikke innehar førerrett. Anmeldes for forholdet.",
+            "createdOn": "2026-12-28T04:40:43.9346695+00:00",
+            "updatedOn": "2026-12-28T04:40:43.980917+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -3114,61 +3146,26 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "26ql9l",
-        "district": "Oslo Politidistrikt",
-        "districtId": 201,
-        "category": "Trafikk",
-        "municipality": "Oslo",
-        "area": "Aker",
-        "createdOn": "2026-12-27T02:40:49.1798597+00:00",
-        "updatedOn": "2026-12-27T04:22:05.4719047+00:00",
-        "lastMessageOn": "2026-12-27T04:21:50.1504016+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26ql9l-0",
-            "text": "Vi er på RV4 inngående på høyde med Aker sykehus. Der har personbil gått i midtrabatten. Vi søker etter personer som har forlatt åstedet. Kort tid før trafikkuhellet så unndro den samme bilen seg forsøk på kontroll.",
-            "createdOn": "2026-12-27T02:40:49.179479+00:00",
-            "updatedOn": "2026-12-27T02:40:49.2239145+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26ql9l-1",
-            "text": "Vi har søkt i området og fått kontroll på flere personer vi knytter til bilen. Ingen fremstår alvorlig skadet. Det mistenktes kjøring i ruspåvirket tilstand.",
-            "createdOn": "2026-12-27T03:06:08.7989049+00:00",
-            "updatedOn": "2026-12-27T03:06:08.7989049+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26ql9l-2",
-            "text": "Veien er ryddet og åpnet for trafikk.",
-            "createdOn": "2026-12-27T03:21:19.4063752+00:00",
-            "updatedOn": "2026-12-27T03:21:19.4063752+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26ql9l-3",
-            "text": "To mistenkte ble fremstilt lege for blodprøve da vi mistenker kjøring i påvirket tilstand. Etterforskningsopplysninger tilsier at bilen har hatt stor fart og det er flaks at ikke andre eller de mistenke ble skadet. Saker opprettes.",
-            "createdOn": "2026-12-27T04:21:50.1504016+00:00",
-            "updatedOn": "2026-12-27T04:21:50.1504016+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
+    {
+      "title": "Seks til sykehus etter masseskyting ved sikh-tempel i USA",
+      "link": "https://www.vg.no/nyheter/i/ezPr4Q/seks-til-sykehus-etter-masseskyting-ved-sikh-tempel-i-usa?utm_medium=rss",
+      "pubDate": "Mon, 28 Dec 2026 05:28:00 GMT"
+    },
+    {
+      "title": "Mandag 28. desember: Dette har skjedd i natt",
+      "link": "https://www.vg.no/nyheter/i/qOR4M1/dagens-nyheter?utm_medium=rss",
+      "pubDate": "Mon, 28 Dec 2026 05:17:31 GMT"
+    },
+    {
+      "title": "Ny norsk behandling: – Jeg har blitt helt kreftfri",
+      "link": "https://www.vg.no/nyheter/i/R1ym35/norsk-kreftforskning-kan-endre-behandlingen-av-foeflekkreft?utm_medium=rss",
+      "pubDate": "Mon, 28 Dec 2026 04:41:22 GMT"
+    },
     {
       "title": "Kvinner fant skjulte sporingsbrikker etter byturer",
       "link": "https://www.vg.no/nyheter/i/9BEwWM/kvinner-fant-skjulte-sporingsbrikker-etter-byturer?utm_medium=rss",
@@ -3253,24 +3250,14 @@
       "title": "Studentfavoritt ligger an til å vinne i Serbia: – Det kan bli veldig stygt",
       "link": "https://www.vg.no/nyheter/i/dJmE4w/radomir-saicic-ser-ut-til-aa-vinne-presidentvalget-i-serbia?utm_medium=rss",
       "pubDate": "Sun, 27 Dec 2026 20:51:16 GMT"
-    },
-    {
-      "title": "Økende uro i Kongressen for angrep på Cuba",
-      "link": "https://www.vg.no/nyheter/i/kM3gMB/oekende-uro-i-kongressen-for-angrep-paa-cuba?utm_medium=rss",
-      "pubDate": "Sun, 27 Dec 2026 20:18:07 GMT"
-    },
-    {
-      "title": "Sudan beskylder Etiopia for aggresjon",
-      "link": "https://www.vg.no/nyheter/i/aGWnO5/sudan-beskylder-etiopia-for-aggresjon?utm_medium=rss",
-      "pubDate": "Sun, 27 Dec 2026 19:58:23 GMT"
-    },
-    {
-      "title": "To russiske fly fløy inn i norsk luftrom",
-      "link": "https://www.vg.no/nyheter/i/mM12Bp/forsvaret-bekrefter-to-russiske-krenkelser-kampflyutrykninger-mer-enn-doblet?utm_medium=rss",
-      "pubDate": "Sun, 27 Dec 2026 19:13:45 GMT"
     }
   ],
   "guardian": [
+    {
+      "title": "‘Controlled chaos’: the South African spinners looking to take motorsport to new heights",
+      "link": "https://www.theguardian.com/world/2026/dec/28/south-africa-spinning-motorsport",
+      "pubDate": "Mon, 28 Dec 2026 05:00:10 GMT"
+    },
     {
       "title": "At least 21 die in Cameroon stadium crush before show by French rapper Tiakola",
       "link": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon",
@@ -3290,11 +3277,6 @@
       "title": "Trump administration blocked from deporting Somali immigrants admitted as refugees",
       "link": "https://www.theguardian.com/us-news/2026/dec/23/judge-blocks-somali-refugee-deportations-trump",
       "pubDate": "Wed, 23 Dec 2026 20:55:41 GMT"
-    },
-    {
-      "title": "A 3.7bn-year-old continental core in Botswana is rewriting plate tectonics",
-      "link": "https://www.theguardian.com/science/2026/dec/23/a-37bn-year-old-continental-core-in-botswana-is-rewriting-plate-tectonics",
-      "pubDate": "Wed, 23 Dec 2026 06:00:25 GMT"
     },
     {
       "title": "‘We have a chance to free Cuba,’ Trump says amid warnings from US lawmakers",
@@ -3347,24 +3329,24 @@
       "pubDate": "Wed, 23 Dec 2026 10:30:22 GMT"
     },
     {
+      "title": "Extreme heat and catastrophic fire danger forecast in parts of Australia with Melbourne to hit 40C",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/28/extreme-heat-catastrophic-fire-danger-weather-forecast-australia",
+      "pubDate": "Mon, 28 Dec 2026 05:15:07 GMT"
+    },
+    {
+      "title": "Cyclone threat passes as heavy rain lashes far north Queensland",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/28/queensland-tropical-low-downgraded-cyclone-unlikely-weather",
+      "pubDate": "Mon, 28 Dec 2026 05:03:56 GMT"
+    },
+    {
       "title": "ABC Victorian election night coverage didn’t breach standards, but not covering Greens leader a ‘shortcoming’",
       "link": "https://www.theguardian.com/media/2026/dec/28/abc-ombudsman-findings-victorian-election-coverage",
       "pubDate": "Mon, 28 Dec 2026 03:20:17 GMT"
     },
     {
-      "title": "Extreme heat and catastrophic fire danger forecast in parts of Australia with Melbourne to hit 40C",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/28/extreme-heat-catastrophic-fire-danger-weather-forecast-australia",
-      "pubDate": "Mon, 28 Dec 2026 02:00:06 GMT"
-    },
-    {
       "title": "VietJet puts Qantas and Virgin on notice as it seeks to ‘shake up’ domestic flights in Australia",
       "link": "https://www.theguardian.com/business/2026/dec/28/vietjet-australia-qantas-virgin-on-notice-domestic-flights",
       "pubDate": "Mon, 28 Dec 2026 01:18:43 GMT"
-    },
-    {
-      "title": "Queensland tropical low downgraded and now ‘unlikely’ to form first cyclone of season",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/28/queensland-tropical-low-downgraded-cyclone-unlikely-weather",
-      "pubDate": "Sun, 27 Dec 2026 23:39:54 GMT"
     },
     {
       "title": "There were dark clouds over Australia’s economy this year. Will the sun finally break through in 2027?",
@@ -3375,15 +3357,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-28T04:41:34.298074+00:00"
+      "updated": "2026-12-28T05:44:50.464365+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-28T04:41:34.831163+00:00"
+      "updated": "2026-12-28T05:44:51.068236+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-28T04:41:34.974991+00:00"
+      "updated": "2026-12-28T05:44:51.156145+00:00"
     }
   }
 }
