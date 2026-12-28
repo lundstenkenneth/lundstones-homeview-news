@@ -2,22 +2,31 @@
   "police": {
     "messageThreads": [
       {
-        "id": "264ksp",
-        "district": "Innlandet Politidistrikt",
-        "districtId": 203,
+        "id": "26hnr8",
+        "district": "Sør-Vest Politidistrikt",
+        "districtId": 206,
         "category": "Trafikk",
-        "municipality": "Åsnes",
-        "area": "Rv2 Baltebøl",
-        "createdOn": "2026-12-28T13:37:41.8759775+00:00",
-        "updatedOn": "2026-12-28T13:37:41.8759775+00:00",
-        "lastMessageOn": "2026-12-28T13:37:41.8757835+00:00",
+        "municipality": "Sirdal",
+        "area": "Fv450 Hunnevatn",
+        "createdOn": "2026-12-28T13:48:36.2315269+00:00",
+        "updatedOn": "2026-12-28T14:18:44.6325613+00:00",
+        "lastMessageOn": "2026-12-28T14:18:44.6325613+00:00",
         "isActive": true,
         "messages": [
           {
-            "id": "264ksp-0",
-            "text": "Kl.14:03 - meldt om ei trafikkulykke der en personbil og en campingbil er involvert. Alle involverte er ute av bilene. Nødetatene er på stedet. Må påregnes noe redusert fremkommelighet forbi ulykkesstedet.",
-            "createdOn": "2026-12-28T13:37:41.8757835+00:00",
-            "updatedOn": "2026-12-28T13:37:41.9200114+00:00",
+            "id": "26hnr8-0",
+            "text": "Nødetatene rykker ut til trafikkulykke på FV450 ved Hunnebu. To biler involvert. Trafikken er stengt i begge retninger.",
+            "createdOn": "2026-12-28T13:48:36.2313078+00:00",
+            "updatedOn": "2026-12-28T13:48:36.2796889+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26hnr8-1",
+            "text": "Totalt seks personer er involvert i ulykken. Melding kom først som et automatisk nødanrop (E-call).\nManuell dirigering på stedet.",
+            "createdOn": "2026-12-28T14:18:44.6325613+00:00",
+            "updatedOn": "2026-12-28T14:18:44.6325613+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -25,45 +34,31 @@
         ]
       },
       {
-        "id": "26sgs1",
+        "id": "26wsrw",
         "district": "Troms Politidistrikt",
         "districtId": 211,
         "category": "Trafikk",
         "municipality": "Tromsø",
-        "area": "Tromsøysundtunellen",
-        "createdOn": "2026-12-28T13:32:11.0657599+00:00",
-        "updatedOn": "2026-12-28T13:32:11.0657599+00:00",
-        "lastMessageOn": "2026-12-28T13:32:11.0655545+00:00",
+        "area": "Tomasjord",
+        "createdOn": "2026-12-28T14:08:53.5396571+00:00",
+        "updatedOn": "2026-12-28T14:13:45.308471+00:00",
+        "lastMessageOn": "2026-12-28T14:13:45.308471+00:00",
         "isActive": true,
         "messages": [
           {
-            "id": "26sgs1-0",
-            "text": "En bil har tekniske problemer i T2 fra Tomasjord til Tromsøya. Bilen har kjørt svært sakte gjennom tunellen og har nå fått stans i det ene kjørefeltet. Vi er på vei til stedet.",
-            "createdOn": "2026-12-28T13:32:11.0655545+00:00",
-            "updatedOn": "2026-12-28T13:32:11.1608054+00:00",
+            "id": "26wsrw-0",
+            "text": "2 biler har kollidert i rundkjøringen ved innkjøring til Tromsøysundtunellen. Nødetatene er på vei til stedet.",
+            "createdOn": "2026-12-28T14:08:53.5394362+00:00",
+            "updatedOn": "2026-12-28T14:08:53.6645514+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26fcsg",
-        "district": "Møre og Romsdal Politidistrikt",
-        "districtId": 208,
-        "category": "Trafikk",
-        "municipality": "Surnadal",
-        "area": "",
-        "createdOn": "2026-12-28T13:22:46.8589387+00:00",
-        "updatedOn": "2026-12-28T13:22:46.8589387+00:00",
-        "lastMessageOn": "2026-12-28T13:22:46.8587408+00:00",
-        "isActive": true,
-        "messages": [
+          },
           {
-            "id": "26fcsg-0",
-            "text": "Nødetatene rykker ut til Lykkjeeidet etter melding om trafikkuhell.  Skal være en bil med fører som har havnet i grøften og ligger på taket.  Fører skal være ute av bilen.  Oppdateres.",
-            "createdOn": "2026-12-28T13:22:46.8587408+00:00",
-            "updatedOn": "2026-12-28T13:22:46.9263659+00:00",
+            "id": "26wsrw-1",
+            "text": "2 biler og 4 personer involvert. Trafikale problemer på stedet.",
+            "createdOn": "2026-12-28T14:13:45.308471+00:00",
+            "updatedOn": "2026-12-28T14:13:45.308471+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -112,38 +107,6 @@
         ]
       },
       {
-        "id": "26b1tp",
-        "district": "Sør-Øst Politidistrikt",
-        "districtId": 204,
-        "category": "Trafikk",
-        "municipality": "Hole",
-        "area": "Steinsåsen",
-        "createdOn": "2026-12-28T12:54:49.9319805+00:00",
-        "updatedOn": "2026-12-28T13:11:56.3878243+00:00",
-        "lastMessageOn": "2026-12-28T13:11:56.3878243+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26b1tp-0",
-            "text": "Nødetatene rykker ut etter melding om trafikkulykke. Tre biler involvert og skal ha skjedd i lav hastighet. Uvisst hvor mange personer som er involvert.",
-            "createdOn": "2026-12-28T12:54:49.9317699+00:00",
-            "updatedOn": "2026-12-28T12:54:50.0318978+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26b1tp-1",
-            "text": "9 personer involvert. Alle fremstår som fysisk uskadd. Trafikken flyter fint forbi på skadestedet. Årsaken til hendelsen er en påkjørsel bakfra.",
-            "createdOn": "2026-12-28T13:11:56.3878243+00:00",
-            "updatedOn": "2026-12-28T13:11:56.3878243+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
         "id": "26nqzw",
         "district": "Trøndelag Politidistrikt",
         "districtId": 209,
@@ -185,22 +148,177 @@
         ]
       },
       {
-        "id": "26q4t8",
+        "id": "26fcsg",
+        "district": "Møre og Romsdal Politidistrikt",
+        "districtId": 208,
+        "category": "Trafikk",
+        "municipality": "Surnadal",
+        "area": "",
+        "createdOn": "2026-12-28T13:22:46.8589387+00:00",
+        "updatedOn": "2026-12-28T14:32:04.7919597+00:00",
+        "lastMessageOn": "2026-12-28T14:32:03.2655349+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26fcsg-0",
+            "text": "Nødetatene rykker ut til Lykkjeeidet etter melding om trafikkuhell.  Skal være en bil med fører som har havnet i grøften og ligger på taket.  Fører skal være ute av bilen.  Oppdateres.",
+            "createdOn": "2026-12-28T13:22:46.8587408+00:00",
+            "updatedOn": "2026-12-28T13:22:46.9263659+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26fcsg-1",
+            "text": "Nødetatene fremme på stedet.  Bilen ligger utenfor veibanen. Ingen trafikale problemer på stedet.  Fører blir fulgt opp videre av helse. Fremstår ikke til å være alvorlig trafikkulykke.",
+            "createdOn": "2026-12-28T13:55:09.3312531+00:00",
+            "updatedOn": "2026-12-28T13:55:09.3312531+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26fcsg-2",
+            "text": "Berger er på vei for å hente bilen. Politiet avslutter på stedet og oppretter sak.",
+            "createdOn": "2026-12-28T14:32:03.2655349+00:00",
+            "updatedOn": "2026-12-28T14:32:03.2655349+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26b1tp",
+        "district": "Sør-Øst Politidistrikt",
+        "districtId": 204,
+        "category": "Trafikk",
+        "municipality": "Hole",
+        "area": "Steinsåsen",
+        "createdOn": "2026-12-28T12:54:49.9319805+00:00",
+        "updatedOn": "2026-12-28T14:28:58.7493899+00:00",
+        "lastMessageOn": "2026-12-28T14:28:27.7655167+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26b1tp-0",
+            "text": "Nødetatene rykker ut etter melding om trafikkulykke. Tre biler involvert og skal ha skjedd i lav hastighet. Uvisst hvor mange personer som er involvert.",
+            "createdOn": "2026-12-28T12:54:49.9317699+00:00",
+            "updatedOn": "2026-12-28T12:54:50.0318978+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26b1tp-1",
+            "text": "9 personer involvert. Alle fremstår som fysisk uskadd. Trafikken flyter fint forbi på skadestedet. Årsaken til hendelsen er en påkjørsel bakfra.",
+            "createdOn": "2026-12-28T13:11:56.3878243+00:00",
+            "updatedOn": "2026-12-28T13:11:56.3878243+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26b1tp-2",
+            "text": "kl 15:09 - Veien er åpen for normal ferdsel. Bilene er berget. Det fremstår som mindre materielle skader, men en av de involverte er kjørt sykehus for sjekk. Politiet oppretter sak på forholdet og nødetater har avsluttet på stedet.",
+            "createdOn": "2026-12-28T14:28:27.7655167+00:00",
+            "updatedOn": "2026-12-28T14:28:27.7655167+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "266wrg",
+        "district": "Vest Politidistrikt",
+        "districtId": 207,
+        "category": "Trafikk",
+        "municipality": "Lærdal",
+        "area": "E16  Lærdalsvegen    Øvre Ljøsne   Lærdal",
+        "createdOn": "2026-12-28T14:18:23.3298233+00:00",
+        "updatedOn": "2026-12-28T14:18:50.295333+00:00",
+        "lastMessageOn": "2026-12-28T14:18:23.3296273+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "266wrg-0",
+            "text": "KL. 1420-1515: Patruljen gjennomført promillekontroll.  46 kontrollerte bilførere. 1 gebyr for manglende førerkort. Ingen utslag på promille.",
+            "createdOn": "2026-12-28T14:18:23.3296273+00:00",
+            "updatedOn": "2026-12-28T14:18:23.3791321+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26sgs1",
+        "district": "Troms Politidistrikt",
+        "districtId": 211,
+        "category": "Trafikk",
+        "municipality": "Tromsø",
+        "area": "Tromsøysundtunellen",
+        "createdOn": "2026-12-28T13:32:11.0657599+00:00",
+        "updatedOn": "2026-12-28T14:06:25.8274441+00:00",
+        "lastMessageOn": "2026-12-28T14:06:23.1490407+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26sgs1-0",
+            "text": "En bil har tekniske problemer i T2 fra Tomasjord til Tromsøya. Bilen har kjørt svært sakte gjennom tunellen og har nå fått stans i det ene kjørefeltet. Vi er på vei til stedet.",
+            "createdOn": "2026-12-28T13:32:11.0655545+00:00",
+            "updatedOn": "2026-12-28T13:32:11.1608054+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26sgs1-1",
+            "text": "Bilberger er på stedet. T2 er stengt mens berging pågår.",
+            "createdOn": "2026-12-28T13:55:48.841301+00:00",
+            "updatedOn": "2026-12-28T13:55:48.841301+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26sgs1-2",
+            "text": "Bilberger har berget bilen. Tunellen er åpen.",
+            "createdOn": "2026-12-28T14:06:23.1490407+00:00",
+            "updatedOn": "2026-12-28T14:06:23.1490407+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "264ksp",
         "district": "Innlandet Politidistrikt",
         "districtId": 203,
         "category": "Trafikk",
-        "municipality": "Øyer",
-        "area": "E6 Hafjell",
-        "createdOn": "2026-12-28T12:58:30.9111156+00:00",
-        "updatedOn": "2026-12-28T12:58:30.9111156+00:00",
-        "lastMessageOn": "2026-12-28T12:58:30.9109146+00:00",
-        "isActive": true,
+        "municipality": "Åsnes",
+        "area": "Rv2 Baltebøl",
+        "createdOn": "2026-12-28T13:37:41.8759775+00:00",
+        "updatedOn": "2026-12-28T14:26:16.3941756+00:00",
+        "lastMessageOn": "2026-12-28T13:56:22.0747353+00:00",
+        "isActive": false,
         "messages": [
           {
-            "id": "26q4t8-0",
-            "text": "Kl.13:43 - Meldt om et trafikkuhell på E6 ved Hafjell. Enslig bil som har kjørt av vegen. Skal ikke være snakk om personskader, men kan bli noe redusert fremkommelighet. Politiet er på vei til stedet.",
-            "createdOn": "2026-12-28T12:58:30.9109146+00:00",
-            "updatedOn": "2026-12-28T12:58:30.9609854+00:00",
+            "id": "264ksp-0",
+            "text": "Kl.14:03 - meldt om ei trafikkulykke der en personbil og en campingbil er involvert. Alle involverte er ute av bilene. Nødetatene er på stedet. Må påregnes noe redusert fremkommelighet forbi ulykkesstedet.",
+            "createdOn": "2026-12-28T13:37:41.8757835+00:00",
+            "updatedOn": "2026-12-28T13:37:41.9200114+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "264ksp-3",
+            "text": "Veien er ryddet, og trafikken går som normalt.",
+            "createdOn": "2026-12-28T13:56:22.0747353+00:00",
+            "updatedOn": "2026-12-28T13:56:22.0747353+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -215,15 +333,24 @@
         "municipality": "Aurskog-Høland",
         "area": "",
         "createdOn": "2026-12-28T12:41:26.4251982+00:00",
-        "updatedOn": "2026-12-28T12:41:26.4251982+00:00",
-        "lastMessageOn": "2026-12-28T12:41:26.424986+00:00",
-        "isActive": true,
+        "updatedOn": "2026-12-28T13:50:10.152589+00:00",
+        "lastMessageOn": "2026-12-28T13:48:14.3062923+00:00",
+        "isActive": false,
         "messages": [
           {
             "id": "267rvw-0",
             "text": "Nødetatene har rykket ut etter melding om en bil som har kjørt i grøfta på Bjørkelangen. Vi fikk flere meldinger om at bilen vinglet rett i forkant av utforkjøringen.",
             "createdOn": "2026-12-28T12:41:26.424986+00:00",
             "updatedOn": "2026-12-28T12:41:26.4752394+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "267rvw-3",
+            "text": "Fører mistenkes for kjøring i påvirket tilstand og vi sikrer blodprøver av han.",
+            "createdOn": "2026-12-28T13:48:14.3062923+00:00",
+            "updatedOn": "2026-12-28T13:48:14.3062923+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -338,6 +465,29 @@
             "text": "Totalt 5 personer og tre personbiler har vært involvert i ulykken. 1 person er fysisk uskadd, 4 personer er fraktet til sykehus med ukjent skadegrad. En person mistenkes for promillekjøring. Bevissikring utført og førerkort beslaglagt. Politiet har tatt avhør og gjort undersøkelser på stedet. Veien er åpen.",
             "createdOn": "2026-12-28T13:02:26.8963914+00:00",
             "updatedOn": "2026-12-28T13:02:26.8963914+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26q4t8",
+        "district": "Innlandet Politidistrikt",
+        "districtId": 203,
+        "category": "Trafikk",
+        "municipality": "Øyer",
+        "area": "E6 Hafjell",
+        "createdOn": "2026-12-28T12:58:30.9111156+00:00",
+        "updatedOn": "2026-12-28T14:28:01.5474838+00:00",
+        "lastMessageOn": "2026-12-28T12:58:30.9109146+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26q4t8-0",
+            "text": "Kl.13:43 - Meldt om et trafikkuhell på E6 ved Hafjell. Enslig bil som har kjørt av vegen. Skal ikke være snakk om personskader, men kan bli noe redusert fremkommelighet. Politiet er på vei til stedet.",
+            "createdOn": "2026-12-28T12:58:30.9109146+00:00",
+            "updatedOn": "2026-12-28T12:58:30.9609854+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -2888,129 +3038,6 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "26s5q0",
-        "district": "Sør-Øst Politidistrikt",
-        "districtId": 204,
-        "category": "Ulykke",
-        "municipality": "Lier",
-        "area": "Vestsideveien",
-        "createdOn": "2026-12-27T14:53:07.1911887+00:00",
-        "updatedOn": "2026-12-27T15:51:19.8113505+00:00",
-        "lastMessageOn": "2026-12-27T15:51:15.9528169+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26s5q0-0",
-            "text": "15:40 Nødetatene er på vei etter melding om ulykke med slåmaskin. Pasienten er delvis bevisst og det er uavklart skadegrad.",
-            "createdOn": "2026-12-27T14:53:07.1909909+00:00",
-            "updatedOn": "2026-12-27T14:53:07.2373016+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26s5q0-2",
-            "text": "Pasienten er en mann i 20-åra. Han er kjørt til sykehus for videre behandling. Politiet har undersøkt ulykkesstedet og følger opp saken.",
-            "createdOn": "2026-12-27T15:51:15.9528169+00:00",
-            "updatedOn": "2026-12-27T15:51:15.9528169+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26ns0l",
-        "district": "Innlandet Politidistrikt",
-        "districtId": 203,
-        "category": "Trafikk",
-        "municipality": "Lesja",
-        "area": "Lesjaverk",
-        "createdOn": "2026-12-27T14:29:33.1240297+00:00",
-        "updatedOn": "2026-12-27T16:09:39.9350808+00:00",
-        "lastMessageOn": "2026-12-27T15:44:14.9543247+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26ns0l-0",
-            "text": "Kl 1457, E 136, trafikkuhell, 3 personbiler og 10 personer involvert, 1 person formentlig lettere skadet, vegen er midlertidig stengt. Glatt veg på stedet.",
-            "createdOn": "2026-12-27T14:29:33.1238364+00:00",
-            "updatedOn": "2026-12-27T14:29:33.2108885+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26ns0l-1",
-            "text": "Bilberger er på stedet og har startet arbeidet med åpning av vegen.",
-            "createdOn": "2026-12-27T15:44:14.9543247+00:00",
-            "updatedOn": "2026-12-27T15:44:14.9543247+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26ns0l-2",
-            "text": "Politiet oppretter sak på forholdet.",
-            "createdOn": "2026-12-27T16:09:40.9184367+00:00",
-            "updatedOn": "2026-12-27T16:09:40.9184367+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26vgpv",
-        "district": "Trøndelag Politidistrikt",
-        "districtId": 209,
-        "category": "Brann",
-        "municipality": "Trondheim",
-        "area": "Tiller/ Østre Rosten",
-        "createdOn": "2026-12-27T15:15:03.9949619+00:00",
-        "updatedOn": "2026-12-28T01:32:40.2118857+00:00",
-        "lastMessageOn": "2026-12-27T15:33:13.6857312+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26vgpv-0",
-            "text": "Nødetater rykker ut til automatisk brannalarm fra institusjon, en del røykutvikling. Folk på stedet driver med evakuering.",
-            "createdOn": "2026-12-27T15:15:03.9947553+00:00",
-            "updatedOn": "2026-12-27T15:15:04.0931941+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26vgpv-2",
-            "text": "Brannvesenet melder om røykutvikling fra andre etasje, det er noe røyk. Pr nå ukjent årsak.",
-            "createdOn": "2026-12-27T15:23:41.6270376+00:00",
-            "updatedOn": "2026-12-27T15:23:41.6270376+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26vgpv-3",
-            "text": "Totalt seks beboere er evakuert, i tillegg til 2 ansatte. De blir tilsett av helse. Røykutvikling fra kjøkkenet i 2.etasje.",
-            "createdOn": "2026-12-27T15:30:24.7180101+00:00",
-            "updatedOn": "2026-12-27T15:30:24.7180101+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26vgpv-4",
-            "text": "Brannvesenet har nå funnet brannårsak, et askebeger som er tømt i søppelbøtte som har antent plastikk.",
-            "createdOn": "2026-12-27T15:33:13.6857312+00:00",
-            "updatedOn": "2026-12-27T15:33:13.6857312+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
@@ -3062,7 +3089,7 @@
       "pubDate": "Mon, 28 Dec 2026 08:51:42 GMT"
     },
     {
-      "title": "Kvitfjell ligger an til å få ekstra verdenscuprenn",
+      "title": "Kvitfjell får ekstra verdenscuprenn",
       "link": "https://www.vg.no/sport/i/6PkGjz/alpint-norge-kan-faa-flere-verdenscuprenn-i-kvitfjell?utm_medium=rss",
       "pubDate": "Mon, 28 Dec 2026 08:41:28 GMT"
     },
@@ -3144,6 +3171,16 @@
       "pubDate": "Sat, 26 Dec 2026 07:15:27 GMT"
     },
     {
+      "title": "Democratic and Republican lawmakers condemn ‘unprovoked’ US airstrikes on Cuba",
+      "link": "https://www.theguardian.com/world/2026/dec/28/cuba-military-strike-us-congress-reaction",
+      "pubDate": "Mon, 28 Dec 2026 14:04:17 GMT"
+    },
+    {
+      "title": "Cuba’s president accuses US of ‘unjustified’ attack as world leaders condemn strike",
+      "link": "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike",
+      "pubDate": "Mon, 28 Dec 2026 13:51:09 GMT"
+    },
+    {
       "title": "Why has the US attacked Cuba, and what might happen next?",
       "link": "https://www.theguardian.com/world/2026/dec/28/why-has-the-us-attacked-cuba-and-what-might-happen-next",
       "pubDate": "Mon, 28 Dec 2026 12:15:53 GMT"
@@ -3157,16 +3194,6 @@
       "title": "US launches ‘precision strike’ against Cuba, Trump says",
       "link": "https://www.theguardian.com/world/2026/dec/28/cuba-attack-trump-administration",
       "pubDate": "Mon, 28 Dec 2026 10:49:45 GMT"
-    },
-    {
-      "title": "Choking fires, deadly heat and devastating floods: 2026 in extreme weather",
-      "link": "https://www.theguardian.com/world/2026/nov/14/fires-heat-floods-extreme-weather-2026",
-      "pubDate": "Mon, 28 Dec 2026 09:56:40 GMT"
-    },
-    {
-      "title": "‘We have a chance to free Cuba,’ Trump says amid warnings from US lawmakers",
-      "link": "https://www.theguardian.com/world/2026/dec/27/caribbean-countries-mediate-talks-cuba-us",
-      "pubDate": "Sun, 27 Dec 2026 21:47:29 GMT"
     },
     {
       "title": "Extreme snowfall kills at least nine in Kashmir region",
@@ -3222,15 +3249,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-28T13:43:03.823455+00:00"
+      "updated": "2026-12-28T14:37:41.708115+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-28T13:43:04.581292+00:00"
+      "updated": "2026-12-28T14:37:42.220318+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-28T13:43:04.671388+00:00"
+      "updated": "2026-12-28T14:37:42.348602+00:00"
     }
   }
 }
