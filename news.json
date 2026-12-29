@@ -9,8 +9,8 @@
         "municipality": "Sandefjord",
         "area": "Borgeskogen",
         "createdOn": "2026-12-29T17:20:55.0008637+00:00",
-        "updatedOn": "2026-12-29T17:20:55.0008637+00:00",
-        "lastMessageOn": "2026-12-29T17:20:55.0006748+00:00",
+        "updatedOn": "2026-12-29T18:10:49.1258792+00:00",
+        "lastMessageOn": "2026-12-29T18:10:49.1258792+00:00",
         "isActive": true,
         "messages": [
           {
@@ -18,6 +18,15 @@
             "text": "kl 18:06 - Dalenveien, FV3130 - Nødetater er på vei til stedet etter melding om trafikkulykke mellom to biler. Det er noe redusert fremkommelighet, samt glatt på stedet. To personer er involvert, begge er ute av bilene.",
             "createdOn": "2026-12-29T17:20:55.0006748+00:00",
             "updatedOn": "2026-12-29T17:20:55.0988853+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26p4jz-1",
+            "text": "kl 18:24 - Nødetater er på stedet. Det fremstår som kun materielle skader. Bilberger er på vei til stedet.",
+            "createdOn": "2026-12-29T18:10:49.1258792+00:00",
+            "updatedOn": "2026-12-29T18:10:49.1258792+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -32,8 +41,8 @@
         "municipality": "Sortland",
         "area": "Kvalsaukan",
         "createdOn": "2026-12-29T17:20:39.4643639+00:00",
-        "updatedOn": "2026-12-29T17:20:39.4643639+00:00",
-        "lastMessageOn": "2026-12-29T17:20:39.4641699+00:00",
+        "updatedOn": "2026-12-29T18:07:39.422791+00:00",
+        "lastMessageOn": "2026-12-29T18:07:39.422791+00:00",
         "isActive": true,
         "messages": [
           {
@@ -41,6 +50,143 @@
             "text": "Melding om trafikkulykke. To biler involvert. Et kjørefelt er åpent. Nødetater på vei til stedet.",
             "createdOn": "2026-12-29T17:20:39.4641699+00:00",
             "updatedOn": "2026-12-29T17:20:39.5398921+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "2691jb-1",
+            "text": "Politiet og ambulanse er på stedet. To biler, med totalt tre personer involvert. Førere og passasjer blir sjekket av ambulanse på stedet. Trafikken kan passere.",
+            "createdOn": "2026-12-29T17:35:15.9340487+00:00",
+            "updatedOn": "2026-12-29T17:35:15.9340487+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "2691jb-3",
+            "text": "En person er fraktet til LV for sjekk. Bilberger er på stedet og begge felt er åpne for trafikk. Entreprenør er på vei til stedet, da flere har meldt om glatte kjøreforhold.",
+            "createdOn": "2026-12-29T18:07:39.422791+00:00",
+            "updatedOn": "2026-12-29T18:07:39.422791+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26dch3",
+        "district": "Vest Politidistrikt",
+        "districtId": 207,
+        "category": "Trafikk",
+        "municipality": "Voss",
+        "area": "E16 Vossestrandvegen    Vinje",
+        "createdOn": "2026-12-29T17:30:02.348216+00:00",
+        "updatedOn": "2026-12-29T17:59:13.7308936+00:00",
+        "lastMessageOn": "2026-12-29T17:59:13.7308936+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26dch3-0",
+            "text": "Kl. 1821: To biler kollidert. Airbagger utløst. Opplyst å være front-mot-front. En av dem el-bil. Fartsgrense 60 km/t. Ukjent antall i bilene. Alle ute. Ikke opplyst personskader pr nå. Samtlige nødetater på veg frem.",
+            "createdOn": "2026-12-29T17:30:02.3480064+00:00",
+            "updatedOn": "2026-12-29T17:30:02.3964642+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26dch3-1",
+            "text": "To biler, tre involverte personer. Berging blir bestilt til begge bilene.",
+            "createdOn": "2026-12-29T17:38:34.7450693+00:00",
+            "updatedOn": "2026-12-29T17:38:34.7450693+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26dch3-2",
+            "text": "Passasjer i den ene bilen blir tatt med til legevakt i ambulanse. Våken og bevisst Ikke opplyst personskader. Patruljen i dialog med begge førere på stedet.",
+            "createdOn": "2026-12-29T17:59:13.7308936+00:00",
+            "updatedOn": "2026-12-29T17:59:13.7308936+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26rghq",
+        "district": "Øst Politidistrikt",
+        "districtId": 202,
+        "category": "Brann",
+        "municipality": "Ås",
+        "area": "",
+        "createdOn": "2026-12-29T17:37:32.8893446+00:00",
+        "updatedOn": "2026-12-29T17:56:08.5715266+00:00",
+        "lastMessageOn": "2026-12-29T17:56:08.5715266+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26rghq-0",
+            "text": "Nødetatene rykker ut til en enebolig i Ås grunnet meldinger om åpne flammer i bygget. Uvisst om det er personer inne i huset.",
+            "createdOn": "2026-12-29T17:37:32.8891488+00:00",
+            "updatedOn": "2026-12-29T17:37:32.9372938+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26rghq-4",
+            "text": "Brannen er slukket, ingen personer kom til skade under hendelsen.",
+            "createdOn": "2026-12-29T17:56:08.5715266+00:00",
+            "updatedOn": "2026-12-29T17:56:08.5715266+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26vsgj",
+        "district": "Sør-Øst Politidistrikt",
+        "districtId": 204,
+        "category": "Innbrudd",
+        "municipality": "Hol",
+        "area": "Hardangervidda",
+        "createdOn": "2026-12-29T17:53:52.0712241+00:00",
+        "updatedOn": "2026-12-29T17:53:52.0712241+00:00",
+        "lastMessageOn": "2026-12-29T17:53:52.0710293+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26vsgj-0",
+            "text": "kl 18:49 - RV7 i nærheten av Fagerheim Fjellstove - Nødetater er på vei til stedet etter melding om trafikkulykke. En enslig bil med fire personer skal ha kjørt av veien og ligge på siden.",
+            "createdOn": "2026-12-29T17:53:52.0710293+00:00",
+            "updatedOn": "2026-12-29T17:53:52.1175742+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "263khb",
+        "district": "Vest Politidistrikt",
+        "districtId": 207,
+        "category": "Trafikk",
+        "municipality": "Bergen",
+        "area": "Indre Arna    Bergen Nord",
+        "createdOn": "2026-12-29T17:50:40.5245871+00:00",
+        "updatedOn": "2026-12-29T17:50:40.5245871+00:00",
+        "lastMessageOn": "2026-12-29T17:50:40.5243845+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "263khb-0",
+            "text": "Kl. 1845:  Trafikkulykke. Rundkjøring v/Arnanipatunnelen. Tre biler involvert. Samtlige oppegående. Ikke opplyst personskader på de involverte. Ukjent antall involverte. Samtlige nødetater på veg frem.  Nevnte tunnel er nå stengt.",
+            "createdOn": "2026-12-29T17:50:40.5243845+00:00",
+            "updatedOn": "2026-12-29T17:50:40.6206041+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -98,61 +244,6 @@
         ]
       },
       {
-        "id": "264flq",
-        "district": "Sør-Øst Politidistrikt",
-        "districtId": 204,
-        "category": "Andre hendelser",
-        "municipality": "Tinn",
-        "area": "Rjukan",
-        "createdOn": "2026-12-29T16:48:32.7720326+00:00",
-        "updatedOn": "2026-12-29T17:17:14.5326661+00:00",
-        "lastMessageOn": "2026-12-29T17:17:14.5326661+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "264flq-0",
-            "text": "kl 17:40 - Politiet har mottatt en avstandsmelding fra publikum om at det er observert to personer med hodelykt oppe i fjellsiden på oversiden av Hydroparken. De to personene skal bevege seg litt frem og tilbake på et relativt begrenset sted på nedsiden av \"Såemslian\". Det er ingen som har bedt om hjelp fra nødetater, og ikke uvanlig at det klatres i området også når det er mørkt. Det er normalt god telefondekning på stedet. Politiet er på vei til stedet for å vurdere observasjonen. Dersom involverte personer/ andre som evt har kjenskap til denne aktiviteten leser dette er det ønskelig at de tar kontakt med politiet for å avklare om det er behov for hjelp på tlf 112. Det understrekes at det er ikke meldt om noen som er skadet eller har bedt om assistanse pr nå.",
-            "createdOn": "2026-12-29T16:48:32.7717626+00:00",
-            "updatedOn": "2026-12-29T16:48:32.8185321+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "264flq-1",
-            "text": "kl. 18:14 - Politiet har kommet i kontakt med aktuelle klatrerere pr telefon. De bekrefter at alt er i orden og at de ikke har behov for bistand. Politiet avslutter på stedet.",
-            "createdOn": "2026-12-29T17:17:14.5326661+00:00",
-            "updatedOn": "2026-12-29T17:17:14.5326661+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26zkq0",
-        "district": "Vest Politidistrikt",
-        "districtId": 207,
-        "category": "Trafikk",
-        "municipality": "Sunnfjord",
-        "area": "Rv. 609   Dalsfjordvegen    Rivedal",
-        "createdOn": "2026-12-29T17:09:45.8483501+00:00",
-        "updatedOn": "2026-12-29T17:09:45.8483501+00:00",
-        "lastMessageOn": "2026-12-29T17:09:45.8392427+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26zkq0-0",
-            "text": "Kl. 1753:  Bil som har kollidert i fjellvegg. Skader på den venstre side. Ingen personer i bilen. Airbag ikke utløst. Politiet på veg frem, og forsøker samtidig å få kontakt med bileier. Øvrig trafikk kan passere.",
-            "createdOn": "2026-12-29T17:09:45.8392427+00:00",
-            "updatedOn": "2026-12-29T17:09:45.9439654+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
         "id": "26lvk3",
         "district": "Trøndelag Politidistrikt",
         "districtId": 209,
@@ -169,70 +260,6 @@
             "text": "En meget beruset mann ligger på en benk ute v/Trondheim Torg.\nMann i 50 åra, blir kjørt hjem av politiet.",
             "createdOn": "2026-12-29T17:07:15.8558022+00:00",
             "updatedOn": "2026-12-29T17:07:15.9027551+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "267rkj",
-        "district": "Vest Politidistrikt",
-        "districtId": 207,
-        "category": "Trafikk",
-        "municipality": "Alver",
-        "area": "E39 Osterfjordveien    Ostereidet",
-        "createdOn": "2026-12-29T17:06:05.7545248+00:00",
-        "updatedOn": "2026-12-29T17:06:05.7545248+00:00",
-        "lastMessageOn": "2026-12-29T17:06:05.7542142+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "267rkj-0",
-            "text": "Kl. 1723: bil i autovern. Kun fører i bilen. Våken og bevisst. Ikke opplyst personskader. Ambulanse tar med seg bilfører, kvinne i 20-årene, til legevakt. Politiet på stedet. Airbag ikke utløst.",
-            "createdOn": "2026-12-29T17:06:05.7542142+00:00",
-            "updatedOn": "2026-12-29T17:06:05.7992051+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26wmlz",
-        "district": "Vest Politidistrikt",
-        "districtId": 207,
-        "category": "Trafikk",
-        "municipality": "Alver",
-        "area": "fv. 565  Radøyvegen    Austmarka",
-        "createdOn": "2026-12-29T16:53:13.3779616+00:00",
-        "updatedOn": "2026-12-29T16:58:53.9408194+00:00",
-        "lastMessageOn": "2026-12-29T16:58:53.9408194+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26wmlz-0",
-            "text": "Kl. 1739: Bil kjørt ut av vegen. Singelulykke. 2-3 personer i bilen. En opplyst å ha smerter i en hofte og en fot. . Større materielle skader. Airbag ikke utløst. Manuell dirigering. Samtlige nødetater på veg.",
-            "createdOn": "2026-12-29T16:53:13.3777575+00:00",
-            "updatedOn": "2026-12-29T16:53:13.5000404+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26wmlz-1",
-            "text": "Opplyst å være glatt veg i område.",
-            "createdOn": "2026-12-29T16:54:27.901062+00:00",
-            "updatedOn": "2026-12-29T16:54:27.901062+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26wmlz-2",
-            "text": "3 personer blir tilsett av helse på stedet. Skal også være et annet uhell like ved. Singelulykke dette, også.",
-            "createdOn": "2026-12-29T16:58:53.9408194+00:00",
-            "updatedOn": "2026-12-29T16:58:53.9408194+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -353,6 +380,198 @@
             "createdOn": "2026-12-29T09:13:47.2300812+00:00",
             "updatedOn": "2026-12-29T09:13:47.2300812+00:00",
             "hasImage": true,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "2607jj",
+        "district": "Sør-Øst Politidistrikt",
+        "districtId": 204,
+        "category": "Brann",
+        "municipality": "Porsgrunn",
+        "area": "Heistad",
+        "createdOn": "2026-12-29T17:24:54.3478272+00:00",
+        "updatedOn": "2026-12-29T18:15:23.2007226+00:00",
+        "lastMessageOn": "2026-12-29T18:14:55.0333868+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "2607jj-0",
+            "text": "kl 18:13 - Brannvesen og politi har rykket ut til en bolig etter at det er utløst en automatisk brannalarm fra stedet. Brannvesenet er fremme og undersøker nærmere. Det er ingen brann.",
+            "createdOn": "2026-12-29T17:24:54.3476385+00:00",
+            "updatedOn": "2026-12-29T17:24:54.39605+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "2607jj-1",
+            "text": "kl 19:00 - Nødetater har vært på stedet. På stedet var den en konmfyr sto på, uten at det var personer til stedet i boligen. Politiet oppretter sak. Nødetater avslutter på stedet.",
+            "createdOn": "2026-12-29T18:14:55.0333868+00:00",
+            "updatedOn": "2026-12-29T18:14:55.0333868+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26gnhz",
+        "district": "Møre og Romsdal Politidistrikt",
+        "districtId": 208,
+        "category": "Voldshendelse",
+        "municipality": "Molde",
+        "area": "Sentrum",
+        "createdOn": "2026-12-29T17:51:42.2694234+00:00",
+        "updatedOn": "2026-12-29T17:52:28.7921469+00:00",
+        "lastMessageOn": "2026-12-29T17:51:42.2692073+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26gnhz-0",
+            "text": "Politipatrulje har vært i kontakt med to menn i 20-årene, etter at den ene hevdet seg utsatt for vold av den andre. Volden skal ha vært i form av slag med knyttneve mot hode. Fornærmede, mistenkte, samt to vitner er avhørt, og politiet oppretter sak på forholdet.",
+            "createdOn": "2026-12-29T17:51:42.2692073+00:00",
+            "updatedOn": "2026-12-29T17:51:42.3200008+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26zkq0",
+        "district": "Vest Politidistrikt",
+        "districtId": 207,
+        "category": "Trafikk",
+        "municipality": "Sunnfjord",
+        "area": "Rv. 609   Dalsfjordvegen    Rivedal",
+        "createdOn": "2026-12-29T17:09:45.8483501+00:00",
+        "updatedOn": "2026-12-29T17:47:23.0832843+00:00",
+        "lastMessageOn": "2026-12-29T17:47:20.3827572+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26zkq0-0",
+            "text": "Kl. 1753:  Bil som har kollidert i fjellvegg. Skader på den venstre side. Ingen personer i bilen. Airbag ikke utløst. Politiet på veg frem, og forsøker samtidig å få kontakt med bileier. Øvrig trafikk kan passere.",
+            "createdOn": "2026-12-29T17:09:45.8392427+00:00",
+            "updatedOn": "2026-12-29T17:09:45.9439654+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26zkq0-1",
+            "text": "Politiet har kontakt med bilfører pr tlf. Uskadet. Berging er rekvirert.",
+            "createdOn": "2026-12-29T17:26:45.7193039+00:00",
+            "updatedOn": "2026-12-29T17:26:45.7193039+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26zkq0-2",
+            "text": "Politiet avbryter. Ingen personskade. Ingen sak opprettes.",
+            "createdOn": "2026-12-29T17:47:20.3827572+00:00",
+            "updatedOn": "2026-12-29T17:47:20.3827572+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "264flq",
+        "district": "Sør-Øst Politidistrikt",
+        "districtId": 204,
+        "category": "Andre hendelser",
+        "municipality": "Tinn",
+        "area": "Rjukan",
+        "createdOn": "2026-12-29T16:48:32.7720326+00:00",
+        "updatedOn": "2026-12-29T17:31:33.0059981+00:00",
+        "lastMessageOn": "2026-12-29T17:17:14.5326661+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "264flq-0",
+            "text": "kl 17:40 - Politiet har mottatt en avstandsmelding fra publikum om at det er observert to personer med hodelykt oppe i fjellsiden på oversiden av Hydroparken. De to personene skal bevege seg litt frem og tilbake på et relativt begrenset sted på nedsiden av \"Såemslian\". Det er ingen som har bedt om hjelp fra nødetater, og ikke uvanlig at det klatres i området også når det er mørkt. Det er normalt god telefondekning på stedet. Politiet er på vei til stedet for å vurdere observasjonen. Dersom involverte personer/ andre som evt har kjenskap til denne aktiviteten leser dette er det ønskelig at de tar kontakt med politiet for å avklare om det er behov for hjelp på tlf 112. Det understrekes at det er ikke meldt om noen som er skadet eller har bedt om assistanse pr nå.",
+            "createdOn": "2026-12-29T16:48:32.7717626+00:00",
+            "updatedOn": "2026-12-29T16:48:32.8185321+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "264flq-1",
+            "text": "kl. 18:14 - Politiet har kommet i kontakt med aktuelle klatrerere pr telefon. De bekrefter at alt er i orden og at de ikke har behov for bistand. Politiet avslutter på stedet.",
+            "createdOn": "2026-12-29T17:17:14.5326661+00:00",
+            "updatedOn": "2026-12-29T17:17:14.5326661+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "267rkj",
+        "district": "Vest Politidistrikt",
+        "districtId": 207,
+        "category": "Trafikk",
+        "municipality": "Alver",
+        "area": "E39 Osterfjordveien    Ostereidet",
+        "createdOn": "2026-12-29T17:06:05.7545248+00:00",
+        "updatedOn": "2026-12-29T17:25:44.0976723+00:00",
+        "lastMessageOn": "2026-12-29T17:06:05.7542142+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "267rkj-0",
+            "text": "Kl. 1723: bil i autovern. Kun fører i bilen. Våken og bevisst. Ikke opplyst personskader. Ambulanse tar med seg bilfører, kvinne i 20-årene, til legevakt. Politiet på stedet. Airbag ikke utløst.",
+            "createdOn": "2026-12-29T17:06:05.7542142+00:00",
+            "updatedOn": "2026-12-29T17:06:05.7992051+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26wmlz",
+        "district": "Vest Politidistrikt",
+        "districtId": 207,
+        "category": "Trafikk",
+        "municipality": "Alver",
+        "area": "fv. 565  Radøyvegen    Austmarka",
+        "createdOn": "2026-12-29T16:53:13.3779616+00:00",
+        "updatedOn": "2026-12-29T17:25:40.5563395+00:00",
+        "lastMessageOn": "2026-12-29T16:58:53.9408194+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26wmlz-0",
+            "text": "Kl. 1739: Bil kjørt ut av vegen. Singelulykke. 2-3 personer i bilen. En opplyst å ha smerter i en hofte og en fot. . Større materielle skader. Airbag ikke utløst. Manuell dirigering. Samtlige nødetater på veg.",
+            "createdOn": "2026-12-29T16:53:13.3777575+00:00",
+            "updatedOn": "2026-12-29T16:53:13.5000404+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26wmlz-1",
+            "text": "Opplyst å være glatt veg i område.",
+            "createdOn": "2026-12-29T16:54:27.901062+00:00",
+            "updatedOn": "2026-12-29T16:54:27.901062+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26wmlz-2",
+            "text": "3 personer blir tilsett av helse på stedet. Skal også være et annet uhell like ved. Singelulykke dette, også.",
+            "createdOn": "2026-12-29T16:58:53.9408194+00:00",
+            "updatedOn": "2026-12-29T16:58:53.9408194+00:00",
+            "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
           }
@@ -2954,252 +3173,25 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "26wbjw",
-        "district": "Nordland Politidistrikt",
-        "districtId": 210,
-        "category": "Trafikk",
-        "municipality": "Evenes",
-        "area": "Bogen",
-        "createdOn": "2026-12-28T19:22:22.2160688+00:00",
-        "updatedOn": "2026-12-29T07:06:40.3197699+00:00",
-        "lastMessageOn": "2026-12-28T20:29:35.2461259+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26wbjw-0",
-            "text": "Nødetatene rykker ut til Bogen etter melding om en trailer som har kjørt ut av veien.\nOppdateres.",
-            "createdOn": "2026-12-28T19:22:22.2158618+00:00",
-            "updatedOn": "2026-12-28T19:22:22.3035575+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26wbjw-2",
-            "text": "Melder på stedet sier at trekkvogna ligger i grøfta og hengeren står på veien.\nSkal bare være fører som sitter inne i førerhytta. Forsøker å sparke seg ut av frontruta.",
-            "createdOn": "2026-12-28T19:30:31.1516138+00:00",
-            "updatedOn": "2026-12-28T19:30:31.1516138+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26wbjw-3",
-            "text": "Det er mulig for trafikken å passere.",
-            "createdOn": "2026-12-28T19:31:39.4480607+00:00",
-            "updatedOn": "2026-12-28T19:31:39.4480607+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26wbjw-4",
-            "text": "Fører skal ha kommet seg ut av førerhytta og det er ikke meldt om alvorlige personskader.",
-            "createdOn": "2026-12-28T19:32:15.0013884+00:00",
-            "updatedOn": "2026-12-28T19:32:15.0013884+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26wbjw-5",
-            "text": "Fører klager på smerte i nakke og rygg.",
-            "createdOn": "2026-12-28T19:44:14.312919+00:00",
-            "updatedOn": "2026-12-28T19:44:14.312919+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26wbjw-6",
-            "text": "Trafikken står i begge retninger. Patruljen vil åpne et og et kjørefelt når veibanen er ryddet.",
-            "createdOn": "2026-12-28T20:13:09.6234154+00:00",
-            "updatedOn": "2026-12-28T20:13:09.6234154+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26wbjw-7",
-            "text": "Fører av traileren tas med til legevakt for videre sjekk.\nDet er ingen mistanke om ruspåvirket kjøring.",
-            "createdOn": "2026-12-28T20:28:35.4766386+00:00",
-            "updatedOn": "2026-12-28T20:28:35.4766386+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26wbjw-8",
-            "text": "Ett kjørefelt er åpent og trafikken dirigeres på stedet.",
-            "createdOn": "2026-12-28T20:29:35.2461259+00:00",
-            "updatedOn": "2026-12-28T20:29:35.2461259+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26c1g2",
-        "district": "Sør-Øst Politidistrikt",
-        "districtId": 204,
-        "category": "Ro og orden",
-        "municipality": "Drammen",
-        "area": "Bragernes",
-        "createdOn": "2026-12-28T20:14:42.6097767+00:00",
-        "updatedOn": "2026-12-28T20:40:43.2539667+00:00",
-        "lastMessageOn": "2026-12-28T20:26:26.6924496+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26c1g2-0",
-            "text": "kl 21:06 - Politiet fikk melding om amper stemning mellom tre unge gutter utendørs bak en dagligvarebutikk. Politiet er på stedet og undersøker nærmere.",
-            "createdOn": "2026-12-28T20:14:42.609587+00:00",
-            "updatedOn": "2026-12-28T20:14:42.7080852+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26c1g2-1",
-            "text": "kl 21:24 - Politiet er i kontakt med en mann i 20 årene. Øvrige involverte hadde forlatt stedet før politiets ankomst. Mannen på stedet var kranglete og innbringes arrest.",
-            "createdOn": "2026-12-28T20:26:26.6924496+00:00",
-            "updatedOn": "2026-12-28T20:26:26.6924496+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "269rg8",
-        "district": "Agder Politidistrikt",
-        "districtId": 205,
-        "category": "Brann",
-        "municipality": "Grimstad",
-        "area": "Myråsen",
-        "createdOn": "2026-12-28T19:46:52.8478882+00:00",
-        "updatedOn": "2026-12-28T20:25:46.8517136+00:00",
-        "lastMessageOn": "2026-12-28T20:25:05.3752056+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "269rg8-0",
-            "text": "Brann og politi rykker ut til melding om brann i en større søppeldunk i nærheten av en barnehage. Dunken skal være dratt vekk fra bygget og det fremstår ikke som det er noe spredningsfare.",
-            "createdOn": "2026-12-28T19:46:52.8476807+00:00",
-            "updatedOn": "2026-12-28T19:46:52.8951603+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "269rg8-2",
-            "text": "Brannen er slukket. Politiet mistenker at brannen har startet som følge av fyrverkeri. Politiet har søkt i området etter personer, intet funn. Opprettes sak på forholdet.",
-            "createdOn": "2026-12-28T20:25:05.3752056+00:00",
-            "updatedOn": "2026-12-28T20:25:05.3752056+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26nwgw",
-        "district": "Øst Politidistrikt",
-        "districtId": 202,
-        "category": "Ro og orden",
-        "municipality": "Indre Østfold",
-        "area": "Mysen",
-        "createdOn": "2026-12-28T20:00:02.5767889+00:00",
-        "updatedOn": "2026-12-28T20:00:08.5629709+00:00",
-        "lastMessageOn": "2026-12-28T20:00:02.5765732+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26nwgw-0",
-            "text": "kl. 2011 flere meldere varslet politiet om det ble kastet fyrverkeri fra en bil i Mysen sentrum. Politiet stanset etter kort tid en bilen som stemte med vitners observasjoner. Det var 3 gutter i slutten av tenårene i bilen. De vil bli anmeldt for uvettig omgang med fyrverkeri, og de har samtykket til destruksjon av fyrverkeriet som ble funnet i bilen.",
-            "createdOn": "2026-12-28T20:00:02.5765732+00:00",
-            "updatedOn": "2026-12-28T20:00:02.6813629+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "261vkw",
-        "district": "Nordland Politidistrikt",
-        "districtId": 210,
-        "category": "Trafikk",
-        "municipality": "Sørfold",
-        "area": "",
-        "createdOn": "2026-12-28T18:03:10.177202+00:00",
-        "updatedOn": "2026-12-28T19:59:03.0373958+00:00",
-        "lastMessageOn": "2026-12-28T19:58:59.0305051+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "261vkw-0",
-            "text": "Politiet har rykket ut til en trafikkulykke sør for Løkthaugentunellen.\nFører ringte selv inn til politiets operasjonssentral og fortalte at han hadde krasjet i fjellveggen pga glatt kjørebane.\nFører hevdet seg uskadd, men at bilen hadde store materielle skader i fronten.\nPolitiet er på stedet sammen med ambulanse.\nAmbulansen har sjekket til fører.\nIngen mistanke om ruspåvirket kjøring.",
-            "createdOn": "2026-12-28T18:03:10.1770038+00:00",
-            "updatedOn": "2026-12-28T18:03:10.2211157+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "261vkw-1",
-            "text": "Bilen er nå berget.\nPolitiet oppretter sak og tar beslag i førers førerkort.",
-            "createdOn": "2026-12-28T19:58:59.0305051+00:00",
-            "updatedOn": "2026-12-28T19:58:59.0305051+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26h7j8",
-        "district": "Nordland Politidistrikt",
-        "districtId": 210,
-        "category": "Voldshendelse",
-        "municipality": "Bodø",
-        "area": "City Nord",
-        "createdOn": "2026-12-28T19:20:47.6385593+00:00",
-        "updatedOn": "2026-12-28T19:47:57.1138401+00:00",
-        "lastMessageOn": "2026-12-28T19:47:54.4108808+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26h7j8-0",
-            "text": "Politiet har rykket ut til city nord etter melding om slåssing mellom to personer.\nPolitiet er på stedet og har kontroll på to personer.\nOppdateres.",
-            "createdOn": "2026-12-28T19:20:47.6383456+00:00",
-            "updatedOn": "2026-12-28T19:20:47.6876321+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26h7j8-1",
-            "text": "Den ene personen som var involvert i hendelsen stakk fra stedet. Politiet var i kontakt med den andre parten som ikke var skadet. Han skal ikke ha blitt slått eller sparket i følge han selv. \nPolitiet kjenner ID til alle de tre involverte og vil følge dette opp videre.\nAvslutter på stedet.",
-            "createdOn": "2026-12-28T19:47:54.4108808+00:00",
-            "updatedOn": "2026-12-28T19:47:54.4108808+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
     {
+      "title": "Lindvik til topps i Oberstdorf: – Helt sykt",
+      "link": "https://www.vg.no/sport/i/WmqVJd/marius-lindvik-vant-aapningsrennet-i-hoppuka?utm_medium=rss",
+      "pubDate": "Tue, 29 Dec 2026 17:47:01 GMT"
+    },
+    {
       "title": "Kollegaene hyller sensasjonen: – Han er en av oss",
       "link": "https://www.vg.no/sport/i/PvybKR/cor-dekker-i-dart-vm-kjoelelageret-i-vestby-heier-paa-verdensstjernen?utm_medium=rss",
       "pubDate": "Tue, 29 Dec 2026 17:14:36 GMT"
+    },
+    {
+      "title": "Carlsen mistet seieren mot erkerivalen: – Det er for dårlig",
+      "link": "https://www.vg.no/sport/i/KLpV2e/magnus-carlsen-avsluttet-med-remis-mot-erkerivalen-i-lynsjakk-vm?utm_medium=rss",
+      "pubDate": "Tue, 29 Dec 2026 17:13:44 GMT"
     },
     {
       "title": "KI-sjefer må møte i kongressen: – Sterke regler",
@@ -3285,16 +3277,6 @@
       "title": "NRK: Én siktet etter at ettåring døde i Rogaland",
       "link": "https://www.vg.no/nyheter/i/Xo6XBm/nrk-en-siktet-etter-at-ettaaring-doede-i-rogaland?utm_medium=rss",
       "pubDate": "Tue, 29 Dec 2026 09:56:29 GMT"
-    },
-    {
-      "title": "Millioner av griser kan ikke snu seg – EU vil endre reglene",
-      "link": "https://www.vg.no/nyheter/i/wd8zrd/eu-vil-fjerne-fikseringsbaasene-for-purker?utm_medium=rss",
-      "pubDate": "Tue, 29 Dec 2026 09:46:31 GMT"
-    },
-    {
-      "title": "Kamma-profil forlater klubben",
-      "link": "https://www.vg.no/sport/i/1v7lde/kamma-profil-snorre-strand-nilsen-forlater-klubben?utm_medium=rss",
-      "pubDate": "Tue, 29 Dec 2026 09:02:45 GMT"
     }
   ],
   "guardian": [
@@ -3324,6 +3306,11 @@
       "pubDate": "Sat, 26 Dec 2026 07:15:27 GMT"
     },
     {
+      "title": "Dozens of Polymarket accounts placed bets on US strike on Cuba hours before military action – report",
+      "link": "https://www.theguardian.com/world/2026/dec/29/polymarket-bets-us-attack-cuba",
+      "pubDate": "Tue, 29 Dec 2026 17:22:00 GMT"
+    },
+    {
       "title": "Burnham stops short of saying US breached international law with strikes on Cuba",
       "link": "https://www.theguardian.com/politics/2026/dec/29/uk-us-cuba-strike-ed-miliband",
       "pubDate": "Tue, 29 Dec 2026 14:57:07 GMT"
@@ -3342,11 +3329,6 @@
       "title": "Experts and officials question what’s next after Trump’s strikes on Cuba",
       "link": "https://www.theguardian.com/world/2026/dec/29/whats-next-trump-airstrikes-cuba",
       "pubDate": "Tue, 29 Dec 2026 13:00:54 GMT"
-    },
-    {
-      "title": "First Thing: Cuba says ‘nobody here surrenders’ as Trump threatens further attacks",
-      "link": "https://www.theguardian.com/us-news/2026/dec/29/first-thing-cuba-says-nobody-here-surrenders-as-trump-threatens-further-attacks",
-      "pubDate": "Tue, 29 Dec 2026 11:09:31 GMT"
     },
     {
       "title": "Extreme snowfall kills at least nine in Kashmir region",
@@ -3402,15 +3384,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-29T17:24:43.247309+00:00"
+      "updated": "2026-12-29T18:17:42.598949+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-29T17:24:43.662707+00:00"
+      "updated": "2026-12-29T18:17:43.395838+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-29T17:24:43.709570+00:00"
+      "updated": "2026-12-29T18:17:43.445430+00:00"
     }
   }
 }
