@@ -2,40 +2,54 @@
   "police": {
     "messageThreads": [
       {
-        "id": "26mchn",
-        "district": "Innlandet Politidistrikt",
-        "districtId": 203,
-        "category": "Brann",
-        "municipality": "Østre Toten",
-        "area": "Skreia",
-        "createdOn": "2026-12-28T21:47:24.9004555+00:00",
-        "updatedOn": "2026-12-28T22:53:40.6026567+00:00",
-        "lastMessageOn": "2026-12-28T22:53:40.6026567+00:00",
+        "id": "26q9b8",
+        "district": "Oslo Politidistrikt",
+        "districtId": 201,
+        "category": "Trafikk",
+        "municipality": "Asker",
+        "area": "Bondibråten",
+        "createdOn": "2026-12-29T00:04:26.1917419+00:00",
+        "updatedOn": "2026-12-29T00:04:26.1917419+00:00",
+        "lastMessageOn": "2026-12-29T00:04:26.1915424+00:00",
         "isActive": true,
         "messages": [
           {
-            "id": "26mchn-0",
-            "text": "22.41\n\nBrann og politi er på veg til Skreia etter å ha fått melding om brann i en bil. \nDet skal ikke være fare for spredning til bebyggelse.\n\nOppdateres når vi har mer informasjon.",
-            "createdOn": "2026-12-28T21:47:24.900255+00:00",
-            "updatedOn": "2026-12-28T21:47:24.9459801+00:00",
+            "id": "26q9b8-0",
+            "text": "En politipatrulje stanset et kjøretøy på grunn av manglende oppfølging av EU-kontroll. Ved nærmere kontroll av fører kom det frem av vedkommende ikke hadde gyldig førerrett. Fører mistenkes også for kjøring i ruspåvirket tilstand og blir tatt med for videre undersøkelser.\n\nVi oppretter sak.",
+            "createdOn": "2026-12-29T00:04:26.1915424+00:00",
+            "updatedOn": "2026-12-29T00:04:26.318387+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26b5bp",
+        "district": "Sør-Øst Politidistrikt",
+        "districtId": 204,
+        "category": "Ro og orden",
+        "municipality": "Notodden",
+        "area": "Thon Hotell",
+        "createdOn": "2026-12-28T23:23:38.9354704+00:00",
+        "updatedOn": "2026-12-29T00:00:49.032777+00:00",
+        "lastMessageOn": "2026-12-29T00:00:49.032777+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26b5bp-0",
+            "text": "Klokken 0002:\n\nPolitipatrulje fra Notodden har vært på stedet og bortvist en person som hadde problemer med å oppføre seg i beruset tilstand.\n\nHan forstod alvoret da politiet tok kontroll på han og fikk et muntlig pålegg om ikke å oppsøke hotellet frem til 0900 tirsdag morgen, dette hadde han til hensikt å etterkomme.\n\nPolitiet er ferdig på stedet.",
+            "createdOn": "2026-12-28T23:23:38.9352539+00:00",
+            "updatedOn": "2026-12-28T23:23:38.9820614+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
           },
           {
-            "id": "26mchn-1",
-            "text": "Brann er på stedet og melder at de har slukket brannen.",
-            "createdOn": "2026-12-28T22:00:40.0924743+00:00",
-            "updatedOn": "2026-12-28T22:00:40.0924743+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26mchn-2",
-            "text": "Bilen er utbrent. Det skal ha vært en uregistrert bil som ble benyttet som dele bil.\nBrannårsaken er ukjent.\nPolitiet oppretter sak.",
-            "createdOn": "2026-12-28T22:53:40.6026567+00:00",
-            "updatedOn": "2026-12-28T22:53:40.6026567+00:00",
+            "id": "26b5bp-1",
+            "text": "Klokken 0059:\n\nVedkommende ombestemte seg og kom tilbake til hotellet.\n\nHan ble tatt kontroll på av politiet igjen og blir belønnet med en natt i arresten og en anmeldelse for ikke etterkomme politiets pålegg.",
+            "createdOn": "2026-12-29T00:00:49.032777+00:00",
+            "updatedOn": "2026-12-29T00:00:49.032777+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -275,22 +289,45 @@
         ]
       },
       {
-        "id": "26b5bp",
-        "district": "Sør-Øst Politidistrikt",
-        "districtId": 204,
+        "id": "26fh9h",
+        "district": "Agder Politidistrikt",
+        "districtId": 205,
         "category": "Ro og orden",
-        "municipality": "Notodden",
-        "area": "Thon Hotell",
-        "createdOn": "2026-12-28T23:23:38.9354704+00:00",
-        "updatedOn": "2026-12-28T23:24:28.8724522+00:00",
-        "lastMessageOn": "2026-12-28T23:23:38.9352539+00:00",
+        "municipality": "Kristiansand",
+        "area": "Sentrum",
+        "createdOn": "2026-12-29T00:21:38.7875267+00:00",
+        "updatedOn": "2026-12-29T00:21:40.8738225+00:00",
+        "lastMessageOn": "2026-12-29T00:21:38.7873322+00:00",
         "isActive": false,
         "messages": [
           {
-            "id": "26b5bp-0",
-            "text": "Klokken 0002:\n\nPolitipatrulje fra Notodden har vært på stedet og bortvist en person som hadde problemer med å oppføre seg i beruset tilstand.\n\nHan forstod alvoret da politiet tok kontroll på han og fikk et muntlig pålegg om ikke å oppsøke hotellet frem til 0900 tirsdag morgen, dette hadde han til hensikt å etterkomme.\n\nPolitiet er ferdig på stedet.",
-            "createdOn": "2026-12-28T23:23:38.9352539+00:00",
-            "updatedOn": "2026-12-28T23:23:38.9820614+00:00",
+            "id": "26fh9h-0",
+            "text": "Kl. 2356. Beruset mann bortivist fra sentrum. Hadde tidligere i kveld forstyrret ro og orden på et annet utested. Dukket så opp på et nytt utested og fortsatte ufin oppførsel der.",
+            "createdOn": "2026-12-29T00:21:38.7873322+00:00",
+            "updatedOn": "2026-12-29T00:21:38.8331896+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "261dbx",
+        "district": "Agder Politidistrikt",
+        "districtId": 205,
+        "category": "Ro og orden",
+        "municipality": "Kristiansand",
+        "area": "Sentrum",
+        "createdOn": "2026-12-29T00:20:09.4229334+00:00",
+        "updatedOn": "2026-12-29T00:20:16.5819096+00:00",
+        "lastMessageOn": "2026-12-29T00:20:09.4227348+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "261dbx-0",
+            "text": "Kl. 2225. En beruset mann skal ha vært i klammeri med vakt på et utested. Slått til en vakt når han skulle geleides ut fra utestedet. Blir innbrakt til politiet. Anmeldes for besittelse av litt narkotika. Så avventer politiet anmeldese fra vakt på stedet som skal ha blitt slått til. Ikke meldt om noe alvorlig skade pr. nå.",
+            "createdOn": "2026-12-29T00:20:09.4227348+00:00",
+            "updatedOn": "2026-12-29T00:20:09.4713468+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -350,6 +387,47 @@
             "text": "Klokken 0005:\n\nPolitiet har tatt avhør på stedet, og en av de som var i bilen har gjort det klart at det var han som var fører av bilen og blir fremstilt for blodprøve.\n\nNødvendige blodprøver er sikret og fører er uten førerkort fra nå.\n\nPolitiet oppretter sak på forholdet.",
             "createdOn": "2026-12-28T23:03:46.3119171+00:00",
             "updatedOn": "2026-12-28T23:03:46.3119171+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26mchn",
+        "district": "Innlandet Politidistrikt",
+        "districtId": 203,
+        "category": "Brann",
+        "municipality": "Østre Toten",
+        "area": "Skreia",
+        "createdOn": "2026-12-28T21:47:24.9004555+00:00",
+        "updatedOn": "2026-12-28T23:52:24.2830838+00:00",
+        "lastMessageOn": "2026-12-28T22:53:40.6026567+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26mchn-0",
+            "text": "22.41\n\nBrann og politi er på veg til Skreia etter å ha fått melding om brann i en bil. \nDet skal ikke være fare for spredning til bebyggelse.\n\nOppdateres når vi har mer informasjon.",
+            "createdOn": "2026-12-28T21:47:24.900255+00:00",
+            "updatedOn": "2026-12-28T21:47:24.9459801+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26mchn-1",
+            "text": "Brann er på stedet og melder at de har slukket brannen.",
+            "createdOn": "2026-12-28T22:00:40.0924743+00:00",
+            "updatedOn": "2026-12-28T22:00:40.0924743+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26mchn-2",
+            "text": "Bilen er utbrent. Det skal ha vært en uregistrert bil som ble benyttet som dele bil.\nBrannårsaken er ukjent.\nPolitiet oppretter sak.",
+            "createdOn": "2026-12-28T22:53:40.6026567+00:00",
+            "updatedOn": "2026-12-28T22:53:40.6026567+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -3266,80 +3344,16 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "26mp9f",
-        "district": "Trøndelag Politidistrikt",
-        "districtId": 209,
-        "category": "Ro og orden",
-        "municipality": "Nærøysund",
-        "area": "Kolvereid",
-        "createdOn": "2026-12-28T02:06:45.6204875+00:00",
-        "updatedOn": "2026-12-28T08:41:07.9628188+00:00",
-        "lastMessageOn": "2026-12-28T02:06:45.6202799+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26mp9f-0",
-            "text": "Klokken 0251 ble en mann i 20-åra bortvist fra Kolvereid sentrum etter at han dyttet til en person så han falt.",
-            "createdOn": "2026-12-28T02:06:45.6202799+00:00",
-            "updatedOn": "2026-12-28T02:06:45.6645986+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26xhb7",
-        "district": "Trøndelag Politidistrikt",
-        "districtId": 209,
-        "category": "Ro og orden",
-        "municipality": "Nærøysund",
-        "area": "Kolvereid",
-        "createdOn": "2026-12-28T01:41:09.3285661+00:00",
-        "updatedOn": "2026-12-28T08:41:10.5273633+00:00",
-        "lastMessageOn": "2026-12-28T01:41:09.3283682+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26xhb7-0",
-            "text": "Klokken 0024 fikk politiet melding fra vektere i Kolvereid etter at en mann hadde skapt  trøbbel for dem i over en time. Han var blitt aggressiv og nektet å forlate stedet. Da politiet kom på stedet fikk de kontroll på mannen, som ble bortvist fra Kolvereid sentrum.",
-            "createdOn": "2026-12-28T01:41:09.3283682+00:00",
-            "updatedOn": "2026-12-28T01:41:09.3793968+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26jdbn",
-        "district": "Trøndelag Politidistrikt",
-        "districtId": 209,
-        "category": "Ro og orden",
-        "municipality": "Melhus",
-        "area": "Flå Samfunnshus",
-        "createdOn": "2026-12-28T01:32:26.1760073+00:00",
-        "updatedOn": "2026-12-28T08:41:12.5799419+00:00",
-        "lastMessageOn": "2026-12-28T01:32:26.175809+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26jdbn-0",
-            "text": "Ved midnatt bistod politiet vakter på Flå samfunnshus med flere personer som var vanskelige. Politiet tok kontroll på tre menn, to i 20-åra og en i slutten av tenårene. Alle tre ble bortvist av politiet. En valgte å ikke følge bortvisningen og ble kjørt i arresten. En annen blir anmeldt for forulemping av politiet etter at han har blandet seg inn i og vanskeliggjorde politiets arbeid på stedet.",
-            "createdOn": "2026-12-28T01:32:26.175809+00:00",
-            "updatedOn": "2026-12-28T01:32:26.2291956+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
+    {
+      "title": "Flere drept etter dødsdømt eksstatsministers returforsøk",
+      "link": "https://www.vg.no/nyheter/i/9BEJy9/bangladesh-statsminister-sheikh-hasina-forsoekte-aa-returnere?utm_medium=rss",
+      "pubDate": "Tue, 29 Dec 2026 00:09:11 GMT"
+    },
     {
       "title": "Mann døde etter skyting ved sikh-tempel i USA",
       "link": "https://www.vg.no/nyheter/i/oM6ooB/mann-doede-etter-skyting-ved-sikh-tempel-i-usa?utm_medium=rss",
@@ -3434,11 +3448,6 @@
       "title": "Trump med trussel mot Cuba: – Dummeste de kan gjøre",
       "link": "https://www.vg.no/nyheter/i/dJmWxj/usa-har-angrepet-et-verft-i-havanna?utm_medium=rss",
       "pubDate": "Mon, 28 Dec 2026 14:53:09 GMT"
-    },
-    {
-      "title": "Sejersted slo tilbake i OL-bakken",
-      "link": "https://www.vg.no/sport/i/pMpRq1/sejersted-slo-tilbake-i-ol-bakken?utm_medium=rss",
-      "pubDate": "Mon, 28 Dec 2026 13:20:37 GMT"
     }
   ],
   "guardian": [
@@ -3473,7 +3482,7 @@
       "pubDate": "Mon, 28 Dec 2026 22:24:45 GMT"
     },
     {
-      "title": "US ‘may go all the way’ says Trump as world leaders condemn strikes on Cuba",
+      "title": "US ‘may go all the way’, says Trump as world leaders condemn strikes on Cuba",
       "link": "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike",
       "pubDate": "Mon, 28 Dec 2026 21:19:24 GMT"
     },
@@ -3546,15 +3555,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-28T23:42:34.067103+00:00"
+      "updated": "2026-12-29T00:36:09.223948+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-28T23:42:34.703160+00:00"
+      "updated": "2026-12-29T00:36:09.847426+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-28T23:42:34.979880+00:00"
+      "updated": "2026-12-29T00:36:10.076785+00:00"
     }
   }
 }
