@@ -2,40 +2,31 @@
   "police": {
     "messageThreads": [
       {
-        "id": "26lp02",
-        "district": "Sør-Vest Politidistrikt",
-        "districtId": 206,
-        "category": "Ulykke",
-        "municipality": "Time",
-        "area": "Undheim",
-        "createdOn": "2026-12-29T08:45:32.799096+00:00",
-        "updatedOn": "2026-12-29T09:42:19.1617027+00:00",
-        "lastMessageOn": "2026-12-29T09:42:19.1617027+00:00",
+        "id": "26d631",
+        "district": "Trøndelag Politidistrikt",
+        "districtId": 209,
+        "category": "Brann",
+        "municipality": "Trondheim",
+        "area": "Østre Berg",
+        "createdOn": "2026-12-29T10:50:40.5260945+00:00",
+        "updatedOn": "2026-12-29T10:52:24.1496975+00:00",
+        "lastMessageOn": "2026-12-29T10:52:24.1496975+00:00",
         "isActive": true,
         "messages": [
           {
-            "id": "26lp02-0",
-            "text": "Nødetatene rykker ut til et anleggsområdet ved Undheim etter melding om arbeidsulykke. En person har vært involvert i et fallulykke. Ambulansen er akkurat komt frem til stedet. Pasienten er våken. Ellers er skadeomfanget foreløpig ukjent.",
-            "createdOn": "2026-12-29T08:45:32.7988668+00:00",
-            "updatedOn": "2026-12-29T08:45:32.8493167+00:00",
+            "id": "26d631-0",
+            "text": "Nødetater rykker ut etter melding om brann i bygning på Østre Berg i Trondheim. Politiet mottok melding klokken 11.29. Det er meldt om kontroll på brannen. Flere personer er per nå evakuert.",
+            "createdOn": "2026-12-29T10:50:40.52589+00:00",
+            "updatedOn": "2026-12-29T10:50:40.5757403+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
           },
           {
-            "id": "26lp02-2",
-            "text": "Pasienten fremstår som lettere skadet. Høyden har ikke vært så stor og han har landet på beina. Blir sjekket av helse nå.",
-            "createdOn": "2026-12-29T08:55:42.5326258+00:00",
-            "updatedOn": "2026-12-29T08:55:42.5326258+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26lp02-3",
-            "text": "Politiet er ferdig på stedet. Pasienten har skadet ankelen i forbindelse med delvis kontrollert fall ned fra en kran. Ikke behov for transport med ambulanse. Det blir ikke opprettet sak fra politiet. Varsling til arbeidstilsynet blir ivaretatt av arbeidsgiver.",
-            "createdOn": "2026-12-29T09:42:19.1617027+00:00",
-            "updatedOn": "2026-12-29T09:42:19.1617027+00:00",
+            "id": "26d631-2",
+            "text": "Brannen er begrenset til en leilighet. Ikke meldt om personskade så langt.",
+            "createdOn": "2026-12-29T10:52:24.1496975+00:00",
+            "updatedOn": "2026-12-29T10:52:24.1496975+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -43,22 +34,22 @@
         ]
       },
       {
-        "id": "269x9r",
-        "district": "Sør-Vest Politidistrikt",
-        "districtId": 206,
-        "category": "Innbrudd",
-        "municipality": "Stavanger",
-        "area": "Stavanger Sentrum",
-        "createdOn": "2026-12-29T09:18:05.1619133+00:00",
-        "updatedOn": "2026-12-29T09:18:05.1619133+00:00",
-        "lastMessageOn": "2026-12-29T09:18:05.1617213+00:00",
+        "id": "2603h1",
+        "district": "Møre og Romsdal Politidistrikt",
+        "districtId": 208,
+        "category": "Trafikk",
+        "municipality": "Molde",
+        "area": "Ranvikvegen",
+        "createdOn": "2026-12-29T10:29:20.639818+00:00",
+        "updatedOn": "2026-12-29T10:29:20.639818+00:00",
+        "lastMessageOn": "2026-12-29T10:29:20.6395382+00:00",
         "isActive": true,
         "messages": [
           {
-            "id": "269x9r-0",
-            "text": "Politiet fikk i formiddag melding om innbrudd i en butikk i Søregata. Forholdet skal ha skjedd ila natten. En nøkkelboks var borte og døren åpnet. Det er stjålet kontanter og elektronisk utstyr. Politipatruljen har vært ute på stedet og undersøkt. Det opprettes sak.",
-            "createdOn": "2026-12-29T09:18:05.1617213+00:00",
-            "updatedOn": "2026-12-29T09:18:05.2093014+00:00",
+            "id": "2603h1-0",
+            "text": "Melding om trafikkulykke. Personbil kjørt utfor veibanen og havnet på taket i en elv. Det var 3 personer i bilen. Alle er ute av bilen og er tilsynelatende uskadet. Nødetatene på vei til stedet.\nOppdateres.",
+            "createdOn": "2026-12-29T10:29:20.6395382+00:00",
+            "updatedOn": "2026-12-29T10:29:20.9092013+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -112,121 +103,6 @@
         ]
       },
       {
-        "id": "26qw29",
-        "district": "Vest Politidistrikt",
-        "districtId": 207,
-        "category": "Voldshendelse",
-        "municipality": "Voss",
-        "area": "Vossevangen",
-        "createdOn": "2026-12-29T05:05:05.3000546+00:00",
-        "updatedOn": "2026-12-29T05:05:05.3000546+00:00",
-        "lastMessageOn": "2026-12-29T05:05:05.2998618+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26qw29-0",
-            "text": "Kl 0520 meldt om voldshendelse på privatadresse på Vossevangen.\nEn person skal være lettere skadet.\nVi er på stedet og i kontakt med de involverte partene.",
-            "createdOn": "2026-12-29T05:05:05.2998618+00:00",
-            "updatedOn": "2026-12-29T05:05:05.3491333+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26xc49",
-        "district": "Trøndelag Politidistrikt",
-        "districtId": 209,
-        "category": "Voldshendelse",
-        "municipality": "Overhalla",
-        "area": "",
-        "createdOn": "2026-12-29T03:13:57.0077154+00:00",
-        "updatedOn": "2026-12-29T03:13:57.0077154+00:00",
-        "lastMessageOn": "2026-12-29T03:13:57.0074985+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26xc49-0",
-            "text": "En mann i 30 - årene ble i natt pågrepet på en privat adresse i Overhalla. Bakgrunnen for pågripelsen er mistanke om vold og politiet har iverksatt etterforskning i form av avhør og tekniske undersøkelser. En person fikk behandling for skader på legevakta i Namsos. ",
-            "createdOn": "2026-12-29T03:13:57.0074985+00:00",
-            "updatedOn": "2026-12-29T03:50:55.2890537+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Edited"
-          }
-        ]
-      },
-      {
-        "id": "26v15h",
-        "district": "Trøndelag Politidistrikt",
-        "districtId": 209,
-        "category": "Brann",
-        "municipality": "Trondheim",
-        "area": "",
-        "createdOn": "2026-12-29T02:59:51.977701+00:00",
-        "updatedOn": "2026-12-29T02:59:51.977701+00:00",
-        "lastMessageOn": "2026-12-29T02:59:51.977496+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26v15h-0",
-            "text": "Kl 0341 rykker nødetatene ut til Klæbuveien 100 i Trondheim etter melding om røykutvikling i en leilighet. 10 minutter senere melder brannvesenet om at de har fått ut en person fra leiligheten og at denne personen får helsehjelp. Sannsynlig årsak til røykutviklingen skal være tørrkoking.",
-            "createdOn": "2026-12-29T02:59:51.977496+00:00",
-            "updatedOn": "2026-12-29T02:59:52.030807+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26wx8x",
-        "district": "Trøndelag Politidistrikt",
-        "districtId": 209,
-        "category": "Ro og orden",
-        "municipality": "Midtre Gauldal",
-        "area": "",
-        "createdOn": "2026-12-29T01:38:32.9791761+00:00",
-        "updatedOn": "2026-12-29T01:38:32.9791761+00:00",
-        "lastMessageOn": "2026-12-29T01:38:32.9789491+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26wx8x-0",
-            "text": "Politiet har i kveld vært tilstede under den tradisjonelle julefesten i Størenhallen. Under arrangementet så ble tre personer bortvist fra området grunnet ordensforstyrrelser. Ellers foregikk festen uten alvorlige hendelser.",
-            "createdOn": "2026-12-29T01:38:32.9789491+00:00",
-            "updatedOn": "2026-12-29T01:38:33.0252199+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "264q9p",
-        "district": "Trøndelag Politidistrikt",
-        "districtId": 209,
-        "category": "Trafikk",
-        "municipality": "Trondheim",
-        "area": "",
-        "createdOn": "2026-12-29T01:07:45.4210685+00:00",
-        "updatedOn": "2026-12-29T01:07:45.4210685+00:00",
-        "lastMessageOn": "2026-12-29T01:07:45.4208721+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "264q9p-0",
-            "text": "Politiet rykker kl 0151 ut til Vikåsen i Trondheim etter melding om at en bil har kjørt i autovernet. I følge innringer så er ingen skadet som følge av hendelsen og airbag er utløst i kjøretøyet.",
-            "createdOn": "2026-12-29T01:07:45.4208721+00:00",
-            "updatedOn": "2026-12-29T01:07:45.4695282+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
         "id": "26j3mp",
         "district": "Innlandet Politidistrikt",
         "districtId": 203,
@@ -243,6 +119,102 @@
             "text": "En mann av utenlands opprinnelse er pågrepet på Dombås, mistenk for innbrudd og tyveri i Dombås. Hytteeiere som har hytta langs E6 mellom Hjerkinn og Dombås oppfordres til å sjekke om de har hatt innbrudd siste to døgn.",
             "createdOn": "2026-12-28T16:24:04.7285766+00:00",
             "updatedOn": "2026-12-28T16:24:04.7745678+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26nxvn",
+        "district": "Vest Politidistrikt",
+        "districtId": 207,
+        "category": "Trafikk",
+        "municipality": "Sunnfjord",
+        "area": "E39 - Halbrendslia",
+        "createdOn": "2026-12-29T10:03:20.7444104+00:00",
+        "updatedOn": "2026-12-29T10:22:15.2070638+00:00",
+        "lastMessageOn": "2026-12-29T10:12:56.3457445+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26nxvn-0",
+            "text": "Politiet på vei etter melding om trafikkulykke. Enslig kjøretøy kjørt i grøften. Noe trafikaleutfordringer på stedet.",
+            "createdOn": "2026-12-29T10:03:20.7442048+00:00",
+            "updatedOn": "2026-12-29T10:03:20.7951819+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26nxvn-1",
+            "text": "Politiet på stedet. Bilen er kommet seg opp fra grøften. Kjørebanen er åpent i ett felt. Manuell dirigering på stedet.",
+            "createdOn": "2026-12-29T10:12:56.3457445+00:00",
+            "updatedOn": "2026-12-29T10:12:56.3457445+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26lp02",
+        "district": "Sør-Vest Politidistrikt",
+        "districtId": 206,
+        "category": "Ulykke",
+        "municipality": "Time",
+        "area": "Undheim",
+        "createdOn": "2026-12-29T08:45:32.799096+00:00",
+        "updatedOn": "2026-12-29T10:12:46.3106007+00:00",
+        "lastMessageOn": "2026-12-29T09:42:19.1617027+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26lp02-0",
+            "text": "Nødetatene rykker ut til et anleggsområdet ved Undheim etter melding om arbeidsulykke. En person har vært involvert i et fallulykke. Ambulansen er akkurat komt frem til stedet. Pasienten er våken. Ellers er skadeomfanget foreløpig ukjent.",
+            "createdOn": "2026-12-29T08:45:32.7988668+00:00",
+            "updatedOn": "2026-12-29T08:45:32.8493167+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26lp02-2",
+            "text": "Pasienten fremstår som lettere skadet. Høyden har ikke vært så stor og han har landet på beina. Blir sjekket av helse nå.",
+            "createdOn": "2026-12-29T08:55:42.5326258+00:00",
+            "updatedOn": "2026-12-29T08:55:42.5326258+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26lp02-3",
+            "text": "Politiet er ferdig på stedet. Pasienten har skadet ankelen i forbindelse med delvis kontrollert fall ned fra en kran. Ikke behov for transport med ambulanse. Det blir ikke opprettet sak fra politiet. Varsling til arbeidstilsynet blir ivaretatt av arbeidsgiver.",
+            "createdOn": "2026-12-29T09:42:19.1617027+00:00",
+            "updatedOn": "2026-12-29T09:42:19.1617027+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "269x9r",
+        "district": "Sør-Vest Politidistrikt",
+        "districtId": 206,
+        "category": "Innbrudd",
+        "municipality": "Stavanger",
+        "area": "Stavanger Sentrum",
+        "createdOn": "2026-12-29T09:18:05.1619133+00:00",
+        "updatedOn": "2026-12-29T09:55:31.6849235+00:00",
+        "lastMessageOn": "2026-12-29T09:18:05.1617213+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "269x9r-0",
+            "text": "Politiet fikk i formiddag melding om innbrudd i en butikk i Søregata. Forholdet skal ha skjedd ila natten. En nøkkelboks var borte og døren åpnet. Det er stjålet kontanter og elektronisk utstyr. Politipatruljen har vært ute på stedet og undersøkt. Det opprettes sak.",
+            "createdOn": "2026-12-29T09:18:05.1617213+00:00",
+            "updatedOn": "2026-12-29T09:18:05.2093014+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -483,6 +455,29 @@
         ]
       },
       {
+        "id": "26qw29",
+        "district": "Vest Politidistrikt",
+        "districtId": 207,
+        "category": "Voldshendelse",
+        "municipality": "Voss",
+        "area": "Vossevangen",
+        "createdOn": "2026-12-29T05:05:05.3000546+00:00",
+        "updatedOn": "2026-12-29T10:11:31.9698557+00:00",
+        "lastMessageOn": "2026-12-29T05:05:05.2998618+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26qw29-0",
+            "text": "Kl 0520 meldt om voldshendelse på privatadresse på Vossevangen.\nEn person skal være lettere skadet.\nVi er på stedet og i kontakt med de involverte partene.",
+            "createdOn": "2026-12-29T05:05:05.2998618+00:00",
+            "updatedOn": "2026-12-29T05:05:05.3491333+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "26n32g",
         "district": "Agder Politidistrikt",
         "districtId": 205,
@@ -652,6 +647,29 @@
         ]
       },
       {
+        "id": "26xc49",
+        "district": "Trøndelag Politidistrikt",
+        "districtId": 209,
+        "category": "Voldshendelse",
+        "municipality": "Overhalla",
+        "area": "",
+        "createdOn": "2026-12-29T03:13:57.0077154+00:00",
+        "updatedOn": "2026-12-29T10:51:27.6251305+00:00",
+        "lastMessageOn": "2026-12-29T03:13:57.0074985+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26xc49-0",
+            "text": "En mann i 30 - årene ble i natt pågrepet på en privat adresse i Overhalla. Bakgrunnen for pågripelsen er mistanke om vold og politiet har iverksatt etterforskning i form av avhør og tekniske undersøkelser. En person fikk behandling for skader på legevakta i Namsos. ",
+            "createdOn": "2026-12-29T03:13:57.0074985+00:00",
+            "updatedOn": "2026-12-29T03:50:55.2890537+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Edited"
+          }
+        ]
+      },
+      {
         "id": "26cn62",
         "district": "Oslo Politidistrikt",
         "districtId": 201,
@@ -723,6 +741,29 @@
             "text": "Melding om høy musikk fra en privat adresse. Politiet dro til stedet og beboer slo av musikk og lovde å være stille resten av natten. Dersom dette ikke skjer blir vedkommende anmeldt.",
             "createdOn": "2026-12-29T03:00:11.1461255+00:00",
             "updatedOn": "2026-12-29T03:00:11.208328+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26v15h",
+        "district": "Trøndelag Politidistrikt",
+        "districtId": 209,
+        "category": "Brann",
+        "municipality": "Trondheim",
+        "area": "",
+        "createdOn": "2026-12-29T02:59:51.977701+00:00",
+        "updatedOn": "2026-12-29T10:51:05.3425901+00:00",
+        "lastMessageOn": "2026-12-29T02:59:51.977496+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26v15h-0",
+            "text": "Kl 0341 rykker nødetatene ut til Klæbuveien 100 i Trondheim etter melding om røykutvikling i en leilighet. 10 minutter senere melder brannvesenet om at de har fått ut en person fra leiligheten og at denne personen får helsehjelp. Sannsynlig årsak til røykutviklingen skal være tørrkoking.",
+            "createdOn": "2026-12-29T02:59:51.977496+00:00",
+            "updatedOn": "2026-12-29T02:59:52.030807+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -913,6 +954,29 @@
         ]
       },
       {
+        "id": "26wx8x",
+        "district": "Trøndelag Politidistrikt",
+        "districtId": 209,
+        "category": "Ro og orden",
+        "municipality": "Midtre Gauldal",
+        "area": "",
+        "createdOn": "2026-12-29T01:38:32.9791761+00:00",
+        "updatedOn": "2026-12-29T10:50:59.8938823+00:00",
+        "lastMessageOn": "2026-12-29T01:38:32.9789491+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26wx8x-0",
+            "text": "Politiet har i kveld vært tilstede under den tradisjonelle julefesten i Størenhallen. Under arrangementet så ble tre personer bortvist fra området grunnet ordensforstyrrelser. Ellers foregikk festen uten alvorlige hendelser.",
+            "createdOn": "2026-12-29T01:38:32.9789491+00:00",
+            "updatedOn": "2026-12-29T01:38:33.0252199+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "26p0rc",
         "district": "Møre og Romsdal Politidistrikt",
         "districtId": 208,
@@ -947,6 +1011,29 @@
             "text": "Politiet oppretter sak på forholdet.",
             "createdOn": "2026-12-29T01:17:16.1595613+00:00",
             "updatedOn": "2026-12-29T01:17:16.1595613+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "264q9p",
+        "district": "Trøndelag Politidistrikt",
+        "districtId": 209,
+        "category": "Trafikk",
+        "municipality": "Trondheim",
+        "area": "",
+        "createdOn": "2026-12-29T01:07:45.4210685+00:00",
+        "updatedOn": "2026-12-29T10:50:53.2286966+00:00",
+        "lastMessageOn": "2026-12-29T01:07:45.4208721+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "264q9p-0",
+            "text": "Politiet rykker kl 0151 ut til Vikåsen i Trondheim etter melding om at en bil har kjørt i autovernet. I følge innringer så er ingen skadet som følge av hendelsen og airbag er utløst i kjøretøyet.",
+            "createdOn": "2026-12-29T01:07:45.4208721+00:00",
+            "updatedOn": "2026-12-29T01:07:45.4695282+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -3302,107 +3389,36 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "26ld1r",
-        "district": "Vest Politidistrikt",
-        "districtId": 207,
-        "category": "Trafikk",
-        "municipality": "Bergen",
-        "area": "E39 Før Fløyfjellstunnelen Retning Nord",
-        "createdOn": "2026-12-28T10:45:27.925832+00:00",
-        "updatedOn": "2026-12-28T10:54:55.1456232+00:00",
-        "lastMessageOn": "2026-12-28T10:54:46.3530408+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26ld1r-0",
-            "text": "Politiet på vei til stedet etter melding om trevirke i veibanen, noe som har skapt noen neste ulykker.",
-            "createdOn": "2026-12-28T10:45:27.9256346+00:00",
-            "updatedOn": "2026-12-28T10:45:27.974131+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26ld1r-1",
-            "text": "Politiet har vært på stedet uten å se noe til trevirket. Trafikken går som normalt. Avslutter.",
-            "createdOn": "2026-12-28T10:54:46.3530408+00:00",
-            "updatedOn": "2026-12-28T10:54:46.3530408+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26sx01",
-        "district": "Sør-Vest Politidistrikt",
-        "districtId": 206,
-        "category": "Trafikk",
-        "municipality": "Stavanger",
-        "area": "E39",
-        "createdOn": "2026-12-28T10:10:40.8390508+00:00",
-        "updatedOn": "2026-12-28T11:01:12.7874822+00:00",
-        "lastMessageOn": "2026-12-28T10:49:22.0998807+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26sx01-0",
-            "text": "Politiet bistår entreprenør på E39 i sørgående felt ved Åsen. En lyktestolpe er løs og skal fjernes. Sørlig kjørefelt blir derfor stengt i en periode på 30-45min mens dette arbeidet utføres. Det blir avkjøring ved Åsen.",
-            "createdOn": "2026-12-28T10:10:40.838857+00:00",
-            "updatedOn": "2026-12-28T10:10:40.9236804+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26sx01-1",
-            "text": "Lyktestolpen er fjernet. E39 er åpen.",
-            "createdOn": "2026-12-28T10:49:22.0998807+00:00",
-            "updatedOn": "2026-12-28T10:49:22.0998807+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26gn3w",
-        "district": "Vest Politidistrikt",
-        "districtId": 207,
-        "category": "Trafikk",
-        "municipality": "Øygarden",
-        "area": "Rv. 555 - Skjergardsvegen",
-        "createdOn": "2026-12-28T08:17:15.2991516+00:00",
-        "updatedOn": "2026-12-28T10:49:05.9692671+00:00",
-        "lastMessageOn": "2026-12-28T10:49:05.9692671+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26gn3w-0",
-            "text": "Melding om bil med motorstans mellom Sartor senter og Kolltveittunnelen. Bilberger er varslet og på vei for å berge bilen. Trafikken skal flyte forbi kjøretøyet. Ingen operative tiltak fra politiets side pr. nå.",
-            "createdOn": "2026-12-28T08:17:15.2989077+00:00",
-            "updatedOn": "2026-12-28T08:17:15.3469624+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26gn3w-1",
-            "text": "Politiet er på stedet, men har ikke lokalisert trevirket. Trafikken går som normalt på stedet.",
-            "createdOn": "2026-12-28T10:49:05.9692671+00:00",
-            "updatedOn": "2026-12-28T10:49:05.9692671+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
+    {
+      "title": "Nyttårsgaven fra oven: Gult farevarsel for snø",
+      "link": "https://www.vg.no/nyheter/i/ezPQRK/vaerprognose-nyttaarsaften-2026-hvor-er-det-beste-vaeret-for-aa-se-fyrverkeri?utm_medium=rss",
+      "pubDate": "Tue, 29 Dec 2026 10:39:31 GMT"
+    },
+    {
+      "title": "Nå har Jens gått forbi Gro",
+      "link": "https://www.vg.no/nyheter/i/wd8lQ5/jens-stoltenberg-i-regjering-i-over-15-aar?utm_medium=rss",
+      "pubDate": "Tue, 29 Dec 2026 10:34:24 GMT"
+    },
+    {
+      "title": "Warholms brutale test: – Må gjøre naturstridige ting",
+      "link": "https://www.vg.no/sport/i/pMpdbW/karsten-warholms-brutale-test-maa-gjoere-naturstridige-ting?utm_medium=rss",
+      "pubDate": "Tue, 29 Dec 2026 10:30:00 GMT"
+    },
+    {
+      "title": "NRK: Én siktet etter at ettåring døde i Rogaland",
+      "link": "https://www.vg.no/nyheter/i/Xo6XBm/nrk-en-siktet-etter-at-ettaaring-doede-i-rogaland?utm_medium=rss",
+      "pubDate": "Tue, 29 Dec 2026 09:56:29 GMT"
+    },
+    {
+      "title": "Millioner av griser kan ikke snu seg – EU vil endre reglene",
+      "link": "https://www.vg.no/nyheter/i/wd8zrd/eu-vil-fjerne-fikseringsbaasene-for-purker?utm_medium=rss",
+      "pubDate": "Tue, 29 Dec 2026 09:46:31 GMT"
+    },
     {
       "title": "Kamma-profil forlater klubben",
       "link": "https://www.vg.no/sport/i/1v7lde/kamma-profil-snorre-strand-nilsen-forlater-klubben?utm_medium=rss",
@@ -3477,31 +3493,6 @@
       "title": "Over ti drept i angrep mot havneby i Jemen",
       "link": "https://www.vg.no/nyheter/i/wd8oWA/over-ti-drept-i-angrep-mot-havneby-i-jemen?utm_medium=rss",
       "pubDate": "Tue, 29 Dec 2026 01:49:47 GMT"
-    },
-    {
-      "title": "Vært savnet i nesten et døgn: – Når vi har snudd hver eneste stein",
-      "link": "https://www.vg.no/nyheter/i/0v4aO0/bygning-kollapset-i-leverkusen-ti-savnet?utm_medium=rss",
-      "pubDate": "Tue, 29 Dec 2026 00:31:56 GMT"
-    },
-    {
-      "title": "Flere drept etter dødsdømt eksstatsministers returforsøk",
-      "link": "https://www.vg.no/nyheter/i/9BEJy9/bangladesh-statsminister-sheikh-hasina-forsoekte-aa-returnere?utm_medium=rss",
-      "pubDate": "Tue, 29 Dec 2026 00:09:11 GMT"
-    },
-    {
-      "title": "Mann døde etter skyting ved sikh-tempel i USA",
-      "link": "https://www.vg.no/nyheter/i/oM6ooB/mann-doede-etter-skyting-ved-sikh-tempel-i-usa?utm_medium=rss",
-      "pubDate": "Mon, 28 Dec 2026 23:30:58 GMT"
-    },
-    {
-      "title": "Ronaldo røper beskjed fra kona: – Da får du mer tid med meg",
-      "link": "https://www.vg.no/sport/i/Br3aK7/konas-fleip-til-ronaldo-saa-legger-du-opp?utm_medium=rss",
-      "pubDate": "Mon, 28 Dec 2026 21:52:41 GMT"
-    },
-    {
-      "title": "På gråten i retten",
-      "link": "https://tv.vg.no/video/422261?utm_medium=rss",
-      "pubDate": "Mon, 28 Dec 2026 21:24:05 GMT"
     }
   ],
   "guardian": [
@@ -3531,6 +3522,11 @@
       "pubDate": "Sat, 26 Dec 2026 07:15:27 GMT"
     },
     {
+      "title": "Cuba shows war is lame duck Trump’s hallmark – despite what US voters want",
+      "link": "https://www.theguardian.com/us-news/2026/dec/29/cuba-trump-war",
+      "pubDate": "Tue, 29 Dec 2026 10:00:48 GMT"
+    },
+    {
       "title": "UK ‘can’t support’ US strikes against Cuba, Ed Miliband says",
       "link": "https://www.theguardian.com/politics/2026/dec/29/uk-us-cuba-strike-ed-miliband",
       "pubDate": "Tue, 29 Dec 2026 09:05:45 GMT"
@@ -3549,11 +3545,6 @@
       "title": "US ‘may go all the way’, says Trump as world leaders condemn strikes on Cuba",
       "link": "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike",
       "pubDate": "Tue, 29 Dec 2026 00:42:34 GMT"
-    },
-    {
-      "title": "Albanese says Australia doesn’t support Donald Trump’s strikes on Cuba: ‘We do not want to see another war’",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/29/donald-trump-cuba-strikes-havana-australia-doesnt-support-albanese-says",
-      "pubDate": "Mon, 28 Dec 2026 22:24:45 GMT"
     },
     {
       "title": "Extreme snowfall kills at least nine in Kashmir region",
@@ -3609,15 +3600,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-29T09:53:32.649741+00:00"
+      "updated": "2026-12-29T10:53:26.367557+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-29T09:53:33.057580+00:00"
+      "updated": "2026-12-29T10:53:26.861911+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-29T09:53:33.101290+00:00"
+      "updated": "2026-12-29T10:53:27.039867+00:00"
     }
   }
 }
