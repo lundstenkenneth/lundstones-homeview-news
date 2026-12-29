@@ -2,6 +2,61 @@
   "police": {
     "messageThreads": [
       {
+        "id": "26g77z",
+        "district": "Møre og Romsdal Politidistrikt",
+        "districtId": 208,
+        "category": "Ro og orden",
+        "municipality": "Rauma",
+        "area": "Åfarnes",
+        "createdOn": "2026-12-29T22:15:56.5884922+00:00",
+        "updatedOn": "2026-12-29T23:35:24.6284134+00:00",
+        "lastMessageOn": "2026-12-29T23:35:24.6284134+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26g77z-0",
+            "text": "Politiet rykker ut til en ungdomsfest. Det skal være en person som er slått på stedet.",
+            "createdOn": "2026-12-29T22:15:56.5882965+00:00",
+            "updatedOn": "2026-12-29T22:15:56.6323499+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26g77z-1",
+            "text": "Politiet har vært på stedet. En person tatt med til legevakt for oppfølging av helse. Politiet oppretter sak på forholdet.",
+            "createdOn": "2026-12-29T23:35:24.6284134+00:00",
+            "updatedOn": "2026-12-29T23:35:24.6284134+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26xn6b",
+        "district": "Troms Politidistrikt",
+        "districtId": 211,
+        "category": "Tyveri",
+        "municipality": "Tromsø",
+        "area": "Sentrum",
+        "createdOn": "2026-12-29T23:30:50.5816779+00:00",
+        "updatedOn": "2026-12-29T23:30:50.5816779+00:00",
+        "lastMessageOn": "2026-12-29T23:30:50.5814779+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26xn6b-0",
+            "text": "To dager på rad har en mindreårig gutt stjålet biler i sentrum. Begge gangene har det vært biler som har vært forlatt på tomgang i en kort periode. Begge ganger har han blitt tatt av politiet etter kort tid. Han er nå pågrepet uten dramatikk, og vil blir fremstilt for varetektsfengsling i morgen.",
+            "createdOn": "2026-12-29T23:30:50.5814779+00:00",
+            "updatedOn": "2026-12-29T23:30:50.6646091+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "26vb7j",
         "district": "Vest Politidistrikt",
         "districtId": 207,
@@ -9,8 +64,8 @@
         "municipality": "Voss",
         "area": "Sentrum",
         "createdOn": "2026-12-29T22:37:21.6987203+00:00",
-        "updatedOn": "2026-12-29T22:48:11.3473138+00:00",
-        "lastMessageOn": "2026-12-29T22:48:11.3473138+00:00",
+        "updatedOn": "2026-12-29T23:27:55.8346017+00:00",
+        "lastMessageOn": "2026-12-29T23:27:55.8346017+00:00",
         "isActive": true,
         "messages": [
           {
@@ -45,6 +100,88 @@
             "text": "Politiet er på stedet.",
             "createdOn": "2026-12-29T22:48:11.3473138+00:00",
             "updatedOn": "2026-12-29T22:48:11.3473138+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26vb7j-4",
+            "text": "Brannvesenet har slukket brannen.",
+            "createdOn": "2026-12-29T23:01:21.252382+00:00",
+            "updatedOn": "2026-12-29T23:01:21.252382+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26vb7j-5",
+            "text": "Bilberger er på vei til stedet. En person som har fått i seg litt røyk er fraktet til legevakten for nærmere undersøkelser.",
+            "createdOn": "2026-12-29T23:12:06.7301671+00:00",
+            "updatedOn": "2026-12-29T23:12:06.7301671+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26vb7j-6",
+            "text": "Bilberger er på stedet.",
+            "createdOn": "2026-12-29T23:27:55.8346017+00:00",
+            "updatedOn": "2026-12-29T23:27:55.8346017+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26kk6r",
+        "district": "Sør-Øst Politidistrikt",
+        "districtId": 204,
+        "category": "Brann",
+        "municipality": "Tønsberg",
+        "area": "Årfuglveien",
+        "createdOn": "2026-12-29T23:22:11.5517867+00:00",
+        "updatedOn": "2026-12-29T23:23:18.1676992+00:00",
+        "lastMessageOn": "2026-12-29T23:23:18.1676992+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26kk6r-0",
+            "text": "Klokken 0001: Nødetatene rykker ut etter utløst automatisk brannalarm på en bygning på stedet.\n\nDet har vært et branntilløp på kjøkkenet på stedet og bygget er evakuert.\n\nBrannvesenet har kontroll.",
+            "createdOn": "2026-12-29T23:22:11.5515903+00:00",
+            "updatedOn": "2026-12-29T23:22:11.6002057+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26kk6r-1",
+            "text": "Klokken 0022: Brannvesenet jobber med utlufting og politiet snakker med de som var i leiligheten.\n\nIkke meldt om skader på personer i forbindelse med denne hendelsen.",
+            "createdOn": "2026-12-29T23:23:18.1676992+00:00",
+            "updatedOn": "2026-12-29T23:23:18.1676992+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "265f64",
+        "district": "Oslo Politidistrikt",
+        "districtId": 201,
+        "category": "Voldshendelse",
+        "municipality": "Oslo",
+        "area": "Sentrum",
+        "createdOn": "2026-12-29T23:07:51.1528297+00:00",
+        "updatedOn": "2026-12-29T23:07:51.1528297+00:00",
+        "lastMessageOn": "2026-12-29T23:07:51.1526316+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "265f64-0",
+            "text": "Vi har rykket ut til Grensen etter melding om slåssing. En person er skadet og blir undersøkt av ambulanse.",
+            "createdOn": "2026-12-29T23:07:51.1526316+00:00",
+            "updatedOn": "2026-12-29T23:07:51.2519526+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -104,29 +241,6 @@
             "text": "Bilene er nå fjernet og veibanen ryddet. Ulykken har skjedd i forbindelse med en forbikjøring hvor fører av ene bilen har mistet kontroll over kjøretøyet noe som medførte sammenstøt med de andre involverte. Fører av bilen som foretok forbikjøringen, en mann i slutten av 30 årene har fått førerkortet beslaglagt. Politiet oppretter sak.",
             "createdOn": "2026-12-29T22:28:16.9105974+00:00",
             "updatedOn": "2026-12-29T22:28:16.9105974+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26g77z",
-        "district": "Møre og Romsdal Politidistrikt",
-        "districtId": 208,
-        "category": "Ro og orden",
-        "municipality": "Rauma",
-        "area": "Åfarnes",
-        "createdOn": "2026-12-29T22:15:56.5884922+00:00",
-        "updatedOn": "2026-12-29T22:15:56.5884922+00:00",
-        "lastMessageOn": "2026-12-29T22:15:56.5882965+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26g77z-0",
-            "text": "Politiet rykker ut til en ungdomsfest. Det skal være en person som er slått på stedet.",
-            "createdOn": "2026-12-29T22:15:56.5882965+00:00",
-            "updatedOn": "2026-12-29T22:15:56.6323499+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -3167,109 +3281,18 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "265452",
-        "district": "Troms Politidistrikt",
-        "districtId": 211,
-        "category": "Ro og orden",
-        "municipality": "Tromsø",
-        "area": "Kvaløysletta",
-        "createdOn": "2026-12-29T03:00:11.1477009+00:00",
-        "updatedOn": "2026-12-29T05:16:58.6002541+00:00",
-        "lastMessageOn": "2026-12-29T03:00:11.1461255+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "265452-0",
-            "text": "Melding om høy musikk fra en privat adresse. Politiet dro til stedet og beboer slo av musikk og lovde å være stille resten av natten. Dersom dette ikke skjer blir vedkommende anmeldt.",
-            "createdOn": "2026-12-29T03:00:11.1461255+00:00",
-            "updatedOn": "2026-12-29T03:00:11.208328+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26v15h",
-        "district": "Trøndelag Politidistrikt",
-        "districtId": 209,
-        "category": "Brann",
-        "municipality": "Trondheim",
-        "area": "",
-        "createdOn": "2026-12-29T02:59:51.977701+00:00",
-        "updatedOn": "2026-12-29T10:51:05.3425901+00:00",
-        "lastMessageOn": "2026-12-29T02:59:51.977496+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26v15h-0",
-            "text": "Kl 0341 rykker nødetatene ut til Klæbuveien 100 i Trondheim etter melding om røykutvikling i en leilighet. 10 minutter senere melder brannvesenet om at de har fått ut en person fra leiligheten og at denne personen får helsehjelp. Sannsynlig årsak til røykutviklingen skal være tørrkoking.",
-            "createdOn": "2026-12-29T02:59:51.977496+00:00",
-            "updatedOn": "2026-12-29T02:59:52.030807+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26ht89",
-        "district": "Sør-Vest Politidistrikt",
-        "districtId": 206,
-        "category": "Trafikk",
-        "municipality": "Stavanger",
-        "area": "",
-        "createdOn": "2026-12-29T01:19:40.456904+00:00",
-        "updatedOn": "2026-12-29T02:43:18.6206919+00:00",
-        "lastMessageOn": "2026-12-29T02:43:16.0528808+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26ht89-0",
-            "text": "Politi og nødetater rykker ut til E39 like etter Auglendstunnelen i nordgående retning etter melding om en trafikkulykke. Det skal kun være et kjøretøy involvert og en person i bilen.",
-            "createdOn": "2026-12-29T01:19:40.4566976+00:00",
-            "updatedOn": "2026-12-29T01:35:47.2592894+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Edited"
-          },
-          {
-            "id": "26ht89-1",
-            "text": "Nødetatene fremme på stedet. Meldt om glatte forhold på stedet. Store materielle skader på kjøretøy som har kjørt ut av veien. Fører er bevisst og blir tilsett av helse på stedet.",
-            "createdOn": "2026-12-29T01:29:41.7072241+00:00",
-            "updatedOn": "2026-12-29T01:29:41.7072241+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26ht89-2",
-            "text": "Fører blir kjørt til SUS for behandling, veien er sperret forbi stedet og det er bestilt bilberging.",
-            "createdOn": "2026-12-29T01:40:24.033058+00:00",
-            "updatedOn": "2026-12-29T01:40:24.033058+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26ht89-3",
-            "text": "Bilen er hentet av bilberger og trafikken flyter som normalt. Politiet oppretter sak.",
-            "createdOn": "2026-12-29T02:43:16.0528808+00:00",
-            "updatedOn": "2026-12-29T02:43:16.0528808+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
     {
-      "title": "Benfica vant storkamp mot rivalene - Schjelderup målløs",
+      "title": "Dekker rystet superstjernen Littler: – Må være stolt av seg selv",
+      "link": "https://www.vg.no/sport/i/oM6qXa/dekker-rystet-superstjernen-littler-situasjon-han-ikke-vil-vaere-i?utm_medium=rss",
+      "pubDate": "Tue, 29 Dec 2026 22:57:13 GMT"
+    },
+    {
+      "title": "Benfica vant storkamp mot rivalen - Schjelderup målløs",
       "link": "https://www.vg.no/sport/i/Lo1V24/lisboa-derby-schjelderup-og-benfica-slo-sporting-cp?utm_medium=rss",
       "pubDate": "Tue, 29 Dec 2026 22:46:19 GMT"
     },
@@ -3297,11 +3320,6 @@
       "title": "Sørloth rammet av sykdom – comebacket forsinket",
       "link": "https://www.vg.no/sport/i/z0rqqb/soerloth-rammet-av-sykdom-comebacket-forsinket?utm_medium=rss",
       "pubDate": "Tue, 29 Dec 2026 19:53:14 GMT"
-    },
-    {
-      "title": "Følg Luke Littler mot Cor Dekker",
-      "link": "https://www.vg.no/i/vg_620?utm_medium=rss",
-      "pubDate": "Tue, 29 Dec 2026 19:24:24 GMT"
     },
     {
       "title": "Brann i propantank ved hotell i Øygarden: 150 personer evakuert",
@@ -3446,6 +3464,11 @@
       "pubDate": "Wed, 23 Dec 2026 17:14:53 GMT"
     },
     {
+      "title": "Driver dies after car erupts in flames on Sydney Habour Bridge",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/30/driver-dead-car-fire-flames-sydney-habour-bridge-closed-police",
+      "pubDate": "Tue, 29 Dec 2026 23:05:41 GMT"
+    },
+    {
       "title": "Australian writer who won multiple literary prizes in his debut year accused of wholesale use of generative AI",
       "link": "https://www.theguardian.com/technology/2026/dec/30/australian-writer-who-won-multiple-literary-prizes-in-his-debut-year-accused-of-wholesale-use-of-generative-ai",
       "pubDate": "Tue, 29 Dec 2026 22:09:49 GMT"
@@ -3464,25 +3487,20 @@
       "title": "Pro-Cuba rallies held across Australia to denounce US military strikes",
       "link": "https://www.theguardian.com/australia-news/2026/dec/29/pro-cuba-rallies-held-across-australia-to-denounce-us-military-strikes",
       "pubDate": "Tue, 29 Dec 2026 08:19:45 GMT"
-    },
-    {
-      "title": "Hawthorn AFL player Jarman Impey dies in boating accident on Murray River",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/29/missing-man-boat-capsize-murray-river-torrumbarry-victoria-nsw-border-ntwnfb",
-      "pubDate": "Tue, 29 Dec 2026 05:53:47 GMT"
     }
   ],
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-29T22:56:23.870828+00:00"
+      "updated": "2026-12-29T23:38:37.491623+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-29T22:56:24.357075+00:00"
+      "updated": "2026-12-29T23:38:38.055651+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-29T22:56:24.542029+00:00"
+      "updated": "2026-12-29T23:38:38.094933+00:00"
     }
   }
 }
