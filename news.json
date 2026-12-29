@@ -2,6 +2,115 @@
   "police": {
     "messageThreads": [
       {
+        "id": "26vb7j",
+        "district": "Vest Politidistrikt",
+        "districtId": 207,
+        "category": "Brann",
+        "municipality": "Voss",
+        "area": "Sentrum",
+        "createdOn": "2026-12-29T22:37:21.6987203+00:00",
+        "updatedOn": "2026-12-29T22:48:11.3473138+00:00",
+        "lastMessageOn": "2026-12-29T22:48:11.3473138+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26vb7j-0",
+            "text": "Uttrågata kl 2334: melding om brann i kjøretøy. Kjøretøyet står parkert nært hotellet, ingen spredningsfare. Nødetatene er på vei til stedet.",
+            "createdOn": "2026-12-29T22:37:21.6985135+00:00",
+            "updatedOn": "2026-12-29T22:37:21.7436942+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26vb7j-1",
+            "text": "Brannvesenet melder om at det brenner godt. Meldes om mye flammer. Ingen personer som er skadet.",
+            "createdOn": "2026-12-29T22:43:47.7895269+00:00",
+            "updatedOn": "2026-12-29T22:43:47.7895269+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26vb7j-2",
+            "text": "Brannvesenet er på stedet og har startet slukking.",
+            "createdOn": "2026-12-29T22:45:05.7308494+00:00",
+            "updatedOn": "2026-12-29T22:45:05.7308494+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26vb7j-3",
+            "text": "Politiet er på stedet.",
+            "createdOn": "2026-12-29T22:48:11.3473138+00:00",
+            "updatedOn": "2026-12-29T22:48:11.3473138+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26dz84",
+        "district": "Sør-Vest Politidistrikt",
+        "districtId": 206,
+        "category": "Trafikk",
+        "municipality": "Karmøy",
+        "area": "Toskatjørn - Karmøy Kommune",
+        "createdOn": "2026-12-29T21:08:13.0569944+00:00",
+        "updatedOn": "2026-12-29T22:28:16.9105974+00:00",
+        "lastMessageOn": "2026-12-29T22:28:16.9105974+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26dz84-0",
+            "text": "Nødetatene rykker ut til trafikkulykke på E134 ved Toskatjørn. Tre biler involvert. Ikke meldt om personskade. Vegbanen er stengt.",
+            "createdOn": "2026-12-29T21:08:13.0567303+00:00",
+            "updatedOn": "2026-12-29T21:08:13.1274444+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26dz84-1",
+            "text": "Nødetatene er nå på stedet. Det er meldt om svært glatte kjøreforhold, og E134 er stengt i begge retningene.",
+            "createdOn": "2026-12-29T21:17:38.4122511+00:00",
+            "updatedOn": "2026-12-29T21:17:38.4122511+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26dz84-2",
+            "text": "Det er bestilt berging til totalt fire kjøretøy.",
+            "createdOn": "2026-12-29T21:41:43.4410601+00:00",
+            "updatedOn": "2026-12-29T21:41:43.4410601+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26dz84-3",
+            "text": "Trafikken blir nå dirigert forbi stedet.",
+            "createdOn": "2026-12-29T21:48:06.3477977+00:00",
+            "updatedOn": "2026-12-29T21:48:06.3477977+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26dz84-4",
+            "text": "Bilene er nå fjernet og veibanen ryddet. Ulykken har skjedd i forbindelse med en forbikjøring hvor fører av ene bilen har mistet kontroll over kjøretøyet noe som medførte sammenstøt med de andre involverte. Fører av bilen som foretok forbikjøringen, en mann i slutten av 30 årene har fått førerkortet beslaglagt. Politiet oppretter sak.",
+            "createdOn": "2026-12-29T22:28:16.9105974+00:00",
+            "updatedOn": "2026-12-29T22:28:16.9105974+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "26g77z",
         "district": "Møre og Romsdal Politidistrikt",
         "districtId": 208,
@@ -41,56 +150,6 @@
             "text": "Kl. 2233 rykket politiet ut til et forsamlingshus på Lånke etter melding om gjest på stedet som nektet innrette seg etter vaktene på stedet. Gjesten hadde blitt tatt i å ha med seg medbragt drikke og hadde hisset seg opp da han ble bedt om å dra. En mann i 60 årene har fått et pålegg av politiet om å holde seg unna stedet resten av kvelden/natten.",
             "createdOn": "2026-12-29T22:00:45.3231045+00:00",
             "updatedOn": "2026-12-29T22:00:45.3719015+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26dz84",
-        "district": "Sør-Vest Politidistrikt",
-        "districtId": 206,
-        "category": "Trafikk",
-        "municipality": "Karmøy",
-        "area": "Toskatjørn - Karmøy Kommune",
-        "createdOn": "2026-12-29T21:08:13.0569944+00:00",
-        "updatedOn": "2026-12-29T21:48:06.3477977+00:00",
-        "lastMessageOn": "2026-12-29T21:48:06.3477977+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26dz84-0",
-            "text": "Nødetatene rykker ut til trafikkulykke på E134 ved Toskatjørn. Tre biler involvert. Ikke meldt om personskade. Vegbanen er stengt.",
-            "createdOn": "2026-12-29T21:08:13.0567303+00:00",
-            "updatedOn": "2026-12-29T21:08:13.1274444+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26dz84-1",
-            "text": "Nødetatene er nå på stedet. Det er meldt om svært glatte kjøreforhold, og E134 er stengt i begge retningene.",
-            "createdOn": "2026-12-29T21:17:38.4122511+00:00",
-            "updatedOn": "2026-12-29T21:17:38.4122511+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26dz84-2",
-            "text": "Det er bestilt berging til totalt fire kjøretøy.",
-            "createdOn": "2026-12-29T21:41:43.4410601+00:00",
-            "updatedOn": "2026-12-29T21:41:43.4410601+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26dz84-3",
-            "text": "Trafikken blir nå dirigert forbi stedet.",
-            "createdOn": "2026-12-29T21:48:06.3477977+00:00",
-            "updatedOn": "2026-12-29T21:48:06.3477977+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -3204,43 +3263,16 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "26l382",
-        "district": "Vest Politidistrikt",
-        "districtId": 207,
-        "category": "Skadeverk",
-        "municipality": "Bergen",
-        "area": "Sigurds Gate",
-        "createdOn": "2026-12-29T02:03:09.4617635+00:00",
-        "updatedOn": "2026-12-29T02:30:23.2338215+00:00",
-        "lastMessageOn": "2026-12-29T02:29:05.1580466+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26l382-0",
-            "text": "Kl 0256 meldt om person som knuser seg inn på en adresse.\nVi er på stedet og i kontakt med en mistenkt.",
-            "createdOn": "2026-12-29T02:03:09.4615588+00:00",
-            "updatedOn": "2026-12-29T02:03:09.5351351+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26l382-1",
-            "text": "Vi har kontroll på en kvinne som mistenkes for skadeverk. \nHun har kuttet seg på glass og blir ivaretatt av helsevesenet.",
-            "createdOn": "2026-12-29T02:29:05.1580466+00:00",
-            "updatedOn": "2026-12-29T02:29:05.1580466+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
+    {
+      "title": "Benfica vant storkamp mot rivalene - Schjelderup målløs",
+      "link": "https://www.vg.no/sport/i/Lo1V24/lisboa-derby-schjelderup-og-benfica-slo-sporting-cp?utm_medium=rss",
+      "pubDate": "Tue, 29 Dec 2026 22:46:19 GMT"
+    },
     {
       "title": "Everton rystet Manchester City: Kledde av Haaland",
       "link": "https://www.vg.no/sport/i/aGWVX2/haaland-scoret-ikke-i-sin-kamp-nummer-150-i-premier-league?utm_medium=rss",
@@ -3335,11 +3367,6 @@
       "title": "Seks tenåringer tiltalt for fire grove ran i Drammen og Lier",
       "link": "https://www.vg.no/nyheter/i/Lo1VM9/seks-tenaaringer-tiltalt-for-fire-grove-ran-i-drammen-og-lier?utm_medium=rss",
       "pubDate": "Tue, 29 Dec 2026 13:38:37 GMT"
-    },
-    {
-      "title": "Ekspertenes oppskrift: Slik kan Dekker felle «The Nuke»",
-      "link": "https://www.vg.no/sport/i/3B6nkL/ekspertenes-oppskrift-foer-dart-thrilleren-slik-kan-cor-dekker-felle-luke-the-nuke-littler?utm_medium=rss",
-      "pubDate": "Tue, 29 Dec 2026 13:05:01 GMT"
     }
   ],
   "guardian": [
@@ -3447,15 +3474,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-29T22:20:03.190134+00:00"
+      "updated": "2026-12-29T22:56:23.870828+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-29T22:20:03.750104+00:00"
+      "updated": "2026-12-29T22:56:24.357075+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-29T22:20:03.850923+00:00"
+      "updated": "2026-12-29T22:56:24.542029+00:00"
     }
   }
 }
