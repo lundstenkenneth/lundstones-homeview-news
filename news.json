@@ -2,6 +2,79 @@
   "police": {
     "messageThreads": [
       {
+        "id": "26dz84",
+        "district": "Sør-Vest Politidistrikt",
+        "districtId": 206,
+        "category": "Trafikk",
+        "municipality": "Karmøy",
+        "area": "Toskatjørn - Karmøy Kommune",
+        "createdOn": "2026-12-29T21:08:13.0569944+00:00",
+        "updatedOn": "2026-12-29T21:41:43.4410601+00:00",
+        "lastMessageOn": "2026-12-29T21:41:43.4410601+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26dz84-0",
+            "text": "Nødetatene rykker ut til trafikkulykke på E134 ved Toskatjørn. Tre biler involvert. Ikke meldt om personskade. Vegbanen er stengt.",
+            "createdOn": "2026-12-29T21:08:13.0567303+00:00",
+            "updatedOn": "2026-12-29T21:08:13.1274444+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26dz84-1",
+            "text": "Nødetatene er nå på stedet. Det er meldt om svært glatte kjøreforhold, og E134 er stengt i begge retningene.",
+            "createdOn": "2026-12-29T21:17:38.4122511+00:00",
+            "updatedOn": "2026-12-29T21:17:38.4122511+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26dz84-2",
+            "text": "Det er bestilt berging til totalt fire kjøretøy.",
+            "createdOn": "2026-12-29T21:41:43.4410601+00:00",
+            "updatedOn": "2026-12-29T21:41:43.4410601+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26w6bz",
+        "district": "Finnmark Politidistrikt",
+        "districtId": 212,
+        "category": "Trafikk",
+        "municipality": "Kautokeino",
+        "area": "",
+        "createdOn": "2026-12-29T19:59:39.4440337+00:00",
+        "updatedOn": "2026-12-29T21:23:51.7221965+00:00",
+        "lastMessageOn": "2026-12-29T21:23:51.7221965+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26w6bz-0",
+            "text": "En lastebil har kjørt av veien på RV 92. Bilen ligger på siden.  Fører er skadd.  Nødetater er på tur til stedet.",
+            "createdOn": "2026-12-29T19:59:39.4438375+00:00",
+            "updatedOn": "2026-12-29T19:59:39.4923409+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26w6bz-1",
+            "text": "Singelulykke, ren utforkjøring. Trekkbil og henger med ikke farlig gods. Det er ikke gått hull på henger.  Trekkbil og henger ligger veltet på siden godt utenfor veibanen. Det er ikke mistanke om ruspåvirket kjøring.",
+            "createdOn": "2026-12-29T21:23:51.7221965+00:00",
+            "updatedOn": "2026-12-29T21:23:51.7221965+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "260v8j",
         "district": "Sør-Øst Politidistrikt",
         "districtId": 204,
@@ -130,29 +203,6 @@
         ]
       },
       {
-        "id": "26j9rq",
-        "district": "Vest Politidistrikt",
-        "districtId": 207,
-        "category": "Trafikk",
-        "municipality": "Kinn",
-        "area": "Rv. 614   Magnhildskarvegen   Haukå   Florø",
-        "createdOn": "2026-12-29T20:31:04.1283862+00:00",
-        "updatedOn": "2026-12-29T20:31:04.1283862+00:00",
-        "lastMessageOn": "2026-12-29T20:31:04.1281681+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26j9rq-0",
-            "text": "Kl. 2125: Bil kjørt delvis utfor vegen. Ikke opplyst å være personskade. Fører meldte selv fra om uhellet. Airbag ikke utløst. Opplyst at annen trafikk kan passere. Politi på veg frem.",
-            "createdOn": "2026-12-29T20:31:04.1281681+00:00",
-            "updatedOn": "2026-12-29T20:31:04.2239019+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
         "id": "264cr5",
         "district": "Sør-Øst Politidistrikt",
         "districtId": 204,
@@ -178,29 +228,6 @@
             "text": "kl 21:20 - Nødetater er på stedet. Bilfører kjøres sykehus for undersøkelse/behandling.  Et kjørefelt er midlertidig stengt. Manuell dirigering på stedet.",
             "createdOn": "2026-12-29T20:23:46.353519+00:00",
             "updatedOn": "2026-12-29T20:23:46.353519+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26w6bz",
-        "district": "Finnmark Politidistrikt",
-        "districtId": 212,
-        "category": "Trafikk",
-        "municipality": "Kautokeino",
-        "area": "",
-        "createdOn": "2026-12-29T19:59:39.4440337+00:00",
-        "updatedOn": "2026-12-29T19:59:39.4440337+00:00",
-        "lastMessageOn": "2026-12-29T19:59:39.4438375+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26w6bz-0",
-            "text": "En lastebil har kjørt av veien på RV 92. Bilen ligger på siden.  Fører er skadd.  Nødetater er på tur til stedet.",
-            "createdOn": "2026-12-29T19:59:39.4438375+00:00",
-            "updatedOn": "2026-12-29T19:59:39.4923409+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -371,6 +398,38 @@
             "createdOn": "2026-12-29T09:13:47.2300812+00:00",
             "updatedOn": "2026-12-29T09:13:47.2300812+00:00",
             "hasImage": true,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26j9rq",
+        "district": "Vest Politidistrikt",
+        "districtId": 207,
+        "category": "Trafikk",
+        "municipality": "Kinn",
+        "area": "Rv. 614   Magnhildskarvegen   Haukå   Florø",
+        "createdOn": "2026-12-29T20:31:04.1283862+00:00",
+        "updatedOn": "2026-12-29T21:21:31.9383504+00:00",
+        "lastMessageOn": "2026-12-29T21:20:30.7447439+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26j9rq-0",
+            "text": "Kl. 2125: Bil kjørt delvis utfor vegen. Ikke opplyst å være personskade. Fører meldte selv fra om uhellet. Airbag ikke utløst. Opplyst at annen trafikk kan passere. Politi på veg frem.",
+            "createdOn": "2026-12-29T20:31:04.1281681+00:00",
+            "updatedOn": "2026-12-29T20:31:04.2239019+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26j9rq-1",
+            "text": "Dårlig føre på stedet. Bil kjørt i retning Grov og Florø. Kommet for langt ut på siden og havnet i grøften. Deretter stanset i fjellveggen. Ingen mistanke om påvirkning på bilfører, som var alene i bilen. Ingen personskader. Mindre materielle skader. Bilberger er nå kommet til stedet. Blir ikke opprettet sak.",
+            "createdOn": "2026-12-29T21:20:30.7447439+00:00",
+            "updatedOn": "2026-12-29T21:20:30.7447439+00:00",
+            "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
           }
@@ -3159,34 +3218,21 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "26z67p",
-        "district": "Innlandet Politidistrikt",
-        "districtId": 203,
-        "category": "Trafikk",
-        "municipality": "Østre Toten",
-        "area": "Lena Sentrum",
-        "createdOn": "2026-12-29T02:15:42.69239+00:00",
-        "updatedOn": "2026-12-29T09:15:12.9066546+00:00",
-        "lastMessageOn": "2026-12-29T02:15:42.6921883+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26z67p-0",
-            "text": "00.43.\nPolitiet fikk melding om en bil hvor fører fremstod beruset.\nPolitiet oppsøkte eier av bilen på bopel. Eier viste seg å være påvirket av alkohol. Eier ble fremstilt på legevakta for blodprøve.\nDet er opprette sak og politiet har tatt midlertidig beslag i førerkortet til eier av bilen, som og mistenkes for å ha vært fører.",
-            "createdOn": "2026-12-29T02:15:42.6921883+00:00",
-            "updatedOn": "2026-12-29T02:15:42.7422832+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
+    {
+      "title": "Marmoush slo tilbake etter managerkritikk – uavgjort mot Brighton",
+      "link": "https://www.vg.no/sport/i/7P5rbW/marmoush-slo-tilbake-etter-managerkritikk-uavgjort-mot-brighton?utm_medium=rss",
+      "pubDate": "Tue, 29 Dec 2026 21:21:31 GMT"
+    },
+    {
+      "title": "Den norske ambassadøren til Cuba: – Folk har mer enn nok med å få ting til å gå rundt",
+      "link": "https://www.vg.no/nyheter/i/R1yV1J/den-norske-ambassadoeren-til-cuba-folk-har-mer-enn-nok-med-aa-faa-ting-til-aa-gaa-rundt?utm_medium=rss",
+      "pubDate": "Tue, 29 Dec 2026 21:16:50 GMT"
+    },
     {
       "title": "Elleveåring blir Mongolias øverste buddhistleder",
       "link": "https://www.vg.no/nyheter/i/z0rqjv/elleveaaring-blir-mongolias-oeverste-buddhistleder?utm_medium=rss",
@@ -3276,16 +3322,6 @@
       "title": "Selma gruet seg til julen: - Kommentarene kunne gjøre meg sykere",
       "link": "https://www.vg.no/nyheter/i/WmOnlg/selmas-raad-foer-julemiddagen?utm_medium=rss",
       "pubDate": "Tue, 29 Dec 2026 12:26:48 GMT"
-    },
-    {
-      "title": "Odermatt bommet i Svindal-jakten – Møller beste norske",
-      "link": "https://www.vg.no/sport/i/Vx1AyV/verdenscup-alpint-raphael-haaser-vant-super-g-i-bormio?utm_medium=rss",
-      "pubDate": "Tue, 29 Dec 2026 12:23:45 GMT"
-    },
-    {
-      "title": "Forelder i FUS-barnehage fortviler: – Oppleves mer som et spill for galleriet",
-      "link": "https://www.vg.no/nyheter/i/nLwE8a/barnehagestreiken-fortsetter-paa-nyaaret?utm_medium=rss",
-      "pubDate": "Tue, 29 Dec 2026 11:55:03 GMT"
     }
   ],
   "guardian": [
@@ -3315,6 +3351,11 @@
       "pubDate": "Sat, 26 Dec 2026 07:15:27 GMT"
     },
     {
+      "title": "Astronauts restore ISS functionality on third spacewalk to repair station’s cooling system",
+      "link": "https://www.theguardian.com/science/2026/dec/29/international-space-station-repairs-spacewalk",
+      "pubDate": "Tue, 29 Dec 2026 21:03:34 GMT"
+    },
+    {
       "title": "US isolated as UN security council members condemn attack on Cuba",
       "link": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump",
       "pubDate": "Tue, 29 Dec 2026 20:52:58 GMT"
@@ -3333,11 +3374,6 @@
       "title": "Dozens of Polymarket accounts placed bets on US strike on Cuba hours before military action – report",
       "link": "https://www.theguardian.com/world/2026/dec/29/polymarket-bets-us-attack-cuba",
       "pubDate": "Tue, 29 Dec 2026 17:22:00 GMT"
-    },
-    {
-      "title": "Divided and evasive: US allies’ response to Cuba attack fails credibility test again",
-      "link": "https://www.theguardian.com/world/2026/dec/29/us-allies-response-cuba-attack-divided-wary-diplomatic-offence-analysis",
-      "pubDate": "Tue, 29 Dec 2026 13:28:39 GMT"
     },
     {
       "title": "Extreme snowfall kills at least nine in Kashmir region",
@@ -3393,15 +3429,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-29T21:02:12.435173+00:00"
+      "updated": "2026-12-29T21:43:21.511275+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-29T21:02:13.096117+00:00"
+      "updated": "2026-12-29T21:43:21.992094+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-29T21:02:13.204657+00:00"
+      "updated": "2026-12-29T21:43:22.150898+00:00"
     }
   }
 }
