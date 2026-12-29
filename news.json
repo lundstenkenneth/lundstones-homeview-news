@@ -2,6 +2,29 @@
   "police": {
     "messageThreads": [
       {
+        "id": "26vmzh",
+        "district": "Trøndelag Politidistrikt",
+        "districtId": 209,
+        "category": "Trafikk",
+        "municipality": "Levanger",
+        "area": "Åsen",
+        "createdOn": "2026-12-29T11:46:42.5581692+00:00",
+        "updatedOn": "2026-12-29T11:46:42.5581692+00:00",
+        "lastMessageOn": "2026-12-29T11:46:42.5579654+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26vmzh-0",
+            "text": "Kl.12.05: Vi rykker ut til E6 Åsen ved Hammermarka. Et kjøretøy involvert. Store materielle skader på kjøretøy. Fører undersøkt på stedet av ambulanse, ingen personskade. Patrulje gjennomfører innledende etterforskning på stedet.",
+            "createdOn": "2026-12-29T11:46:42.5579654+00:00",
+            "updatedOn": "2026-12-29T11:46:42.6028206+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "26d631",
         "district": "Trøndelag Politidistrikt",
         "districtId": 209,
@@ -119,6 +142,29 @@
             "text": "En mann av utenlands opprinnelse er pågrepet på Dombås, mistenk for innbrudd og tyveri i Dombås. Hytteeiere som har hytta langs E6 mellom Hjerkinn og Dombås oppfordres til å sjekke om de har hatt innbrudd siste to døgn.",
             "createdOn": "2026-12-28T16:24:04.7285766+00:00",
             "updatedOn": "2026-12-28T16:24:04.7745678+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "263d98",
+        "district": "Nordland Politidistrikt",
+        "districtId": 210,
+        "category": "Trafikk",
+        "municipality": "Vega",
+        "area": "",
+        "createdOn": "2026-12-29T11:15:43.5432692+00:00",
+        "updatedOn": "2026-12-29T11:15:45.5370235+00:00",
+        "lastMessageOn": "2026-12-29T11:15:43.543057+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "263d98-0",
+            "text": "Patruljen har gjennomført promillekontroll på Vega. 49 førere kontrollert. Ingen reaksjoner på promille, men to biler ble avskiltet da de var registrert med bruksforbud.",
+            "createdOn": "2026-12-29T11:15:43.543057+00:00",
+            "updatedOn": "2026-12-29T11:15:43.5904495+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -3343,57 +3389,16 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "26tbwg",
-        "district": "Trøndelag Politidistrikt",
-        "districtId": 209,
-        "category": "Trafikk",
-        "municipality": "Trondheim",
-        "area": "Nonnegata",
-        "createdOn": "2026-12-28T11:47:43.3994489+00:00",
-        "updatedOn": "2026-12-28T11:51:31.8126495+00:00",
-        "lastMessageOn": "2026-12-28T11:47:43.399255+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26tbwg-0",
-            "text": "Utrykningspolitiet har gjennomført trafikkontroll i Nonnegata. 3 førere ble ilagt forenklet forelegg for bruk av håndholdt mobiltelefon under kjøring.",
-            "createdOn": "2026-12-28T11:47:43.399255+00:00",
-            "updatedOn": "2026-12-28T11:47:43.4499631+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "2623x8",
-        "district": "Sør-Vest Politidistrikt",
-        "districtId": 206,
-        "category": "Trafikk",
-        "municipality": "Eigersund",
-        "area": "E39 Hæstad",
-        "createdOn": "2026-12-28T11:38:44.7090251+00:00",
-        "updatedOn": "2026-12-28T12:31:18.7004744+00:00",
-        "lastMessageOn": "2026-12-28T11:38:44.7088177+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "2623x8-0",
-            "text": "Politipatruljen har gjennomført fartskontroll på E39. 3 førere fikk beslaglagt førerkort for høy hastighet. Høyeste var 133km/t i 80-sone.",
-            "createdOn": "2026-12-28T11:38:44.7088177+00:00",
-            "updatedOn": "2026-12-28T11:38:44.7790893+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
+    {
+      "title": "Karlsson vil ta «en Johaug»: – Jeg elsker det",
+      "link": "https://www.vg.no/sport/i/kM3ngA/frida-karlsson-vil-ta-en-johaug-jeg-elsker-det?utm_medium=rss",
+      "pubDate": "Tue, 29 Dec 2026 10:46:20 GMT"
+    },
     {
       "title": "Nyttårsgaven fra oven: Gult farevarsel for snø",
       "link": "https://www.vg.no/nyheter/i/ezPQRK/vaerprognose-nyttaarsaften-2026-hvor-er-det-beste-vaeret-for-aa-se-fyrverkeri?utm_medium=rss",
@@ -3488,11 +3493,6 @@
       "title": "Emma Watson har tatt mastergrad ved Oxford",
       "link": "https://www.vg.no/rampelys/i/8PBagG/emma-watson-har-tatt-mastergrad-ved-oxford?utm_medium=rss",
       "pubDate": "Tue, 29 Dec 2026 02:22:40 GMT"
-    },
-    {
-      "title": "Over ti drept i angrep mot havneby i Jemen",
-      "link": "https://www.vg.no/nyheter/i/wd8oWA/over-ti-drept-i-angrep-mot-havneby-i-jemen?utm_medium=rss",
-      "pubDate": "Tue, 29 Dec 2026 01:49:47 GMT"
     }
   ],
   "guardian": [
@@ -3522,6 +3522,11 @@
       "pubDate": "Sat, 26 Dec 2026 07:15:27 GMT"
     },
     {
+      "title": "First Thing: Cuba says ‘nobody here surrenders’ as Trump threatens further attacks",
+      "link": "https://www.theguardian.com/us-news/2026/dec/29/first-thing-cuba-says-nobody-here-surrenders-as-trump-threatens-further-attacks",
+      "pubDate": "Tue, 29 Dec 2026 11:09:31 GMT"
+    },
+    {
       "title": "Cuba shows war is lame duck Trump’s hallmark – despite what US voters want",
       "link": "https://www.theguardian.com/us-news/2026/dec/29/cuba-trump-war",
       "pubDate": "Tue, 29 Dec 2026 10:00:48 GMT"
@@ -3540,11 +3545,6 @@
       "title": "Cuba’s leader says country will not surrender as Trump issues threats after US strike",
       "link": "https://www.theguardian.com/world/2026/dec/29/cuba-leader-no-surrender-us-trump-threatens-more-strikes",
       "pubDate": "Tue, 29 Dec 2026 05:34:15 GMT"
-    },
-    {
-      "title": "US ‘may go all the way’, says Trump as world leaders condemn strikes on Cuba",
-      "link": "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike",
-      "pubDate": "Tue, 29 Dec 2026 00:42:34 GMT"
     },
     {
       "title": "Extreme snowfall kills at least nine in Kashmir region",
@@ -3600,15 +3600,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-29T10:53:26.367557+00:00"
+      "updated": "2026-12-29T11:47:11.117450+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-29T10:53:26.861911+00:00"
+      "updated": "2026-12-29T11:47:11.667469+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-29T10:53:27.039867+00:00"
+      "updated": "2026-12-29T11:47:11.820964+00:00"
     }
   }
 }
