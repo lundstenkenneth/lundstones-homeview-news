@@ -2,6 +2,38 @@
   "police": {
     "messageThreads": [
       {
+        "id": "26lp02",
+        "district": "Sør-Vest Politidistrikt",
+        "districtId": 206,
+        "category": "Ulykke",
+        "municipality": "Time",
+        "area": "Undheim",
+        "createdOn": "2026-12-29T08:45:32.799096+00:00",
+        "updatedOn": "2026-12-29T08:55:42.5326258+00:00",
+        "lastMessageOn": "2026-12-29T08:55:42.5326258+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26lp02-0",
+            "text": "Nødetatene rykker ut til et anleggsområdet ved Undheim etter melding om arbeidsulykke. En person har vært involvert i et fallulykke. Ambulansen er akkurat komt frem til stedet. Pasienten er våken. Ellers er skadeomfanget foreløpig ukjent.",
+            "createdOn": "2026-12-29T08:45:32.7988668+00:00",
+            "updatedOn": "2026-12-29T08:45:32.8493167+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26lp02-2",
+            "text": "Pasienten fremstår som lettere skadet. Høyden har ikke vært så stor og han har landet på beina. Blir sjekket av helse nå.",
+            "createdOn": "2026-12-29T08:55:42.5326258+00:00",
+            "updatedOn": "2026-12-29T08:55:42.5326258+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "26qw29",
         "district": "Vest Politidistrikt",
         "districtId": 207,
@@ -18,38 +50,6 @@
             "text": "Kl 0520 meldt om voldshendelse på privatadresse på Vossevangen.\nEn person skal være lettere skadet.\nVi er på stedet og i kontakt med de involverte partene.",
             "createdOn": "2026-12-29T05:05:05.2998618+00:00",
             "updatedOn": "2026-12-29T05:05:05.3491333+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "260j6h",
-        "district": "Sør-Vest Politidistrikt",
-        "districtId": 206,
-        "category": "Brann",
-        "municipality": "Sola",
-        "area": "",
-        "createdOn": "2026-12-29T02:25:07.8226571+00:00",
-        "updatedOn": "2026-12-29T03:20:23.0709947+00:00",
-        "lastMessageOn": "2026-12-29T03:20:23.0709947+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "260j6h-0",
-            "text": "Politi og nødetater har rykket ut til melding om brann i en campingvogn og et kjøretøy som er parkert i Stemvegen på Sola. Skal ikke være fare for spredning til andre bygg. Brann har startet med slukking.",
-            "createdOn": "2026-12-29T02:25:07.8224617+00:00",
-            "updatedOn": "2026-12-29T02:25:07.8686245+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "260j6h-1",
-            "text": "Både campingvognen og personbilen er slukket, skal ikke ha vært personer i noen av kjøretøyene når brannen startet. Uvisst hva som har startet brannen og politiet oppretter sak. Begge kjøretøyene blir igjen på stedet til i morgen da eiere vil bli varslet og besørge borttauing.",
-            "createdOn": "2026-12-29T03:20:23.0709947+00:00",
-            "updatedOn": "2026-12-29T03:20:23.0709947+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -558,6 +558,38 @@
             "text": "Bilen har blitt hentet av bilberger og politiet har tatt beslag i bilen. Vi har avsluttet søket etter eventuelle andre personer som har vært i bilen. Sak opprettes.",
             "createdOn": "2026-12-29T03:36:11.2397443+00:00",
             "updatedOn": "2026-12-29T03:36:11.2397443+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "260j6h",
+        "district": "Sør-Vest Politidistrikt",
+        "districtId": 206,
+        "category": "Brann",
+        "municipality": "Sola",
+        "area": "",
+        "createdOn": "2026-12-29T02:25:07.8226571+00:00",
+        "updatedOn": "2026-12-29T08:30:31.1967208+00:00",
+        "lastMessageOn": "2026-12-29T03:20:23.0709947+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "260j6h-0",
+            "text": "Politi og nødetater har rykket ut til melding om brann i en campingvogn og et kjøretøy som er parkert i Stemvegen på Sola. Skal ikke være fare for spredning til andre bygg. Brann har startet med slukking.",
+            "createdOn": "2026-12-29T02:25:07.8224617+00:00",
+            "updatedOn": "2026-12-29T02:25:07.8686245+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "260j6h-1",
+            "text": "Både campingvognen og personbilen er slukket, skal ikke ha vært personer i noen av kjøretøyene når brannen startet. Uvisst hva som har startet brannen og politiet oppretter sak. Begge kjøretøyene blir igjen på stedet til i morgen da eiere vil bli varslet og besørge borttauing.",
+            "createdOn": "2026-12-29T03:20:23.0709947+00:00",
+            "updatedOn": "2026-12-29T03:20:23.0709947+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -3375,43 +3407,16 @@
             "type": "Edited"
           }
         ]
-      },
-      {
-        "id": "26fs0g",
-        "district": "Oslo Politidistrikt",
-        "districtId": 201,
-        "category": "Trafikk",
-        "municipality": "Oslo",
-        "area": "Lørentunnelen Vestgående",
-        "createdOn": "2026-12-28T10:06:40.1453758+00:00",
-        "updatedOn": "2026-12-28T12:03:44.5831982+00:00",
-        "lastMessageOn": "2026-12-28T10:08:23.1291063+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26fs0g-0",
-            "text": "En varebil med stans rett før innløpet av Lørentunnelen retning Sinsen. Bilen har punktert på ett bakhjul og trenger berging. Vaktbilen til Vegtrafikksentralen og en bilberger fra Redgo er på vei.",
-            "createdOn": "2026-12-28T10:06:40.1451771+00:00",
-            "updatedOn": "2026-12-28T10:06:40.205271+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26fs0g-1",
-            "text": "Bilen er nå fjernet.",
-            "createdOn": "2026-12-28T10:08:23.1291063+00:00",
-            "updatedOn": "2026-12-28T10:08:23.1291063+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
+    {
+      "title": "Naturfotograf fulgte isbjørnen Frost i ti år – nå kommer filmen på kino",
+      "link": "https://www.vg.no/rampelys/i/kM3nBa/naturfotograf-fulgte-isbjoernen-frost-i-ti-aar-naa-kommer-filmen-paa-kino?utm_medium=rss",
+      "pubDate": "Tue, 29 Dec 2026 08:34:06 GMT"
+    },
     {
       "title": "Disse idrettskjendisene tok verden farvel med i 2026",
       "link": "https://www.vg.no/sport/i/ezPQGy/idrettsstjerner-som-doede-i-2026?utm_medium=rss",
@@ -3506,11 +3511,6 @@
       "title": "19-åring søker overføring til Norge fra Storbritannia",
       "link": "https://www.vg.no/nyheter/i/4EzaKg/19-aaring-soeker-overfoering-til-norge-fra-storbritannia?utm_medium=rss",
       "pubDate": "Mon, 28 Dec 2026 20:10:17 GMT"
-    },
-    {
-      "title": "Pave Leo har fått hund: – Nonnene tar seg av den",
-      "link": "https://www.vg.no/nyheter/i/wd8oRA/pave-leo-har-faatt-seg-hund-nonnene-tar-seg-av-den?utm_medium=rss",
-      "pubDate": "Mon, 28 Dec 2026 19:41:28 GMT"
     }
   ],
   "guardian": [
@@ -3540,6 +3540,11 @@
       "pubDate": "Sat, 26 Dec 2026 07:15:27 GMT"
     },
     {
+      "title": "UK ‘can’t support’ US strikes against Cuba, Ed Miliband says",
+      "link": "https://www.theguardian.com/politics/2026/dec/29/uk-us-cuba-strike-ed-miliband",
+      "pubDate": "Tue, 29 Dec 2026 08:31:59 GMT"
+    },
+    {
       "title": "Tuesday briefing: What happened in Cuba, and what comes next?",
       "link": "https://www.theguardian.com/world/2026/dec/29/tuesday-briefing-what-happened-in-cuba-and-what-comes-next",
       "pubDate": "Tue, 29 Dec 2026 06:40:41 GMT"
@@ -3558,11 +3563,6 @@
       "title": "Albanese says Australia doesn’t support Donald Trump’s strikes on Cuba: ‘We do not want to see another war’",
       "link": "https://www.theguardian.com/australia-news/2026/dec/29/donald-trump-cuba-strikes-havana-australia-doesnt-support-albanese-says",
       "pubDate": "Mon, 28 Dec 2026 22:24:45 GMT"
-    },
-    {
-      "title": "Protest rallies planned across Australia and calls to end Aukus after US strikes on Cuba",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/28/pro-cuba-rallies-planned-across-australia-after-us-strikes-on-havana-amid-calls-to-end-aukus-in-retaliation",
-      "pubDate": "Mon, 28 Dec 2026 20:02:43 GMT"
     },
     {
       "title": "Extreme snowfall kills at least nine in Kashmir region",
@@ -3590,6 +3590,11 @@
       "pubDate": "Wed, 23 Dec 2026 17:14:53 GMT"
     },
     {
+      "title": "Pro-Cuba rallies held across Australia to denounce US military strikes",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/29/pro-cuba-rallies-held-across-australia-to-denounce-us-military-strikes",
+      "pubDate": "Tue, 29 Dec 2026 08:19:45 GMT"
+    },
+    {
       "title": "Out-of-control bushfires rage in Victoria and SA as Melbourne bakes through hottest Boxing Day Test",
       "link": "https://www.theguardian.com/environment/2026/dec/29/fire-victoria-south-australia-catastrophic-danger-hot-windy-conditions",
       "pubDate": "Tue, 29 Dec 2026 07:27:41 GMT"
@@ -3608,25 +3613,20 @@
       "title": "Witnesses describe ‘war zone-like’ moment jetski ploughed into swimmers at Melbourne beach, killing two",
       "link": "https://www.theguardian.com/australia-news/2026/dec/29/altona-beach-melbourne-jetski-deaths-dallas-man-melton-west-teenage-girl-ntwnfb",
       "pubDate": "Tue, 29 Dec 2026 03:55:55 GMT"
-    },
-    {
-      "title": "Steven Rogers-Irvine, 52, charged with murder after 92-year-old’s body found in freezer in NSW Snowy Mountains",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/29/cooma-man-charged-murder-body-found-freezer-nsw-police-say-ntwnfb",
-      "pubDate": "Tue, 29 Dec 2026 02:40:24 GMT"
     }
   ],
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-29T07:52:30.000168+00:00"
+      "updated": "2026-12-29T08:56:36.127692+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-29T07:52:30.481326+00:00"
+      "updated": "2026-12-29T08:56:36.544575+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-29T07:52:30.503209+00:00"
+      "updated": "2026-12-29T08:56:36.564524+00:00"
     }
   }
 }
