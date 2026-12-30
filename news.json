@@ -2,6 +2,75 @@
   "police": {
     "messageThreads": [
       {
+        "id": "26j7wc",
+        "district": "Trøndelag Politidistrikt",
+        "districtId": 209,
+        "category": "Trafikk",
+        "municipality": "Åfjord",
+        "area": "Roan",
+        "createdOn": "2026-12-30T10:22:04.1264795+00:00",
+        "updatedOn": "2026-12-30T10:22:04.1264795+00:00",
+        "lastMessageOn": "2026-12-30T10:22:04.1260015+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26j7wc-0",
+            "text": "Politiet fikk kl 0552 melding om en bil som hadde kjørt utfor veibanen i Roan. Det ble observert to personer som sov i kjøretøyet, og melder oppfattet dem som beruset. Melder observerte ingen synlige skader på personene.\n\nDa en politipatrulje kom fram til stedet senere på morgenen, var det ingen ved bilen. Kjøretøyet hadde ikke synlige skader. Politiet har vært i kontakt med bileier.\n\nDet opprettes sak for å avklare hendelsesforløpet og hvem som har ført bilen. Det er foreløpig ingen mistenkte i saken.",
+            "createdOn": "2026-12-30T10:22:04.1260015+00:00",
+            "updatedOn": "2026-12-30T10:22:04.1752783+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "2644xr",
+        "district": "Nordland Politidistrikt",
+        "districtId": 210,
+        "category": "Trafikk",
+        "municipality": "Rana",
+        "area": "Sentrum",
+        "createdOn": "2026-12-30T10:19:55.5644787+00:00",
+        "updatedOn": "2026-12-30T10:19:55.5644787+00:00",
+        "lastMessageOn": "2026-12-30T10:19:55.5640099+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "2644xr-0",
+            "text": "Utrykningspolitiet har gjennomført ruskontroll i sentrum. 70 bilister kontrollert, ingen reaksjoner fra politiet.",
+            "createdOn": "2026-12-30T10:19:55.5640099+00:00",
+            "updatedOn": "2026-12-30T10:19:55.6236543+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26t1x4",
+        "district": "Øst Politidistrikt",
+        "districtId": 202,
+        "category": "Savnet",
+        "municipality": "Nittedal",
+        "area": "Hagan",
+        "createdOn": "2026-12-30T10:12:59.8216753+00:00",
+        "updatedOn": "2026-12-30T10:12:59.8216753+00:00",
+        "lastMessageOn": "2026-12-30T10:12:59.8211327+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26t1x4-0",
+            "text": "Politiet leter etter en 74 år gammel dame i område Skytta og Hagan. Hun kan ha litt vanskeligheter med å orientere seg om tid og sted. Hun har grått hår, er ca. 170 cm høy og skal være ikledd en blå jakke/kåpe og briller.",
+            "createdOn": "2026-12-30T10:12:59.8211327+00:00",
+            "updatedOn": "2026-12-30T10:12:59.8952587+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "262vx7",
         "district": "Innlandet Politidistrikt",
         "districtId": 203,
@@ -41,38 +110,6 @@
             "text": "Kl. 0828: Trafikkuhell: En personbil har kjørt i grøfta. Ingen personskade. Politiet er på stedet.",
             "createdOn": "2026-12-30T08:30:03.9182661+00:00",
             "updatedOn": "2026-12-30T08:30:03.9675779+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26cmzr",
-        "district": "Nordland Politidistrikt",
-        "districtId": 210,
-        "category": "Trafikk",
-        "municipality": "Vestvågøy",
-        "area": "Stamsund",
-        "createdOn": "2026-12-30T07:22:01.6479409+00:00",
-        "updatedOn": "2026-12-30T08:17:36.4179921+00:00",
-        "lastMessageOn": "2026-12-30T08:17:36.4179921+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26cmzr-0",
-            "text": "Politiet har rykket ut til Stamsund etter melding om et kjøretøy som har kjørt av veien og inn på en plen. Det er ikke meldt om verken personskade eller større materielle skader. Oppdateres.",
-            "createdOn": "2026-12-30T07:22:01.6475675+00:00",
-            "updatedOn": "2026-12-30T07:22:01.6962247+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26cmzr-1",
-            "text": "Politiet mistenker kjøring i ruspåvirket tilstand, og sjåføren er tatt med for bevissikring. Det blir opprettet sak på forholdet.",
-            "createdOn": "2026-12-30T08:17:36.4179921+00:00",
-            "updatedOn": "2026-12-30T08:17:36.4179921+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -282,6 +319,38 @@
             "text": "UP stanset et kjøretøy hvor fører av bilen blåste til over lovlig verdi. Fører ble fremstilt for nødvendige prøver. Besluttet førerkortbeslag. Patruljen oppretter sak.",
             "createdOn": "2026-12-30T08:47:37.8052693+00:00",
             "updatedOn": "2026-12-30T08:47:37.9486976+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26cmzr",
+        "district": "Nordland Politidistrikt",
+        "districtId": 210,
+        "category": "Trafikk",
+        "municipality": "Vestvågøy",
+        "area": "Stamsund",
+        "createdOn": "2026-12-30T07:22:01.6479409+00:00",
+        "updatedOn": "2026-12-30T10:18:14.3088685+00:00",
+        "lastMessageOn": "2026-12-30T08:17:36.4179921+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26cmzr-0",
+            "text": "Politiet har rykket ut til Stamsund etter melding om et kjøretøy som har kjørt av veien og inn på en plen. Det er ikke meldt om verken personskade eller større materielle skader. Oppdateres.",
+            "createdOn": "2026-12-30T07:22:01.6475675+00:00",
+            "updatedOn": "2026-12-30T07:22:01.6962247+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26cmzr-1",
+            "text": "Politiet mistenker kjøring i ruspåvirket tilstand, og sjåføren er tatt med for bevissikring. Det blir opprettet sak på forholdet.",
+            "createdOn": "2026-12-30T08:17:36.4179921+00:00",
+            "updatedOn": "2026-12-30T08:17:36.4179921+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -3311,107 +3380,21 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "264wvq",
-        "district": "Sør-Vest Politidistrikt",
-        "districtId": 206,
-        "category": "Trafikk",
-        "municipality": "Suldal",
-        "area": "Fidjane",
-        "createdOn": "2026-12-29T12:42:00.2455539+00:00",
-        "updatedOn": "2026-12-29T13:22:09.7317678+00:00",
-        "lastMessageOn": "2026-12-29T13:09:32.9567227+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "264wvq-0",
-            "text": "Melding om trafikkulykke på Gullingvegen. En bil har kjørt inn i autovern. Fremstår ikke som alvorlig personskade, men et kjørefelt er sperret. Ingen andre biler involvert. Nødetatene er på vei.",
-            "createdOn": "2026-12-29T12:42:00.2453467+00:00",
-            "updatedOn": "2026-12-29T12:42:00.2945825+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "264wvq-2",
-            "text": "Brannvesenet er fremme. Ingen tegn på personskade. Ambulanse rykker ikke frem. Det er meldt om glatt vegbane.",
-            "createdOn": "2026-12-29T12:52:13.8116481+00:00",
-            "updatedOn": "2026-12-29T12:52:13.8116481+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "264wvq-3",
-            "text": "Bilberger er varslet og vil ankomme om ca. 2 timer. Vegvesenet er varslet ang. skade på autovern og sender ut mannskaper. Politiet har avbrutt utrykningen. Brannvesenet ivaretar sikring av stedet frem til entreprenør eller bilberger ankommer.",
-            "createdOn": "2026-12-29T13:09:32.9567227+00:00",
-            "updatedOn": "2026-12-29T13:09:32.9567227+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26xzx9",
-        "district": "Innlandet Politidistrikt",
-        "districtId": 203,
-        "category": "Tyveri",
-        "municipality": "Dovre",
-        "area": "Hjerkinn",
-        "createdOn": "2026-12-29T12:11:06.7395072+00:00",
-        "updatedOn": "2026-12-29T13:35:25.3135512+00:00",
-        "lastMessageOn": "2026-12-29T13:09:09.8788691+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26xzx9-0",
-            "text": "Politiet har pågrepet en person som nå er siktet for innbrudd på Hjerkinn. Den siktede hadde tatt tilhold i en hytte på hotellets eiendom og ble pågrepet inne i denne hytta.",
-            "createdOn": "2026-12-29T12:11:06.7392353+00:00",
-            "updatedOn": "2026-12-29T12:11:06.7851458+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26xzx9-2",
-            "text": "Siktede er pågrepet og blir kjørt sentralarresten.",
-            "createdOn": "2026-12-29T13:09:09.8788691+00:00",
-            "updatedOn": "2026-12-29T13:09:09.8788691+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "2664tj",
-        "district": "Vest Politidistrikt",
-        "districtId": 207,
-        "category": "Trafikk",
-        "municipality": "Øygarden",
-        "area": "Rv. 561 - Knappskog",
-        "createdOn": "2026-12-29T13:06:39.1883606+00:00",
-        "updatedOn": "2026-12-29T13:07:08.3068106+00:00",
-        "lastMessageOn": "2026-12-29T13:06:39.1881677+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "2664tj-0",
-            "text": "Politiet har avholdt laserkontroll i 60 km/t sonen i tidsrommet 1220-1320. Ingen bilførere ble målt til over lovlig hastighet og vi vil gi ros og honnør for pen kjøring og god kjøreadferd på veien.",
-            "createdOn": "2026-12-29T13:06:39.1881677+00:00",
-            "updatedOn": "2026-12-29T13:06:58.3402535+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Edited"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
+    {
+      "title": "Kaller seg «dødshjelpsaktivist» – nå er Wangen dømt i Sverige",
+      "link": "https://www.vg.no/nyheter/i/Wmqr9Q/kaller-seg-doedshjelpsaktivist-naa-er-wangen-doemt-i-sverige?utm_medium=rss",
+      "pubDate": "Wed, 30 Dec 2026 10:16:51 GMT"
+    },
+    {
+      "title": "Landslaget fikk hjelp til å takle VM-bakrusen",
+      "link": "https://www.vg.no/sport/i/8PBO0w/landslaget-fikk-hjelp-til-aa-takle-vm-bakrusen?utm_medium=rss",
+      "pubDate": "Wed, 30 Dec 2026 09:40:13 GMT"
+    },
     {
       "title": "Hoppuka kan være over for Langmo etter fallet – avgjørelse onsdag",
       "link": "https://www.vg.no/sport/i/ezPjjO/hoppuka-kan-vaere-over-for-isak-andreas-langmo-etter-at-han-falt-paa-sletta-i-oberstdorf?utm_medium=rss",
@@ -3428,7 +3411,7 @@
       "pubDate": "Wed, 30 Dec 2026 08:59:06 GMT"
     },
     {
-      "title": "Jente (15) tiltalt for drap på 17-åring i Sverige",
+      "title": "Jente (16) tiltalt for drap på 17-åring i Sverige",
       "link": "https://www.vg.no/nyheter/i/Oy3M5k/jente-tiltalt-for-drap-paa-17-aaring-i-sverige?utm_medium=rss",
       "pubDate": "Wed, 30 Dec 2026 08:50:30 GMT"
     },
@@ -3501,16 +3484,6 @@
       "title": "Husbrann i Rosendal",
       "link": "https://www.vg.no/nyheter/i/53n2pE/husbrann-i-rosendal?utm_medium=rss",
       "pubDate": "Wed, 30 Dec 2026 02:22:10 GMT"
-    },
-    {
-      "title": "Rubio: – USA ønsker ikke å ta kontroll over Cuba",
-      "link": "https://www.vg.no/nyheter/i/yz7PE2/trump-usas-taalmodighet-med-cuba-er-ikke-uendelig?utm_medium=rss",
-      "pubDate": "Wed, 30 Dec 2026 02:02:38 GMT"
-    },
-    {
-      "title": "36 drept av bjørn: Peker på Ukraina-krigen",
-      "link": "https://www.vg.no/nyheter/i/g309a1/36-drept-av-bjoern-peker-paa-ukraina-krigen?utm_medium=rss",
-      "pubDate": "Wed, 30 Dec 2026 01:19:57 GMT"
     }
   ],
   "guardian": [
@@ -3542,7 +3515,7 @@
     {
       "title": "Trump claims Rubio held ‘good talks’ with Cuba as world warns against fresh strikes – live updates",
       "link": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
-      "pubDate": "Wed, 30 Dec 2026 09:04:28 GMT"
+      "pubDate": "Wed, 30 Dec 2026 10:02:58 GMT"
     },
     {
       "title": "Trump’s ‘fever dream’ of making Cuba a second Venezuela will fail, experts say",
@@ -3618,15 +3591,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-30T09:36:09.267550+00:00"
+      "updated": "2026-12-30T10:25:31.646731+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-30T09:36:09.703044+00:00"
+      "updated": "2026-12-30T10:25:32.359031+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-30T09:36:09.741416+00:00"
+      "updated": "2026-12-30T10:25:32.446904+00:00"
     }
   }
 }
