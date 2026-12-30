@@ -2,22 +2,45 @@
   "police": {
     "messageThreads": [
       {
-        "id": "26kv8s",
-        "district": "Sør-Øst Politidistrikt",
-        "districtId": 204,
+        "id": "26n779",
+        "district": "Troms Politidistrikt",
+        "districtId": 211,
         "category": "Trafikk",
-        "municipality": "Færder",
-        "area": "Smidsrødveien",
-        "createdOn": "2026-12-30T22:28:40.4843742+00:00",
-        "updatedOn": "2026-12-30T22:28:40.4843742+00:00",
-        "lastMessageOn": "2026-12-30T22:28:40.4841581+00:00",
+        "municipality": "Målselv",
+        "area": "Andselv",
+        "createdOn": "2026-12-30T23:17:07.3571213+00:00",
+        "updatedOn": "2026-12-30T23:17:07.3571213+00:00",
+        "lastMessageOn": "2026-12-30T23:17:07.3569182+00:00",
         "isActive": true,
         "messages": [
           {
-            "id": "26kv8s-0",
-            "text": "23:22 Nødetatene på vei etter melding om sammenstøt mellom to biler i krysset ved Tanstadveien. Trolig ingen personskade, fire personer involvert. Lite trafikk på stedet.",
-            "createdOn": "2026-12-30T22:28:40.4841581+00:00",
-            "updatedOn": "2026-12-30T22:28:40.5307764+00:00",
+            "id": "26n779-0",
+            "text": "Politiet har stoppet en bilfører på Andselv som ikke hadde gyldig førerkort. Politiet oppretter sak og tar avhør av bilfører.",
+            "createdOn": "2026-12-30T23:17:07.3569182+00:00",
+            "updatedOn": "2026-12-30T23:17:07.4075552+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26zz8c",
+        "district": "Trøndelag Politidistrikt",
+        "districtId": 209,
+        "category": "Trafikk",
+        "municipality": "Trondheim",
+        "area": "E6 Ranheim",
+        "createdOn": "2026-12-30T23:14:01.5568349+00:00",
+        "updatedOn": "2026-12-30T23:14:01.5568349+00:00",
+        "lastMessageOn": "2026-12-30T23:14:01.5564365+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26zz8c-0",
+            "text": "UP har hatt en trafikkontroll på E6 ved Ranheim. 12 fikk forenklet forelegg. To førere fikk førerkortet beslaglagt. Høyeste hastighet var 138 km/t.",
+            "createdOn": "2026-12-30T23:14:01.5564365+00:00",
+            "updatedOn": "2026-12-30T23:14:01.6088587+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -128,6 +151,38 @@
             "text": "Det er gjort undersøkelse på stedet og patruljen har snakket med personer i området.",
             "createdOn": "2026-12-30T18:00:58.699475+00:00",
             "updatedOn": "2026-12-30T18:00:58.699475+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26kv8s",
+        "district": "Sør-Øst Politidistrikt",
+        "districtId": 204,
+        "category": "Trafikk",
+        "municipality": "Færder",
+        "area": "Smidsrødveien",
+        "createdOn": "2026-12-30T22:28:40.4843742+00:00",
+        "updatedOn": "2026-12-30T23:11:32.4203991+00:00",
+        "lastMessageOn": "2026-12-30T23:11:29.9046593+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26kv8s-0",
+            "text": "23:22 Nødetatene på vei etter melding om sammenstøt mellom to biler i krysset ved Tanstadveien. Trolig ingen personskade, fire personer involvert. Lite trafikk på stedet.",
+            "createdOn": "2026-12-30T22:28:40.4841581+00:00",
+            "updatedOn": "2026-12-30T22:28:40.5307764+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26kv8s-1",
+            "text": "Nødetatene er ferdige på stedet. Ingen personskade. Bilene har kjørt i samme retning. Den første bilen foretok en u-sving, og ble truffet av bilen som bak. En mannlig bilist i tenårene har fått status som siktet i saken, og det er besluttet førerkortbeslag. Ikke mistanke om rus.",
+            "createdOn": "2026-12-30T23:11:29.9046593+00:00",
+            "updatedOn": "2026-12-30T23:11:29.9046593+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -3244,129 +3299,16 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "26vb7j",
-        "district": "Vest Politidistrikt",
-        "districtId": 207,
-        "category": "Brann",
-        "municipality": "Voss",
-        "area": "Sentrum",
-        "createdOn": "2026-12-29T22:37:21.6987203+00:00",
-        "updatedOn": "2026-12-29T23:58:56.5122369+00:00",
-        "lastMessageOn": "2026-12-29T23:58:54.4378117+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26vb7j-0",
-            "text": "Uttrågata kl 2334: melding om brann i kjøretøy. Kjøretøyet står parkert nært hotellet, ingen spredningsfare. Nødetatene er på vei til stedet.",
-            "createdOn": "2026-12-29T22:37:21.6985135+00:00",
-            "updatedOn": "2026-12-29T22:37:21.7436942+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26vb7j-1",
-            "text": "Brannvesenet melder om at det brenner godt. Meldes om mye flammer. Ingen personer som er skadet.",
-            "createdOn": "2026-12-29T22:43:47.7895269+00:00",
-            "updatedOn": "2026-12-29T22:43:47.7895269+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26vb7j-2",
-            "text": "Brannvesenet er på stedet og har startet slukking.",
-            "createdOn": "2026-12-29T22:45:05.7308494+00:00",
-            "updatedOn": "2026-12-29T22:45:05.7308494+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26vb7j-3",
-            "text": "Politiet er på stedet.",
-            "createdOn": "2026-12-29T22:48:11.3473138+00:00",
-            "updatedOn": "2026-12-29T22:48:11.3473138+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26vb7j-4",
-            "text": "Brannvesenet har slukket brannen.",
-            "createdOn": "2026-12-29T23:01:21.252382+00:00",
-            "updatedOn": "2026-12-29T23:01:21.252382+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26vb7j-5",
-            "text": "Bilberger er på vei til stedet. En person som har fått i seg litt røyk er fraktet til legevakten for nærmere undersøkelser.",
-            "createdOn": "2026-12-29T23:12:06.7301671+00:00",
-            "updatedOn": "2026-12-29T23:12:06.7301671+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26vb7j-6",
-            "text": "Bilberger er på stedet.",
-            "createdOn": "2026-12-29T23:27:55.8346017+00:00",
-            "updatedOn": "2026-12-29T23:27:55.8346017+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26vb7j-7",
-            "text": "Nødetatene er ferdig på stedet. Vi oppretter sak.",
-            "createdOn": "2026-12-29T23:58:54.4378117+00:00",
-            "updatedOn": "2026-12-29T23:58:54.4378117+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26g77z",
-        "district": "Møre og Romsdal Politidistrikt",
-        "districtId": 208,
-        "category": "Ro og orden",
-        "municipality": "Rauma",
-        "area": "Åfarnes",
-        "createdOn": "2026-12-29T22:15:56.5884922+00:00",
-        "updatedOn": "2026-12-30T01:25:11.7229317+00:00",
-        "lastMessageOn": "2026-12-29T23:35:24.6284134+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26g77z-0",
-            "text": "Politiet rykker ut til en ungdomsfest. Det skal være en person som er slått på stedet.",
-            "createdOn": "2026-12-29T22:15:56.5882965+00:00",
-            "updatedOn": "2026-12-29T22:15:56.6323499+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26g77z-1",
-            "text": "Politiet har vært på stedet. En person tatt med til legevakt for oppfølging av helse. Politiet oppretter sak på forholdet.",
-            "createdOn": "2026-12-29T23:35:24.6284134+00:00",
-            "updatedOn": "2026-12-29T23:35:24.6284134+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
+    {
+      "title": "Eksplosjon hørt i Saudi-Arabias hovedstad",
+      "link": "https://www.vg.no/nyheter/i/KLpoaM/eksplosjon-hoert-i-saudi-arabias-hovedstad?utm_medium=rss",
+      "pubDate": "Wed, 30 Dec 2026 23:19:46 GMT"
+    },
     {
       "title": "Liverpools usannsynlige helt: Chiesa startet festen mot Aston Villa",
       "link": "https://www.vg.no/sport/i/qORjWE/federico-chiesa-scoret-paa-foerste-touch-og-sendte-liverpool-i-ledelsen?utm_medium=rss",
@@ -3461,11 +3403,6 @@
       "title": "11-åring tapte VM-finale etter mulig dommerskandale: – Helt absurd",
       "link": "https://www.vg.no/sport/i/aGW6BM/11-aaring-sjokkerer-i-lynsjakk-vm-kjemper-om-tittelen?utm_medium=rss",
       "pubDate": "Wed, 30 Dec 2026 14:32:13 GMT"
-    },
-    {
-      "title": "Familien får frem tårene hos Patrick Berg: – Ofrer mye av sine liv",
-      "link": "https://www.vg.no/sport/i/8PBG4A/patrick-berg-om-aaret-som-forandre-livet-hans?utm_medium=rss",
-      "pubDate": "Wed, 30 Dec 2026 13:59:41 GMT"
     }
   ],
   "guardian": [
@@ -3573,15 +3510,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-30T22:57:17.465953+00:00"
+      "updated": "2026-12-30T23:39:00.306174+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-30T22:57:17.957626+00:00"
+      "updated": "2026-12-30T23:39:00.900196+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-30T22:57:17.989115+00:00"
+      "updated": "2026-12-30T23:39:01.046354+00:00"
     }
   }
 }
