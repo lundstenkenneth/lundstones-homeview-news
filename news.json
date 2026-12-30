@@ -2,6 +2,97 @@
   "police": {
     "messageThreads": [
       {
+        "id": "26951b",
+        "district": "Vest Politidistrikt",
+        "districtId": 207,
+        "category": "Brann",
+        "municipality": "Kvinnherad",
+        "area": "Rosendal",
+        "createdOn": "2026-12-30T01:41:54.2211843+00:00",
+        "updatedOn": "2026-12-30T02:04:46.9958877+00:00",
+        "lastMessageOn": "2026-12-30T02:04:46.9958877+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26951b-0",
+            "text": "Rosendalsvegen kl 0234: melding om mulig brann. Hvit røyk fra ett bygg. Nødetatene er på vei til stedet.",
+            "createdOn": "2026-12-30T01:41:54.2204206+00:00",
+            "updatedOn": "2026-12-30T01:41:54.2913215+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26951b-1",
+            "text": "Det er ett 2 etasjers tre bygg.",
+            "createdOn": "2026-12-30T01:42:16.3786846+00:00",
+            "updatedOn": "2026-12-30T01:42:16.3786846+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26951b-2",
+            "text": "Det meldes nå at det er observert flammer fra taket. 5 personer er evakuert så langt. Ikke meldt om noen skadde personer så langt.",
+            "createdOn": "2026-12-30T01:45:08.9970167+00:00",
+            "updatedOn": "2026-12-30T01:45:08.9970167+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26951b-3",
+            "text": "Brannvesenet er på stedet og har startet slukking.",
+            "createdOn": "2026-12-30T01:49:10.9952274+00:00",
+            "updatedOn": "2026-12-30T01:49:10.9952274+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26951b-4",
+            "text": "Politiet er på stedet. Det er mye røyk i forbindelse med brannen. Beboere i området bes holde seg innendørs og lukke vinduer.",
+            "createdOn": "2026-12-30T01:57:15.5341248+00:00",
+            "updatedOn": "2026-12-30T01:57:15.5341248+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26951b-5",
+            "text": "Brannvesenet melder om flammer gjennom taket.",
+            "createdOn": "2026-12-30T02:04:46.9958877+00:00",
+            "updatedOn": "2026-12-30T02:04:46.9958877+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26p91z",
+        "district": "Innlandet Politidistrikt",
+        "districtId": 203,
+        "category": "Trafikk",
+        "municipality": "Lom",
+        "area": "Lom Sentrum",
+        "createdOn": "2026-12-30T01:56:44.7888367+00:00",
+        "updatedOn": "2026-12-30T01:56:44.7888367+00:00",
+        "lastMessageOn": "2026-12-30T01:56:44.7835292+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26p91z-0",
+            "text": "01.26.\nPolitiet fikk melding om en bil som vinglet under kjøring på Rv 15. \nPolitiet fant bilen i Lom sentrum. Fører avga positiv blåseprøve på alkohol.\nFører blir fraktet til legevakt for bevissikring.",
+            "createdOn": "2026-12-30T01:56:44.7835292+00:00",
+            "updatedOn": "2026-12-30T01:56:44.8906543+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "26l249",
         "district": "Nordland Politidistrikt",
         "districtId": 210,
@@ -18,61 +109,6 @@
             "text": "En person framstilles lege for bevissikring etter mistanke om ruspåvirket kjøring. \nPolitiet oppretter sak.",
             "createdOn": "2026-12-30T01:27:02.4879204+00:00",
             "updatedOn": "2026-12-30T01:27:02.5368106+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26jp3b",
-        "district": "Øst Politidistrikt",
-        "districtId": 202,
-        "category": "Trafikk",
-        "municipality": "Indre Østfold",
-        "area": "Trøgstad",
-        "createdOn": "2026-12-30T01:17:58.2601228+00:00",
-        "updatedOn": "2026-12-30T01:17:58.2601228+00:00",
-        "lastMessageOn": "2026-12-30T01:17:58.2599258+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26jp3b-0",
-            "text": "Nødetatene rykket ut kl. 01:54 til melding om trafikkulykke. Bil med fem personer kjørt i fjellvegg. Ingen fastklemt, alle ute av bilen. Svært glatt på stedet.",
-            "createdOn": "2026-12-30T01:17:58.2599258+00:00",
-            "updatedOn": "2026-12-30T01:17:58.3139902+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26mv5j",
-        "district": "Møre og Romsdal Politidistrikt",
-        "districtId": 208,
-        "category": "Trafikk",
-        "municipality": "Hareid",
-        "area": "Bigset",
-        "createdOn": "2026-12-29T23:59:04.8460369+00:00",
-        "updatedOn": "2026-12-30T00:17:20.5626055+00:00",
-        "lastMessageOn": "2026-12-30T00:17:20.5626055+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26mv5j-0",
-            "text": "En personbil har kjørt i grøfta etter møte med en møtende lastebil. Det skal ikke være personskade på stedet. Ingen trafikale utfordringer.",
-            "createdOn": "2026-12-29T23:59:04.845839+00:00",
-            "updatedOn": "2026-12-29T23:59:04.8926437+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26mv5j-1",
-            "text": "Politiet har kommet i kontakt med fører av lastebilen. Undersøker omstendighetene rundt uhellet.",
-            "createdOn": "2026-12-30T00:17:20.5626055+00:00",
-            "updatedOn": "2026-12-30T00:17:20.5626055+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -174,6 +210,189 @@
             "text": "Kl. 20:35 - Politiet stanset en bil hvor fører testet positivt på narkotikapåvirkning. Førerkortet tatt midlertidig i beslag og fører anmeldt for påvirket kjøring.",
             "createdOn": "2026-12-29T20:53:14.5343482+00:00",
             "updatedOn": "2026-12-29T20:53:14.580946+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26rl0r",
+        "district": "Trøndelag Politidistrikt",
+        "districtId": 209,
+        "category": "Ro og orden",
+        "municipality": "Namsos",
+        "area": "",
+        "createdOn": "2026-12-30T02:13:39.3702269+00:00",
+        "updatedOn": "2026-12-30T02:13:46.0278095+00:00",
+        "lastMessageOn": "2026-12-30T02:13:39.3698066+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26rl0r-0",
+            "text": "En politipatrulje i Namsos har bortviste kl. 0242 en mann i 20 årene fra Namsos sentrum ut natten pga at han hadde vært involvert i klammeri med flere personer utenfor et utested. De øvrige partene hadde allerede forlatt når patruljen kom til stedet. Det var vakter ved utestedet som meldte i fra til patruljen.",
+            "createdOn": "2026-12-30T02:13:39.3698066+00:00",
+            "updatedOn": "2026-12-30T02:13:39.4236299+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26jp3b",
+        "district": "Øst Politidistrikt",
+        "districtId": 202,
+        "category": "Trafikk",
+        "municipality": "Indre Østfold",
+        "area": "Trøgstad",
+        "createdOn": "2026-12-30T01:17:58.2601228+00:00",
+        "updatedOn": "2026-12-30T02:08:06.456064+00:00",
+        "lastMessageOn": "2026-12-30T02:07:54.6212195+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26jp3b-0",
+            "text": "Nødetatene rykket ut kl. 01:54 til melding om trafikkulykke. Bil med fem personer kjørt i fjellvegg. Ingen fastklemt, alle ute av bilen. Svært glatt på stedet.",
+            "createdOn": "2026-12-30T01:17:58.2599258+00:00",
+            "updatedOn": "2026-12-30T01:17:58.3139902+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26jp3b-1",
+            "text": "Det var totalt 5 personer i bilen. 4 av dem kjøres til legevakt, 1 til sykehuset Kalnes. \n\nSjåfør er en kvinne på 18 år fra Degernes. Det er ikke mistanke om ruspåvirket kjøring. Passasjerene er tre menn på 18 år og en jente på 17 år. \n\nÅrsaken til ulykken er glatt veibane i nedoverbakke. Bilen har vinterdekk uten pigger. \n\nStore materielle skader i fronten på bilen.",
+            "createdOn": "2026-12-30T01:42:48.3078635+00:00",
+            "updatedOn": "2026-12-30T01:42:48.3078635+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26jp3b-3",
+            "text": "Bilen er berget og politiet ferdig på stedet. Det opprettes sak. Førerkortet til sjåfør er ikke tatt i beslag.",
+            "createdOn": "2026-12-30T02:07:26.3046306+00:00",
+            "updatedOn": "2026-12-30T02:07:26.3046306+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26jp3b-4",
+            "text": "Uhellet skjedd i lav hastighet.",
+            "createdOn": "2026-12-30T02:07:54.6212195+00:00",
+            "updatedOn": "2026-12-30T02:08:04.2002153+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Edited"
+          }
+        ]
+      },
+      {
+        "id": "26mv5j",
+        "district": "Møre og Romsdal Politidistrikt",
+        "districtId": 208,
+        "category": "Trafikk",
+        "municipality": "Hareid",
+        "area": "Bigset",
+        "createdOn": "2026-12-29T23:59:04.8460369+00:00",
+        "updatedOn": "2026-12-30T02:07:51.6902687+00:00",
+        "lastMessageOn": "2026-12-30T02:07:47.0386378+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26mv5j-0",
+            "text": "En personbil har kjørt i grøfta etter møte med en møtende lastebil. Det skal ikke være personskade på stedet. Ingen trafikale utfordringer.",
+            "createdOn": "2026-12-29T23:59:04.845839+00:00",
+            "updatedOn": "2026-12-29T23:59:04.8926437+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26mv5j-1",
+            "text": "Politiet har kommet i kontakt med fører av lastebilen. Undersøker omstendighetene rundt uhellet.",
+            "createdOn": "2026-12-30T00:17:20.5626055+00:00",
+            "updatedOn": "2026-12-30T00:17:20.5626055+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26mv5j-2",
+            "text": "Politiet ferdig på stedet. Oppretter sak på forholdet. Tar beslag i førerkort til førerkort til lastebilsjåfør.",
+            "createdOn": "2026-12-30T02:07:47.0386378+00:00",
+            "updatedOn": "2026-12-30T02:07:47.0386378+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26dh04",
+        "district": "Agder Politidistrikt",
+        "districtId": 205,
+        "category": "Ro og orden",
+        "municipality": "Kristiansand",
+        "area": "Søgne",
+        "createdOn": "2026-12-30T02:04:20.0736189+00:00",
+        "updatedOn": "2026-12-30T02:04:21.4097517+00:00",
+        "lastMessageOn": "2026-12-30T02:04:20.0729614+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26dh04-0",
+            "text": "Kl. 0122. Melding om bråk på en privat adresse. Politiet har vært på stedet. En beruset mann har vært ufin mot andre på stedet og slått til en annen person. Mannen blir innbrakt til politiet og anmeldt for kroppskrenkelse  Ikke meldt om noen alvorlig personskader.",
+            "createdOn": "2026-12-30T02:04:20.0729614+00:00",
+            "updatedOn": "2026-12-30T02:04:20.1393941+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "260d1k",
+        "district": "Agder Politidistrikt",
+        "districtId": 205,
+        "category": "Andre hendelser",
+        "municipality": "Lindesnes",
+        "area": "Mandal",
+        "createdOn": "2026-12-30T01:59:07.5604532+00:00",
+        "updatedOn": "2026-12-30T01:59:09.2323147+00:00",
+        "lastMessageOn": "2026-12-30T01:59:07.5598524+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "260d1k-0",
+            "text": "To personer blir ovverasket av vekter ved et telt der det selges fyrverkeri ved en bedrift på Skinsnes. Stakk fra stedet da de ble oppdaget. Politiet har vært i området og sett etter de aktuelle. Kom i kontakt med de aktuelle etter hvert. Ikke noe som tyder på at de har gjort noe galt som må følges opp av politiet. Politiet har sjekket aktuelle utsalgssteder for fyrverkeri i nærområdet uten å finne noen tegn til innbrudd i disse.",
+            "createdOn": "2026-12-30T01:59:07.5598524+00:00",
+            "updatedOn": "2026-12-30T01:59:07.6109381+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "2622rf",
+        "district": "Agder Politidistrikt",
+        "districtId": 205,
+        "category": "Trafikk",
+        "municipality": "Arendal",
+        "area": "",
+        "createdOn": "2026-12-30T01:35:26.4583761+00:00",
+        "updatedOn": "2026-12-30T01:35:29.5554437+00:00",
+        "lastMessageOn": "2026-12-30T01:35:26.4281214+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "2622rf-0",
+            "text": "Politiet har hatt trafikkontroll ved Myrene. 31 kontrollert for promille. Ingen reaksjoner.",
+            "createdOn": "2026-12-30T01:35:26.4281214+00:00",
+            "updatedOn": "2026-12-30T01:35:26.6013624+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -3080,185 +3299,16 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "269x9r",
-        "district": "Sør-Vest Politidistrikt",
-        "districtId": 206,
-        "category": "Innbrudd",
-        "municipality": "Stavanger",
-        "area": "Stavanger Sentrum",
-        "createdOn": "2026-12-29T09:18:05.1619133+00:00",
-        "updatedOn": "2026-12-29T09:55:31.6849235+00:00",
-        "lastMessageOn": "2026-12-29T09:18:05.1617213+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "269x9r-0",
-            "text": "Politiet fikk i formiddag melding om innbrudd i en butikk i Søregata. Forholdet skal ha skjedd ila natten. En nøkkelboks var borte og døren åpnet. Det er stjålet kontanter og elektronisk utstyr. Politipatruljen har vært ute på stedet og undersøkt. Det opprettes sak.",
-            "createdOn": "2026-12-29T09:18:05.1617213+00:00",
-            "updatedOn": "2026-12-29T09:18:05.2093014+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "263v59",
-        "district": "Trøndelag Politidistrikt",
-        "districtId": 209,
-        "category": "Redning",
-        "municipality": "Trondheim",
-        "area": "",
-        "createdOn": "2026-12-29T02:52:18.5593306+00:00",
-        "updatedOn": "2026-12-29T21:54:40.4145155+00:00",
-        "lastMessageOn": "2026-12-29T09:13:47.2300812+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "263v59-1",
-            "text": "Politiet har iverksatt et søk i Bymarka i Trondheim etter en person som er meldt savnet av nær familie. Vi søker blant annet med hunderessurs, drone og frivillige. Bilde av savnede deles i samråd med pårørende.",
-            "createdOn": "2026-12-29T09:13:47.2300812+00:00",
-            "updatedOn": "2026-12-29T09:13:47.2300812+00:00",
-            "hasImage": true,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26zt0q",
-        "district": "Troms Politidistrikt",
-        "districtId": 211,
-        "category": "Trafikk",
-        "municipality": "Tromsø",
-        "area": "",
-        "createdOn": "2026-12-29T08:58:39.0870726+00:00",
-        "updatedOn": "2026-12-29T11:50:29.5392475+00:00",
-        "lastMessageOn": "2026-12-29T08:58:39.0868297+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26zt0q-0",
-            "text": "En observant trafikant observerte en personbil med en passasjer i bagasjerommet på fergen til Brensholmen. En patrulje stanset den aktuelle bilen i Eidkjosen. Bilen viste seg å være en leiebil registrert for 5 personer med 6 passasjerer og en av disse befant seg ganske riktig i bagasjerommet. Fører ble ilagt et gebyr for overtredelsen. Den overtallige passasjeren fikk oppgradert siste del av reisen inn til byen fra bagasjerom til taxi.",
-            "createdOn": "2026-12-29T08:58:39.0868297+00:00",
-            "updatedOn": "2026-12-29T08:58:39.1334358+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "266l0h",
-        "district": "Nordland Politidistrikt",
-        "districtId": 210,
-        "category": "Ulykke",
-        "municipality": "Meløy",
-        "area": "Reipå/Kommunal Vei",
-        "createdOn": "2026-12-29T06:15:37.2439407+00:00",
-        "updatedOn": "2026-12-29T07:32:11.2906998+00:00",
-        "lastMessageOn": "2026-12-29T07:10:39.8735524+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "266l0h-0",
-            "text": "Bil med 1 person har sklidd ut av vegen og havnet i grøfta. Jf sjåfør som selv ringte inn, var det lav hastighet. Sjåfør sier seg uskadd. Politi og helse begynner å ankomme stedet.  Hendelsen blir undersøkt videre av politiet.",
-            "createdOn": "2026-12-29T06:15:37.2437283+00:00",
-            "updatedOn": "2026-12-29T06:15:37.2901732+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "266l0h-1",
-            "text": "Vi har avsluttet på stedet. Fører måtte svinge unna for en elg og skled da av veien med bilen. Fører uskadd. Det var lav hastighet når dette skjedde. Bilen blir berget. Ingen videre oppfølging fra politiet.",
-            "createdOn": "2026-12-29T07:10:39.8735524+00:00",
-            "updatedOn": "2026-12-29T07:10:39.8735524+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26s522",
-        "district": "Øst Politidistrikt",
-        "districtId": 202,
-        "category": "Ulykke",
-        "municipality": "Sarpsborg",
-        "area": "Rv22 Rakkestadveien",
-        "createdOn": "2026-12-29T05:29:12.9496935+00:00",
-        "updatedOn": "2026-12-29T06:38:57.8886659+00:00",
-        "lastMessageOn": "2026-12-29T06:38:43.8423163+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26s522-0",
-            "text": "Singelulykke hvor bil har kjørt av veien Rakkestadveien ved krysset Sikkelandsveien. Det er svært glatt på stedet og en lastebil har kjørt av veien på samme sted nå, og flere andre nestenulykker fra begge retninger. Trafikale utfordringer med en ulykke i hver retning. Uklart skadeomfang per nå.",
-            "createdOn": "2026-12-29T05:29:12.9494912+00:00",
-            "updatedOn": "2026-12-29T05:29:12.9977926+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26s522-1",
-            "text": "Det er nå tre kjøretøy som har kjørt ut og til sammen fire involverte personer. Èn person sjekkes av av ambulanse på stedet. De øvrige er uskadde. Vegtrafikksentralen er varslet og strøbil er på vei til stedet. Bergingsbiler er også på vei.",
-            "createdOn": "2026-12-29T05:36:00.2475833+00:00",
-            "updatedOn": "2026-12-29T05:36:00.2475833+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26s522-2",
-            "text": "Veien er åpnet. Politiet oppretter sak.",
-            "createdOn": "2026-12-29T06:38:43.8423163+00:00",
-            "updatedOn": "2026-12-29T06:38:43.8423163+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26wh1x",
-        "district": "Øst Politidistrikt",
-        "districtId": 202,
-        "category": "Ulykke",
-        "municipality": "Sarpsborg",
-        "area": "E6 Kalnes",
-        "createdOn": "2026-12-29T05:59:37.9701998+00:00",
-        "updatedOn": "2026-12-29T07:21:39.9593755+00:00",
-        "lastMessageOn": "2026-12-29T06:37:03.1837595+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26wh1x-0",
-            "text": "Bil har kjørt av veien og ligger på siden på E6 ved avkjøring 8 Kalnes retning Sverige. Fører fremstår uskadd.",
-            "createdOn": "2026-12-29T05:59:37.9699984+00:00",
-            "updatedOn": "2026-12-29T05:59:38.0196613+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26wh1x-1",
-            "text": "Svært glatt på stedet. Enda en bil har kjørt i autovernet på stedet.",
-            "createdOn": "2026-12-29T06:37:03.1837595+00:00",
-            "updatedOn": "2026-12-29T06:37:03.1837595+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
+    {
+      "title": "Trump: – USAs tålmodighet med Cuba er ikke uendelig",
+      "link": "https://www.vg.no/nyheter/i/yz7PE2/trump-usas-taalmodighet-med-cuba-er-ikke-uendelig?utm_medium=rss",
+      "pubDate": "Wed, 30 Dec 2026 02:02:38 GMT"
+    },
     {
       "title": "36 drept av bjørn: Peker på Ukraina-krigen",
       "link": "https://www.vg.no/nyheter/i/g309a1/36-drept-av-bjoern-peker-paa-ukraina-krigen?utm_medium=rss",
@@ -3353,11 +3403,6 @@
       "title": "Brandsegg-Nygård ut med skade da Detroit slo Buffalo",
       "link": "https://www.vg.no/sport/i/53n5WX/brandsegg-nygaard-ut-med-skade-da-detroit-slo-buffalo?utm_medium=rss",
       "pubDate": "Tue, 29 Dec 2026 15:07:01 GMT"
-    },
-    {
-      "title": "Shiffrin vant sesongens første verdenscupseier",
-      "link": "https://www.vg.no/sport/i/2v3Wjx/shiffrin-vant-sesongens-foerste-verdenscupseier?utm_medium=rss",
-      "pubDate": "Tue, 29 Dec 2026 15:06:30 GMT"
     }
   ],
   "guardian": [
@@ -3442,7 +3487,7 @@
       "pubDate": "Wed, 30 Dec 2026 00:59:01 GMT"
     },
     {
-      "title": "Driver dies after car erupts in flames on Sydney Habour Bridge",
+      "title": "Driver dies after car erupts in flames on Sydney Harbour Bridge",
       "link": "https://www.theguardian.com/australia-news/2026/dec/30/driver-dead-car-fire-flames-sydney-habour-bridge-closed-police",
       "pubDate": "Tue, 29 Dec 2026 23:05:41 GMT"
     },
@@ -3465,15 +3510,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-30T01:33:16.918717+00:00"
+      "updated": "2026-12-30T02:27:08.789652+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-30T01:33:17.625975+00:00"
+      "updated": "2026-12-30T02:27:09.188984+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-30T01:33:17.734092+00:00"
+      "updated": "2026-12-30T02:27:09.251673+00:00"
     }
   }
 }
