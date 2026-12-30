@@ -2,6 +2,84 @@
   "police": {
     "messageThreads": [
       {
+        "id": "26d6b5",
+        "district": "Innlandet Politidistrikt",
+        "districtId": 203,
+        "category": "Ro og orden",
+        "municipality": "Gjøvik",
+        "area": "Skysstasjonen",
+        "createdOn": "2026-12-30T20:08:49.9351286+00:00",
+        "updatedOn": "2026-12-30T21:23:56.3455924+00:00",
+        "lastMessageOn": "2026-12-30T21:23:56.3455924+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26d6b5-0",
+            "text": "Melding om at noen ungdommer har fyrt av fyrverkeri inne på skysstasjonen. Det skal også ha vært fyrt av mot en person, men heldigvis har ingen kommet til skade. Patruljen har vært i kontakt med noen aktuelle ungdommer og oppretter sak.",
+            "createdOn": "2026-12-30T20:08:49.9348736+00:00",
+            "updatedOn": "2026-12-30T20:08:49.982612+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26d6b5-1",
+            "text": "Politiet ønsker å komme i kontakt med personen som holdt på å bli truffet av fyrverkeri. Det skal være snakk om en dame med hund, og vedkommende oppfordres til å ta kontakt med politiet på tlf. 62539000.",
+            "createdOn": "2026-12-30T21:23:56.3455924+00:00",
+            "updatedOn": "2026-12-30T21:23:56.3455924+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "263f9c",
+        "district": "Sør-Øst Politidistrikt",
+        "districtId": 204,
+        "category": "Trafikk",
+        "municipality": "Hemsedal",
+        "area": "Gravsetvegen",
+        "createdOn": "2026-12-30T21:06:39.9627674+00:00",
+        "updatedOn": "2026-12-30T21:06:39.9627674+00:00",
+        "lastMessageOn": "2026-12-30T21:06:39.9625183+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "263f9c-0",
+            "text": "Kl. 20:49 Politiet har anmeldt en mann i slutten av tenårene for promillekjøring, etter at han kjørte seg fast på Gravsetvegen og fremstod beruset overfor publikum, som varslet politiet.",
+            "createdOn": "2026-12-30T21:06:39.9625183+00:00",
+            "updatedOn": "2026-12-30T21:06:40.0487377+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26r9bs",
+        "district": "Sør-Øst Politidistrikt",
+        "districtId": 204,
+        "category": "Trafikk",
+        "municipality": "Kongsberg",
+        "area": "Hostvetveien",
+        "createdOn": "2026-12-30T20:54:58.1018361+00:00",
+        "updatedOn": "2026-12-30T20:54:58.1018361+00:00",
+        "lastMessageOn": "2026-12-30T20:54:58.1016266+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26r9bs-0",
+            "text": "Kl. 20:23 Politiet rykket ut til trafikkuhell med en personbil involvert, som kjørte av veien og havnet i grøften. Politiet fikk flere innringere som uavhengig av hverandre hadde stanset og tilbudt fører av bilen hjelp, og alle reagerte på at fører fremstod ruspåvirket. Politiet var på stedet kort tid etter og har anmeldt fører, en mann i 30 årene, for bilkjøring i ruspåvirket tilstand. Mannen anmeldes også for å ha oppgitt falsk / uriktig personalia til politiet.",
+            "createdOn": "2026-12-30T20:54:58.1016266+00:00",
+            "updatedOn": "2026-12-30T20:59:49.0308878+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Edited"
+          }
+        ]
+      },
+      {
         "id": "26tcsj",
         "district": "Vest Politidistrikt",
         "districtId": 207,
@@ -27,29 +105,6 @@
             "text": "Fire biler involvert. En bil har sklidd og havnet på tvers. Tre biler som kom bakfra har kollidert. Ingen personskader. Rapportert om svært glatt vegbane - også på motorveien. Entreprenør varslet via Statens vegvesen.",
             "createdOn": "2026-12-30T20:21:46.0877201+00:00",
             "updatedOn": "2026-12-30T20:21:46.0877201+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26d6b5",
-        "district": "Innlandet Politidistrikt",
-        "districtId": 203,
-        "category": "Ro og orden",
-        "municipality": "Gjøvik",
-        "area": "Skysstasjonen",
-        "createdOn": "2026-12-30T20:08:49.9351286+00:00",
-        "updatedOn": "2026-12-30T20:08:49.9351286+00:00",
-        "lastMessageOn": "2026-12-30T20:08:49.9348736+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26d6b5-0",
-            "text": "Melding om at noen ungdommer har fyrt av fyrverkeri inne på skysstasjonen. Det skal også ha vært fyrt av mot en person, men heldigvis har ingen kommet til skade. Patruljen har vært i kontakt med noen aktuelle ungdommer og oppretter sak.",
-            "createdOn": "2026-12-30T20:08:49.9348736+00:00",
-            "updatedOn": "2026-12-30T20:08:49.982612+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -3370,84 +3425,21 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "264cr5",
-        "district": "Sør-Øst Politidistrikt",
-        "districtId": 204,
-        "category": "Ulykke",
-        "municipality": "Midt-Telemark",
-        "area": "Bø",
-        "createdOn": "2026-12-29T19:52:05.1227883+00:00",
-        "updatedOn": "2026-12-29T21:47:13.5283331+00:00",
-        "lastMessageOn": "2026-12-29T21:47:07.2492778+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "264cr5-0",
-            "text": "kl 20:43 - Vatnarvegen FV3330 - Nødetater er på vei til stedet etter melding om trafikkulykke. En enslig bil med en person har kjørt av veien og truffet en stein. Bilfører har kommet seg ut av bilen.",
-            "createdOn": "2026-12-29T19:52:05.1225943+00:00",
-            "updatedOn": "2026-12-29T19:52:05.1709533+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "264cr5-1",
-            "text": "kl 21:20 - Nødetater er på stedet. Bilfører kjøres sykehus for undersøkelse/behandling.  Et kjørefelt er midlertidig stengt. Manuell dirigering på stedet.",
-            "createdOn": "2026-12-29T20:23:46.353519+00:00",
-            "updatedOn": "2026-12-29T20:23:46.353519+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "264cr5-2",
-            "text": "kl 21:58 - Bilen berget. Sak opprettet. Nødetater avslutter på stedet.",
-            "createdOn": "2026-12-29T21:47:07.2492778+00:00",
-            "updatedOn": "2026-12-29T21:47:07.2492778+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26w6bz",
-        "district": "Finnmark Politidistrikt",
-        "districtId": 212,
-        "category": "Trafikk",
-        "municipality": "Kautokeino",
-        "area": "",
-        "createdOn": "2026-12-29T19:59:39.4440337+00:00",
-        "updatedOn": "2026-12-30T12:06:38.1059958+00:00",
-        "lastMessageOn": "2026-12-29T21:23:51.7221965+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26w6bz-0",
-            "text": "En lastebil har kjørt av veien på RV 92. Bilen ligger på siden.  Fører er skadd.  Nødetater er på tur til stedet.",
-            "createdOn": "2026-12-29T19:59:39.4438375+00:00",
-            "updatedOn": "2026-12-29T19:59:39.4923409+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26w6bz-1",
-            "text": "Singelulykke, ren utforkjøring. Trekkbil og henger med ikke farlig gods. Det er ikke gått hull på henger.  Trekkbil og henger ligger veltet på siden godt utenfor veibanen. Det er ikke mistanke om ruspåvirket kjøring.",
-            "createdOn": "2026-12-29T21:23:51.7221965+00:00",
-            "updatedOn": "2026-12-29T21:23:51.7221965+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
+    {
+      "title": "Russland sier at våpenhvilen er trådt i kraft",
+      "link": "https://www.vg.no/nyheter/i/z0raMw/russland-sier-at-vaapenhvilen-er-traadt-i-kraft?utm_medium=rss",
+      "pubDate": "Wed, 30 Dec 2026 21:11:04 GMT"
+    },
+    {
+      "title": "Dovrebanen stengt: 800 passasjerer rammet",
+      "link": "https://www.vg.no/nyheter/i/QrxGr8/dovrebanen-stengt?utm_medium=rss",
+      "pubDate": "Wed, 30 Dec 2026 20:51:57 GMT"
+    },
     {
       "title": "Vålerenga vant storkampen – supporterleder reagerer etter situasjon",
       "link": "https://www.vg.no/sport/i/8PBnGQ/vaalerenga-vant-storkampen-supporterleder-reagerer-etter-situasjon?utm_medium=rss",
@@ -3537,16 +3529,6 @@
       "title": "Koblet til Manchester United – nå er han ferdig i Saudi-Arabia",
       "link": "https://www.vg.no/sport/i/2v3rmG/dougie-freedman-forlater-diriyah?utm_medium=rss",
       "pubDate": "Wed, 30 Dec 2026 12:25:03 GMT"
-    },
-    {
-      "title": "Arbeidsulykke i Nordland: – Fremstår alvorlig",
-      "link": "https://www.vg.no/nyheter/i/wd81g1/arbeidsulykke-i-nordland-fremstaar-alvorlig?utm_medium=rss",
-      "pubDate": "Wed, 30 Dec 2026 11:33:37 GMT"
-    },
-    {
-      "title": "Brandsegg-Nygård tilbake med assist i bortetap for Detroit",
-      "link": "https://www.vg.no/sport/i/mM1kRL/michael-brandsegg-nygaard-noterte-seg-for-nok-en-assist-i-nhl?utm_medium=rss",
-      "pubDate": "Wed, 30 Dec 2026 11:25:08 GMT"
     }
   ],
   "guardian": [
@@ -3578,7 +3560,7 @@
     {
       "title": "Cuba’s foreign minister criticizes Trump’s ‘Shield of Americas’ meeting as ‘buying complicity’",
       "link": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
-      "pubDate": "Wed, 30 Dec 2026 20:25:54 GMT"
+      "pubDate": "Wed, 30 Dec 2026 20:52:23 GMT"
     },
     {
       "title": "‘The focus on the family is intentional’: The Castros who could be key to how Cuba crisis plays out",
@@ -3654,15 +3636,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-30T20:48:08.785188+00:00"
+      "updated": "2026-12-30T21:25:33.224256+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-30T20:48:09.340318+00:00"
+      "updated": "2026-12-30T21:25:33.579228+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-30T20:48:09.425273+00:00"
+      "updated": "2026-12-30T21:25:33.599023+00:00"
     }
   }
 }
