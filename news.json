@@ -2,6 +2,84 @@
   "police": {
     "messageThreads": [
       {
+        "id": "262vx7",
+        "district": "Innlandet Politidistrikt",
+        "districtId": 203,
+        "category": "Trafikk",
+        "municipality": "Lunner",
+        "area": "Rv.4, Grua.",
+        "createdOn": "2026-12-30T08:35:47.9026243+00:00",
+        "updatedOn": "2026-12-30T08:35:47.9026243+00:00",
+        "lastMessageOn": "2026-12-30T08:35:47.9022771+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "262vx7-0",
+            "text": "Kl. 0924: Trafikkuhell. En bil har kjørt i grøfta. 1 person i bilen. Ikke meldt om personskade. Politiet er på veg til stedet.",
+            "createdOn": "2026-12-30T08:35:47.9022771+00:00",
+            "updatedOn": "2026-12-30T08:35:47.9514+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26qrzb",
+        "district": "Innlandet Politidistrikt",
+        "districtId": 203,
+        "category": "Trafikk",
+        "municipality": "Øyer",
+        "area": "Fv. 2560, Sørbygdsvegen",
+        "createdOn": "2026-12-30T08:30:03.9185543+00:00",
+        "updatedOn": "2026-12-30T08:30:03.9185543+00:00",
+        "lastMessageOn": "2026-12-30T08:30:03.9182661+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26qrzb-0",
+            "text": "Kl. 0828: Trafikkuhell: En personbil har kjørt i grøfta. Ingen personskade. Politiet er på stedet.",
+            "createdOn": "2026-12-30T08:30:03.9182661+00:00",
+            "updatedOn": "2026-12-30T08:30:03.9675779+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26cmzr",
+        "district": "Nordland Politidistrikt",
+        "districtId": 210,
+        "category": "Trafikk",
+        "municipality": "Vestvågøy",
+        "area": "Stamsund",
+        "createdOn": "2026-12-30T07:22:01.6479409+00:00",
+        "updatedOn": "2026-12-30T08:17:36.4179921+00:00",
+        "lastMessageOn": "2026-12-30T08:17:36.4179921+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26cmzr-0",
+            "text": "Politiet har rykket ut til Stamsund etter melding om et kjøretøy som har kjørt av veien og inn på en plen. Det er ikke meldt om verken personskade eller større materielle skader. Oppdateres.",
+            "createdOn": "2026-12-30T07:22:01.6475675+00:00",
+            "updatedOn": "2026-12-30T07:22:01.6962247+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26cmzr-1",
+            "text": "Politiet mistenker kjøring i ruspåvirket tilstand, og sjåføren er tatt med for bevissikring. Det blir opprettet sak på forholdet.",
+            "createdOn": "2026-12-30T08:17:36.4179921+00:00",
+            "updatedOn": "2026-12-30T08:17:36.4179921+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "268bqf",
         "district": "Trøndelag Politidistrikt",
         "districtId": 209,
@@ -45,29 +123,6 @@
             "text": "Kvinnen i 80-årene som var savnet i Hommelvik er funnet innendørs i god behold kl 0825. \n\nPolitiet vil takke alle som bidro i søket. Det gjelder frivillige redningsmannskaper, redningshelikopteret SAR Queen, drosjenæringen, kollektivtransporten og øvrige nødetater (brann/helse). Takk også til innbyggerne i Hommelvik og mediene som raskt delte etterlysningen og fulgte med i området. Den raske responsen gjorde at vi tidlig fikk satt inn nødvendige ressurser i søket.",
             "createdOn": "2026-12-30T07:39:49.7755923+00:00",
             "updatedOn": "2026-12-30T07:39:49.7755923+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26cmzr",
-        "district": "Nordland Politidistrikt",
-        "districtId": 210,
-        "category": "Trafikk",
-        "municipality": "Vestvågøy",
-        "area": "Stamsund",
-        "createdOn": "2026-12-30T07:22:01.6479409+00:00",
-        "updatedOn": "2026-12-30T07:22:01.6479409+00:00",
-        "lastMessageOn": "2026-12-30T07:22:01.6475675+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26cmzr-0",
-            "text": "Politiet har rykket ut til Stamsund etter melding om et kjøretøy som har kjørt av veien og inn på en plen. Det er ikke meldt om verken personskade eller større materielle skader. Oppdateres.",
-            "createdOn": "2026-12-30T07:22:01.6475675+00:00",
-            "updatedOn": "2026-12-30T07:22:01.6962247+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -3370,75 +3425,21 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "26w1tx",
-        "district": "Vest Politidistrikt",
-        "districtId": 207,
-        "category": "Sjø",
-        "municipality": "Austevoll",
-        "area": "Brattavika",
-        "createdOn": "2026-12-29T12:51:00.5273632+00:00",
-        "updatedOn": "2026-12-29T14:07:50.5605474+00:00",
-        "lastMessageOn": "2026-12-29T12:51:00.5071865+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26w1tx-0",
-            "text": "Politiet har fått melding om en hvit skjærgardsjeep, ca. 15-16 fot som ligger å slår mot land ved Brattavika. Båten er påsatt en Yamaha påhengsmotor. Det er ingenting som tyder at det har vært personer om bord i båten. Dersom noen kjenner igjen eller savner båten kan politiet kontaktes på telefon 02800.",
-            "createdOn": "2026-12-29T12:51:00.5071865+00:00",
-            "updatedOn": "2026-12-29T12:51:00.573501+00:00",
-            "hasImage": true,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26kvzq",
-        "district": "Troms Politidistrikt",
-        "districtId": 211,
-        "category": "Trafikk",
-        "municipality": "Storfjord",
-        "area": "Skibotn",
-        "createdOn": "2026-12-29T12:01:08.2812699+00:00",
-        "updatedOn": "2026-12-29T12:46:35.0170882+00:00",
-        "lastMessageOn": "2026-12-29T12:46:28.5686448+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26kvzq-0",
-            "text": "En bil har kjørt ut av vegen og kollidert med et tre på E6. Bilen skal befinne seg helt utenfor veien. Det var en person i bilen. Han sier seg uskadd. Nødetatene er på vei til stedet.",
-            "createdOn": "2026-12-29T12:01:08.2810286+00:00",
-            "updatedOn": "2026-12-29T12:01:08.3355791+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26kvzq-1",
-            "text": "Utforkjøringen har skjedd i en 80-sone. Fører forklarer at han har kommet borti løssnø/ slaps i forbindelse med at han svingte unna en møtende bil. Fører er oppegående og får tilsyn av ambulansepersonell på stedet. Bilberging er bestilt.",
-            "createdOn": "2026-12-29T12:31:56.0788242+00:00",
-            "updatedOn": "2026-12-29T12:31:56.0788242+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26kvzq-2",
-            "text": "Fører har blitt sjekket av ambulansepersonell og er ikke skadet. Patruljen som var på vei til stedet avbryter utrykningen. Ingen videre oppfølgning fra politiets side.",
-            "createdOn": "2026-12-29T12:46:28.5686448+00:00",
-            "updatedOn": "2026-12-29T12:46:28.5686448+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
+    {
+      "title": "Nå er badesesongen i gang",
+      "link": "https://www.vg.no/nyheter/i/VxqOL4/heidi-vaule-54-om-isbading-livet-mitt-er-helt-annerledes-naa?utm_medium=rss",
+      "pubDate": "Wed, 30 Dec 2026 08:22:28 GMT"
+    },
+    {
+      "title": "Lovfester generell bevæpning av politiet",
+      "link": "https://www.vg.no/nyheter/i/dJm3Bz/vaapen-blir-hovedregel-for-politiet?utm_medium=rss",
+      "pubDate": "Wed, 30 Dec 2026 07:54:07 GMT"
+    },
     {
       "title": "«Jeg ble fortalt at jeg ikke hadde noe valg»",
       "link": "https://www.vg.no/nyheter/i/KLy51G/harvey-weinstein-assistenten-fikk-sin-revansje-etter-russell-brand-dommen?utm_medium=rss",
@@ -3450,7 +3451,7 @@
       "pubDate": "Wed, 30 Dec 2026 07:27:10 GMT"
     },
     {
-      "title": "Kaos på Gardermoen: – Kø fra alle mulige steder",
+      "title": "Lange køer på Gardermoen – nå er det normal flyt",
       "link": "https://www.vg.no/nyheter/i/6Pk2dO/kaotisk-paa-gardermoen-folk-har-staatt-nesten-en-time-i-koe?utm_medium=rss",
       "pubDate": "Wed, 30 Dec 2026 07:26:34 GMT"
     },
@@ -3528,16 +3529,6 @@
       "title": "Marmoush slo tilbake etter managerkritikk – uavgjort mot Brighton",
       "link": "https://www.vg.no/sport/i/7P5rbW/marmoush-slo-tilbake-etter-managerkritikk-uavgjort-mot-brighton?utm_medium=rss",
       "pubDate": "Tue, 29 Dec 2026 21:21:31 GMT"
-    },
-    {
-      "title": "Den norske ambassadøren til Cuba: – Folk har mer enn nok med å få ting til å gå rundt",
-      "link": "https://www.vg.no/nyheter/i/R1yV1J/den-norske-ambassadoeren-til-cuba-folk-har-mer-enn-nok-med-aa-faa-ting-til-aa-gaa-rundt?utm_medium=rss",
-      "pubDate": "Tue, 29 Dec 2026 21:16:50 GMT"
-    },
-    {
-      "title": "Elleveåring blir Mongolias øverste buddhistleder",
-      "link": "https://www.vg.no/nyheter/i/z0rqjv/elleveaaring-blir-mongolias-oeverste-buddhistleder?utm_medium=rss",
-      "pubDate": "Tue, 29 Dec 2026 20:48:44 GMT"
     }
   ],
   "guardian": [
@@ -3567,6 +3558,11 @@
       "pubDate": "Sat, 26 Dec 2026 07:15:27 GMT"
     },
     {
+      "title": "Trump’s ‘fever dream’ plans in Cuba will fail, US Latin America expert says",
+      "link": "https://www.theguardian.com/world/2026/dec/30/donald-trump-fever-dream-cuba-former-latin-america-expert",
+      "pubDate": "Wed, 30 Dec 2026 08:00:13 GMT"
+    },
+    {
       "title": "US isolated as UN security council members condemn attack on Cuba",
       "link": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump",
       "pubDate": "Wed, 30 Dec 2026 06:05:02 GMT"
@@ -3585,11 +3581,6 @@
       "title": "Burnham says UK ‘can’t support’ Trump’s strikes on Cuba as ministers urge de-escalation",
       "link": "https://www.theguardian.com/politics/2026/dec/29/uk-us-cuba-strike-ed-miliband",
       "pubDate": "Tue, 29 Dec 2026 18:57:39 GMT"
-    },
-    {
-      "title": "Dozens of Polymarket accounts placed bets on US strike on Cuba hours before military action – report",
-      "link": "https://www.theguardian.com/world/2026/dec/29/polymarket-bets-us-attack-cuba",
-      "pubDate": "Tue, 29 Dec 2026 17:22:00 GMT"
     },
     {
       "title": "Dune: Part Three gets China release despite row over Dalai Lama remarks",
@@ -3619,7 +3610,7 @@
     {
       "title": "Sydney swelters ahead of cool change as BoM forecasts chilly ‘jacket’ weather for many on New Year’s Eve",
       "link": "https://www.theguardian.com/australia-news/2026/dec/30/sydney-swelters-ahead-of-cool-change-as-bom-forecasts-chilly-jacket-weather-for-many-on-new-years-eve",
-      "pubDate": "Wed, 30 Dec 2026 04:36:50 GMT"
+      "pubDate": "Wed, 30 Dec 2026 07:41:27 GMT"
     },
     {
       "title": "Driver dies after car erupts in flames on Sydney Harbour Bridge",
@@ -3645,15 +3636,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-30T07:45:42.190151+00:00"
+      "updated": "2026-12-30T08:39:33.349691+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-30T07:45:42.728780+00:00"
+      "updated": "2026-12-30T08:39:33.917248+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-30T07:45:42.760329+00:00"
+      "updated": "2026-12-30T08:39:34.015998+00:00"
     }
   }
 }
