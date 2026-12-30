@@ -2,6 +2,29 @@
   "police": {
     "messageThreads": [
       {
+        "id": "26kv8s",
+        "district": "Sør-Øst Politidistrikt",
+        "districtId": 204,
+        "category": "Trafikk",
+        "municipality": "Færder",
+        "area": "Smidsrødveien",
+        "createdOn": "2026-12-30T22:28:40.4843742+00:00",
+        "updatedOn": "2026-12-30T22:28:40.4843742+00:00",
+        "lastMessageOn": "2026-12-30T22:28:40.4841581+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26kv8s-0",
+            "text": "23:22 Nødetatene på vei etter melding om sammenstøt mellom to biler i krysset ved Tanstadveien. Trolig ingen personskade, fire personer involvert. Lite trafikk på stedet.",
+            "createdOn": "2026-12-30T22:28:40.4841581+00:00",
+            "updatedOn": "2026-12-30T22:28:40.5307764+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "26vm9l",
         "district": "Trøndelag Politidistrikt",
         "districtId": 209,
@@ -80,38 +103,6 @@
         ]
       },
       {
-        "id": "262fnn",
-        "district": "Troms Politidistrikt",
-        "districtId": 211,
-        "category": "Brann",
-        "municipality": "Harstad",
-        "area": "Sørvik, Brokvika",
-        "createdOn": "2026-12-30T18:01:06.4570817+00:00",
-        "updatedOn": "2026-12-30T18:12:22.2777029+00:00",
-        "lastMessageOn": "2026-12-30T18:12:22.2777029+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "262fnn-0",
-            "text": "Nødetatene på vei til en enebolig etter melding om brann.\n\nOppdateres.",
-            "createdOn": "2026-12-30T18:01:06.4566218+00:00",
-            "updatedOn": "2026-12-30T18:01:06.5006005+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "262fnn-1",
-            "text": "Nødetatene er fremme. Ingen røyk eller synlige flammer. \n\nDet kan se ut som det har vært et mindre branntilløp i en kabel som går inn til huset. Dette har trolig slukket av seg selv.",
-            "createdOn": "2026-12-30T18:12:22.2777029+00:00",
-            "updatedOn": "2026-12-30T18:12:22.2777029+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
         "id": "26qwgc",
         "district": "Møre og Romsdal Politidistrikt",
         "districtId": 208,
@@ -137,6 +128,29 @@
             "text": "Det er gjort undersøkelse på stedet og patruljen har snakket med personer i området.",
             "createdOn": "2026-12-30T18:00:58.699475+00:00",
             "updatedOn": "2026-12-30T18:00:58.699475+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "266r85",
+        "district": "Sør-Øst Politidistrikt",
+        "districtId": 204,
+        "category": "Trafikk",
+        "municipality": "Tønsberg",
+        "area": "Våle",
+        "createdOn": "2026-12-30T22:22:04.7212887+00:00",
+        "updatedOn": "2026-12-30T22:22:11.662852+00:00",
+        "lastMessageOn": "2026-12-30T22:22:04.7210901+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "266r85-0",
+            "text": "21:55 Politiet har vært på stedet etter melding om grisekjøring i området rundt Skaugveien. En person ble truffet av en av bilene som var involvert. Vedkommende ble ikke skadet. Vi har foreløpig ikke sikker id på hvem som kjørte bilen som traff personen. Det opprettes sak for videre etterforskning av hendelsen.",
+            "createdOn": "2026-12-30T22:22:04.7210901+00:00",
+            "updatedOn": "2026-12-30T22:22:04.7781926+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -640,6 +654,38 @@
             "text": "Totalt to personer er kjørt sykehus forundersøkelser, resten undersøkt på stedet. Ulykken skyldes trolig brudd på vikeplikt og den ene føreren har fått sitt førerkort tatt i midlertidig beslag.",
             "createdOn": "2026-12-30T18:17:18.7012733+00:00",
             "updatedOn": "2026-12-30T18:17:18.7012733+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "262fnn",
+        "district": "Troms Politidistrikt",
+        "districtId": 211,
+        "category": "Brann",
+        "municipality": "Harstad",
+        "area": "Sørvik, Brokvika",
+        "createdOn": "2026-12-30T18:01:06.4570817+00:00",
+        "updatedOn": "2026-12-30T22:22:23.2840617+00:00",
+        "lastMessageOn": "2026-12-30T18:12:22.2777029+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "262fnn-0",
+            "text": "Nødetatene på vei til en enebolig etter melding om brann.\n\nOppdateres.",
+            "createdOn": "2026-12-30T18:01:06.4566218+00:00",
+            "updatedOn": "2026-12-30T18:01:06.5006005+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "262fnn-1",
+            "text": "Nødetatene er fremme. Ingen røyk eller synlige flammer. \n\nDet kan se ut som det har vært et mindre branntilløp i en kabel som går inn til huset. Dette har trolig slukket av seg selv.",
+            "createdOn": "2026-12-30T18:12:22.2777029+00:00",
+            "updatedOn": "2026-12-30T18:12:22.2777029+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -3316,102 +3362,16 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "26kk6r",
-        "district": "Sør-Øst Politidistrikt",
-        "districtId": 204,
-        "category": "Brann",
-        "municipality": "Tønsberg",
-        "area": "Årfuglveien",
-        "createdOn": "2026-12-29T23:22:11.5517867+00:00",
-        "updatedOn": "2026-12-30T01:14:51.8687612+00:00",
-        "lastMessageOn": "2026-12-29T23:23:18.1676992+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26kk6r-0",
-            "text": "Klokken 0001: Nødetatene rykker ut etter utløst automatisk brannalarm på en bygning på stedet.\n\nDet har vært et branntilløp på kjøkkenet på stedet og bygget er evakuert.\n\nBrannvesenet har kontroll.",
-            "createdOn": "2026-12-29T23:22:11.5515903+00:00",
-            "updatedOn": "2026-12-29T23:22:11.6002057+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26kk6r-1",
-            "text": "Klokken 0022: Brannvesenet jobber med utlufting og politiet snakker med de som var i leiligheten.\n\nIkke meldt om skader på personer i forbindelse med denne hendelsen.",
-            "createdOn": "2026-12-29T23:23:18.1676992+00:00",
-            "updatedOn": "2026-12-29T23:23:18.1676992+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26dz84",
-        "district": "Sør-Vest Politidistrikt",
-        "districtId": 206,
-        "category": "Trafikk",
-        "municipality": "Karmøy",
-        "area": "Toskatjørn - Karmøy Kommune",
-        "createdOn": "2026-12-29T21:08:13.0569944+00:00",
-        "updatedOn": "2026-12-30T00:30:19.1757189+00:00",
-        "lastMessageOn": "2026-12-29T22:28:16.9105974+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26dz84-0",
-            "text": "Nødetatene rykker ut til trafikkulykke på E134 ved Toskatjørn. Tre biler involvert. Ikke meldt om personskade. Vegbanen er stengt.",
-            "createdOn": "2026-12-29T21:08:13.0567303+00:00",
-            "updatedOn": "2026-12-29T21:08:13.1274444+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26dz84-1",
-            "text": "Nødetatene er nå på stedet. Det er meldt om svært glatte kjøreforhold, og E134 er stengt i begge retningene.",
-            "createdOn": "2026-12-29T21:17:38.4122511+00:00",
-            "updatedOn": "2026-12-29T21:17:38.4122511+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26dz84-2",
-            "text": "Det er bestilt berging til totalt fire kjøretøy.",
-            "createdOn": "2026-12-29T21:41:43.4410601+00:00",
-            "updatedOn": "2026-12-29T21:41:43.4410601+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26dz84-3",
-            "text": "Trafikken blir nå dirigert forbi stedet.",
-            "createdOn": "2026-12-29T21:48:06.3477977+00:00",
-            "updatedOn": "2026-12-29T21:48:06.3477977+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26dz84-4",
-            "text": "Bilene er nå fjernet og veibanen ryddet. Ulykken har skjedd i forbindelse med en forbikjøring hvor fører av ene bilen har mistet kontroll over kjøretøyet noe som medførte sammenstøt med de andre involverte. Fører av bilen som foretok forbikjøringen, en mann i slutten av 30 årene har fått førerkortet beslaglagt. Politiet oppretter sak.",
-            "createdOn": "2026-12-29T22:28:16.9105974+00:00",
-            "updatedOn": "2026-12-29T22:28:16.9105974+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
+    {
+      "title": "Liverpools usannsynlige helt: Chiesa startet festen mot Aston Villa",
+      "link": "https://www.vg.no/sport/i/qORjWE/federico-chiesa-scoret-paa-foerste-touch-og-sendte-liverpool-i-ledelsen?utm_medium=rss",
+      "pubDate": "Wed, 30 Dec 2026 22:17:44 GMT"
+    },
     {
       "title": "Fem avgjørende spørsmål: Dette avgjør Cubas fremtid",
       "link": "https://www.vg.no/nyheter/i/0v425B/fem-spoersmaal-avgjoer-cubas-fremtid?utm_medium=rss",
@@ -3423,7 +3383,7 @@
       "pubDate": "Wed, 30 Dec 2026 21:38:25 GMT"
     },
     {
-      "title": "Arsenal vendte til seier mot Fulham – fikk større luke på tabelltopp",
+      "title": "Arsenal snudde etter «utrolig» kontring – fikk større luke på tabelltopp",
       "link": "https://www.vg.no/sport/i/53n1LW/arsenal-vendte-til-seier-mot-fulham-fikk-stoerre-luke-paa-tabelltopp?utm_medium=rss",
       "pubDate": "Wed, 30 Dec 2026 21:22:39 GMT"
     },
@@ -3438,7 +3398,7 @@
       "pubDate": "Wed, 30 Dec 2026 21:11:04 GMT"
     },
     {
-      "title": "Dovrebanen stengt: 800 passasjerer rammet",
+      "title": "Dovrebanen: Feilen er rettet",
       "link": "https://www.vg.no/nyheter/i/QrxGr8/dovrebanen-stengt?utm_medium=rss",
       "pubDate": "Wed, 30 Dec 2026 20:51:57 GMT"
     },
@@ -3506,11 +3466,6 @@
       "title": "Familien får frem tårene hos Patrick Berg: – Ofrer mye av sine liv",
       "link": "https://www.vg.no/sport/i/8PBG4A/patrick-berg-om-aaret-som-forandre-livet-hans?utm_medium=rss",
       "pubDate": "Wed, 30 Dec 2026 13:59:41 GMT"
-    },
-    {
-      "title": "TV 2: Person pågrepet etter Hermés-brekket i Oslo",
-      "link": "https://www.vg.no/nyheter/i/qOR0xO/tv-2-person-paagrepet-etter-ran-av-hermes-butikk-i-oslo?utm_medium=rss",
-      "pubDate": "Wed, 30 Dec 2026 13:56:09 GMT"
     }
   ],
   "guardian": [
@@ -3540,9 +3495,9 @@
       "pubDate": "Sat, 26 Dec 2026 07:15:27 GMT"
     },
     {
-      "title": "Cuba’s foreign minister criticizes Trump’s ‘Shield of Americas’ meeting as ‘buying complicity’",
+      "title": "Cuba’s foreign minister criticizes Trump’s ‘Shield of Americas’ meeting as ‘buying complicity’ – as it happened",
       "link": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
-      "pubDate": "Wed, 30 Dec 2026 21:59:37 GMT"
+      "pubDate": "Wed, 30 Dec 2026 22:27:55 GMT"
     },
     {
       "title": "‘The focus on the family is intentional’: the Castros who could be key to how Cuba crisis plays out",
@@ -3618,15 +3573,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-30T22:16:58.843851+00:00"
+      "updated": "2026-12-30T22:57:17.465953+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-30T22:16:59.242724+00:00"
+      "updated": "2026-12-30T22:57:17.957626+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-30T22:16:59.295330+00:00"
+      "updated": "2026-12-30T22:57:17.989115+00:00"
     }
   }
 }
