@@ -2,38 +2,6 @@
   "police": {
     "messageThreads": [
       {
-        "id": "26p91z",
-        "district": "Innlandet Politidistrikt",
-        "districtId": 203,
-        "category": "Trafikk",
-        "municipality": "Lom",
-        "area": "Lom Sentrum",
-        "createdOn": "2026-12-30T01:56:44.7888367+00:00",
-        "updatedOn": "2026-12-30T03:24:58.2816773+00:00",
-        "lastMessageOn": "2026-12-30T03:24:58.2816773+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26p91z-0",
-            "text": "01.26.\nPolitiet fikk melding om en bil som vinglet under kjøring på Rv 15. \nPolitiet fant bilen i Lom sentrum. Fører avga positiv blåseprøve på alkohol.\nFører blir fraktet til legevakt for bevissikring.",
-            "createdOn": "2026-12-30T01:56:44.7835292+00:00",
-            "updatedOn": "2026-12-30T01:56:44.8906543+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26p91z-1",
-            "text": "Fører anmeldes for kjøring i påvirket tilstand, skadeverk på politiets tjenestebil samt forulemping av offentlig tjenestemann.\nSkadeverket skjedde ved at mistenkte sparket i celledelen på patruljebilen slik at det ble skader på ett glass.",
-            "createdOn": "2026-12-30T03:24:58.2816773+00:00",
-            "updatedOn": "2026-12-30T03:24:58.2816773+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
         "id": "26951b",
         "district": "Vest Politidistrikt",
         "districtId": 207,
@@ -41,8 +9,8 @@
         "municipality": "Kvinnherad",
         "area": "Rosendal",
         "createdOn": "2026-12-30T01:41:54.2211843+00:00",
-        "updatedOn": "2026-12-30T03:10:45.9221566+00:00",
-        "lastMessageOn": "2026-12-30T03:10:45.9221566+00:00",
+        "updatedOn": "2026-12-30T04:26:21.852251+00:00",
+        "lastMessageOn": "2026-12-30T04:26:21.852251+00:00",
         "isActive": true,
         "messages": [
           {
@@ -107,6 +75,24 @@
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
+          },
+          {
+            "id": "26951b-7",
+            "text": "Brannvesenet holder fremdeles på med slukking. Taket er rast sammen.",
+            "createdOn": "2026-12-30T03:30:39.9200038+00:00",
+            "updatedOn": "2026-12-30T03:30:39.9200038+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26951b-8",
+            "text": "Alle som befant seg i bygget er evakuerte og trygge. Ikke meldt om noen skadde. Beboere i 2 nærliggende hus har også blitt evakuert.",
+            "createdOn": "2026-12-30T04:26:21.852251+00:00",
+            "updatedOn": "2026-12-30T04:26:21.852251+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
           }
         ]
       },
@@ -118,8 +104,8 @@
         "municipality": "Meløy",
         "area": "Mesøya",
         "createdOn": "2026-12-30T03:05:34.1625589+00:00",
-        "updatedOn": "2026-12-30T03:05:34.1625589+00:00",
-        "lastMessageOn": "2026-12-30T03:05:34.1621425+00:00",
+        "updatedOn": "2026-12-30T03:52:50.0735404+00:00",
+        "lastMessageOn": "2026-12-30T03:52:50.0735404+00:00",
         "isActive": true,
         "messages": [
           {
@@ -130,44 +116,12 @@
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "263q0b",
-        "district": "Sør-Vest Politidistrikt",
-        "districtId": 206,
-        "category": "Brann",
-        "municipality": "Haugesund",
-        "area": "",
-        "createdOn": "2026-12-30T02:52:43.7111763+00:00",
-        "updatedOn": "2026-12-30T03:02:28.8049078+00:00",
-        "lastMessageOn": "2026-12-30T03:02:28.8049078+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "263q0b-0",
-            "text": "Politi og nødetater har rykket ut til Amanda kjøpesenter på Raglamyr i Haugesund etter melding om en mindre brann på taket av bygget.",
-            "createdOn": "2026-12-30T02:52:43.7108242+00:00",
-            "updatedOn": "2026-12-30T02:52:43.7564026+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
           },
           {
-            "id": "263q0b-1",
-            "text": "Politi og brann fremme på stedet. Ser ingen åpne flammer, men er observert røyk fra et område på taket.",
-            "createdOn": "2026-12-30T02:54:56.1067196+00:00",
-            "updatedOn": "2026-12-30T02:54:56.1067196+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "263q0b-2",
-            "text": "Har vært tilløp eller brann i noen elektriske kabler som er montert på taket. Dette er slukket nå. Driftsleder på bygget er varslet og på vei til stedet. Brann undersøker om det er varmgang i andre kabler i tilknytning til der hvor brannen har vært.",
-            "createdOn": "2026-12-30T03:02:28.8049078+00:00",
-            "updatedOn": "2026-12-30T03:02:28.8049078+00:00",
+            "id": "26gt05-1",
+            "text": "Mannen har gått ut på fottur tirsdag rundt kl 2100-2130 og ikke kommet tilbake til hytten.\nMannen er i fysisk god form og er vant til å bevege seg i terreng. \nDet skal være fint vær i området, men noe glatt på øya.",
+            "createdOn": "2026-12-30T03:52:50.0735404+00:00",
+            "updatedOn": "2026-12-30T03:52:50.0735404+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -175,22 +129,31 @@
         ]
       },
       {
-        "id": "26l249",
-        "district": "Nordland Politidistrikt",
-        "districtId": 210,
+        "id": "26p91z",
+        "district": "Innlandet Politidistrikt",
+        "districtId": 203,
         "category": "Trafikk",
-        "municipality": "Rana",
-        "area": "",
-        "createdOn": "2026-12-30T01:27:02.48812+00:00",
-        "updatedOn": "2026-12-30T01:27:02.48812+00:00",
-        "lastMessageOn": "2026-12-30T01:27:02.4879204+00:00",
+        "municipality": "Lom",
+        "area": "Lom Sentrum",
+        "createdOn": "2026-12-30T01:56:44.7888367+00:00",
+        "updatedOn": "2026-12-30T03:24:58.2816773+00:00",
+        "lastMessageOn": "2026-12-30T03:24:58.2816773+00:00",
         "isActive": true,
         "messages": [
           {
-            "id": "26l249-0",
-            "text": "En person framstilles lege for bevissikring etter mistanke om ruspåvirket kjøring. \nPolitiet oppretter sak.",
-            "createdOn": "2026-12-30T01:27:02.4879204+00:00",
-            "updatedOn": "2026-12-30T01:27:02.5368106+00:00",
+            "id": "26p91z-0",
+            "text": "01.26.\nPolitiet fikk melding om en bil som vinglet under kjøring på Rv 15. \nPolitiet fant bilen i Lom sentrum. Fører avga positiv blåseprøve på alkohol.\nFører blir fraktet til legevakt for bevissikring.",
+            "createdOn": "2026-12-30T01:56:44.7835292+00:00",
+            "updatedOn": "2026-12-30T01:56:44.8906543+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26p91z-1",
+            "text": "Fører anmeldes for kjøring i påvirket tilstand, skadeverk på politiets tjenestebil samt forulemping av offentlig tjenestemann.\nSkadeverket skjedde ved at mistenkte sparket i celledelen på patruljebilen slik at det ble skader på ett glass.",
+            "createdOn": "2026-12-30T03:24:58.2816773+00:00",
+            "updatedOn": "2026-12-30T03:24:58.2816773+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -246,6 +209,79 @@
             "text": "Singelulykke, ren utforkjøring. Trekkbil og henger med ikke farlig gods. Det er ikke gått hull på henger.  Trekkbil og henger ligger veltet på siden godt utenfor veibanen. Det er ikke mistanke om ruspåvirket kjøring.",
             "createdOn": "2026-12-29T21:23:51.7221965+00:00",
             "updatedOn": "2026-12-29T21:23:51.7221965+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "263q0b",
+        "district": "Sør-Vest Politidistrikt",
+        "districtId": 206,
+        "category": "Brann",
+        "municipality": "Haugesund",
+        "area": "",
+        "createdOn": "2026-12-30T02:52:43.7111763+00:00",
+        "updatedOn": "2026-12-30T03:33:05.6324812+00:00",
+        "lastMessageOn": "2026-12-30T03:33:01.1688047+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "263q0b-0",
+            "text": "Politi og nødetater har rykket ut til Amanda kjøpesenter på Raglamyr i Haugesund etter melding om en mindre brann på taket av bygget.",
+            "createdOn": "2026-12-30T02:52:43.7108242+00:00",
+            "updatedOn": "2026-12-30T02:52:43.7564026+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "263q0b-1",
+            "text": "Politi og brann fremme på stedet. Ser ingen åpne flammer, men er observert røyk fra et område på taket.",
+            "createdOn": "2026-12-30T02:54:56.1067196+00:00",
+            "updatedOn": "2026-12-30T02:54:56.1067196+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "263q0b-2",
+            "text": "Har vært tilløp eller brann i noen elektriske kabler som er montert på taket. Dette er slukket nå. Driftsleder på bygget er varslet og på vei til stedet. Brann undersøker om det er varmgang i andre kabler i tilknytning til der hvor brannen har vært.",
+            "createdOn": "2026-12-30T03:02:28.8049078+00:00",
+            "updatedOn": "2026-12-30T03:02:28.8049078+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "263q0b-3",
+            "text": "Politiet ferdig på stedet. Mest sannsynlig har det oppstått varmgang i noen julelys som har forårsaket brannen. Ingen store skader som følge av brannen. Politiet oppretter sak.",
+            "createdOn": "2026-12-30T03:33:01.1688047+00:00",
+            "updatedOn": "2026-12-30T03:33:01.1688047+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26vxk8",
+        "district": "Sør-Øst Politidistrikt",
+        "districtId": 204,
+        "category": "Ro og orden",
+        "municipality": "Larvik",
+        "area": "Color Line Terminalen",
+        "createdOn": "2026-12-30T03:29:23.1881866+00:00",
+        "updatedOn": "2026-12-30T03:30:07.3883805+00:00",
+        "lastMessageOn": "2026-12-30T03:29:23.1875068+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26vxk8-0",
+            "text": "Klokken 0315:\n\nPolitiet har vært på stedet og bistått tollvesenet i forbindelse med at en person ikke ønsket å la seg kontrollere og det ble en fysisk konfrontasjon mellom han og tollerne.\n\nVedkommende ble påsatt håndjern og det ble funnet en mindre mengde narkotika.\n\nDet blir opprettet sak og mistenkte er dimittert.",
+            "createdOn": "2026-12-30T03:29:23.1875068+00:00",
+            "updatedOn": "2026-12-30T03:29:23.2419021+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -470,6 +506,29 @@
             "text": "Nødetater ferdig på stedet. Ingen personskade. Ingen sak fra politiet.",
             "createdOn": "2026-12-30T01:30:52.3914707+00:00",
             "updatedOn": "2026-12-30T01:30:52.3914707+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26l249",
+        "district": "Nordland Politidistrikt",
+        "districtId": 210,
+        "category": "Trafikk",
+        "municipality": "Rana",
+        "area": "",
+        "createdOn": "2026-12-30T01:27:02.48812+00:00",
+        "updatedOn": "2026-12-30T04:04:23.9613667+00:00",
+        "lastMessageOn": "2026-12-30T01:27:02.4879204+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26l249-0",
+            "text": "En person framstilles lege for bevissikring etter mistanke om ruspåvirket kjøring. \nPolitiet oppretter sak.",
+            "createdOn": "2026-12-30T01:27:02.4879204+00:00",
+            "updatedOn": "2026-12-30T01:27:02.5368106+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -3285,29 +3344,6 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "263d98",
-        "district": "Nordland Politidistrikt",
-        "districtId": 210,
-        "category": "Trafikk",
-        "municipality": "Vega",
-        "area": "",
-        "createdOn": "2026-12-29T11:15:43.5432692+00:00",
-        "updatedOn": "2026-12-29T11:15:45.5370235+00:00",
-        "lastMessageOn": "2026-12-29T11:15:43.543057+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "263d98-0",
-            "text": "Patruljen har gjennomført promillekontroll på Vega. 49 førere kontrollert. Ingen reaksjoner på promille, men to biler ble avskiltet da de var registrert med bruksforbud.",
-            "createdOn": "2026-12-29T11:15:43.543057+00:00",
-            "updatedOn": "2026-12-29T11:15:43.5904495+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
@@ -3329,7 +3365,7 @@
       "pubDate": "Wed, 30 Dec 2026 02:22:10 GMT"
     },
     {
-      "title": "Trump: – USAs tålmodighet med Cuba er ikke uendelig",
+      "title": "Rubio: – USA ønsker ikke å ta kontroll over Cuba",
       "link": "https://www.vg.no/nyheter/i/yz7PE2/trump-usas-taalmodighet-med-cuba-er-ikke-uendelig?utm_medium=rss",
       "pubDate": "Wed, 30 Dec 2026 02:02:38 GMT"
     },
@@ -3466,6 +3502,11 @@
       "pubDate": "Tue, 29 Dec 2026 17:22:00 GMT"
     },
     {
+      "title": "China nearing completion of new military runway in disputed South China Sea",
+      "link": "https://www.theguardian.com/world/2026/dec/30/china-nearing-completion-military-runway-disputed-south-china-sea",
+      "pubDate": "Wed, 30 Dec 2026 04:00:10 GMT"
+    },
+    {
       "title": "Extreme snowfall kills at least nine in Kashmir region",
       "link": "https://www.theguardian.com/world/2026/dec/28/extreme-snowfall-deaths-kashmir-india-japan",
       "pubDate": "Mon, 28 Dec 2026 09:36:50 GMT"
@@ -3484,11 +3525,6 @@
       "title": "Singapore police fatally shoot bus driver after expressway rampage injures 21 people",
       "link": "https://www.theguardian.com/world/2026/dec/24/singapore-police-fatally-shoot-bus-driver-after-expressway-rampage",
       "pubDate": "Thu, 24 Dec 2026 04:17:18 GMT"
-    },
-    {
-      "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
-      "link": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
-      "pubDate": "Wed, 23 Dec 2026 17:14:53 GMT"
     },
     {
       "title": "Sydney swelters ahead of cool change as BoM forecasts chilly ‘jacket’ weather for many on New Year’s Eve",
@@ -3519,15 +3555,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-30T03:26:17.030290+00:00"
+      "updated": "2026-12-30T04:30:34.172755+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-30T03:26:17.659321+00:00"
+      "updated": "2026-12-30T04:30:34.752740+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-30T03:26:17.759894+00:00"
+      "updated": "2026-12-30T04:30:34.886890+00:00"
     }
   }
 }
