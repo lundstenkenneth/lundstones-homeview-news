@@ -2,6 +2,38 @@
   "police": {
     "messageThreads": [
       {
+        "id": "26p91z",
+        "district": "Innlandet Politidistrikt",
+        "districtId": 203,
+        "category": "Trafikk",
+        "municipality": "Lom",
+        "area": "Lom Sentrum",
+        "createdOn": "2026-12-30T01:56:44.7888367+00:00",
+        "updatedOn": "2026-12-30T03:24:58.2816773+00:00",
+        "lastMessageOn": "2026-12-30T03:24:58.2816773+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26p91z-0",
+            "text": "01.26.\nPolitiet fikk melding om en bil som vinglet under kjøring på Rv 15. \nPolitiet fant bilen i Lom sentrum. Fører avga positiv blåseprøve på alkohol.\nFører blir fraktet til legevakt for bevissikring.",
+            "createdOn": "2026-12-30T01:56:44.7835292+00:00",
+            "updatedOn": "2026-12-30T01:56:44.8906543+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26p91z-1",
+            "text": "Fører anmeldes for kjøring i påvirket tilstand, skadeverk på politiets tjenestebil samt forulemping av offentlig tjenestemann.\nSkadeverket skjedde ved at mistenkte sparket i celledelen på patruljebilen slik at det ble skader på ett glass.",
+            "createdOn": "2026-12-30T03:24:58.2816773+00:00",
+            "updatedOn": "2026-12-30T03:24:58.2816773+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "26951b",
         "district": "Vest Politidistrikt",
         "districtId": 207,
@@ -9,8 +41,8 @@
         "municipality": "Kvinnherad",
         "area": "Rosendal",
         "createdOn": "2026-12-30T01:41:54.2211843+00:00",
-        "updatedOn": "2026-12-30T02:04:46.9958877+00:00",
-        "lastMessageOn": "2026-12-30T02:04:46.9958877+00:00",
+        "updatedOn": "2026-12-30T03:10:45.9221566+00:00",
+        "lastMessageOn": "2026-12-30T03:10:45.9221566+00:00",
         "isActive": true,
         "messages": [
           {
@@ -66,26 +98,76 @@
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
+          },
+          {
+            "id": "26951b-6",
+            "text": "Bygget er å anses som tapt.",
+            "createdOn": "2026-12-30T03:10:45.9221566+00:00",
+            "updatedOn": "2026-12-30T03:10:45.9221566+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
           }
         ]
       },
       {
-        "id": "26p91z",
-        "district": "Innlandet Politidistrikt",
-        "districtId": 203,
-        "category": "Trafikk",
-        "municipality": "Lom",
-        "area": "Lom Sentrum",
-        "createdOn": "2026-12-30T01:56:44.7888367+00:00",
-        "updatedOn": "2026-12-30T01:56:44.7888367+00:00",
-        "lastMessageOn": "2026-12-30T01:56:44.7835292+00:00",
+        "id": "26gt05",
+        "district": "Nordland Politidistrikt",
+        "districtId": 210,
+        "category": "Redning",
+        "municipality": "Meløy",
+        "area": "Mesøya",
+        "createdOn": "2026-12-30T03:05:34.1625589+00:00",
+        "updatedOn": "2026-12-30T03:05:34.1625589+00:00",
+        "lastMessageOn": "2026-12-30T03:05:34.1621425+00:00",
         "isActive": true,
         "messages": [
           {
-            "id": "26p91z-0",
-            "text": "01.26.\nPolitiet fikk melding om en bil som vinglet under kjøring på Rv 15. \nPolitiet fant bilen i Lom sentrum. Fører avga positiv blåseprøve på alkohol.\nFører blir fraktet til legevakt for bevissikring.",
-            "createdOn": "2026-12-30T01:56:44.7835292+00:00",
-            "updatedOn": "2026-12-30T01:56:44.8906543+00:00",
+            "id": "26gt05-0",
+            "text": "Politiet har satt i gang et søk etter savnet person på Mesøya utenfor Meløy. \nMann i 30 årene som er savnet fra en hytte på stedet. \nPolitiet har kalt ut egne ressurser, frivillige ressurser, redningsskøyta og redningshelikopter Bodø.",
+            "createdOn": "2026-12-30T03:05:34.1621425+00:00",
+            "updatedOn": "2026-12-30T03:05:34.2089407+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "263q0b",
+        "district": "Sør-Vest Politidistrikt",
+        "districtId": 206,
+        "category": "Brann",
+        "municipality": "Haugesund",
+        "area": "",
+        "createdOn": "2026-12-30T02:52:43.7111763+00:00",
+        "updatedOn": "2026-12-30T03:02:28.8049078+00:00",
+        "lastMessageOn": "2026-12-30T03:02:28.8049078+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "263q0b-0",
+            "text": "Politi og nødetater har rykket ut til Amanda kjøpesenter på Raglamyr i Haugesund etter melding om en mindre brann på taket av bygget.",
+            "createdOn": "2026-12-30T02:52:43.7108242+00:00",
+            "updatedOn": "2026-12-30T02:52:43.7564026+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "263q0b-1",
+            "text": "Politi og brann fremme på stedet. Ser ingen åpne flammer, men er observert røyk fra et område på taket.",
+            "createdOn": "2026-12-30T02:54:56.1067196+00:00",
+            "updatedOn": "2026-12-30T02:54:56.1067196+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "263q0b-2",
+            "text": "Har vært tilløp eller brann i noen elektriske kabler som er montert på taket. Dette er slukket nå. Driftsleder på bygget er varslet og på vei til stedet. Brann undersøker om det er varmgang i andre kabler i tilknytning til der hvor brannen har vært.",
+            "createdOn": "2026-12-30T03:02:28.8049078+00:00",
+            "updatedOn": "2026-12-30T03:02:28.8049078+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -109,29 +191,6 @@
             "text": "En person framstilles lege for bevissikring etter mistanke om ruspåvirket kjøring. \nPolitiet oppretter sak.",
             "createdOn": "2026-12-30T01:27:02.4879204+00:00",
             "updatedOn": "2026-12-30T01:27:02.5368106+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "265472",
-        "district": "Innlandet Politidistrikt",
-        "districtId": 203,
-        "category": "Trafikk",
-        "municipality": "Lunner",
-        "area": "Hadelandsvegen Ved Roa",
-        "createdOn": "2026-12-30T00:01:17.6762151+00:00",
-        "updatedOn": "2026-12-30T00:01:17.6762151+00:00",
-        "lastMessageOn": "2026-12-30T00:01:17.6760127+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "265472-0",
-            "text": "23.58.\nUP patrulje stanset bil hvor fører gav positivt utslag på narkotika.\nFører fremstilt legevakt for bevissikring.\nFører anmeldes for kjøring i påvirket tilstand.\nMistenkte beholder førerkortet til svar på blodprøve foreligger.",
-            "createdOn": "2026-12-30T00:01:17.6760127+00:00",
-            "updatedOn": "2026-12-30T00:01:17.7201711+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -187,29 +246,6 @@
             "text": "Singelulykke, ren utforkjøring. Trekkbil og henger med ikke farlig gods. Det er ikke gått hull på henger.  Trekkbil og henger ligger veltet på siden godt utenfor veibanen. Det er ikke mistanke om ruspåvirket kjøring.",
             "createdOn": "2026-12-29T21:23:51.7221965+00:00",
             "updatedOn": "2026-12-29T21:23:51.7221965+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26pq9z",
-        "district": "Innlandet Politidistrikt",
-        "districtId": 203,
-        "category": "Trafikk",
-        "municipality": "Lillehammer",
-        "area": "",
-        "createdOn": "2026-12-29T20:53:14.5345491+00:00",
-        "updatedOn": "2026-12-29T20:53:14.5345491+00:00",
-        "lastMessageOn": "2026-12-29T20:53:14.5343482+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26pq9z-0",
-            "text": "Kl. 20:35 - Politiet stanset en bil hvor fører testet positivt på narkotikapåvirkning. Førerkortet tatt midlertidig i beslag og fører anmeldt for påvirket kjøring.",
-            "createdOn": "2026-12-29T20:53:14.5343482+00:00",
-            "updatedOn": "2026-12-29T20:53:14.580946+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -684,6 +720,29 @@
         ]
       },
       {
+        "id": "265472",
+        "district": "Innlandet Politidistrikt",
+        "districtId": 203,
+        "category": "Trafikk",
+        "municipality": "Lunner",
+        "area": "Hadelandsvegen Ved Roa",
+        "createdOn": "2026-12-30T00:01:17.6762151+00:00",
+        "updatedOn": "2026-12-30T03:25:25.8517222+00:00",
+        "lastMessageOn": "2026-12-30T00:01:17.6760127+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "265472-0",
+            "text": "23.58.\nUP patrulje stanset bil hvor fører gav positivt utslag på narkotika.\nFører fremstilt legevakt for bevissikring.\nFører anmeldes for kjøring i påvirket tilstand.\nMistenkte beholder førerkortet til svar på blodprøve foreligger.",
+            "createdOn": "2026-12-30T00:01:17.6760127+00:00",
+            "updatedOn": "2026-12-30T00:01:17.7201711+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "26vb7j",
         "district": "Vest Politidistrikt",
         "districtId": 207,
@@ -1055,6 +1114,29 @@
             "text": "kl 21:53 - UP stanset en personbil ført av en mann i 20 årene etter at han ble målt til å ha kjørt i 107 km/t. Fartsgrense på strekning for måling var 80 km/t. Mannen hadde ikke gyldig førerkort og bilen hadde bruksforbud da den ikke var fremstilt for periodisk kjøretøykontroll. Han blir anmeldt for forholdene.",
             "createdOn": "2026-12-29T21:02:07.4525461+00:00",
             "updatedOn": "2026-12-29T21:02:07.5068008+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26pq9z",
+        "district": "Innlandet Politidistrikt",
+        "districtId": 203,
+        "category": "Trafikk",
+        "municipality": "Lillehammer",
+        "area": "",
+        "createdOn": "2026-12-29T20:53:14.5345491+00:00",
+        "updatedOn": "2026-12-30T03:25:33.6519006+00:00",
+        "lastMessageOn": "2026-12-29T20:53:14.5343482+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26pq9z-0",
+            "text": "Kl. 20:35 - Politiet stanset en bil hvor fører testet positivt på narkotikapåvirkning. Førerkortet tatt midlertidig i beslag og fører anmeldt for påvirket kjøring.",
+            "createdOn": "2026-12-29T20:53:14.5343482+00:00",
+            "updatedOn": "2026-12-29T20:53:14.580946+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -3226,84 +3308,26 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "26nxvn",
-        "district": "Vest Politidistrikt",
-        "districtId": 207,
-        "category": "Trafikk",
-        "municipality": "Sunnfjord",
-        "area": "E39 - Halbrendslia",
-        "createdOn": "2026-12-29T10:03:20.7444104+00:00",
-        "updatedOn": "2026-12-29T10:22:15.2070638+00:00",
-        "lastMessageOn": "2026-12-29T10:12:56.3457445+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26nxvn-0",
-            "text": "Politiet på vei etter melding om trafikkulykke. Enslig kjøretøy kjørt i grøften. Noe trafikaleutfordringer på stedet.",
-            "createdOn": "2026-12-29T10:03:20.7442048+00:00",
-            "updatedOn": "2026-12-29T10:03:20.7951819+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26nxvn-1",
-            "text": "Politiet på stedet. Bilen er kommet seg opp fra grøften. Kjørebanen er åpent i ett felt. Manuell dirigering på stedet.",
-            "createdOn": "2026-12-29T10:12:56.3457445+00:00",
-            "updatedOn": "2026-12-29T10:12:56.3457445+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26lp02",
-        "district": "Sør-Vest Politidistrikt",
-        "districtId": 206,
-        "category": "Ulykke",
-        "municipality": "Time",
-        "area": "Undheim",
-        "createdOn": "2026-12-29T08:45:32.799096+00:00",
-        "updatedOn": "2026-12-29T10:12:46.3106007+00:00",
-        "lastMessageOn": "2026-12-29T09:42:19.1617027+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26lp02-0",
-            "text": "Nødetatene rykker ut til et anleggsområdet ved Undheim etter melding om arbeidsulykke. En person har vært involvert i et fallulykke. Ambulansen er akkurat komt frem til stedet. Pasienten er våken. Ellers er skadeomfanget foreløpig ukjent.",
-            "createdOn": "2026-12-29T08:45:32.7988668+00:00",
-            "updatedOn": "2026-12-29T08:45:32.8493167+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26lp02-2",
-            "text": "Pasienten fremstår som lettere skadet. Høyden har ikke vært så stor og han har landet på beina. Blir sjekket av helse nå.",
-            "createdOn": "2026-12-29T08:55:42.5326258+00:00",
-            "updatedOn": "2026-12-29T08:55:42.5326258+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26lp02-3",
-            "text": "Politiet er ferdig på stedet. Pasienten har skadet ankelen i forbindelse med delvis kontrollert fall ned fra en kran. Ikke behov for transport med ambulanse. Det blir ikke opprettet sak fra politiet. Varsling til arbeidstilsynet blir ivaretatt av arbeidsgiver.",
-            "createdOn": "2026-12-29T09:42:19.1617027+00:00",
-            "updatedOn": "2026-12-29T09:42:19.1617027+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
+    {
+      "title": "Fanget i marerittet i iransk fengsel",
+      "link": "https://www.vg.no/nyheter/i/z0rq39/ekteparet-lindsay-og-craig-foreman-i-iran-dette-er-et-mareritt?utm_medium=rss",
+      "pubDate": "Wed, 30 Dec 2026 02:38:19 GMT"
+    },
+    {
+      "title": "92-åring funnet død i fryser – mann siktet",
+      "link": "https://www.vg.no/nyheter/i/AR3OPj/lik-funnet-i-fryser-dette-moette-politiet?utm_medium=rss",
+      "pubDate": "Wed, 30 Dec 2026 02:29:58 GMT"
+    },
+    {
+      "title": "Husbrann i Rosendal",
+      "link": "https://www.vg.no/nyheter/i/53n2pE/husbrann-i-rosendal?utm_medium=rss",
+      "pubDate": "Wed, 30 Dec 2026 02:22:10 GMT"
+    },
     {
       "title": "Trump: – USAs tålmodighet med Cuba er ikke uendelig",
       "link": "https://www.vg.no/nyheter/i/yz7PE2/trump-usas-taalmodighet-med-cuba-er-ikke-uendelig?utm_medium=rss",
@@ -3388,21 +3412,6 @@
       "title": "Derfor byttet Schjelderup posisjon",
       "link": "https://www.vg.no/sport/i/Lo1VLp/derfor-byttet-schjelderup-posisjon?utm_medium=rss",
       "pubDate": "Tue, 29 Dec 2026 16:40:28 GMT"
-    },
-    {
-      "title": "Reagerer på USAs Cuba-rapport: – Ingen reell trussel",
-      "link": "https://www.vg.no/nyheter/i/4Ezp39/derfor-sier-usa-at-de-angrep-cuba?utm_medium=rss",
-      "pubDate": "Tue, 29 Dec 2026 15:49:59 GMT"
-    },
-    {
-      "title": "Tilbakekaller rosépepper: – Svært giftig",
-      "link": "https://www.vg.no/nyheter/i/KLpVby/hel-rosepepper-tilbakekallet-fra-carl-heftye?utm_medium=rss",
-      "pubDate": "Tue, 29 Dec 2026 15:18:02 GMT"
-    },
-    {
-      "title": "Brandsegg-Nygård ut med skade da Detroit slo Buffalo",
-      "link": "https://www.vg.no/sport/i/53n5WX/brandsegg-nygaard-ut-med-skade-da-detroit-slo-buffalo?utm_medium=rss",
-      "pubDate": "Tue, 29 Dec 2026 15:07:01 GMT"
     }
   ],
   "guardian": [
@@ -3510,15 +3519,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-30T02:27:08.789652+00:00"
+      "updated": "2026-12-30T03:26:17.030290+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-30T02:27:09.188984+00:00"
+      "updated": "2026-12-30T03:26:17.659321+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-30T02:27:09.251673+00:00"
+      "updated": "2026-12-30T03:26:17.759894+00:00"
     }
   }
 }
