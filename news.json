@@ -2,6 +2,61 @@
   "police": {
     "messageThreads": [
       {
+        "id": "26tcsj",
+        "district": "Vest Politidistrikt",
+        "districtId": 207,
+        "category": "Trafikk",
+        "municipality": "Bergen",
+        "area": "Åsane",
+        "createdOn": "2026-12-30T19:51:03.1911471+00:00",
+        "updatedOn": "2026-12-30T20:21:46.0877201+00:00",
+        "lastMessageOn": "2026-12-30T20:21:46.0877201+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26tcsj-0",
+            "text": "Tre biler involvert i trafikkuhell ved avkjørsel fra E39 ved Åsane senter. Meldt om glatt veibane. Kødannelse på stedet. Vi er på vei frem.",
+            "createdOn": "2026-12-30T19:51:03.1909383+00:00",
+            "updatedOn": "2026-12-30T19:51:03.2854754+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26tcsj-1",
+            "text": "Fire biler involvert. En bil har sklidd og havnet på tvers. Tre biler som kom bakfra har kollidert. Ingen personskader. Rapportert om svært glatt vegbane - også på motorveien. Entreprenør varslet via Statens vegvesen.",
+            "createdOn": "2026-12-30T20:21:46.0877201+00:00",
+            "updatedOn": "2026-12-30T20:21:46.0877201+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26d6b5",
+        "district": "Innlandet Politidistrikt",
+        "districtId": 203,
+        "category": "Ro og orden",
+        "municipality": "Gjøvik",
+        "area": "Skysstasjonen",
+        "createdOn": "2026-12-30T20:08:49.9351286+00:00",
+        "updatedOn": "2026-12-30T20:08:49.9351286+00:00",
+        "lastMessageOn": "2026-12-30T20:08:49.9348736+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26d6b5-0",
+            "text": "Melding om at noen ungdommer har fyrt av fyrverkeri inne på skysstasjonen. Det skal også ha vært fyrt av mot en person, men heldigvis har ingen kommet til skade. Patruljen har vært i kontakt med noen aktuelle ungdommer og oppretter sak.",
+            "createdOn": "2026-12-30T20:08:49.9348736+00:00",
+            "updatedOn": "2026-12-30T20:08:49.982612+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "26p0br",
         "district": "Trøndelag Politidistrikt",
         "districtId": 209,
@@ -18,102 +73,6 @@
             "text": "En ATV fører ble stanset av patruljen etter gjennomsnittsmåling. Fører vil bli anmeldt for trimming av kjøretøyet. Fører er en gutt i tenårene og foreldre vil bli varslet av patruljen.",
             "createdOn": "2026-12-30T20:02:27.8116713+00:00",
             "updatedOn": "2026-12-30T20:02:27.8596355+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "269xcc",
-        "district": "Trøndelag Politidistrikt",
-        "districtId": 209,
-        "category": "Tyveri",
-        "municipality": "Trondheim",
-        "area": "Tiller",
-        "createdOn": "2026-12-30T19:54:11.6213033+00:00",
-        "updatedOn": "2026-12-30T19:54:11.6213033+00:00",
-        "lastMessageOn": "2026-12-30T19:54:11.6210932+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "269xcc-0",
-            "text": "En mann i tyveårene ringte politiet da han var frastjålet en sekk på Tiller. Politiet kjørte til stedet og kom i kontakt med melder. Etter å ha gjort noen undersøkelser så klarte politiet å lokalisere gjerningspersonen, en mann i 30-årene. Melder fikk tilbake sekken og ble så fornøyd at han ikke ønsket å anmelde tyven.",
-            "createdOn": "2026-12-30T19:54:11.6210932+00:00",
-            "updatedOn": "2026-12-30T19:54:11.6675789+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26tcsj",
-        "district": "Vest Politidistrikt",
-        "districtId": 207,
-        "category": "Trafikk",
-        "municipality": "Bergen",
-        "area": "Åsane",
-        "createdOn": "2026-12-30T19:51:03.1911471+00:00",
-        "updatedOn": "2026-12-30T19:51:03.1911471+00:00",
-        "lastMessageOn": "2026-12-30T19:51:03.1909383+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26tcsj-0",
-            "text": "Tre biler involvert i trafikkuhell ved avkjørsel fra E39 ved Åsane senter. Meldt om glatt veibane. Kødannelse på stedet. Vi er på vei frem.",
-            "createdOn": "2026-12-30T19:51:03.1909383+00:00",
-            "updatedOn": "2026-12-30T19:51:03.2854754+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26jddc",
-        "district": "Øst Politidistrikt",
-        "districtId": 202,
-        "category": "Ulykke",
-        "municipality": "Ullensaker",
-        "area": "",
-        "createdOn": "2026-12-30T18:39:25.3556184+00:00",
-        "updatedOn": "2026-12-30T19:36:02.8470134+00:00",
-        "lastMessageOn": "2026-12-30T19:36:02.8470134+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26jddc-0",
-            "text": "Vi har fått en melding om en ny bil som har kjørt i autovernet på E16. Denne gangen ved Langbakk bru.",
-            "createdOn": "2026-12-30T18:39:25.3554001+00:00",
-            "updatedOn": "2026-12-30T18:39:25.4054474+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26jddc-3",
-            "text": "Trafikken er sperret da det er en del skader på autovernet. Det er snakk om vestgående løp (retning mot Kløfta).",
-            "createdOn": "2026-12-30T19:05:13.4387583+00:00",
-            "updatedOn": "2026-12-30T19:05:13.4387583+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26jddc-4",
-            "text": "Nå er ett felt åpnet for trafikk slik at den flyter sakte forbi ulykkesstedet.",
-            "createdOn": "2026-12-30T19:05:38.8252389+00:00",
-            "updatedOn": "2026-12-30T19:05:38.8252389+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26jddc-6",
-            "text": "Veien blir nå sperret i noen minutter i forbindelse med at bilen blir berget.",
-            "createdOn": "2026-12-30T19:36:02.8470134+00:00",
-            "updatedOn": "2026-12-30T19:36:02.8470134+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -185,6 +144,65 @@
         ]
       },
       {
+        "id": "26jddc",
+        "district": "Øst Politidistrikt",
+        "districtId": 202,
+        "category": "Ulykke",
+        "municipality": "Ullensaker",
+        "area": "",
+        "createdOn": "2026-12-30T18:39:25.3556184+00:00",
+        "updatedOn": "2026-12-30T20:08:20.2407309+00:00",
+        "lastMessageOn": "2026-12-30T20:08:16.6949192+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26jddc-0",
+            "text": "Vi har fått en melding om en ny bil som har kjørt i autovernet på E16. Denne gangen ved Langbakk bru.",
+            "createdOn": "2026-12-30T18:39:25.3554001+00:00",
+            "updatedOn": "2026-12-30T18:39:25.4054474+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26jddc-3",
+            "text": "Trafikken er sperret da det er en del skader på autovernet. Det er snakk om vestgående løp (retning mot Kløfta).",
+            "createdOn": "2026-12-30T19:05:13.4387583+00:00",
+            "updatedOn": "2026-12-30T19:05:13.4387583+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26jddc-4",
+            "text": "Nå er ett felt åpnet for trafikk slik at den flyter sakte forbi ulykkesstedet.",
+            "createdOn": "2026-12-30T19:05:38.8252389+00:00",
+            "updatedOn": "2026-12-30T19:05:38.8252389+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26jddc-6",
+            "text": "Veien blir nå sperret i noen minutter i forbindelse med at bilen blir berget.",
+            "createdOn": "2026-12-30T19:36:02.8470134+00:00",
+            "updatedOn": "2026-12-30T19:36:02.8470134+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26jddc-7",
+            "text": "Politiet avslutter på stedet og oppretter sak.",
+            "createdOn": "2026-12-30T20:08:16.6949192+00:00",
+            "updatedOn": "2026-12-30T20:08:16.6949192+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "2603bl",
         "district": "Agder Politidistrikt",
         "districtId": 205,
@@ -201,6 +219,29 @@
             "text": "UP stanser bil der mannlig fører i 30-årene ikke innehar gyldig førerkort. Sak opprettes.",
             "createdOn": "2026-12-30T20:04:36.2511326+00:00",
             "updatedOn": "2026-12-30T20:04:36.2985364+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "269xcc",
+        "district": "Trøndelag Politidistrikt",
+        "districtId": 209,
+        "category": "Tyveri",
+        "municipality": "Trondheim",
+        "area": "Tiller",
+        "createdOn": "2026-12-30T19:54:11.6213033+00:00",
+        "updatedOn": "2026-12-30T20:23:18.8305925+00:00",
+        "lastMessageOn": "2026-12-30T19:54:11.6210932+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "269xcc-0",
+            "text": "En mann i tyveårene ringte politiet da han var frastjålet en sekk på Tiller. Politiet kjørte til stedet og kom i kontakt med melder. Etter å ha gjort noen undersøkelser så klarte politiet å lokalisere gjerningspersonen, en mann i 30-årene. Melder fikk tilbake sekken og ble så fornøyd at han ikke ønsket å anmelde tyven.",
+            "createdOn": "2026-12-30T19:54:11.6210932+00:00",
+            "updatedOn": "2026-12-30T19:54:11.6675789+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -3402,43 +3443,31 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "26j9rq",
-        "district": "Vest Politidistrikt",
-        "districtId": 207,
-        "category": "Trafikk",
-        "municipality": "Kinn",
-        "area": "Rv. 614   Magnhildskarvegen   Haukå   Florø",
-        "createdOn": "2026-12-29T20:31:04.1283862+00:00",
-        "updatedOn": "2026-12-29T21:21:31.9383504+00:00",
-        "lastMessageOn": "2026-12-29T21:20:30.7447439+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26j9rq-0",
-            "text": "Kl. 2125: Bil kjørt delvis utfor vegen. Ikke opplyst å være personskade. Fører meldte selv fra om uhellet. Airbag ikke utløst. Opplyst at annen trafikk kan passere. Politi på veg frem.",
-            "createdOn": "2026-12-29T20:31:04.1281681+00:00",
-            "updatedOn": "2026-12-29T20:31:04.2239019+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26j9rq-1",
-            "text": "Dårlig føre på stedet. Bil kjørt i retning Grov og Florø. Kommet for langt ut på siden og havnet i grøften. Deretter stanset i fjellveggen. Ingen mistanke om påvirkning på bilfører, som var alene i bilen. Ingen personskader. Mindre materielle skader. Bilberger er nå kommet til stedet. Blir ikke opprettet sak.",
-            "createdOn": "2026-12-29T21:20:30.7447439+00:00",
-            "updatedOn": "2026-12-29T21:20:30.7447439+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
+    {
+      "title": "Vålerenga vant storkampen – supporterleder reagerer etter situasjon",
+      "link": "https://www.vg.no/sport/i/8PBnGQ/vaalerenga-vant-storkampen-supporterleder-reagerer-etter-situasjon?utm_medium=rss",
+      "pubDate": "Wed, 30 Dec 2026 20:34:19 GMT"
+    },
+    {
+      "title": "Kong Frederik bryter med farens regime",
+      "link": "https://www.vg.no/rampelys/i/JnEjQP/kong-frederik-broet-med-farens-matregime?utm_medium=rss",
+      "pubDate": "Wed, 30 Dec 2026 20:28:51 GMT"
+    },
+    {
+      "title": "Nesten hele Kyiv uten strøm",
+      "link": "https://www.vg.no/nyheter/i/Vx10zJ/nesten-hele-kyiv-uten-stroem?utm_medium=rss",
+      "pubDate": "Wed, 30 Dec 2026 20:17:36 GMT"
+    },
+    {
+      "title": "Sergio (1) og Habibi (2) har vært borte i over et døgn: – Grusomt",
+      "link": "https://www.vg.no/nyheter/i/aGW6ga/sergio-1-og-habibi-2-har-vaert-borte-i-over-et-doegn-grusomt?utm_medium=rss",
+      "pubDate": "Wed, 30 Dec 2026 20:05:26 GMT"
+    },
     {
       "title": "Forbudet tok knekken på dem: – Blir bare verre og verre",
       "link": "https://www.vg.no/nyheter/i/KLyjl7/fiskeforbudet-tok-knekken-paa-dem-blir-bare-verre-og-verre?utm_medium=rss",
@@ -3518,26 +3547,6 @@
       "title": "Brandsegg-Nygård tilbake med assist i bortetap for Detroit",
       "link": "https://www.vg.no/sport/i/mM1kRL/michael-brandsegg-nygaard-noterte-seg-for-nok-en-assist-i-nhl?utm_medium=rss",
       "pubDate": "Wed, 30 Dec 2026 11:25:08 GMT"
-    },
-    {
-      "title": "Magnus Carlsen vant nytt VM-gull etter utbrudd: – Mange år med frustrasjon",
-      "link": "https://www.vg.no/sport/i/dJmXwz/carlsen-innledet-vm-skjebnedag-med-remis-frikjennes-etter-niemann-anklager?utm_medium=rss",
-      "pubDate": "Wed, 30 Dec 2026 11:22:12 GMT"
-    },
-    {
-      "title": "Ole Rolfsrud om siste NRK-sending: – Litt vemodig",
-      "link": "https://www.vg.no/sport/i/Oy3MLE/ole-rolfsrud-foer-siste-nrk-sending-litt-vemodig?utm_medium=rss",
-      "pubDate": "Wed, 30 Dec 2026 10:45:30 GMT"
-    },
-    {
-      "title": "Bytte-bonanza: – Starter med minus nesten hver dag",
-      "link": "https://www.vg.no/forbruker/i/kM3nea/bytte-bonanza-starter-med-minus-nesten-hver-dag?utm_medium=rss",
-      "pubDate": "Wed, 30 Dec 2026 10:26:50 GMT"
-    },
-    {
-      "title": "Kaller seg «dødshjelpsaktivist» – nå er Wangen dømt i Sverige",
-      "link": "https://www.vg.no/nyheter/i/Wmqr9Q/kaller-seg-doedshjelpsaktivist-naa-er-wangen-doemt-i-sverige?utm_medium=rss",
-      "pubDate": "Wed, 30 Dec 2026 10:16:51 GMT"
     }
   ],
   "guardian": [
@@ -3567,14 +3576,19 @@
       "pubDate": "Sat, 26 Dec 2026 07:15:27 GMT"
     },
     {
+      "title": "Cuba’s foreign minister criticizes Trump’s ‘Shield of Americas’ meeting as ‘buying complicity’",
+      "link": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
+      "pubDate": "Wed, 30 Dec 2026 20:25:54 GMT"
+    },
+    {
+      "title": "‘The focus on the family is intentional’: The Castros who could be key to how Cuba crisis plays out",
+      "link": "https://www.theguardian.com/world/2026/dec/30/the-focus-on-the-family-is-intentional-the-castros-who-could-be-key-to-how-cuba-crisis-plays-out",
+      "pubDate": "Wed, 30 Dec 2026 19:58:33 GMT"
+    },
+    {
       "title": "Global temperatures rise again as record-breaking El Niño wreaks havoc",
       "link": "https://www.theguardian.com/environment/2026/dec/30/temperatures-rise-again-el-nino-wreaks-havoc-pacific",
       "pubDate": "Wed, 30 Dec 2026 19:50:05 GMT"
-    },
-    {
-      "title": "Cuba’s foreign minister criticizes Trump’s ‘Shield of Americas’ meeting as ‘buying complicity’",
-      "link": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
-      "pubDate": "Wed, 30 Dec 2026 19:23:55 GMT"
     },
     {
       "title": "Cuban president vows never to surrender as world leaders condemn Trump’s airstrikes",
@@ -3585,11 +3599,6 @@
       "title": "Trump signals ‘extremely good talks’ between Rubio and unnamed Cuban officials",
       "link": "https://www.theguardian.com/us-news/2026/dec/30/trump-cuba-rubio-talks",
       "pubDate": "Wed, 30 Dec 2026 16:48:18 GMT"
-    },
-    {
-      "title": "DSA praise of Cuba’s ‘alternative to US capitalism’ draws criticism from some Democrats",
-      "link": "https://www.theguardian.com/us-news/2026/dec/30/dsa-statement-cuba-democrats-criticism",
-      "pubDate": "Wed, 30 Dec 2026 15:37:27 GMT"
     },
     {
       "title": "Dune: Part Three gets China release despite row over Dalai Lama remarks",
@@ -3645,15 +3654,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-30T20:05:24.213793+00:00"
+      "updated": "2026-12-30T20:48:08.785188+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-30T20:05:24.780392+00:00"
+      "updated": "2026-12-30T20:48:09.340318+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-30T20:05:24.897383+00:00"
+      "updated": "2026-12-30T20:48:09.425273+00:00"
     }
   }
 }
