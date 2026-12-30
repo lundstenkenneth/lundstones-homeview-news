@@ -2,22 +2,77 @@
   "police": {
     "messageThreads": [
       {
-        "id": "260klk",
-        "district": "Øst Politidistrikt",
-        "districtId": 202,
-        "category": "Brann",
-        "municipality": "Frogn",
-        "area": "Drøbak",
-        "createdOn": "2026-12-30T15:48:22.2063722+00:00",
-        "updatedOn": "2026-12-30T15:48:22.2063722+00:00",
-        "lastMessageOn": "2026-12-30T15:48:22.2061527+00:00",
+        "id": "263vkc",
+        "district": "Sør-Øst Politidistrikt",
+        "districtId": 204,
+        "category": "Ulykke",
+        "municipality": "Skien",
+        "area": "Ulefossvegen",
+        "createdOn": "2026-12-30T16:29:48.9552831+00:00",
+        "updatedOn": "2026-12-30T16:29:48.9552831+00:00",
+        "lastMessageOn": "2026-12-30T16:29:48.9535343+00:00",
         "isActive": true,
         "messages": [
           {
-            "id": "260klk-0",
-            "text": "Nødetatene rykker ut etter melding om røykutvikling på Frogn VGS.",
-            "createdOn": "2026-12-30T15:48:22.2061527+00:00",
-            "updatedOn": "2026-12-30T15:48:22.2560682+00:00",
+            "id": "263vkc-0",
+            "text": "Kl. 16:36 Nødetatene rykker ut til Ulefossvegen hvor det hadde vært et sammenstøt mellom to personbiler ifm. veikryss. En person er kjørt legevakt for sjekk og politiet oppretter sak. Bilberger er på vei for å fjerne bilene.",
+            "createdOn": "2026-12-30T16:29:48.9535343+00:00",
+            "updatedOn": "2026-12-30T16:29:49.0013955+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26rrks",
+        "district": "Sør-Vest Politidistrikt",
+        "districtId": 206,
+        "category": "Brann",
+        "municipality": "Eigersund",
+        "area": "Egersund",
+        "createdOn": "2026-12-30T16:29:05.1155506+00:00",
+        "updatedOn": "2026-12-30T16:29:05.1155506+00:00",
+        "lastMessageOn": "2026-12-30T16:29:05.1151354+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26rrks-0",
+            "text": "Kl. 1703 mottok politiet melding om brann i en stikkontakt i en enebolig. Huseier slukket brannen selv før nødetatene ankom stedet.  Huseier har fått i seg en del røyk og oppsøker legevakten selv. Politi og brannvesen er fortsatt på stedet.",
+            "createdOn": "2026-12-30T16:29:05.1151354+00:00",
+            "updatedOn": "2026-12-30T16:29:05.1607497+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26dnk5",
+        "district": "Sør-Øst Politidistrikt",
+        "districtId": 204,
+        "category": "Ulykke",
+        "municipality": "Sandefjord",
+        "area": "Linglemveien",
+        "createdOn": "2026-12-30T16:14:39.4656838+00:00",
+        "updatedOn": "2026-12-30T16:25:08.7388698+00:00",
+        "lastMessageOn": "2026-12-30T16:25:08.7388698+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26dnk5-0",
+            "text": "Politiet har rykket ut til Linglemveien hvor en personbil med 3 personer har havnet på taket i en sving. Alle er ute av bilen og tilses av helse. Oppdateres.",
+            "createdOn": "2026-12-30T16:14:39.4654621+00:00",
+            "updatedOn": "2026-12-30T16:14:39.5685214+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26dnk5-1",
+            "text": "Bilen har kjørt av veien i en sving og deretter havnet på taket i grøften. De tre som var i bilen er kjørt legevakt for videre helsesjekk. Det er svært glatt på stedet. Politiet oppretter sak.",
+            "createdOn": "2026-12-30T16:25:08.7388698+00:00",
+            "updatedOn": "2026-12-30T16:25:08.7388698+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -57,6 +112,93 @@
         ]
       },
       {
+        "id": "269blc",
+        "district": "Sør-Øst Politidistrikt",
+        "districtId": 204,
+        "category": "Ulykke",
+        "municipality": "Kviteseid",
+        "area": "Vråliosvegen",
+        "createdOn": "2026-12-30T15:15:48.8170806+00:00",
+        "updatedOn": "2026-12-30T15:15:48.8170806+00:00",
+        "lastMessageOn": "2026-12-30T15:15:48.8168664+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "269blc-0",
+            "text": "Nødetatene rykker ut til trafikkulykke på Vråliosvegen, hvor en personbil med to personer har kjørt av veien. Begge involverte har kommet seg ut av bilen, og det fremstår ikke alvorlig.",
+            "createdOn": "2026-12-30T15:15:48.8168664+00:00",
+            "updatedOn": "2026-12-30T15:15:48.8685918+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "260klk",
+        "district": "Øst Politidistrikt",
+        "districtId": 202,
+        "category": "Brann",
+        "municipality": "Frogn",
+        "area": "Drøbak",
+        "createdOn": "2026-12-30T15:48:22.2063722+00:00",
+        "updatedOn": "2026-12-30T16:01:21.6540897+00:00",
+        "lastMessageOn": "2026-12-30T16:00:34.9620845+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "260klk-0",
+            "text": "Nødetatene rykker ut etter melding om røykutvikling på Frogn VGS.",
+            "createdOn": "2026-12-30T15:48:22.2061527+00:00",
+            "updatedOn": "2026-12-30T15:48:22.2560682+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "260klk-2",
+            "text": "Brannvesenet er på stedet og har kontroll. Det har ikke vært noe brann på stedet.",
+            "createdOn": "2026-12-30T16:00:34.9620845+00:00",
+            "updatedOn": "2026-12-30T16:00:34.9620845+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "2670mk",
+        "district": "Sør-Vest Politidistrikt",
+        "districtId": 206,
+        "category": "Trafikk",
+        "municipality": "Sauda",
+        "area": "Svandalsvegen",
+        "createdOn": "2026-12-30T14:50:48.8805913+00:00",
+        "updatedOn": "2026-12-30T15:32:29.4885143+00:00",
+        "lastMessageOn": "2026-12-30T15:24:10.6911827+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "2670mk-0",
+            "text": "Kl.1444 fikk nødetatene melding om et trafikkuhell på Svandalsvegen hvor et enslig kjøretøy hadde kjørt ut av veien. Det var veldig glatt på stedet. Brøytemannskap ble rekvirert. Det var tre personer i bilen som ble tatt med av ambulanse for sjekk. Ukjent skadeomfang.",
+            "createdOn": "2026-12-30T14:50:48.8803694+00:00",
+            "updatedOn": "2026-12-30T14:50:48.9764009+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "2670mk-1",
+            "text": "Politiet har snakket med de involverte på legevakten. Ingen personskade. Ingen politisak.",
+            "createdOn": "2026-12-30T15:24:10.6911827+00:00",
+            "updatedOn": "2026-12-30T15:24:10.6911827+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "26fjpk",
         "district": "Møre og Romsdal Politidistrikt",
         "districtId": 208,
@@ -64,9 +206,9 @@
         "municipality": "Stranda",
         "area": "",
         "createdOn": "2026-12-30T13:30:37.4803005+00:00",
-        "updatedOn": "2026-12-30T15:20:54.7327258+00:00",
+        "updatedOn": "2026-12-30T15:59:28.1629021+00:00",
         "lastMessageOn": "2026-12-30T15:20:54.7327258+00:00",
-        "isActive": true,
+        "isActive": false,
         "messages": [
           {
             "id": "26fjpk-0",
@@ -100,61 +242,6 @@
             "text": "Det blir opprettet en undersøkelsessak - patrulje på stedet etterforsker både teknisk og taktisk. Det er ingenting som tilsier at noe straffbart har skjedd.",
             "createdOn": "2026-12-30T15:20:54.7327258+00:00",
             "updatedOn": "2026-12-30T15:20:54.7327258+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "269blc",
-        "district": "Sør-Øst Politidistrikt",
-        "districtId": 204,
-        "category": "Ulykke",
-        "municipality": "Kviteseid",
-        "area": "Vråliosvegen",
-        "createdOn": "2026-12-30T15:15:48.8170806+00:00",
-        "updatedOn": "2026-12-30T15:15:48.8170806+00:00",
-        "lastMessageOn": "2026-12-30T15:15:48.8168664+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "269blc-0",
-            "text": "Nødetatene rykker ut til trafikkulykke på Vråliosvegen, hvor en personbil med to personer har kjørt av veien. Begge involverte har kommet seg ut av bilen, og det fremstår ikke alvorlig.",
-            "createdOn": "2026-12-30T15:15:48.8168664+00:00",
-            "updatedOn": "2026-12-30T15:15:48.8685918+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "2670mk",
-        "district": "Sør-Vest Politidistrikt",
-        "districtId": 206,
-        "category": "Trafikk",
-        "municipality": "Sauda",
-        "area": "Svandalsvegen",
-        "createdOn": "2026-12-30T14:50:48.8805913+00:00",
-        "updatedOn": "2026-12-30T15:32:29.4885143+00:00",
-        "lastMessageOn": "2026-12-30T15:24:10.6911827+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "2670mk-0",
-            "text": "Kl.1444 fikk nødetatene melding om et trafikkuhell på Svandalsvegen hvor et enslig kjøretøy hadde kjørt ut av veien. Det var veldig glatt på stedet. Brøytemannskap ble rekvirert. Det var tre personer i bilen som ble tatt med av ambulanse for sjekk. Ukjent skadeomfang.",
-            "createdOn": "2026-12-30T14:50:48.8803694+00:00",
-            "updatedOn": "2026-12-30T14:50:48.9764009+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "2670mk-1",
-            "text": "Politiet har snakket med de involverte på legevakten. Ingen personskade. Ingen politisak.",
-            "createdOn": "2026-12-30T15:24:10.6911827+00:00",
-            "updatedOn": "2026-12-30T15:24:10.6911827+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -3347,93 +3434,6 @@
             "type": "Edited"
           }
         ]
-      },
-      {
-        "id": "2607jj",
-        "district": "Sør-Øst Politidistrikt",
-        "districtId": 204,
-        "category": "Brann",
-        "municipality": "Porsgrunn",
-        "area": "Heistad",
-        "createdOn": "2026-12-29T17:24:54.3478272+00:00",
-        "updatedOn": "2026-12-29T18:15:23.2007226+00:00",
-        "lastMessageOn": "2026-12-29T18:14:55.0333868+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "2607jj-0",
-            "text": "kl 18:13 - Brannvesen og politi har rykket ut til en bolig etter at det er utløst en automatisk brannalarm fra stedet. Brannvesenet er fremme og undersøker nærmere. Det er ingen brann.",
-            "createdOn": "2026-12-29T17:24:54.3476385+00:00",
-            "updatedOn": "2026-12-29T17:24:54.39605+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "2607jj-1",
-            "text": "kl 19:00 - Nødetater har vært på stedet. På stedet var den en konmfyr sto på, uten at det var personer til stedet i boligen. Politiet oppretter sak. Nødetater avslutter på stedet.",
-            "createdOn": "2026-12-29T18:14:55.0333868+00:00",
-            "updatedOn": "2026-12-29T18:14:55.0333868+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26rghq",
-        "district": "Øst Politidistrikt",
-        "districtId": 202,
-        "category": "Brann",
-        "municipality": "Ås",
-        "area": "",
-        "createdOn": "2026-12-29T17:37:32.8893446+00:00",
-        "updatedOn": "2026-12-29T19:06:33.6547184+00:00",
-        "lastMessageOn": "2026-12-29T17:56:08.5715266+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26rghq-0",
-            "text": "Nødetatene rykker ut til en enebolig i Ås grunnet meldinger om åpne flammer i bygget. Uvisst om det er personer inne i huset.",
-            "createdOn": "2026-12-29T17:37:32.8891488+00:00",
-            "updatedOn": "2026-12-29T17:37:32.9372938+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26rghq-4",
-            "text": "Brannen er slukket, ingen personer kom til skade under hendelsen.",
-            "createdOn": "2026-12-29T17:56:08.5715266+00:00",
-            "updatedOn": "2026-12-29T17:56:08.5715266+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26gnhz",
-        "district": "Møre og Romsdal Politidistrikt",
-        "districtId": 208,
-        "category": "Voldshendelse",
-        "municipality": "Molde",
-        "area": "Sentrum",
-        "createdOn": "2026-12-29T17:51:42.2694234+00:00",
-        "updatedOn": "2026-12-29T17:52:28.7921469+00:00",
-        "lastMessageOn": "2026-12-29T17:51:42.2692073+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26gnhz-0",
-            "text": "Politipatrulje har vært i kontakt med to menn i 20-årene, etter at den ene hevdet seg utsatt for vold av den andre. Volden skal ha vært i form av slag med knyttneve mot hode. Fornærmede, mistenkte, samt to vitner er avhørt, og politiet oppretter sak på forholdet.",
-            "createdOn": "2026-12-29T17:51:42.2692073+00:00",
-            "updatedOn": "2026-12-29T17:51:42.3200008+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
@@ -3485,7 +3485,7 @@
       "pubDate": "Wed, 30 Dec 2026 11:25:08 GMT"
     },
     {
-      "title": "Carlsen klar for sluttspill i lynsjakk-VM – kan bli superfinale mot erkerival Niemann",
+      "title": "Magnus Carlsen til VM-finale – raste mot arrangøren: – Dere må ha barnevakt hver gang",
       "link": "https://www.vg.no/sport/i/dJmXwz/carlsen-innledet-vm-skjebnedag-med-remis-frikjennes-etter-niemann-anklager?utm_medium=rss",
       "pubDate": "Wed, 30 Dec 2026 11:22:12 GMT"
     },
@@ -3567,14 +3567,19 @@
       "pubDate": "Sat, 26 Dec 2026 07:15:27 GMT"
     },
     {
-      "title": "DSA statement praising Cuban regime draws criticism from some Democrats",
-      "link": "https://www.theguardian.com/us-news/2026/dec/30/dsa-statement-cuba-democrats-criticism",
-      "pubDate": "Wed, 30 Dec 2026 15:37:27 GMT"
-    },
-    {
       "title": "Cuba’s president vows defiance against Trump administration pressure and casts doubt on US reason for attack – live",
       "link": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
-      "pubDate": "Wed, 30 Dec 2026 15:15:08 GMT"
+      "pubDate": "Wed, 30 Dec 2026 16:15:11 GMT"
+    },
+    {
+      "title": "Global temperatures rise again as record-breaking El Niño wreaks havoc",
+      "link": "https://www.theguardian.com/environment/2026/dec/30/temperatures-rise-again-el-nino-wreaks-havoc-pacific",
+      "pubDate": "Wed, 30 Dec 2026 16:02:15 GMT"
+    },
+    {
+      "title": "DSA praise of Cuba’s ‘alternative to US capitalism’ draws criticism from some Democrats",
+      "link": "https://www.theguardian.com/us-news/2026/dec/30/dsa-statement-cuba-democrats-criticism",
+      "pubDate": "Wed, 30 Dec 2026 15:37:27 GMT"
     },
     {
       "title": "Pope Leo urges US and Cuba to open ‘sincere dialogue’ after Havana strike",
@@ -3585,11 +3590,6 @@
       "title": "Trump’s ‘fever dream’ of making Cuba a second Venezuela will fail, experts say",
       "link": "https://www.theguardian.com/world/2026/dec/30/donald-trump-fever-dream-cuba-former-latin-america-expert",
       "pubDate": "Wed, 30 Dec 2026 08:00:13 GMT"
-    },
-    {
-      "title": "US isolated as UN security council members condemn attack on Cuba",
-      "link": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump",
-      "pubDate": "Wed, 30 Dec 2026 06:05:02 GMT"
     },
     {
       "title": "Dune: Part Three gets China release despite row over Dalai Lama remarks",
@@ -3645,15 +3645,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-30T15:51:40.304630+00:00"
+      "updated": "2026-12-30T16:33:08.531984+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-30T15:51:40.888007+00:00"
+      "updated": "2026-12-30T16:33:09.001462+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-30T15:51:41.013837+00:00"
+      "updated": "2026-12-30T16:33:09.135014+00:00"
     }
   }
 }
