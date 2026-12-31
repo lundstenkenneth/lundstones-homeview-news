@@ -2,6 +2,70 @@
   "police": {
     "messageThreads": [
       {
+        "id": "26sx2s",
+        "district": "Trøndelag Politidistrikt",
+        "districtId": 209,
+        "category": "Trafikk",
+        "municipality": "Trondheim",
+        "area": "Flakk",
+        "createdOn": "2026-12-31T06:19:10.5239194+00:00",
+        "updatedOn": "2026-12-31T07:41:30.9660821+00:00",
+        "lastMessageOn": "2026-12-31T07:41:30.9660821+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26sx2s-0",
+            "text": "Meldt om trafikkuhell langs Grøsetbakkan, der en bil har havnet rundt på taket og ligger i veibanen. Fører har kommet seg ut, og hevder seg uskadd.\nNødetatene er på vei til stedet.",
+            "createdOn": "2026-12-31T06:19:10.523638+00:00",
+            "updatedOn": "2026-12-31T06:19:10.6222694+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26sx2s-1",
+            "text": "Bilen ligger på taket, bilberger er snart på stedet.\nFører blir tilsett av ambulansepersonell.\nSak opprettes.",
+            "createdOn": "2026-12-31T07:00:21.7219442+00:00",
+            "updatedOn": "2026-12-31T07:00:21.7219442+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26sx2s-2",
+            "text": "Fører mistenkes for ruskjøring, og det blir gjennomført bevissikring.",
+            "createdOn": "2026-12-31T07:41:30.9660821+00:00",
+            "updatedOn": "2026-12-31T07:41:30.9660821+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26v61l",
+        "district": "Trøndelag Politidistrikt",
+        "districtId": 209,
+        "category": "Andre hendelser",
+        "municipality": "Trondheim",
+        "area": "",
+        "createdOn": "2026-12-31T07:40:35.2752757+00:00",
+        "updatedOn": "2026-12-31T07:40:35.2752757+00:00",
+        "lastMessageOn": "2026-12-31T07:40:35.2750452+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26v61l-0",
+            "text": "Politi og brannvesenet er på vei til en adresse på Havstein, hvor beboer opplyser at det kommer røyk fra badet.",
+            "createdOn": "2026-12-31T07:40:35.2750452+00:00",
+            "updatedOn": "2026-12-31T07:40:35.3273322+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "26dt25",
         "district": "Sør-Vest Politidistrikt",
         "districtId": 206,
@@ -61,29 +125,6 @@
         ]
       },
       {
-        "id": "26sx2s",
-        "district": "Trøndelag Politidistrikt",
-        "districtId": 209,
-        "category": "Trafikk",
-        "municipality": "Trondheim",
-        "area": "Flakk",
-        "createdOn": "2026-12-31T06:19:10.5239194+00:00",
-        "updatedOn": "2026-12-31T06:19:10.5239194+00:00",
-        "lastMessageOn": "2026-12-31T06:19:10.523638+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26sx2s-0",
-            "text": "Meldt om trafikkuhell langs Grøsetbakkan, der en bil har havnet rundt på taket og ligger i veibanen. Fører har kommet seg ut, og hevder seg uskadd.\nNødetatene er på vei til stedet.",
-            "createdOn": "2026-12-31T06:19:10.523638+00:00",
-            "updatedOn": "2026-12-31T06:19:10.6222694+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
         "id": "26pl3f",
         "district": "Vest Politidistrikt",
         "districtId": 207,
@@ -100,6 +141,52 @@
             "text": "Nyhavnsveien kl 0425: melding om en kvinne som skriker og hyler, beruset. Vi har kontroll på kvinnen som ikke klarte å roe seg ned. Blir innsatt i arrest og anmeldes for ordensforstyrrelse.",
             "createdOn": "2026-12-31T03:46:05.4433937+00:00",
             "updatedOn": "2026-12-31T03:46:05.4971838+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "264xs2",
+        "district": "Møre og Romsdal Politidistrikt",
+        "districtId": 208,
+        "category": "Ro og orden",
+        "municipality": "Kristiansund",
+        "area": "Nordlandet",
+        "createdOn": "2026-12-31T06:43:37.6863358+00:00",
+        "updatedOn": "2026-12-31T07:16:15.485015+00:00",
+        "lastMessageOn": "2026-12-31T06:43:37.6861262+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "264xs2-0",
+            "text": "Ca. kl. 01:00 fikk politiet melding om feststøy fra en privatbolig som forstyrret nattesøvnen til øvrige. Patrulje ble sendt til stedet og festverten ble ilagt ett pålegg om å holde stilt resten av natten.",
+            "createdOn": "2026-12-31T06:43:37.6861262+00:00",
+            "updatedOn": "2026-12-31T06:43:37.7395254+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "2632dw",
+        "district": "Møre og Romsdal Politidistrikt",
+        "districtId": 208,
+        "category": "Ro og orden",
+        "municipality": "Ålesund",
+        "area": "Sentrum",
+        "createdOn": "2026-12-31T06:38:49.471901+00:00",
+        "updatedOn": "2026-12-31T07:16:10.8545416+00:00",
+        "lastMessageOn": "2026-12-31T06:38:49.4717018+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "2632dw-0",
+            "text": "Like over midnatt kom patruljen over to menn som havnet i klammeri med hverandre. Den ene parten ønsker å anmelde den andre da han opplevde motparten som påtrengende. Den aktuelle ble bortvist av politiet.",
+            "createdOn": "2026-12-31T06:38:49.4717018+00:00",
+            "updatedOn": "2026-12-31T06:38:49.5204126+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -3212,116 +3299,21 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "263q0b",
-        "district": "Sør-Vest Politidistrikt",
-        "districtId": 206,
-        "category": "Brann",
-        "municipality": "Haugesund",
-        "area": "",
-        "createdOn": "2026-12-30T02:52:43.7111763+00:00",
-        "updatedOn": "2026-12-30T03:33:05.6324812+00:00",
-        "lastMessageOn": "2026-12-30T03:33:01.1688047+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "263q0b-0",
-            "text": "Politi og nødetater har rykket ut til Amanda kjøpesenter på Raglamyr i Haugesund etter melding om en mindre brann på taket av bygget.",
-            "createdOn": "2026-12-30T02:52:43.7108242+00:00",
-            "updatedOn": "2026-12-30T02:52:43.7564026+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "263q0b-1",
-            "text": "Politi og brann fremme på stedet. Ser ingen åpne flammer, men er observert røyk fra et område på taket.",
-            "createdOn": "2026-12-30T02:54:56.1067196+00:00",
-            "updatedOn": "2026-12-30T02:54:56.1067196+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "263q0b-2",
-            "text": "Har vært tilløp eller brann i noen elektriske kabler som er montert på taket. Dette er slukket nå. Driftsleder på bygget er varslet og på vei til stedet. Brann undersøker om det er varmgang i andre kabler i tilknytning til der hvor brannen har vært.",
-            "createdOn": "2026-12-30T03:02:28.8049078+00:00",
-            "updatedOn": "2026-12-30T03:02:28.8049078+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "263q0b-3",
-            "text": "Politiet ferdig på stedet. Mest sannsynlig har det oppstått varmgang i noen julelys som har forårsaket brannen. Ingen store skader som følge av brannen. Politiet oppretter sak.",
-            "createdOn": "2026-12-30T03:33:01.1688047+00:00",
-            "updatedOn": "2026-12-30T03:33:01.1688047+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26vxk8",
-        "district": "Sør-Øst Politidistrikt",
-        "districtId": 204,
-        "category": "Ro og orden",
-        "municipality": "Larvik",
-        "area": "Color Line Terminalen",
-        "createdOn": "2026-12-30T03:29:23.1881866+00:00",
-        "updatedOn": "2026-12-30T03:30:07.3883805+00:00",
-        "lastMessageOn": "2026-12-30T03:29:23.1875068+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26vxk8-0",
-            "text": "Klokken 0315:\n\nPolitiet har vært på stedet og bistått tollvesenet i forbindelse med at en person ikke ønsket å la seg kontrollere og det ble en fysisk konfrontasjon mellom han og tollerne.\n\nVedkommende ble påsatt håndjern og det ble funnet en mindre mengde narkotika.\n\nDet blir opprettet sak og mistenkte er dimittert.",
-            "createdOn": "2026-12-30T03:29:23.1875068+00:00",
-            "updatedOn": "2026-12-30T03:29:23.2419021+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26p91z",
-        "district": "Innlandet Politidistrikt",
-        "districtId": 203,
-        "category": "Trafikk",
-        "municipality": "Lom",
-        "area": "Lom Sentrum",
-        "createdOn": "2026-12-30T01:56:44.7888367+00:00",
-        "updatedOn": "2026-12-30T06:18:26.2710894+00:00",
-        "lastMessageOn": "2026-12-30T03:24:58.2816773+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26p91z-0",
-            "text": "01.26.\nPolitiet fikk melding om en bil som vinglet under kjøring på Rv 15. \nPolitiet fant bilen i Lom sentrum. Fører avga positiv blåseprøve på alkohol.\nFører blir fraktet til legevakt for bevissikring.",
-            "createdOn": "2026-12-30T01:56:44.7835292+00:00",
-            "updatedOn": "2026-12-30T01:56:44.8906543+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26p91z-1",
-            "text": "Fører anmeldes for kjøring i påvirket tilstand, skadeverk på politiets tjenestebil samt forulemping av offentlig tjenestemann.\nSkadeverket skjedde ved at mistenkte sparket i celledelen på patruljebilen slik at det ble skader på ett glass.",
-            "createdOn": "2026-12-30T03:24:58.2816773+00:00",
-            "updatedOn": "2026-12-30T03:24:58.2816773+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
+    {
+      "title": "Over 20 døde i bussulykke i Tyrkia",
+      "link": "https://www.vg.no/nyheter/i/bkzEPe/over-20-doede-i-bussulykke-i-tyrkia?utm_medium=rss",
+      "pubDate": "Thu, 31 Dec 2026 07:04:46 GMT"
+    },
+    {
+      "title": "Linea (20) og Sara (25) døde: Nå slår mødrene alarm",
+      "link": "https://www.vg.no/nyheter/i/wd8gao/to-aar-siden-linea-20-ble-drept?utm_medium=rss",
+      "pubDate": "Thu, 31 Dec 2026 06:59:48 GMT"
+    },
     {
       "title": "Landslagssjefen stiller krav til damene: – Ikke fornøyd",
       "link": "https://www.vg.no/sport/i/lMzPOA/skiforbundet-og-landslagssjef-per-elias-kalfoss-stiller-krav-til-damene-ikke-fornoeyd?utm_medium=rss",
@@ -3411,16 +3403,6 @@
       "title": "Dovrebanen: Feilen er rettet",
       "link": "https://www.vg.no/nyheter/i/QrxGr8/dovrebanen-stengt?utm_medium=rss",
       "pubDate": "Wed, 30 Dec 2026 20:51:57 GMT"
-    },
-    {
-      "title": "Vålerenga vant storkampen – supporterleder reagerer etter situasjon",
-      "link": "https://www.vg.no/sport/i/8PBnGQ/vaalerenga-vant-storkampen-supporterleder-reagerer-etter-situasjon?utm_medium=rss",
-      "pubDate": "Wed, 30 Dec 2026 20:34:19 GMT"
-    },
-    {
-      "title": "Kong Frederik bryter med farens regime",
-      "link": "https://www.vg.no/rampelys/i/JnEjQP/kong-frederik-broet-med-farens-matregime?utm_medium=rss",
-      "pubDate": "Wed, 30 Dec 2026 20:28:51 GMT"
     }
   ],
   "guardian": [
@@ -3528,15 +3510,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-31T06:29:22.773082+00:00"
+      "updated": "2026-12-31T07:48:28.348158+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-31T06:29:23.357210+00:00"
+      "updated": "2026-12-31T07:48:29.049628+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-31T06:29:23.399890+00:00"
+      "updated": "2026-12-31T07:48:29.129822+00:00"
     }
   }
 }
