@@ -9,8 +9,8 @@
         "municipality": "Sveio",
         "area": "",
         "createdOn": "2026-12-31T04:58:58.337772+00:00",
-        "updatedOn": "2026-12-31T05:29:23.0141638+00:00",
-        "lastMessageOn": "2026-12-31T05:29:23.0141638+00:00",
+        "updatedOn": "2026-12-31T06:24:06.322267+00:00",
+        "lastMessageOn": "2026-12-31T06:24:06.322267+00:00",
         "isActive": true,
         "messages": [
           {
@@ -45,6 +45,38 @@
             "text": "Veien er sperret like nord for avkjøringen til Vågavegen.",
             "createdOn": "2026-12-31T05:29:23.0141638+00:00",
             "updatedOn": "2026-12-31T05:29:23.0141638+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26dt25-4",
+            "text": "Veien vil forbli sperret en stund fremover i formiddag. Det blir skiltet omkjøringsveier og dirigenter settes ut. Kommer du fra nord kan du kjøre via Tittelsnesvegen, og kommer du fra sør så er et alternativ å kjøre Ålfjordvegen eller via Vågavegen mot samme vei. Følg oppdateringer på VTS sine nettsider.",
+            "createdOn": "2026-12-31T06:24:06.322267+00:00",
+            "updatedOn": "2026-12-31T06:24:06.322267+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26sx2s",
+        "district": "Trøndelag Politidistrikt",
+        "districtId": 209,
+        "category": "Trafikk",
+        "municipality": "Trondheim",
+        "area": "Flakk",
+        "createdOn": "2026-12-31T06:19:10.5239194+00:00",
+        "updatedOn": "2026-12-31T06:19:10.5239194+00:00",
+        "lastMessageOn": "2026-12-31T06:19:10.523638+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26sx2s-0",
+            "text": "Meldt om trafikkuhell langs Grøsetbakkan, der en bil har havnet rundt på taket og ligger i veibanen. Fører har kommet seg ut, og hevder seg uskadd.\nNødetatene er på vei til stedet.",
+            "createdOn": "2026-12-31T06:19:10.523638+00:00",
+            "updatedOn": "2026-12-31T06:19:10.6222694+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -3285,34 +3317,21 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "26rl0r",
-        "district": "Trøndelag Politidistrikt",
-        "districtId": 209,
-        "category": "Ro og orden",
-        "municipality": "Namsos",
-        "area": "",
-        "createdOn": "2026-12-30T02:13:39.3702269+00:00",
-        "updatedOn": "2026-12-30T02:13:46.0278095+00:00",
-        "lastMessageOn": "2026-12-30T02:13:39.3698066+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26rl0r-0",
-            "text": "En politipatrulje i Namsos har bortviste kl. 0242 en mann i 20 årene fra Namsos sentrum ut natten pga at han hadde vært involvert i klammeri med flere personer utenfor et utested. De øvrige partene hadde allerede forlatt når patruljen kom til stedet. Det var vakter ved utestedet som meldte i fra til patruljen.",
-            "createdOn": "2026-12-30T02:13:39.3698066+00:00",
-            "updatedOn": "2026-12-30T02:13:39.4236299+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
+    {
+      "title": "Landslagssjefen stiller krav til damene: – Ikke fornøyd",
+      "link": "https://www.vg.no/sport/i/lMzPOA/skiforbundet-og-landslagssjef-per-elias-kalfoss-stiller-krav-til-damene-ikke-fornoeyd?utm_medium=rss",
+      "pubDate": "Thu, 31 Dec 2026 06:13:42 GMT"
+    },
+    {
+      "title": "Torsdag 31. desember: Dette skjedde i natt",
+      "link": "https://www.vg.no/nyheter/i/3B6vO9/torsdag-31-desember-dette-skjedde-i-natt?utm_medium=rss",
+      "pubDate": "Thu, 31 Dec 2026 05:30:47 GMT"
+    },
     {
       "title": "Detektiven slo alarm om Epstein-ranchen – ingen fulgte opp",
       "link": "https://www.vg.no/nyheter/i/KLpoKE/detektiven-slo-alarm-om-epstein-ranchen-ingen-fulgte-opp?utm_medium=rss",
@@ -3402,19 +3421,14 @@
       "title": "Kong Frederik bryter med farens regime",
       "link": "https://www.vg.no/rampelys/i/JnEjQP/kong-frederik-broet-med-farens-matregime?utm_medium=rss",
       "pubDate": "Wed, 30 Dec 2026 20:28:51 GMT"
-    },
-    {
-      "title": "Nesten hele Kyiv uten strøm",
-      "link": "https://www.vg.no/nyheter/i/Vx10zJ/nesten-hele-kyiv-uten-stroem?utm_medium=rss",
-      "pubDate": "Wed, 30 Dec 2026 20:17:36 GMT"
-    },
-    {
-      "title": "Sergio (1) og Habibi (2) har vært borte i over et døgn: – Grusomt",
-      "link": "https://www.vg.no/nyheter/i/aGW6ga/sergio-1-og-habibi-2-har-vaert-borte-i-over-et-doegn-grusomt?utm_medium=rss",
-      "pubDate": "Wed, 30 Dec 2026 20:05:26 GMT"
     }
   ],
   "guardian": [
+    {
+      "title": "After 30 years, is the ANC’s domination of South African politics fading?",
+      "link": "https://www.theguardian.com/world/2026/dec/31/30-years-anc-domination-south-african-politics-fading",
+      "pubDate": "Thu, 31 Dec 2026 06:00:44 GMT"
+    },
     {
       "title": "Tens of thousands of minority Arabs flee Niger ahead of mass expulsion order",
       "link": "https://www.theguardian.com/world/2026/dec/31/minority-arabs-flee-niger-ahead-of-expulsion-order",
@@ -3434,11 +3448,6 @@
       "title": "At least 21 die in Cameroon stadium crush before show by French rapper Tiakola",
       "link": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon",
       "pubDate": "Sun, 27 Dec 2026 16:48:23 GMT"
-    },
-    {
-      "title": "Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election",
-      "link": "https://www.theguardian.com/world/2026/dec/26/nigera-election-economic-hardship-bola-tinubu",
-      "pubDate": "Sun, 27 Dec 2026 11:27:19 GMT"
     },
     {
       "title": "Cuban president vows never to surrender as US urges Americans to consider leaving island",
@@ -3491,14 +3500,19 @@
       "pubDate": "Sat, 26 Dec 2026 10:00:18 GMT"
     },
     {
-      "title": "Ute driver charged with murder after alleged hit-and-run that killed motorcyclist in NSW",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/31/ute-driver-charged-murder-alleged-hit-and-run-killed-motorcyclist-greta-nsw-ntwnfb",
-      "pubDate": "Thu, 31 Dec 2026 03:56:28 GMT"
+      "title": "Turning Point USA cuts ties with Australian offshoot, saying it has ‘zero interest’ in the country",
+      "link": "https://www.theguardian.com/us-news/2026/dec/31/turning-point-usa-australia-offshoot-ntwnfb",
+      "pubDate": "Thu, 31 Dec 2026 06:18:30 GMT"
     },
     {
       "title": "Woolworths announces $1bn in lost sales from cyber-attacks while David Jones pauses gift cards",
       "link": "https://www.theguardian.com/technology/2026/dec/31/woolworths-announces-1bn-in-lost-sales-from-cyber-attacks",
-      "pubDate": "Thu, 31 Dec 2026 02:08:58 GMT"
+      "pubDate": "Thu, 31 Dec 2026 05:37:00 GMT"
+    },
+    {
+      "title": "Ute driver charged with murder after alleged hit-and-run that killed motorcyclist in NSW",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/31/ute-driver-charged-murder-alleged-hit-and-run-killed-motorcyclist-greta-nsw-ntwnfb",
+      "pubDate": "Thu, 31 Dec 2026 03:56:28 GMT"
     },
     {
       "title": "Australia’s arts sector sounds alarm on AI copyright plans after invite-only government briefing",
@@ -3509,25 +3523,20 @@
       "title": "Woman who was Tasered at high school aged 16 secures secret settlement from state of Queensland",
       "link": "https://www.theguardian.com/australia-news/2026/dec/31/woman-tasered-high-school-aged-16-secures-secret-settlement-state-queensland-ntwnfb",
       "pubDate": "Wed, 30 Dec 2026 14:00:22 GMT"
-    },
-    {
-      "title": "Sydney swelters ahead of cool change as BoM forecasts chilly ‘jacket’ weather for many on New Year’s Eve",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/30/sydney-swelters-ahead-of-cool-change-as-bom-forecasts-chilly-jacket-weather-for-many-on-new-years-eve",
-      "pubDate": "Wed, 30 Dec 2026 07:41:27 GMT"
     }
   ],
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-31T05:29:45.536432+00:00"
+      "updated": "2026-12-31T06:29:22.773082+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-31T05:29:46.066673+00:00"
+      "updated": "2026-12-31T06:29:23.357210+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-31T05:29:46.109088+00:00"
+      "updated": "2026-12-31T06:29:23.399890+00:00"
     }
   }
 }
