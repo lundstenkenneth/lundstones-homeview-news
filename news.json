@@ -9,8 +9,8 @@
         "municipality": "Trondheim",
         "area": "Flatåsen",
         "createdOn": "2026-12-31T00:02:36.1773015+00:00",
-        "updatedOn": "2026-12-31T00:19:37.9216725+00:00",
-        "lastMessageOn": "2026-12-31T00:19:37.9216725+00:00",
+        "updatedOn": "2026-12-31T01:07:59.5281554+00:00",
+        "lastMessageOn": "2026-12-31T01:07:59.5281554+00:00",
         "isActive": true,
         "messages": [
           {
@@ -36,6 +36,33 @@
             "text": "Det brenner i 3-5 biler. Brannvesenet har begynt slukking.",
             "createdOn": "2026-12-31T00:19:37.9216725+00:00",
             "updatedOn": "2026-12-31T00:19:37.9216725+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26cb7s-3",
+            "text": "Politiet har sendt ut nødvarsel med anmodning om å lukke vinduer.",
+            "createdOn": "2026-12-31T00:42:03.8275835+00:00",
+            "updatedOn": "2026-12-31T00:42:03.8275835+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26cb7s-4",
+            "text": "Brannen er nå slukket. Det er fortsatt noe røyk i området.",
+            "createdOn": "2026-12-31T00:47:43.5344077+00:00",
+            "updatedOn": "2026-12-31T00:47:43.5344077+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26cb7s-5",
+            "text": "Det er ikke lenger fare for giftig røyk i området. Politiet blir på stedet for videre undersøkelser.",
+            "createdOn": "2026-12-31T01:07:59.5281554+00:00",
+            "updatedOn": "2026-12-31T01:07:59.5281554+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -114,6 +141,61 @@
             "text": "Det er gjort undersøkelse på stedet og patruljen har snakket med personer i området.",
             "createdOn": "2026-12-30T18:00:58.699475+00:00",
             "updatedOn": "2026-12-30T18:00:58.699475+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26qg6c",
+        "district": "Øst Politidistrikt",
+        "districtId": 202,
+        "category": "Brann",
+        "municipality": "Fredrikstad",
+        "area": "",
+        "createdOn": "2026-12-31T00:54:34.4869696+00:00",
+        "updatedOn": "2026-12-31T01:28:58.9924213+00:00",
+        "lastMessageOn": "2026-12-31T01:28:47.8424476+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26qg6c-0",
+            "text": "Det brenner i en bil på Rolvsøyveien like ved Rolvsøy Kirke. Ingen spredningsfare, men trafikken kan bli noe hindret når nødetatene kommer frem til stedet.",
+            "createdOn": "2026-12-31T00:54:34.4865475+00:00",
+            "updatedOn": "2026-12-31T00:54:34.552722+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26qg6c-2",
+            "text": "Brannen er slukket.",
+            "createdOn": "2026-12-31T01:28:47.8424476+00:00",
+            "updatedOn": "2026-12-31T01:28:47.8424476+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "262k6b",
+        "district": "Sør-Øst Politidistrikt",
+        "districtId": 204,
+        "category": "Trafikk",
+        "municipality": "Bamble",
+        "area": "Langrønningen",
+        "createdOn": "2026-12-31T01:05:51.6972001+00:00",
+        "updatedOn": "2026-12-31T01:07:10.6143849+00:00",
+        "lastMessageOn": "2026-12-31T01:05:51.6969884+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "262k6b-0",
+            "text": "01:10 Melding om pågående innbrudd i en kontainer. Tyven hadde kjørt fra stedet da politiet ankom. Ser ut som det er stjålet en del fyrverkeri. Politiet har undersøkt åstedet og søker etter gjerningspersonen. Sak opprettes.",
+            "createdOn": "2026-12-31T01:05:51.6969884+00:00",
+            "updatedOn": "2026-12-31T01:05:51.74735+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -3253,68 +3335,13 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "26q44b",
-        "district": "Oslo Politidistrikt",
-        "districtId": 201,
-        "category": "Ro og orden",
-        "municipality": "Asker",
-        "area": "",
-        "createdOn": "2026-12-30T00:18:26.2791718+00:00",
-        "updatedOn": "2026-12-30T00:18:28.9321607+00:00",
-        "lastMessageOn": "2026-12-30T00:18:26.2789477+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26q44b-0",
-            "text": "En person kastet fyrverkeri inn på McDonalds før vedkommende kjørte fra stedet i bil. Ingen personer ble skadet, men det ble svimerker på gulvet. Vi har søkt etter bilen i området uten å finne den.",
-            "createdOn": "2026-12-30T00:18:26.2789477+00:00",
-            "updatedOn": "2026-12-30T00:18:26.3263469+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "268r6z",
-        "district": "Trøndelag Politidistrikt",
-        "districtId": 209,
-        "category": "Ro og orden",
-        "municipality": "Verdal",
-        "area": "",
-        "createdOn": "2026-12-29T23:40:04.2499353+00:00",
-        "updatedOn": "2026-12-30T01:29:32.0573076+00:00",
-        "lastMessageOn": "2026-12-30T00:17:17.5669999+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "268r6z-0",
-            "text": "Politiet mottok kl. 0031 melding om vanskelig gjest på et utested på Verdal. Gjesten skal ha skallet til en ansatt på stedet. Politiet rykker ut til stedet.",
-            "createdOn": "2026-12-29T23:40:04.2497041+00:00",
-            "updatedOn": "2026-12-29T23:40:04.2948274+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "268r6z-1",
-            "text": "Den aggressive gjesten er en mann i 30 årene. Han har fått et pålegg av politiet om å holde seg borte fra Verdal sentrum resten av natten. Den ansatte ble ikke skadet som følge av hendelsen, men vil vurdere å anmelde forholdet i ettertid.",
-            "createdOn": "2026-12-30T00:17:17.5669999+00:00",
-            "updatedOn": "2026-12-30T00:17:17.5669999+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
     {
-      "title": "Trondheim: Brann ved bilforretning",
+      "title": "Trondheim: Flere biler brant ved bilforretning",
       "link": "https://www.vg.no/nyheter/i/wd8a44/trondheim-brann-ved-bilforretning?utm_medium=rss",
       "pubDate": "Thu, 31 Dec 2026 00:04:35 GMT"
     },
@@ -3519,15 +3546,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-31T00:22:10.552402+00:00"
+      "updated": "2026-12-31T01:29:25.479610+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-31T00:22:11.314504+00:00"
+      "updated": "2026-12-31T01:29:25.867139+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-31T00:22:11.417876+00:00"
+      "updated": "2026-12-31T01:29:26.001551+00:00"
     }
   }
 }
