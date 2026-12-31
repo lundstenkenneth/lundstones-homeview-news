@@ -2,22 +2,54 @@
   "police": {
     "messageThreads": [
       {
-        "id": "26q0dz",
-        "district": "Innlandet Politidistrikt",
-        "districtId": 203,
+        "id": "26f7l4",
+        "district": "Sør-Øst Politidistrikt",
+        "districtId": 204,
         "category": "Trafikk",
-        "municipality": "Eidskog",
-        "area": "Rv.2, Skotterud",
-        "createdOn": "2026-12-31T10:28:23.1476813+00:00",
-        "updatedOn": "2026-12-31T10:28:23.1476813+00:00",
-        "lastMessageOn": "2026-12-31T10:28:23.1474586+00:00",
+        "municipality": "Modum",
+        "area": "Snarum",
+        "createdOn": "2026-12-31T11:06:22.651192+00:00",
+        "updatedOn": "2026-12-31T11:15:35.5129699+00:00",
+        "lastMessageOn": "2026-12-31T11:15:35.5129699+00:00",
         "isActive": true,
         "messages": [
           {
-            "id": "26q0dz-0",
-            "text": "Kl. 1121: Trafikkulykke. En personbil har kjørt i grøfta og veltet over på taket. 1 person i bilen. Denne er hjulpet ut av bilen av forbipasserende. Nødetatene er på veg til stedet.",
-            "createdOn": "2026-12-31T10:28:23.1474586+00:00",
-            "updatedOn": "2026-12-31T10:28:23.201928+00:00",
+            "id": "26f7l4-0",
+            "text": "Melding om trafikkulykke på Fv280, Krøderveien. To personbiler involvert. Skadeomfang er uavklart. Nødetater er på vei.",
+            "createdOn": "2026-12-31T11:06:22.6509905+00:00",
+            "updatedOn": "2026-12-31T11:06:22.8173644+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26f7l4-2",
+            "text": "Brannvesenet er på stedet.\n\nDet er totalt fem personer involvert. Det er ikke meldt om alvorlig personskade. \n\nVeien er stengt i begge retninger inntil videre. Manuell dirigering er i ferd med å iverksettes.",
+            "createdOn": "2026-12-31T11:15:35.5129699+00:00",
+            "updatedOn": "2026-12-31T11:16:08.0630947+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Edited"
+          }
+        ]
+      },
+      {
+        "id": "26231l",
+        "district": "Sør-Vest Politidistrikt",
+        "districtId": 206,
+        "category": "Tyveri",
+        "municipality": "Sola",
+        "area": "Ræge",
+        "createdOn": "2026-12-31T10:57:12.5239125+00:00",
+        "updatedOn": "2026-12-31T11:10:58.9076323+00:00",
+        "lastMessageOn": "2026-12-31T10:57:12.5237132+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26231l-0",
+            "text": "I går kveld kom det inn melding om tyveri fra en bolig på Ræge. Det var bl.annet stjålet air-pods, laptop'er og bankkort. I dag førte oppfølging spor i saken til at politiet ransaket en bolig i samme område og fant tilbake det meste av det stjålne godset. En mann i slutten av 40 årene er mistenkt i saken.",
+            "createdOn": "2026-12-31T10:57:12.5237132+00:00",
+            "updatedOn": "2026-12-31T10:57:12.5709289+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -107,65 +139,6 @@
         ]
       },
       {
-        "id": "26dt25",
-        "district": "Sør-Vest Politidistrikt",
-        "districtId": 206,
-        "category": "Trafikk",
-        "municipality": "Sveio",
-        "area": "",
-        "createdOn": "2026-12-31T04:58:58.337772+00:00",
-        "updatedOn": "2026-12-31T06:24:06.322267+00:00",
-        "lastMessageOn": "2026-12-31T06:24:06.322267+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26dt25-0",
-            "text": "Kl. 0544 fikk politiet melding om trafikkuhell på E39 like sør for Haukås. Fører av en lastebil sier at han har sklidd på glatt føre og truffet en fjellvegg og deretter havnet ut i veibanen igjen. Fører er uskadet, men lastebilen trenger å berges. Den står midt i veibanen og sperrer trafikken i begge retninger. Fører har varslet bilberger. Politiet er på vei til stedet.",
-            "createdOn": "2026-12-31T04:58:58.3375771+00:00",
-            "updatedOn": "2026-12-31T05:05:05.9582+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Edited"
-          },
-          {
-            "id": "26dt25-1",
-            "text": "Politiet er fremme på stedet. Lastebilen sperrer begge kjørefelt, det er ikke mulig å dirigere trafikken forbi.",
-            "createdOn": "2026-12-31T05:17:47.8630255+00:00",
-            "updatedOn": "2026-12-31T05:17:47.8630255+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26dt25-2",
-            "text": "Bilberger er på vei til stedet og vil ankomme om ca. 30-40 min.",
-            "createdOn": "2026-12-31T05:26:00.1896696+00:00",
-            "updatedOn": "2026-12-31T05:26:00.1896696+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26dt25-3",
-            "text": "Veien er sperret like nord for avkjøringen til Vågavegen.",
-            "createdOn": "2026-12-31T05:29:23.0141638+00:00",
-            "updatedOn": "2026-12-31T05:29:23.0141638+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26dt25-4",
-            "text": "Veien vil forbli sperret en stund fremover i formiddag. Det blir skiltet omkjøringsveier og dirigenter settes ut. Kommer du fra nord kan du kjøre via Tittelsnesvegen, og kommer du fra sør så er et alternativ å kjøre Ålfjordvegen eller via Vågavegen mot samme vei. Følg oppdateringer på VTS sine nettsider.",
-            "createdOn": "2026-12-31T06:24:06.322267+00:00",
-            "updatedOn": "2026-12-31T06:24:06.322267+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
         "id": "26pl3f",
         "district": "Vest Politidistrikt",
         "districtId": 207,
@@ -182,6 +155,47 @@
             "text": "Nyhavnsveien kl 0425: melding om en kvinne som skriker og hyler, beruset. Vi har kontroll på kvinnen som ikke klarte å roe seg ned. Blir innsatt i arrest og anmeldes for ordensforstyrrelse.",
             "createdOn": "2026-12-31T03:46:05.4433937+00:00",
             "updatedOn": "2026-12-31T03:46:05.4971838+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26q0dz",
+        "district": "Innlandet Politidistrikt",
+        "districtId": 203,
+        "category": "Trafikk",
+        "municipality": "Eidskog",
+        "area": "Rv.2, Skotterud",
+        "createdOn": "2026-12-31T10:28:23.1476813+00:00",
+        "updatedOn": "2026-12-31T11:24:01.5604587+00:00",
+        "lastMessageOn": "2026-12-31T11:08:30.8876254+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26q0dz-0",
+            "text": "Kl. 1121: Trafikkulykke. En personbil har kjørt i grøfta og veltet over på taket. 1 person i bilen. Denne er hjulpet ut av bilen av forbipasserende. Nødetatene er på veg til stedet.",
+            "createdOn": "2026-12-31T10:28:23.1474586+00:00",
+            "updatedOn": "2026-12-31T10:28:23.201928+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26q0dz-2",
+            "text": "Ambulansen har tatt med fører til Kongsvinger sykehus. Ukjent skadegrad.",
+            "createdOn": "2026-12-31T10:36:45.6217144+00:00",
+            "updatedOn": "2026-12-31T10:36:45.6217144+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26q0dz-3",
+            "text": "Bilberger er ventet til stedet ca. kl. 1215. Politiet har ikke fått snakke med bilfører ennå, så årsak til ulykken er ukjent. Det opprettes sak da det kan være noe personskade.",
+            "createdOn": "2026-12-31T11:08:30.8876254+00:00",
+            "updatedOn": "2026-12-31T11:08:30.8876254+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -475,6 +489,65 @@
             "text": "Like over midnatt kom patruljen over to menn som havnet i klammeri med hverandre. Den ene parten ønsker å anmelde den andre da han opplevde motparten som påtrengende. Den aktuelle ble bortvist av politiet.",
             "createdOn": "2026-12-31T06:38:49.4717018+00:00",
             "updatedOn": "2026-12-31T06:38:49.5204126+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26dt25",
+        "district": "Sør-Vest Politidistrikt",
+        "districtId": 206,
+        "category": "Trafikk",
+        "municipality": "Sveio",
+        "area": "",
+        "createdOn": "2026-12-31T04:58:58.337772+00:00",
+        "updatedOn": "2026-12-31T10:52:42.371256+00:00",
+        "lastMessageOn": "2026-12-31T06:24:06.322267+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26dt25-0",
+            "text": "Kl. 0544 fikk politiet melding om trafikkuhell på E39 like sør for Haukås. Fører av en lastebil sier at han har sklidd på glatt føre og truffet en fjellvegg og deretter havnet ut i veibanen igjen. Fører er uskadet, men lastebilen trenger å berges. Den står midt i veibanen og sperrer trafikken i begge retninger. Fører har varslet bilberger. Politiet er på vei til stedet.",
+            "createdOn": "2026-12-31T04:58:58.3375771+00:00",
+            "updatedOn": "2026-12-31T05:05:05.9582+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Edited"
+          },
+          {
+            "id": "26dt25-1",
+            "text": "Politiet er fremme på stedet. Lastebilen sperrer begge kjørefelt, det er ikke mulig å dirigere trafikken forbi.",
+            "createdOn": "2026-12-31T05:17:47.8630255+00:00",
+            "updatedOn": "2026-12-31T05:17:47.8630255+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26dt25-2",
+            "text": "Bilberger er på vei til stedet og vil ankomme om ca. 30-40 min.",
+            "createdOn": "2026-12-31T05:26:00.1896696+00:00",
+            "updatedOn": "2026-12-31T05:26:00.1896696+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26dt25-3",
+            "text": "Veien er sperret like nord for avkjøringen til Vågavegen.",
+            "createdOn": "2026-12-31T05:29:23.0141638+00:00",
+            "updatedOn": "2026-12-31T05:29:23.0141638+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26dt25-4",
+            "text": "Veien vil forbli sperret en stund fremover i formiddag. Det blir skiltet omkjøringsveier og dirigenter settes ut. Kommer du fra nord kan du kjøre via Tittelsnesvegen, og kommer du fra sør så er et alternativ å kjøre Ålfjordvegen eller via Vågavegen mot samme vei. Følg oppdateringer på VTS sine nettsider.",
+            "createdOn": "2026-12-31T06:24:06.322267+00:00",
+            "updatedOn": "2026-12-31T06:24:06.322267+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -3082,105 +3155,28 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "26cmzr",
-        "district": "Nordland Politidistrikt",
-        "districtId": 210,
-        "category": "Trafikk",
-        "municipality": "Vestvågøy",
-        "area": "Stamsund",
-        "createdOn": "2026-12-30T07:22:01.6479409+00:00",
-        "updatedOn": "2026-12-30T10:18:14.3088685+00:00",
-        "lastMessageOn": "2026-12-30T08:17:36.4179921+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26cmzr-0",
-            "text": "Politiet har rykket ut til Stamsund etter melding om et kjøretøy som har kjørt av veien og inn på en plen. Det er ikke meldt om verken personskade eller større materielle skader. Oppdateres.",
-            "createdOn": "2026-12-30T07:22:01.6475675+00:00",
-            "updatedOn": "2026-12-30T07:22:01.6962247+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26cmzr-1",
-            "text": "Politiet mistenker kjøring i ruspåvirket tilstand, og sjåføren er tatt med for bevissikring. Det blir opprettet sak på forholdet.",
-            "createdOn": "2026-12-30T08:17:36.4179921+00:00",
-            "updatedOn": "2026-12-30T08:17:36.4179921+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "268bqf",
-        "district": "Trøndelag Politidistrikt",
-        "districtId": 209,
-        "category": "Savnet",
-        "municipality": "Malvik",
-        "area": "Hommelvik",
-        "createdOn": "2026-12-30T06:19:24.4283083+00:00",
-        "updatedOn": "2026-12-30T13:12:21.6941668+00:00",
-        "lastMessageOn": "2026-12-30T07:39:49.7755923+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "268bqf-0",
-            "text": "Politiet leter etter en savnet kvinne som er 80 år gammel. Hun ble sist sett i Hommelvik kl 0500, og politiet fikk melding om saken kl 0635.\n\nKvinnen har demens og kan ha vansker med å orientere seg. Hun er god og rask til beins, og hun kan fremstå som klar og orientert i en kort samtale. \n\nDet er usikkert hvordan hun er kledd. Hun kan ha tatt på seg ytterklær, men det er også mulig at hun kun har på seg lettere antrekk eller nattøy. \n\nDet er rundt to plussgrader og oppholdsvær i området, men glatt føre. Politiet er bekymret for at hun kan falle eller bli nedkjølt, og ber innbyggere i Hommelvik om hjelp til å se etter henne. Folk oppfordres til å sjekke egne hager, garasjer, boder, uthus, verandaer og andre steder der hun kan ha gått inn.\n\nPolitiet søker med patruljer i Hommelvik sentrum og nærområdet. Både drosjenæringen og kollektivtransporten i området er varslet, og de har fått beskrivelse av kvinnen.\n\nDersom noen ser kvinnen ring 112 og blir hos henne til en patrulje kommer. Andre tips og observasjoner fra morgentimene kan meldes til politiet på telefon 02800.",
-            "createdOn": "2026-12-30T06:19:24.4275782+00:00",
-            "updatedOn": "2026-12-30T06:19:24.5134113+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "268bqf-2",
-            "text": "Det blir kalt ut frivillige mannskaper (FORF) samt redningshelikopter i søket.",
-            "createdOn": "2026-12-30T06:49:29.2455154+00:00",
-            "updatedOn": "2026-12-30T06:49:29.2455154+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "268bqf-4",
-            "text": "Bekreftet funn! Politiet har funnet kvinnen innendørs. Hun er uskadd.",
-            "createdOn": "2026-12-30T07:25:12.0871922+00:00",
-            "updatedOn": "2026-12-30T07:25:12.0871922+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "268bqf-5",
-            "text": "Kvinnen i 80-årene som var savnet i Hommelvik er funnet innendørs i god behold kl 0825. \n\nPolitiet vil takke alle som bidro i søket. Det gjelder frivillige redningsmannskaper, redningshelikopteret SAR Queen, drosjenæringen, kollektivtransporten og øvrige nødetater (brann/helse). Takk også til innbyggerne i Hommelvik og mediene som raskt delte etterlysningen og fulgte med i området. Den raske responsen gjorde at vi tidlig fikk satt inn nødvendige ressurser i søket.",
-            "createdOn": "2026-12-30T07:39:49.7755923+00:00",
-            "updatedOn": "2026-12-30T07:39:49.7755923+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
     {
+      "title": "Flere titalls mennesker tatt av snøskred i Kashmir",
+      "link": "https://www.vg.no/nyheter/i/Xo6Kx7/flere-titalls-mennesker-tatt-av-snoeskred-i-kashmir?utm_medium=rss",
+      "pubDate": "Thu, 31 Dec 2026 10:52:52 GMT"
+    },
+    {
       "title": "– Hver konge er redd for at han ikke er like god som pappa",
       "link": "https://www.vg.no/rampelys/i/r8WwJK/kong-haakon-viii-skal-holde-sin-foerste-nyttaarstale?utm_medium=rss",
       "pubDate": "Thu, 31 Dec 2026 09:47:15 GMT"
     },
     {
-      "title": "Værkaos i Tour de Ski – hasteinnkaller til møte",
+      "title": "Værkaos før Tour de Ski – kalte inn til hastemøte",
       "link": "https://www.vg.no/sport/i/8PBner/tour-de-ski-verre-enn-verre-for-johannes-hoesflot-klaebo-og-de-andre?utm_medium=rss",
       "pubDate": "Thu, 31 Dec 2026 09:14:25 GMT"
     },
     {
-      "title": "Beboer i 90-årene kritisk skadet etter voldshendelse på sykehjem i Bergen",
+      "title": "Kvinne i 90-årene kritisk skadet etter voldshendelse ved sykehjem",
       "link": "https://www.vg.no/nyheter/i/3B6vrX/beboer-i-90-aarene-kritisk-skadet-etter-voldshendelse-paa-sykehjem-i-bergen?utm_medium=rss",
       "pubDate": "Thu, 31 Dec 2026 08:42:50 GMT"
     },
@@ -3245,7 +3241,7 @@
       "pubDate": "Thu, 31 Dec 2026 01:57:41 GMT"
     },
     {
-      "title": "Trondheim: Ni biler ødelagt i brann ved bilforretning",
+      "title": "Ni biler ødelagt i brann ved bilforretning: - Det gikk veldig, veldig kjapt",
       "link": "https://www.vg.no/nyheter/i/wd8a44/trondheim-brann-ved-bilforretning?utm_medium=rss",
       "pubDate": "Thu, 31 Dec 2026 00:04:35 GMT"
     },
@@ -3263,11 +3259,6 @@
       "title": "Liverpools usannsynlige helt: Chiesa startet festen mot Aston Villa",
       "link": "https://www.vg.no/sport/i/qORjWE/federico-chiesa-scoret-paa-foerste-touch-og-sendte-liverpool-i-ledelsen?utm_medium=rss",
       "pubDate": "Wed, 30 Dec 2026 22:17:44 GMT"
-    },
-    {
-      "title": "Fem avgjørende spørsmål: Dette avgjør Cubas fremtid",
-      "link": "https://www.vg.no/nyheter/i/0v425B/fem-spoersmaal-avgjoer-cubas-fremtid?utm_medium=rss",
-      "pubDate": "Wed, 30 Dec 2026 21:45:51 GMT"
     }
   ],
   "guardian": [
@@ -3322,6 +3313,11 @@
       "pubDate": "Wed, 30 Dec 2026 16:48:18 GMT"
     },
     {
+      "title": "Trump signs bill banning Chinese car sales in US until at least 2042",
+      "link": "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill",
+      "pubDate": "Thu, 31 Dec 2026 10:27:05 GMT"
+    },
+    {
       "title": "Chinese engines are powering new wave of Russian drones, experts say",
       "link": "https://www.theguardian.com/world/2026/dec/31/russia-drones-engines-made-china-ukraine",
       "pubDate": "Thu, 31 Dec 2026 05:00:43 GMT"
@@ -3342,9 +3338,9 @@
       "pubDate": "Mon, 28 Dec 2026 09:36:50 GMT"
     },
     {
-      "title": "China hopes boosting childcare will address looming demographic crisis",
-      "link": "https://www.theguardian.com/world/2026/dec/26/china-targets-childcare-to-arrest-population-decline",
-      "pubDate": "Sat, 26 Dec 2026 10:00:18 GMT"
+      "title": "One million set to descend on Sydney Harbour for New Year’s Eve fireworks",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/31/one-million-set-to-descend-on-sydney-harbour-for-new-years-eve-fireworks",
+      "pubDate": "Thu, 31 Dec 2026 10:45:23 GMT"
     },
     {
       "title": "Turning Point USA cuts ties with Australian offshoot, saying it has ‘zero interest’ in the country",
@@ -3365,25 +3361,20 @@
       "title": "Australia’s arts sector sounds alarm on AI copyright plans after invite-only government briefing",
       "link": "https://www.theguardian.com/australia-news/2026/dec/31/australias-arts-sector-sounds-alarm-on-ai-copyright-plans-after-invite-only-government-briefing",
       "pubDate": "Wed, 30 Dec 2026 14:00:25 GMT"
-    },
-    {
-      "title": "Woman who was Tasered at high school aged 16 secures secret settlement from state of Queensland",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/31/woman-tasered-high-school-aged-16-secures-secret-settlement-state-queensland-ntwnfb",
-      "pubDate": "Wed, 30 Dec 2026 14:00:22 GMT"
     }
   ],
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-31T10:35:37.110914+00:00"
+      "updated": "2026-12-31T11:25:24.483055+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-31T10:35:37.580649+00:00"
+      "updated": "2026-12-31T11:25:25.243582+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-31T10:35:37.636919+00:00"
+      "updated": "2026-12-31T11:25:25.415274+00:00"
     }
   }
 }
