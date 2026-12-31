@@ -2,6 +2,70 @@
   "police": {
     "messageThreads": [
       {
+        "id": "26dcw6",
+        "district": "Trøndelag Politidistrikt",
+        "districtId": 209,
+        "category": "Brann",
+        "municipality": "Ørland",
+        "area": "",
+        "createdOn": "2026-12-31T14:14:03.2980158+00:00",
+        "updatedOn": "2026-12-31T14:48:45.7662529+00:00",
+        "lastMessageOn": "2026-12-31T14:48:45.7662529+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26dcw6-0",
+            "text": "Kl. 1502: Det er melding om brann i en sikringsboks på utsiden av et hus i Vallersund. Skal ha vært åpne flammer. Brann og politi kjører utrykning til stedet. Den som bo på stedet er gjort rede for.",
+            "createdOn": "2026-12-31T14:14:03.2978015+00:00",
+            "updatedOn": "2026-12-31T14:14:03.3620964+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26dcw6-2",
+            "text": "Det er ingen åpne flammer på stedet nå. Melding om at to personer muligens har fått i seg noe røyk. Politiet er fremdeles på vei til stedet for å gjøre undersøkelser.",
+            "createdOn": "2026-12-31T14:48:45.7662529+00:00",
+            "updatedOn": "2026-12-31T14:48:45.7662529+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26sgvt",
+        "district": "Øst Politidistrikt",
+        "districtId": 202,
+        "category": "Brann",
+        "municipality": "Ullensaker",
+        "area": "",
+        "createdOn": "2026-12-31T14:15:59.0104167+00:00",
+        "updatedOn": "2026-12-31T14:28:58.8247021+00:00",
+        "lastMessageOn": "2026-12-31T14:28:58.8247021+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26sgvt-0",
+            "text": "Nødetatene rykker ut etter melding om brann i en leilighet på Jessheim. Ukjent omfang.",
+            "createdOn": "2026-12-31T14:15:59.010198+00:00",
+            "updatedOn": "2026-12-31T14:15:59.1084729+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26sgvt-3",
+            "text": "Brannvesenet melder at brannen i aktuell leilighet er slukket. Utlufting av leilighet og oppgang er iverksatt.",
+            "createdOn": "2026-12-31T14:28:58.8247021+00:00",
+            "updatedOn": "2026-12-31T14:28:58.8247021+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "26hpvn",
         "district": "Finnmark Politidistrikt",
         "districtId": 212,
@@ -15,12 +79,12 @@
         "messages": [
           {
             "id": "26hpvn-0",
-            "text": "En trailer har kjørt inn i en reinflokk på E75 ved Skallenes. Reineier i området er varslet og er på vei til stedet for å avlive rein som er skadet i sammenstøtet. Det er ikke meldt om personskader. Vi minner om at det er mye rein i området - kjør forsiktig.",
+            "text": "En trailer har kjørt inn i en reinflokk på E75 ved Skallnes. Mulig 2-3 rein som må avlives.  Reineier i området er varslet og er på vei til stedet for å avlive rein som er skadet i sammenstøtet. Det er ikke meldt om personskader. Vi minner om at det er mye rein i området - kjør forsiktig.",
             "createdOn": "2026-12-31T14:27:40.2749972+00:00",
-            "updatedOn": "2026-12-31T14:27:40.369679+00:00",
+            "updatedOn": "2026-12-31T14:34:41.0581162+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
-            "type": "Published"
+            "type": "Edited"
           }
         ]
       },
@@ -50,116 +114,6 @@
             "text": "Fører er flydd inn til SOH av NLA.",
             "createdOn": "2026-12-31T14:22:15.9914994+00:00",
             "updatedOn": "2026-12-31T14:22:15.9914994+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26sgvt",
-        "district": "Øst Politidistrikt",
-        "districtId": 202,
-        "category": "Brann",
-        "municipality": "Ullensaker",
-        "area": "",
-        "createdOn": "2026-12-31T14:15:59.0104167+00:00",
-        "updatedOn": "2026-12-31T14:15:59.0104167+00:00",
-        "lastMessageOn": "2026-12-31T14:15:59.010198+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26sgvt-0",
-            "text": "Nødetatene rykker ut etter melding om brann i en leilighet på Jessheim. Ukjent omfang.",
-            "createdOn": "2026-12-31T14:15:59.010198+00:00",
-            "updatedOn": "2026-12-31T14:15:59.1084729+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26dcw6",
-        "district": "Trøndelag Politidistrikt",
-        "districtId": 209,
-        "category": "Brann",
-        "municipality": "Ørland",
-        "area": "",
-        "createdOn": "2026-12-31T14:14:03.2980158+00:00",
-        "updatedOn": "2026-12-31T14:14:03.2980158+00:00",
-        "lastMessageOn": "2026-12-31T14:14:03.2978015+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26dcw6-0",
-            "text": "Kl. 1502: Det er melding om brann i en sikringsboks på utsiden av et hus i Vallersund. Skal ha vært åpne flammer. Brann og politi kjører utrykning til stedet. Den som bo på stedet er gjort rede for.",
-            "createdOn": "2026-12-31T14:14:03.2978015+00:00",
-            "updatedOn": "2026-12-31T14:14:03.3620964+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "2691xd",
-        "district": "Sør-Øst Politidistrikt",
-        "districtId": 204,
-        "category": "Trafikk",
-        "municipality": "Sandefjord",
-        "area": "Natvallkrysset",
-        "createdOn": "2026-12-31T13:29:04.1837316+00:00",
-        "updatedOn": "2026-12-31T13:50:12.7391716+00:00",
-        "lastMessageOn": "2026-12-31T13:50:12.7391716+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "2691xd-0",
-            "text": "Melding om trafikkulykke i rundkjøringen i Natvallkrysset. En bil har kjørt av veien.",
-            "createdOn": "2026-12-31T13:29:04.1835288+00:00",
-            "updatedOn": "2026-12-31T13:29:04.2338238+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "2691xd-1",
-            "text": "Nødetatene er på stedet.\n\nKun en person involvert. Fremstår uskadd.",
-            "createdOn": "2026-12-31T13:36:56.497119+00:00",
-            "updatedOn": "2026-12-31T13:36:56.497119+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "2691xd-2",
-            "text": "Fører er en mann i 30-årene. Bilen har kjørt ned et trafikkskilt. Bilberger er på vei.",
-            "createdOn": "2026-12-31T13:50:12.7391716+00:00",
-            "updatedOn": "2026-12-31T13:50:12.7391716+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26p4w3",
-        "district": "Sør-Øst Politidistrikt",
-        "districtId": 204,
-        "category": "Trafikk",
-        "municipality": "Ringerike",
-        "area": "E16",
-        "createdOn": "2026-12-31T13:49:27.9741904+00:00",
-        "updatedOn": "2026-12-31T13:49:27.9741904+00:00",
-        "lastMessageOn": "2026-12-31T13:49:27.9739386+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26p4w3-0",
-            "text": "Nødetatene rykker ut til melding om trafikkuhell på E16 mellom Ve- og Styggedalskrysset. En bil har kjørt av veien, og står i grøfta. Totalt fire personer involvert, herunder en voksen og tre barn. Samtlige fremstår uskadd.",
-            "createdOn": "2026-12-31T13:49:27.9739386+00:00",
-            "updatedOn": "2026-12-31T13:49:28.0246782+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -236,6 +190,52 @@
         ]
       },
       {
+        "id": "266wt6",
+        "district": "Øst Politidistrikt",
+        "districtId": 202,
+        "category": "Trafikk",
+        "municipality": "Ullensaker",
+        "area": "Kløfta",
+        "createdOn": "2026-12-31T15:02:07.4178121+00:00",
+        "updatedOn": "2026-12-31T15:09:11.0727366+00:00",
+        "lastMessageOn": "2026-12-31T15:02:07.4176009+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "266wt6-0",
+            "text": "Klokken 14:30 rykket vi ut til et trafikkuhell på Kløfta. En bil hadde sklidd av veien og inn i en lyktestolpe. Ingen personskade og politiet oppretter ikke sak.",
+            "createdOn": "2026-12-31T15:02:07.4176009+00:00",
+            "updatedOn": "2026-12-31T15:02:07.4634937+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26vsvl",
+        "district": "Øst Politidistrikt",
+        "districtId": 202,
+        "category": "Ro og orden",
+        "municipality": "Lørenskog",
+        "area": "",
+        "createdOn": "2026-12-31T14:51:26.9248056+00:00",
+        "updatedOn": "2026-12-31T15:09:21.6506703+00:00",
+        "lastMessageOn": "2026-12-31T14:51:26.9246011+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26vsvl-0",
+            "text": "Klokken 15:15 fikk vi telefon fra en billettkontrollør som hadde blitt truet med kniv av en passasjer på en buss. Vedkommende gikk av bussen og forsvant. Vi har søkt etter mannen foreløpig uten resultat. Ingen er skadet etter episoden og vi oppretter sak.",
+            "createdOn": "2026-12-31T14:51:26.9246011+00:00",
+            "updatedOn": "2026-12-31T14:51:26.9692236+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "263kvd",
         "district": "Agder Politidistrikt",
         "districtId": 205,
@@ -252,6 +252,70 @@
             "text": "Kl 1500 Flere melding om to svaner som går på E-18. En person fikk dem først inn i et busskur. Like etterpå meldte samme person at han hadde fått jaget dem av gårde og at de var borte fra E-18. Trafikken går som normalt på stedet.",
             "createdOn": "2026-12-31T14:18:02.9114014+00:00",
             "updatedOn": "2026-12-31T14:18:02.9581953+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "2691xd",
+        "district": "Sør-Øst Politidistrikt",
+        "districtId": 204,
+        "category": "Trafikk",
+        "municipality": "Sandefjord",
+        "area": "Natvallkrysset",
+        "createdOn": "2026-12-31T13:29:04.1837316+00:00",
+        "updatedOn": "2026-12-31T15:13:52.8922954+00:00",
+        "lastMessageOn": "2026-12-31T13:50:12.7391716+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "2691xd-0",
+            "text": "Melding om trafikkulykke i rundkjøringen i Natvallkrysset. En bil har kjørt av veien.",
+            "createdOn": "2026-12-31T13:29:04.1835288+00:00",
+            "updatedOn": "2026-12-31T13:29:04.2338238+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "2691xd-1",
+            "text": "Nødetatene er på stedet.\n\nKun en person involvert. Fremstår uskadd.",
+            "createdOn": "2026-12-31T13:36:56.497119+00:00",
+            "updatedOn": "2026-12-31T13:36:56.497119+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "2691xd-2",
+            "text": "Fører er en mann i 30-årene. Bilen har kjørt ned et trafikkskilt. Bilberger er på vei.",
+            "createdOn": "2026-12-31T13:50:12.7391716+00:00",
+            "updatedOn": "2026-12-31T13:50:12.7391716+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26p4w3",
+        "district": "Sør-Øst Politidistrikt",
+        "districtId": 204,
+        "category": "Trafikk",
+        "municipality": "Ringerike",
+        "area": "E16",
+        "createdOn": "2026-12-31T13:49:27.9741904+00:00",
+        "updatedOn": "2026-12-31T15:13:55.0559204+00:00",
+        "lastMessageOn": "2026-12-31T13:49:27.9739386+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26p4w3-0",
+            "text": "Nødetatene rykker ut til melding om trafikkuhell på E16 mellom Ve- og Styggedalskrysset. En bil har kjørt av veien, og står i grøfta. Totalt fire personer involvert, herunder en voksen og tre barn. Samtlige fremstår uskadd.",
+            "createdOn": "2026-12-31T13:49:27.9739386+00:00",
+            "updatedOn": "2026-12-31T13:49:28.0246782+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -3118,57 +3182,36 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "26nqkj",
-        "district": "Sør-Vest Politidistrikt",
-        "districtId": 206,
-        "category": "Trafikk",
-        "municipality": "Eigersund",
-        "area": "Krossmoen",
-        "createdOn": "2026-12-30T13:04:57.2833136+00:00",
-        "updatedOn": "2026-12-30T13:23:52.6334093+00:00",
-        "lastMessageOn": "2026-12-30T13:04:57.2830902+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26nqkj-0",
-            "text": "Politipatruljen har gjennomført fartskontroll på E39. 5 førere fikk forenklet forelegg. En ble anmeldt og mistet førerkort. Høyeste hastighet var 86km/t i 60-sone.",
-            "createdOn": "2026-12-30T13:04:57.2830902+00:00",
-            "updatedOn": "2026-12-30T13:04:57.3311623+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "268xqd",
-        "district": "Møre og Romsdal Politidistrikt",
-        "districtId": 208,
-        "category": "Dyr",
-        "municipality": "Kristiansund",
-        "area": "Frei",
-        "createdOn": "2026-12-30T13:00:56.1014549+00:00",
-        "updatedOn": "2026-12-30T13:01:04.375021+00:00",
-        "lastMessageOn": "2026-12-30T13:00:56.1012428+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "268xqd-0",
-            "text": "Politiet har vært på Frei etter melding om funn av slakterester fra hjort.  Sak opprettes etter mistanker om ulovlig jakt.",
-            "createdOn": "2026-12-30T13:00:56.1012428+00:00",
-            "updatedOn": "2026-12-30T13:00:56.1481709+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
+    {
+      "title": "KI-forsker: – Jeg er megabekymret",
+      "link": "https://www.vg.no/nyheter/i/AR3oxr/ki-toppen-spaar-dramatisk-2027?utm_medium=rss",
+      "pubDate": "Thu, 31 Dec 2026 15:15:01 GMT"
+    },
+    {
+      "title": "Golf-Hallvard hasteoperert i Thailand: – Kjedelig",
+      "link": "https://www.vg.no/rampelys/i/2v3EXv/golf-hallvard-hasteoperert-i-thailand-kjedelig?utm_medium=rss",
+      "pubDate": "Thu, 31 Dec 2026 15:12:50 GMT"
+    },
+    {
+      "title": "Historisk juvel fikk proffkontrakt med Arsenal på bursdagen",
+      "link": "https://www.vg.no/sport/i/Oy3wml/historisk-juvel-fikk-proffkontrakt-med-arsenal-paa-bursdagen?utm_medium=rss",
+      "pubDate": "Thu, 31 Dec 2026 14:34:26 GMT"
+    },
+    {
+      "title": "Suksessmanager i Premier League signerte ny kontrakt",
+      "link": "https://www.vg.no/sport/i/53n9yW/suksessmanager-i-premier-league-signerte-ny-kontrakt?utm_medium=rss",
+      "pubDate": "Thu, 31 Dec 2026 14:34:22 GMT"
+    },
+    {
+      "title": "Snøscooterulykke i Trøndelag: Fløyet til sykehus",
+      "link": "https://www.vg.no/nyheter/i/yz7QVa/snoescooterulykke-i-troendelag-floeyet-til-sykehus?utm_medium=rss",
+      "pubDate": "Thu, 31 Dec 2026 14:28:01 GMT"
+    },
     {
       "title": "Haaland røper julegave fra Beckham – har kobling til samboerens familie",
       "link": "https://www.vg.no/sport/i/yz7Qxr/haaland-fikk-julegave-fra-beckham-gaven-han-ga-tilbake-fikk-negativ-respons?utm_medium=rss",
@@ -3190,7 +3233,7 @@
       "pubDate": "Thu, 31 Dec 2026 12:13:15 GMT"
     },
     {
-      "title": "Pøsregn og vind skaper trøbbel for arrangørene av hoppuka – måtte utsette kvalifisering",
+      "title": "OL-dronningen Strøm vant i Garmisch – Kvandal mistet ledelsen i hoppuka",
       "link": "https://www.vg.no/sport/i/JnEkn8/hoppkvinnenes-kvalifisering-i-garmisch-utsett?utm_medium=rss",
       "pubDate": "Thu, 31 Dec 2026 12:00:52 GMT"
     },
@@ -3243,31 +3286,6 @@
       "title": "Torsdag 31. desember: Dette skjedde i natt",
       "link": "https://www.vg.no/nyheter/i/3B6vO9/torsdag-31-desember-dette-skjedde-i-natt?utm_medium=rss",
       "pubDate": "Thu, 31 Dec 2026 05:30:47 GMT"
-    },
-    {
-      "title": "Detektiven slo alarm om Epstein-ranchen – ingen fulgte opp",
-      "link": "https://www.vg.no/nyheter/i/KLpoKE/detektiven-slo-alarm-om-epstein-ranchen-ingen-fulgte-opp?utm_medium=rss",
-      "pubDate": "Thu, 31 Dec 2026 03:58:12 GMT"
-    },
-    {
-      "title": "Faren mener DNA-gåten kan løses",
-      "link": "https://www.vg.no/nyheter/i/GPQL4B/faren-mener-dna-gaaten-kan-loeses?utm_medium=rss",
-      "pubDate": "Thu, 31 Dec 2026 03:17:34 GMT"
-    },
-    {
-      "title": "Medier: Trump vurderer nye angrep mot Iran",
-      "link": "https://www.vg.no/nyheter/i/AR3eBq/medier-trump-vurderer-nye-angrep-mot-iran?utm_medium=rss",
-      "pubDate": "Thu, 31 Dec 2026 03:00:59 GMT"
-    },
-    {
-      "title": "Julie (18) ringte pappa – så forsvant hun",
-      "link": "https://www.vg.no/nyheter/i/GPQkzV/julie-barnyock-18-forsvant-i-1993-33-aar-senere-sitter-en-mann-i-fengsel?utm_medium=rss",
-      "pubDate": "Thu, 31 Dec 2026 02:34:47 GMT"
-    },
-    {
-      "title": "Ni år gammel romjente skutt og drept i Ungarn",
-      "link": "https://www.vg.no/nyheter/i/6PkLd3/ni-aar-gammel-romjente-skutt-og-drept-i-ungarn?utm_medium=rss",
-      "pubDate": "Thu, 31 Dec 2026 02:31:18 GMT"
     }
   ],
   "guardian": [
@@ -3349,7 +3367,7 @@
     {
       "title": "One million brave the rain for Sydney’s New Year celebrations",
       "link": "https://www.theguardian.com/australia-news/2026/dec/31/one-million-set-to-descend-on-sydney-harbour-for-new-years-eve-fireworks",
-      "pubDate": "Thu, 31 Dec 2026 13:17:08 GMT"
+      "pubDate": "Thu, 31 Dec 2026 14:36:48 GMT"
     },
     {
       "title": "Nick Minchin casts doubt on 9/11 attacks, saying there is ‘some dispute’ about Pentagon crash",
@@ -3375,15 +3393,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-31T14:28:00.675902+00:00"
+      "updated": "2026-12-31T15:24:03.787442+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-31T14:28:01.148621+00:00"
+      "updated": "2026-12-31T15:24:04.348233+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-31T14:28:01.259394+00:00"
+      "updated": "2026-12-31T15:24:04.395107+00:00"
     }
   }
 }
