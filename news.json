@@ -2,6 +2,29 @@
   "police": {
     "messageThreads": [
       {
+        "id": "26c4s6",
+        "district": "Trøndelag Politidistrikt",
+        "districtId": 209,
+        "category": "Innbrudd",
+        "municipality": "Trondheim",
+        "area": "Sentrum",
+        "createdOn": "2026-12-31T03:10:46.604601+00:00",
+        "updatedOn": "2026-12-31T03:10:46.604601+00:00",
+        "lastMessageOn": "2026-12-31T03:10:46.6043856+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26c4s6-0",
+            "text": "Politiet søker etter gjerningspersoner i sentrum etter at det har vært innbrudd i en bedrift. En dør skal være brutt opp. Vi vet ikke om noe er stjålet enda.",
+            "createdOn": "2026-12-31T03:10:46.6043856+00:00",
+            "updatedOn": "2026-12-31T03:10:46.6523361+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "26cb7s",
         "district": "Trøndelag Politidistrikt",
         "districtId": 209,
@@ -9,8 +32,8 @@
         "municipality": "Trondheim",
         "area": "Flatåsen",
         "createdOn": "2026-12-31T00:02:36.1773015+00:00",
-        "updatedOn": "2026-12-31T01:07:59.5281554+00:00",
-        "lastMessageOn": "2026-12-31T01:07:59.5281554+00:00",
+        "updatedOn": "2026-12-31T02:46:15.5322744+00:00",
+        "lastMessageOn": "2026-12-31T02:46:15.5322744+00:00",
         "isActive": true,
         "messages": [
           {
@@ -63,6 +86,61 @@
             "text": "Det er ikke lenger fare for giftig røyk i området. Politiet blir på stedet for videre undersøkelser.",
             "createdOn": "2026-12-31T01:07:59.5281554+00:00",
             "updatedOn": "2026-12-31T01:07:59.5281554+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26cb7s-6",
+            "text": "Politiet har avsluttet på stedet. Det er totalt 9 biler som har blitt brannskadet. Det er ikke mistanke om at brannen er påsatt.",
+            "createdOn": "2026-12-31T02:46:15.5322744+00:00",
+            "updatedOn": "2026-12-31T02:46:15.5322744+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26l845",
+        "district": "Sør-Øst Politidistrikt",
+        "districtId": 204,
+        "category": "Trafikk",
+        "municipality": "Tønsberg",
+        "area": "Slagenveien",
+        "createdOn": "2026-12-31T02:33:57.6641663+00:00",
+        "updatedOn": "2026-12-31T02:50:04.6941897+00:00",
+        "lastMessageOn": "2026-12-31T02:33:57.6638523+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26l845-0",
+            "text": "03:06 Melding om mulig ruskjører. Kl 03:13 meldte patruljen at de forsøkte å stanse bilen, men bilisten unndro seg kontroll og forsøkte å stikke av. Det ble en forfølgelse som gikk ut på Vallø. Der fikk patruljen bokset inne bilen og meldte kontroll på to personer. Sjåføren var en mann i 30-åra. Han har ikke gyldig førerkort og det er mistanke om ruskjøring. Fremstilles for blodprøve og sak opprettes. Passasjer var en kvinne i 30-åra.",
+            "createdOn": "2026-12-31T02:33:57.6638523+00:00",
+            "updatedOn": "2026-12-31T02:33:57.7135402+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26754l",
+        "district": "Innlandet Politidistrikt",
+        "districtId": 203,
+        "category": "Trafikk",
+        "municipality": "Gjøvik",
+        "area": "",
+        "createdOn": "2026-12-31T02:28:49.1237496+00:00",
+        "updatedOn": "2026-12-31T02:29:02.6741143+00:00",
+        "lastMessageOn": "2026-12-31T02:28:49.1235421+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26754l-0",
+            "text": "Kl. 23:44: UP-patrulje stanset bil hvor fører gav positivt utslag på narkotika. Fører fremstilt legevakt for bevissikring. Fører anmeldes for kjøring i påvirket tilstand.",
+            "createdOn": "2026-12-31T02:28:49.1235421+00:00",
+            "updatedOn": "2026-12-31T02:28:49.1731827+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -3239,105 +3317,38 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "2622rf",
-        "district": "Agder Politidistrikt",
-        "districtId": 205,
-        "category": "Trafikk",
-        "municipality": "Arendal",
-        "area": "",
-        "createdOn": "2026-12-30T01:35:26.4583761+00:00",
-        "updatedOn": "2026-12-30T01:35:29.5554437+00:00",
-        "lastMessageOn": "2026-12-30T01:35:26.4281214+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "2622rf-0",
-            "text": "Politiet har hatt trafikkontroll ved Myrene. 31 kontrollert for promille. Ingen reaksjoner.",
-            "createdOn": "2026-12-30T01:35:26.4281214+00:00",
-            "updatedOn": "2026-12-30T01:35:26.6013624+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "264l3r",
-        "district": "Møre og Romsdal Politidistrikt",
-        "districtId": 208,
-        "category": "Trafikk",
-        "municipality": "Ålesund",
-        "area": "Håem",
-        "createdOn": "2026-12-30T00:39:29.4330424+00:00",
-        "updatedOn": "2026-12-30T01:30:55.1626978+00:00",
-        "lastMessageOn": "2026-12-30T01:30:52.3914707+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "264l3r-0",
-            "text": "Melding om enslig bil som har kjørt i grøfta. Ambulanse og politi er på stedet.",
-            "createdOn": "2026-12-30T00:39:29.4327779+00:00",
-            "updatedOn": "2026-12-30T00:39:29.5060408+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "264l3r-1",
-            "text": "Bilfører alene i bilen. Fremstår uskadd. Bilen ligger utenfor veibanen. Ikke til hinder for øvrig trafikk.",
-            "createdOn": "2026-12-30T00:46:01.8008519+00:00",
-            "updatedOn": "2026-12-30T00:46:01.8008519+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "264l3r-2",
-            "text": "Nødetater ferdig på stedet. Ingen personskade. Ingen sak fra politiet.",
-            "createdOn": "2026-12-30T01:30:52.3914707+00:00",
-            "updatedOn": "2026-12-30T01:30:52.3914707+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26l249",
-        "district": "Nordland Politidistrikt",
-        "districtId": 210,
-        "category": "Trafikk",
-        "municipality": "Rana",
-        "area": "",
-        "createdOn": "2026-12-30T01:27:02.48812+00:00",
-        "updatedOn": "2026-12-30T04:04:23.9613667+00:00",
-        "lastMessageOn": "2026-12-30T01:27:02.4879204+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26l249-0",
-            "text": "En person framstilles lege for bevissikring etter mistanke om ruspåvirket kjøring. \nPolitiet oppretter sak.",
-            "createdOn": "2026-12-30T01:27:02.4879204+00:00",
-            "updatedOn": "2026-12-30T01:27:02.5368106+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
     {
+      "title": "Faren mener DNA-gåten kan løses",
+      "link": "https://www.vg.no/nyheter/i/GPQL4B/faren-mener-dna-gaaten-kan-loeses?utm_medium=rss",
+      "pubDate": "Thu, 31 Dec 2026 03:17:34 GMT"
+    },
+    {
+      "title": "Medier: Trump vurderer nye angrep mot Iran",
+      "link": "https://www.vg.no/nyheter/i/AR3eBq/medier-trump-vurderer-nye-angrep-mot-iran?utm_medium=rss",
+      "pubDate": "Thu, 31 Dec 2026 03:00:59 GMT"
+    },
+    {
+      "title": "Julie (18) ringte pappa – så forsvant hun",
+      "link": "https://www.vg.no/nyheter/i/GPQkzV/julie-barnyock-18-forsvant-i-1993-33-aar-senere-sitter-en-mann-i-fengsel?utm_medium=rss",
+      "pubDate": "Thu, 31 Dec 2026 02:34:47 GMT"
+    },
+    {
+      "title": "Ni år gammel romjente skutt og drept i Ungarn",
+      "link": "https://www.vg.no/nyheter/i/6PkLd3/ni-aar-gammel-romjente-skutt-og-drept-i-ungarn?utm_medium=rss",
+      "pubDate": "Thu, 31 Dec 2026 02:31:18 GMT"
+    },
+    {
       "title": "Scott Caan: – Skulle ønske pappa fikk se den",
       "link": "https://www.vg.no/rampelys/i/nLAXVa/the-further-mis-adventures-of-cliff-booth-skulle-oenske-pappa-fikk-se-den?utm_medium=rss",
       "pubDate": "Thu, 31 Dec 2026 01:57:41 GMT"
     },
     {
-      "title": "Trondheim: Flere biler brant ved bilforretning",
+      "title": "Trondheim: Ni biler ødelagt i brann ved bilforretning",
       "link": "https://www.vg.no/nyheter/i/wd8a44/trondheim-brann-ved-bilforretning?utm_medium=rss",
       "pubDate": "Thu, 31 Dec 2026 00:04:35 GMT"
     },
@@ -3410,26 +3421,6 @@
       "title": "Forbudet tok knekken på dem: – Blir bare verre og verre",
       "link": "https://www.vg.no/nyheter/i/KLyjl7/fiskeforbudet-tok-knekken-paa-dem-blir-bare-verre-og-verre?utm_medium=rss",
       "pubDate": "Wed, 30 Dec 2026 19:16:21 GMT"
-    },
-    {
-      "title": "Langrennsprofiler med drastisk grep etter bare to rennhelger: – Skjer veldig sjelden",
-      "link": "https://www.vg.no/sport/i/aGWzMM/langrennsprofilene-karoline-groetting-og-nora-sanness-med-dramatisk-grep-midt-i-sesongen-bytter-skimerke-foer-tour-de-ski?utm_medium=rss",
-      "pubDate": "Wed, 30 Dec 2026 19:15:27 GMT"
-    },
-    {
-      "title": "Sprengt kapasitet ved Finnmarkssykehuset – oppretter midlertidige sengeplasser",
-      "link": "https://www.vg.no/nyheter/i/7P5W0K/sprengt-kapasitet-ved-finnmarkssykehuset-oppretter-midlertidige-sengeplasser?utm_medium=rss",
-      "pubDate": "Wed, 30 Dec 2026 19:13:56 GMT"
-    },
-    {
-      "title": "Har mistet spermhvalen: – Vi gjør det vi kan",
-      "link": "https://www.vg.no/nyheter/i/wd81wG/har-mistet-spermhvalen-vi-gjoer-det-vi-kan?utm_medium=rss",
-      "pubDate": "Wed, 30 Dec 2026 18:17:35 GMT"
-    },
-    {
-      "title": "Trump viste frem «kraftige angrepsdroner»: NTNU har brukt den til å telle sel",
-      "link": "https://www.vg.no/nyheter/i/7P5e34/usas-angrep-paa-cuba-ntnu-har-brukt-angrepsdrone-til-aa-telle-sel?utm_medium=rss",
-      "pubDate": "Wed, 30 Dec 2026 17:31:02 GMT"
     }
   ],
   "guardian": [
@@ -3509,7 +3500,7 @@
       "pubDate": "Fri, 25 Dec 2026 05:00:46 GMT"
     },
     {
-      "title": "Woolworths announces $1bn in lost sales from cyber-attacks",
+      "title": "Woolworths announces $1bn in lost sales from cyber-attacks while David Jones pauses gift cards",
       "link": "https://www.theguardian.com/technology/2026/dec/31/woolworths-announces-1bn-in-lost-sales-from-cyber-attacks",
       "pubDate": "Thu, 31 Dec 2026 02:08:58 GMT"
     },
@@ -3537,15 +3528,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-31T02:24:30.353438+00:00"
+      "updated": "2026-12-31T03:26:54.765280+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-31T02:24:30.919072+00:00"
+      "updated": "2026-12-31T03:26:55.241007+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-31T02:24:30.963632+00:00"
+      "updated": "2026-12-31T03:26:55.333410+00:00"
     }
   }
 }
