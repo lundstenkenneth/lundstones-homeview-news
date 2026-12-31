@@ -2,6 +2,70 @@
   "police": {
     "messageThreads": [
       {
+        "id": "26cb7s",
+        "district": "Trøndelag Politidistrikt",
+        "districtId": 209,
+        "category": "Brann",
+        "municipality": "Trondheim",
+        "area": "Flatåsen",
+        "createdOn": "2026-12-31T00:02:36.1773015+00:00",
+        "updatedOn": "2026-12-31T00:19:37.9216725+00:00",
+        "lastMessageOn": "2026-12-31T00:19:37.9216725+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26cb7s-0",
+            "text": "Nødetatene rykker ut til brann i flere parkerte biler utenfor en bilforretning.",
+            "createdOn": "2026-12-31T00:02:36.1767364+00:00",
+            "updatedOn": "2026-12-31T00:02:36.2258689+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26cb7s-1",
+            "text": "Det kommer giftig røyk fra brannen. Beboere i nærheten bes om å lukke vindu.",
+            "createdOn": "2026-12-31T00:14:34.8067452+00:00",
+            "updatedOn": "2026-12-31T00:14:34.8067452+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26cb7s-2",
+            "text": "Det brenner i 3-5 biler. Brannvesenet har begynt slukking.",
+            "createdOn": "2026-12-31T00:19:37.9216725+00:00",
+            "updatedOn": "2026-12-31T00:19:37.9216725+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "267750",
+        "district": "Sør-Øst Politidistrikt",
+        "districtId": 204,
+        "category": "Trafikk",
+        "municipality": "Midt-Telemark",
+        "area": "Bø",
+        "createdOn": "2026-12-31T00:01:14.6899027+00:00",
+        "updatedOn": "2026-12-31T00:01:14.6899027+00:00",
+        "lastMessageOn": "2026-12-31T00:01:14.6894977+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "267750-0",
+            "text": "00:40 Politiet er på stedet etter melding om utforkjøring i Folkestadvegen. Trolig ingen personskade, men sjåføren har forlatt bilen. Politiet undersøker omstendighetene og søker etter sjåføren.",
+            "createdOn": "2026-12-31T00:01:14.6894977+00:00",
+            "updatedOn": "2026-12-31T00:01:14.7393211+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "26n779",
         "district": "Troms Politidistrikt",
         "districtId": 211,
@@ -18,107 +82,6 @@
             "text": "Politiet har stoppet en bilfører på Andselv som ikke hadde gyldig førerkort. Politiet oppretter sak og tar avhør av bilfører.",
             "createdOn": "2026-12-30T23:17:07.3569182+00:00",
             "updatedOn": "2026-12-30T23:17:07.4075552+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26zz8c",
-        "district": "Trøndelag Politidistrikt",
-        "districtId": 209,
-        "category": "Trafikk",
-        "municipality": "Trondheim",
-        "area": "E6 Ranheim",
-        "createdOn": "2026-12-30T23:14:01.5568349+00:00",
-        "updatedOn": "2026-12-30T23:14:01.5568349+00:00",
-        "lastMessageOn": "2026-12-30T23:14:01.5564365+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26zz8c-0",
-            "text": "UP har hatt en trafikkontroll på E6 ved Ranheim. 12 fikk forenklet forelegg. To førere fikk førerkortet beslaglagt. Høyeste hastighet var 138 km/t.",
-            "createdOn": "2026-12-30T23:14:01.5564365+00:00",
-            "updatedOn": "2026-12-30T23:14:01.6088587+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26vm9l",
-        "district": "Trøndelag Politidistrikt",
-        "districtId": 209,
-        "category": "Trafikk",
-        "municipality": "Malvik",
-        "area": "Leistadkrysset",
-        "createdOn": "2026-12-30T21:54:27.354054+00:00",
-        "updatedOn": "2026-12-30T21:54:27.354054+00:00",
-        "lastMessageOn": "2026-12-30T21:54:27.3538499+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26vm9l-0",
-            "text": "Politiet bistår en eldre dame som gikk i rundkjøringen på E6 ved Leistadkrysset. Hun får hjelp til å komme seg hjem.",
-            "createdOn": "2026-12-30T21:54:27.3538499+00:00",
-            "updatedOn": "2026-12-30T21:54:27.4006787+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26d6b5",
-        "district": "Innlandet Politidistrikt",
-        "districtId": 203,
-        "category": "Ro og orden",
-        "municipality": "Gjøvik",
-        "area": "Skysstasjonen",
-        "createdOn": "2026-12-30T20:08:49.9351286+00:00",
-        "updatedOn": "2026-12-30T21:23:56.3455924+00:00",
-        "lastMessageOn": "2026-12-30T21:23:56.3455924+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26d6b5-0",
-            "text": "Melding om at noen ungdommer har fyrt av fyrverkeri inne på skysstasjonen. Det skal også ha vært fyrt av mot en person, men heldigvis har ingen kommet til skade. Patruljen har vært i kontakt med noen aktuelle ungdommer og oppretter sak.",
-            "createdOn": "2026-12-30T20:08:49.9348736+00:00",
-            "updatedOn": "2026-12-30T20:08:49.982612+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26d6b5-1",
-            "text": "Politiet ønsker å komme i kontakt med personen som holdt på å bli truffet av fyrverkeri. Det skal være snakk om en dame med hund, og vedkommende oppfordres til å ta kontakt med politiet på tlf. 62539000.",
-            "createdOn": "2026-12-30T21:23:56.3455924+00:00",
-            "updatedOn": "2026-12-30T21:23:56.3455924+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26p0br",
-        "district": "Trøndelag Politidistrikt",
-        "districtId": 209,
-        "category": "Trafikk",
-        "municipality": "Namsos",
-        "area": "Sentrum",
-        "createdOn": "2026-12-30T20:02:27.8118719+00:00",
-        "updatedOn": "2026-12-30T20:02:27.8118719+00:00",
-        "lastMessageOn": "2026-12-30T20:02:27.8116713+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26p0br-0",
-            "text": "En ATV fører ble stanset av patruljen etter gjennomsnittsmåling. Fører vil bli anmeldt for trimming av kjøretøyet. Fører er en gutt i tenårene og foreldre vil bli varslet av patruljen.",
-            "createdOn": "2026-12-30T20:02:27.8116713+00:00",
-            "updatedOn": "2026-12-30T20:02:27.8596355+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -151,6 +114,52 @@
             "text": "Det er gjort undersøkelse på stedet og patruljen har snakket med personer i området.",
             "createdOn": "2026-12-30T18:00:58.699475+00:00",
             "updatedOn": "2026-12-30T18:00:58.699475+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26xgmx",
+        "district": "Innlandet Politidistrikt",
+        "districtId": 203,
+        "category": "Trafikk",
+        "municipality": "Eidskog",
+        "area": "Skotterud",
+        "createdOn": "2026-12-30T23:41:13.0742879+00:00",
+        "updatedOn": "2026-12-30T23:42:33.0419876+00:00",
+        "lastMessageOn": "2026-12-30T23:41:13.0740789+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26xgmx-0",
+            "text": "Kl 2242, kvinne i 40 årene, mistenkt for bilkjøring i ruspåvirket tilstand, blodprøve sikret, førerkortet ble beslaglagt.",
+            "createdOn": "2026-12-30T23:41:13.0740789+00:00",
+            "updatedOn": "2026-12-30T23:41:13.1214544+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26zz8c",
+        "district": "Trøndelag Politidistrikt",
+        "districtId": 209,
+        "category": "Trafikk",
+        "municipality": "Trondheim",
+        "area": "E6 Ranheim",
+        "createdOn": "2026-12-30T23:14:01.5568349+00:00",
+        "updatedOn": "2026-12-31T00:03:04.7963242+00:00",
+        "lastMessageOn": "2026-12-30T23:14:01.5564365+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26zz8c-0",
+            "text": "UP har hatt en trafikkontroll på E6 ved Ranheim. 12 fikk forenklet forelegg. To førere fikk førerkortet beslaglagt. Høyeste hastighet var 138 km/t.",
+            "createdOn": "2026-12-30T23:14:01.5564365+00:00",
+            "updatedOn": "2026-12-30T23:14:01.6088587+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -206,6 +215,29 @@
             "text": "21:55 Politiet har vært på stedet etter melding om grisekjøring i området rundt Skaugveien. En person ble truffet av en av bilene som var involvert. Vedkommende ble ikke skadet. Vi har foreløpig ikke sikker id på hvem som kjørte bilen som traff personen. Det opprettes sak for videre etterforskning av hendelsen.",
             "createdOn": "2026-12-30T22:22:04.7210901+00:00",
             "updatedOn": "2026-12-30T22:22:04.7781926+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26vm9l",
+        "district": "Trøndelag Politidistrikt",
+        "districtId": 209,
+        "category": "Trafikk",
+        "municipality": "Malvik",
+        "area": "Leistadkrysset",
+        "createdOn": "2026-12-30T21:54:27.354054+00:00",
+        "updatedOn": "2026-12-31T00:02:59.804393+00:00",
+        "lastMessageOn": "2026-12-30T21:54:27.3538499+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26vm9l-0",
+            "text": "Politiet bistår en eldre dame som gikk i rundkjøringen på E6 ved Leistadkrysset. Hun får hjelp til å komme seg hjem.",
+            "createdOn": "2026-12-30T21:54:27.3538499+00:00",
+            "updatedOn": "2026-12-30T21:54:27.4006787+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -270,6 +302,38 @@
             "text": "Kl. 2133 stanset utrykningspolitiet en bil som var involvert i kappkjøring på stedet. Bilen ble målt til 133km/t i 90-sonen. Fører ble avhørt på stedet og erkjente forholdet. Fører samtykket også til førerkortbeslag. \n\nKl. 2153 lokaliserte politiet bil nr. 2 som var involvert i kappkjøringen.  Bilfører erkjente forholdet, og samtykket til førerkortbeslag.",
             "createdOn": "2026-12-30T21:27:16.1852344+00:00",
             "updatedOn": "2026-12-30T21:27:16.2715479+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26d6b5",
+        "district": "Innlandet Politidistrikt",
+        "districtId": 203,
+        "category": "Ro og orden",
+        "municipality": "Gjøvik",
+        "area": "Skysstasjonen",
+        "createdOn": "2026-12-30T20:08:49.9351286+00:00",
+        "updatedOn": "2026-12-30T23:41:44.6404488+00:00",
+        "lastMessageOn": "2026-12-30T21:23:56.3455924+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26d6b5-0",
+            "text": "Melding om at noen ungdommer har fyrt av fyrverkeri inne på skysstasjonen. Det skal også ha vært fyrt av mot en person, men heldigvis har ingen kommet til skade. Patruljen har vært i kontakt med noen aktuelle ungdommer og oppretter sak.",
+            "createdOn": "2026-12-30T20:08:49.9348736+00:00",
+            "updatedOn": "2026-12-30T20:08:49.982612+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26d6b5-1",
+            "text": "Politiet ønsker å komme i kontakt med personen som holdt på å bli truffet av fyrverkeri. Det skal være snakk om en dame med hund, og vedkommende oppfordres til å ta kontakt med politiet på tlf. 62539000.",
+            "createdOn": "2026-12-30T21:23:56.3455924+00:00",
+            "updatedOn": "2026-12-30T21:23:56.3455924+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -398,6 +462,29 @@
             "text": "UP stanser bil der mannlig fører i 30-årene ikke innehar gyldig førerkort. Sak opprettes.",
             "createdOn": "2026-12-30T20:04:36.2511326+00:00",
             "updatedOn": "2026-12-30T20:04:36.2985364+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26p0br",
+        "district": "Trøndelag Politidistrikt",
+        "districtId": 209,
+        "category": "Trafikk",
+        "municipality": "Namsos",
+        "area": "Sentrum",
+        "createdOn": "2026-12-30T20:02:27.8118719+00:00",
+        "updatedOn": "2026-12-31T00:02:57.8691192+00:00",
+        "lastMessageOn": "2026-12-30T20:02:27.8116713+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26p0br-0",
+            "text": "En ATV fører ble stanset av patruljen etter gjennomsnittsmåling. Fører vil bli anmeldt for trimming av kjøretøyet. Fører er en gutt i tenårene og foreldre vil bli varslet av patruljen.",
+            "createdOn": "2026-12-30T20:02:27.8116713+00:00",
+            "updatedOn": "2026-12-30T20:02:27.8596355+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -3221,89 +3308,21 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "26b15r",
-        "district": "Trøndelag Politidistrikt",
-        "districtId": 209,
-        "category": "Voldshendelse",
-        "municipality": "Trondheim",
-        "area": "Risvollan",
-        "createdOn": "2026-12-30T00:14:59.4875207+00:00",
-        "updatedOn": "2026-12-30T01:29:33.9727089+00:00",
-        "lastMessageOn": "2026-12-30T00:14:59.4873169+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26b15r-0",
-            "text": "Kl. 2257 mottok politiet flere meldinger fra Risvollan. Det virket å være en kaotisk situasjon på stedet og politiet rykket ut med flere patruljer. Det ble etter hvert klart at en krangel mellom et kjærestepar var bakgrunn for meldingene. De involverte var en mann og en kvinne i tenårene. Mannen skal på et tidspunkt ha gått til angrep på kvinnen, og det skal ha blitt utdelt slag på stedet. Mannen er besluttet pågrepet etter hendelsen og er innsatt i arresten. Mannen skal også ha utøvd skadeverk på en bil på stedet og vil også bli anmeldt for dette.",
-            "createdOn": "2026-12-30T00:14:59.4873169+00:00",
-            "updatedOn": "2026-12-30T00:14:59.5326488+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "265f64",
-        "district": "Oslo Politidistrikt",
-        "districtId": 201,
-        "category": "Voldshendelse",
-        "municipality": "Oslo",
-        "area": "Sentrum",
-        "createdOn": "2026-12-29T23:07:51.1528297+00:00",
-        "updatedOn": "2026-12-30T00:12:43.1269385+00:00",
-        "lastMessageOn": "2026-12-30T00:12:22.6735847+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "265f64-0",
-            "text": "Vi har rykket ut til Grensen etter melding om slåssing. En person er skadet og blir undersøkt av ambulanse.",
-            "createdOn": "2026-12-29T23:07:51.1526316+00:00",
-            "updatedOn": "2026-12-29T23:07:51.2519526+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "265f64-2",
-            "text": "Personen som var skadet er kjørt til sykehus for videre undersøkelser, ukjent skadeomfang. Sak opprettes.",
-            "createdOn": "2026-12-30T00:12:22.6735847+00:00",
-            "updatedOn": "2026-12-30T00:12:22.6735847+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "265472",
-        "district": "Innlandet Politidistrikt",
-        "districtId": 203,
-        "category": "Trafikk",
-        "municipality": "Lunner",
-        "area": "Hadelandsvegen Ved Roa",
-        "createdOn": "2026-12-30T00:01:17.6762151+00:00",
-        "updatedOn": "2026-12-30T03:25:25.8517222+00:00",
-        "lastMessageOn": "2026-12-30T00:01:17.6760127+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "265472-0",
-            "text": "23.58.\nUP patrulje stanset bil hvor fører gav positivt utslag på narkotika.\nFører fremstilt legevakt for bevissikring.\nFører anmeldes for kjøring i påvirket tilstand.\nMistenkte beholder førerkortet til svar på blodprøve foreligger.",
-            "createdOn": "2026-12-30T00:01:17.6760127+00:00",
-            "updatedOn": "2026-12-30T00:01:17.7201711+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
+    {
+      "title": "Trondheim: Brann ved bilforretning",
+      "link": "https://www.vg.no/nyheter/i/wd8a44/trondheim-brann-ved-bilforretning?utm_medium=rss",
+      "pubDate": "Thu, 31 Dec 2026 00:04:35 GMT"
+    },
+    {
+      "title": "Norsk par strandet på Cuba: – Ingen hjelp å få",
+      "link": "https://www.vg.no/nyheter/i/Vx1Vkr/norskt-par-fast-paa-cuba-etter-amerikansk-angrep?utm_medium=rss",
+      "pubDate": "Wed, 30 Dec 2026 23:51:00 GMT"
+    },
     {
       "title": "Eksplosjon hørt i Saudi-Arabias hovedstad",
       "link": "https://www.vg.no/nyheter/i/KLpoaM/eksplosjon-hoert-i-saudi-arabias-hovedstad?utm_medium=rss",
@@ -3393,16 +3412,6 @@
       "title": "Kalte Seth Rogen middelaldrende og uattraktiv",
       "link": "https://www.vg.no/rampelys/i/KLp0VM/joyce-carol-oates-kalte-seth-rogen-grundig-lite-attraktiv-mammaen-hans-svarte?utm_medium=rss",
       "pubDate": "Wed, 30 Dec 2026 17:01:20 GMT"
-    },
-    {
-      "title": "Gucci-eier om kunder: – Vi melker dem som kyr",
-      "link": "https://www.vg.no/rampelys/i/vkOMql/kering-sjef-luca-de-meo-veldig-viktige-kunder-maa-ha-en-slags-sykdom?utm_medium=rss",
-      "pubDate": "Wed, 30 Dec 2026 16:31:05 GMT"
-    },
-    {
-      "title": "11-åring tapte VM-finale etter mulig dommerskandale: – Helt absurd",
-      "link": "https://www.vg.no/sport/i/aGW6BM/11-aaring-sjokkerer-i-lynsjakk-vm-kjemper-om-tittelen?utm_medium=rss",
-      "pubDate": "Wed, 30 Dec 2026 14:32:13 GMT"
     }
   ],
   "guardian": [
@@ -3510,15 +3519,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-30T23:39:00.306174+00:00"
+      "updated": "2026-12-31T00:22:10.552402+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-30T23:39:00.900196+00:00"
+      "updated": "2026-12-31T00:22:11.314504+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-30T23:39:01.046354+00:00"
+      "updated": "2026-12-31T00:22:11.417876+00:00"
     }
   }
 }
