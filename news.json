@@ -2,22 +2,49 @@
   "police": {
     "messageThreads": [
       {
-        "id": "260p3l",
-        "district": "Møre og Romsdal Politidistrikt",
-        "districtId": 208,
+        "id": "26dt25",
+        "district": "Sør-Vest Politidistrikt",
+        "districtId": 206,
         "category": "Trafikk",
-        "municipality": "Ålesund",
-        "area": "Indre Bydel",
-        "createdOn": "2026-12-31T04:21:38.6504549+00:00",
-        "updatedOn": "2026-12-31T04:21:38.6504549+00:00",
-        "lastMessageOn": "2026-12-31T04:21:38.6502497+00:00",
+        "municipality": "Sveio",
+        "area": "",
+        "createdOn": "2026-12-31T04:58:58.337772+00:00",
+        "updatedOn": "2026-12-31T05:29:23.0141638+00:00",
+        "lastMessageOn": "2026-12-31T05:29:23.0141638+00:00",
         "isActive": true,
         "messages": [
           {
-            "id": "260p3l-0",
-            "text": "En mannlig sjåfør i 20-årene stanset av politipatrulje. Anmeldes for å ha kjørt uten gyldig førerrett samt en bil som var begjært avregistrert.",
-            "createdOn": "2026-12-31T04:21:38.6502497+00:00",
-            "updatedOn": "2026-12-31T04:21:38.7524941+00:00",
+            "id": "26dt25-0",
+            "text": "Kl. 0544 fikk politiet melding om trafikkuhell på E39 like sør for Haukås. Fører av en lastebil sier at han har sklidd på glatt føre og truffet en fjellvegg og deretter havnet ut i veibanen igjen. Fører er uskadet, men lastebilen trenger å berges. Den står midt i veibanen og sperrer trafikken i begge retninger. Fører har varslet bilberger. Politiet er på vei til stedet.",
+            "createdOn": "2026-12-31T04:58:58.3375771+00:00",
+            "updatedOn": "2026-12-31T05:05:05.9582+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Edited"
+          },
+          {
+            "id": "26dt25-1",
+            "text": "Politiet er fremme på stedet. Lastebilen sperrer begge kjørefelt, det er ikke mulig å dirigere trafikken forbi.",
+            "createdOn": "2026-12-31T05:17:47.8630255+00:00",
+            "updatedOn": "2026-12-31T05:17:47.8630255+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26dt25-2",
+            "text": "Bilberger er på vei til stedet og vil ankomme om ca. 30-40 min.",
+            "createdOn": "2026-12-31T05:26:00.1896696+00:00",
+            "updatedOn": "2026-12-31T05:26:00.1896696+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26dt25-3",
+            "text": "Veien er sperret like nord for avkjøringen til Vågavegen.",
+            "createdOn": "2026-12-31T05:29:23.0141638+00:00",
+            "updatedOn": "2026-12-31T05:29:23.0141638+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -48,6 +75,61 @@
         ]
       },
       {
+        "id": "26c4s6",
+        "district": "Trøndelag Politidistrikt",
+        "districtId": 209,
+        "category": "Innbrudd",
+        "municipality": "Trondheim",
+        "area": "Sentrum",
+        "createdOn": "2026-12-31T03:10:46.604601+00:00",
+        "updatedOn": "2026-12-31T04:58:03.1636761+00:00",
+        "lastMessageOn": "2026-12-31T04:57:57.2594042+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26c4s6-0",
+            "text": "Politiet søker etter gjerningspersoner i sentrum etter at det har vært innbrudd i en bedrift. En dør skal være brutt opp. Vi vet ikke om noe er stjålet enda.",
+            "createdOn": "2026-12-31T03:10:46.6043856+00:00",
+            "updatedOn": "2026-12-31T03:10:46.6523361+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26c4s6-1",
+            "text": "Det skal være stjålet 3 sykler fra stedet.",
+            "createdOn": "2026-12-31T04:57:57.2594042+00:00",
+            "updatedOn": "2026-12-31T04:57:57.2594042+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "260p3l",
+        "district": "Møre og Romsdal Politidistrikt",
+        "districtId": 208,
+        "category": "Trafikk",
+        "municipality": "Ålesund",
+        "area": "Indre Bydel",
+        "createdOn": "2026-12-31T04:21:38.6504549+00:00",
+        "updatedOn": "2026-12-31T04:39:52.4592453+00:00",
+        "lastMessageOn": "2026-12-31T04:21:38.6502497+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "260p3l-0",
+            "text": "En mannlig sjåfør i 20-årene stanset av politipatrulje. Anmeldes for å ha kjørt uten gyldig førerrett samt en bil som var begjært avregistrert.",
+            "createdOn": "2026-12-31T04:21:38.6502497+00:00",
+            "updatedOn": "2026-12-31T04:21:38.7524941+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "269h3d",
         "district": "Møre og Romsdal Politidistrikt",
         "districtId": 208,
@@ -55,9 +137,9 @@
         "municipality": "Ålesund",
         "area": "Nørve",
         "createdOn": "2026-12-31T03:34:46.6854487+00:00",
-        "updatedOn": "2026-12-31T03:34:46.6854487+00:00",
+        "updatedOn": "2026-12-31T04:39:54.9076912+00:00",
         "lastMessageOn": "2026-12-31T03:34:46.6852408+00:00",
-        "isActive": true,
+        "isActive": false,
         "messages": [
           {
             "id": "269h3d-0",
@@ -71,29 +153,6 @@
         ]
       },
       {
-        "id": "26c4s6",
-        "district": "Trøndelag Politidistrikt",
-        "districtId": 209,
-        "category": "Innbrudd",
-        "municipality": "Trondheim",
-        "area": "Sentrum",
-        "createdOn": "2026-12-31T03:10:46.604601+00:00",
-        "updatedOn": "2026-12-31T03:10:46.604601+00:00",
-        "lastMessageOn": "2026-12-31T03:10:46.6043856+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26c4s6-0",
-            "text": "Politiet søker etter gjerningspersoner i sentrum etter at det har vært innbrudd i en bedrift. En dør skal være brutt opp. Vi vet ikke om noe er stjålet enda.",
-            "createdOn": "2026-12-31T03:10:46.6043856+00:00",
-            "updatedOn": "2026-12-31T03:10:46.6523361+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
         "id": "26cb7s",
         "district": "Trøndelag Politidistrikt",
         "districtId": 209,
@@ -101,9 +160,9 @@
         "municipality": "Trondheim",
         "area": "Flatåsen",
         "createdOn": "2026-12-31T00:02:36.1773015+00:00",
-        "updatedOn": "2026-12-31T02:46:15.5322744+00:00",
+        "updatedOn": "2026-12-31T04:58:01.4378446+00:00",
         "lastMessageOn": "2026-12-31T02:46:15.5322744+00:00",
-        "isActive": true,
+        "isActive": false,
         "messages": [
           {
             "id": "26cb7s-0",
@@ -3249,56 +3308,6 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "26jp3b",
-        "district": "Øst Politidistrikt",
-        "districtId": 202,
-        "category": "Trafikk",
-        "municipality": "Indre Østfold",
-        "area": "Trøgstad",
-        "createdOn": "2026-12-30T01:17:58.2601228+00:00",
-        "updatedOn": "2026-12-30T02:08:06.456064+00:00",
-        "lastMessageOn": "2026-12-30T02:07:54.6212195+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26jp3b-0",
-            "text": "Nødetatene rykket ut kl. 01:54 til melding om trafikkulykke. Bil med fem personer kjørt i fjellvegg. Ingen fastklemt, alle ute av bilen. Svært glatt på stedet.",
-            "createdOn": "2026-12-30T01:17:58.2599258+00:00",
-            "updatedOn": "2026-12-30T01:17:58.3139902+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26jp3b-1",
-            "text": "Det var totalt 5 personer i bilen. 4 av dem kjøres til legevakt, 1 til sykehuset Kalnes. \n\nSjåfør er en kvinne på 18 år fra Degernes. Det er ikke mistanke om ruspåvirket kjøring. Passasjerene er tre menn på 18 år og en jente på 17 år. \n\nÅrsaken til ulykken er glatt veibane i nedoverbakke. Bilen har vinterdekk uten pigger. \n\nStore materielle skader i fronten på bilen.",
-            "createdOn": "2026-12-30T01:42:48.3078635+00:00",
-            "updatedOn": "2026-12-30T01:42:48.3078635+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26jp3b-3",
-            "text": "Bilen er berget og politiet ferdig på stedet. Det opprettes sak. Førerkortet til sjåfør er ikke tatt i beslag.",
-            "createdOn": "2026-12-30T02:07:26.3046306+00:00",
-            "updatedOn": "2026-12-30T02:07:26.3046306+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26jp3b-4",
-            "text": "Uhellet skjedd i lav hastighet.",
-            "createdOn": "2026-12-30T02:07:54.6212195+00:00",
-            "updatedOn": "2026-12-30T02:08:04.2002153+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Edited"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
@@ -3407,6 +3416,11 @@
   ],
   "guardian": [
     {
+      "title": "Tens of thousands of minority Arabs flee Niger ahead of mass expulsion order",
+      "link": "https://www.theguardian.com/world/2026/dec/31/minority-arabs-flee-niger-ahead-of-expulsion-order",
+      "pubDate": "Thu, 31 Dec 2026 05:00:42 GMT"
+    },
+    {
       "title": "‘It never ended’: former imperial powers accused of perpetuating colonialism",
       "link": "https://www.theguardian.com/news/2026/dec/28/former-imperial-powers-accused-perpetuating-colonialism",
       "pubDate": "Mon, 28 Dec 2026 13:00:20 GMT"
@@ -3427,9 +3441,9 @@
       "pubDate": "Sun, 27 Dec 2026 11:27:19 GMT"
     },
     {
-      "title": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
-      "link": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military",
-      "pubDate": "Sat, 26 Dec 2026 07:15:27 GMT"
+      "title": "Cuban president vows never to surrender as US urges Americans to consider leaving island",
+      "link": "https://www.theguardian.com/world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-trumps-airstrike",
+      "pubDate": "Thu, 31 Dec 2026 04:49:39 GMT"
     },
     {
       "title": "Cuba’s foreign minister criticizes Trump’s ‘Shield of Americas’ meeting as ‘buying complicity’ – as it happened",
@@ -3447,14 +3461,14 @@
       "pubDate": "Wed, 30 Dec 2026 19:50:05 GMT"
     },
     {
-      "title": "Cuban president vows never to surrender as world leaders condemn Trump’s airstrikes",
-      "link": "https://www.theguardian.com/world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-trumps-airstrike",
-      "pubDate": "Wed, 30 Dec 2026 19:22:49 GMT"
-    },
-    {
       "title": "Trump signals ‘extremely good talks’ between Rubio and unnamed Cuban officials",
       "link": "https://www.theguardian.com/us-news/2026/dec/30/trump-cuba-rubio-talks",
       "pubDate": "Wed, 30 Dec 2026 16:48:18 GMT"
+    },
+    {
+      "title": "Chinese engines are powering new wave of Russian drones, experts say",
+      "link": "https://www.theguardian.com/world/2026/dec/31/russia-drones-engines-made-china-ukraine",
+      "pubDate": "Thu, 31 Dec 2026 05:00:43 GMT"
     },
     {
       "title": "Dune: Part Three gets China release despite row over Dalai Lama remarks",
@@ -3475,11 +3489,6 @@
       "title": "China hopes boosting childcare will address looming demographic crisis",
       "link": "https://www.theguardian.com/world/2026/dec/26/china-targets-childcare-to-arrest-population-decline",
       "pubDate": "Sat, 26 Dec 2026 10:00:18 GMT"
-    },
-    {
-      "title": "Rare all-white panda in China makes ‘amazing’ survival into adulthood",
-      "link": "https://www.theguardian.com/world/2026/dec/25/rare-all-white-giant-panda-china-survival-adulthood",
-      "pubDate": "Fri, 25 Dec 2026 05:00:46 GMT"
     },
     {
       "title": "Ute driver charged with murder after alleged hit-and-run that killed motorcyclist in NSW",
@@ -3510,15 +3519,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-31T04:31:42.478246+00:00"
+      "updated": "2026-12-31T05:29:45.536432+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-31T04:31:43.237630+00:00"
+      "updated": "2026-12-31T05:29:46.066673+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-31T04:31:43.292388+00:00"
+      "updated": "2026-12-31T05:29:46.109088+00:00"
     }
   }
 }
