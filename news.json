@@ -2,56 +2,15 @@
   "police": {
     "messageThreads": [
       {
-        "id": "26sx2s",
-        "district": "Trøndelag Politidistrikt",
-        "districtId": 209,
-        "category": "Trafikk",
-        "municipality": "Trondheim",
-        "area": "Flakk",
-        "createdOn": "2026-12-31T06:19:10.5239194+00:00",
-        "updatedOn": "2026-12-31T07:41:30.9660821+00:00",
-        "lastMessageOn": "2026-12-31T07:41:30.9660821+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "26sx2s-0",
-            "text": "Meldt om trafikkuhell langs Grøsetbakkan, der en bil har havnet rundt på taket og ligger i veibanen. Fører har kommet seg ut, og hevder seg uskadd.\nNødetatene er på vei til stedet.",
-            "createdOn": "2026-12-31T06:19:10.523638+00:00",
-            "updatedOn": "2026-12-31T06:19:10.6222694+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26sx2s-1",
-            "text": "Bilen ligger på taket, bilberger er snart på stedet.\nFører blir tilsett av ambulansepersonell.\nSak opprettes.",
-            "createdOn": "2026-12-31T07:00:21.7219442+00:00",
-            "updatedOn": "2026-12-31T07:00:21.7219442+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26sx2s-2",
-            "text": "Fører mistenkes for ruskjøring, og det blir gjennomført bevissikring.",
-            "createdOn": "2026-12-31T07:41:30.9660821+00:00",
-            "updatedOn": "2026-12-31T07:41:30.9660821+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
         "id": "26v61l",
         "district": "Trøndelag Politidistrikt",
         "districtId": 209,
-        "category": "Andre hendelser",
+        "category": "Brann",
         "municipality": "Trondheim",
         "area": "",
         "createdOn": "2026-12-31T07:40:35.2752757+00:00",
-        "updatedOn": "2026-12-31T07:40:35.2752757+00:00",
-        "lastMessageOn": "2026-12-31T07:40:35.2750452+00:00",
+        "updatedOn": "2026-12-31T08:22:08.3864764+00:00",
+        "lastMessageOn": "2026-12-31T08:22:08.3864764+00:00",
         "isActive": true,
         "messages": [
           {
@@ -59,6 +18,24 @@
             "text": "Politi og brannvesenet er på vei til en adresse på Havstein, hvor beboer opplyser at det kommer røyk fra badet.",
             "createdOn": "2026-12-31T07:40:35.2750452+00:00",
             "updatedOn": "2026-12-31T07:40:35.3273322+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26v61l-2",
+            "text": "Vi er på stedet.  Brannvesenet bekrefter at det kommer en del røyk fra sokkelleilighet, og ser nå tydelige flammer.\nDet er ingen beboere inne på adressen.",
+            "createdOn": "2026-12-31T07:51:51.4252041+00:00",
+            "updatedOn": "2026-12-31T07:51:51.4252041+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26v61l-3",
+            "text": "Brannen er slukket.  \nDet er store skader i sokkelleiligheten.  Hovedetasjen er også sterkt berørt.",
+            "createdOn": "2026-12-31T08:22:08.3864764+00:00",
+            "updatedOn": "2026-12-31T08:22:08.3864764+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -144,6 +121,70 @@
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "266915",
+        "district": "Agder Politidistrikt",
+        "districtId": 205,
+        "category": "Tyveri",
+        "municipality": "Lindesnes",
+        "area": "Mandal",
+        "createdOn": "2026-12-31T07:51:56.3574265+00:00",
+        "updatedOn": "2026-12-31T07:52:14.2307558+00:00",
+        "lastMessageOn": "2026-12-31T07:51:56.3572134+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "266915-0",
+            "text": "Politiet har vært på stedet i Sommerkroveien etter melding om innbrudd i en fyrverkeribod. Innbruddet har skjedd i løpet av natta. Det er stjålet fyrverkeri for rundt 20.000kr. Politiet har gjennomført en åstedsundersøkelse og oppretter sak på forholdet. Eier av boden er varslet.",
+            "createdOn": "2026-12-31T07:51:56.3572134+00:00",
+            "updatedOn": "2026-12-31T07:51:56.410484+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26sx2s",
+        "district": "Trøndelag Politidistrikt",
+        "districtId": 209,
+        "category": "Trafikk",
+        "municipality": "Trondheim",
+        "area": "Flakk",
+        "createdOn": "2026-12-31T06:19:10.5239194+00:00",
+        "updatedOn": "2026-12-31T08:28:55.8037673+00:00",
+        "lastMessageOn": "2026-12-31T07:41:30.9660821+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "26sx2s-0",
+            "text": "Meldt om trafikkuhell langs Grøsetbakkan, der en bil har havnet rundt på taket og ligger i veibanen. Fører har kommet seg ut, og hevder seg uskadd.\nNødetatene er på vei til stedet.",
+            "createdOn": "2026-12-31T06:19:10.523638+00:00",
+            "updatedOn": "2026-12-31T06:19:10.6222694+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26sx2s-1",
+            "text": "Bilen ligger på taket, bilberger er snart på stedet.\nFører blir tilsett av ambulansepersonell.\nSak opprettes.",
+            "createdOn": "2026-12-31T07:00:21.7219442+00:00",
+            "updatedOn": "2026-12-31T07:00:21.7219442+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26sx2s-2",
+            "text": "Fører mistenkes for ruskjøring, og det blir gjennomført bevissikring.\nDet er tatt beslag i førerkortet.",
+            "createdOn": "2026-12-31T07:41:30.9660821+00:00",
+            "updatedOn": "2026-12-31T08:23:34.9725243+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Edited"
           }
         ]
       },
@@ -3258,52 +3299,21 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "26504d",
-        "district": "Oslo Politidistrikt",
-        "districtId": 201,
-        "category": "Brann",
-        "municipality": "Oslo",
-        "area": "Bjølsen",
-        "createdOn": "2026-12-30T04:54:10.5441787+00:00",
-        "updatedOn": "2026-12-30T05:18:30.9494557+00:00",
-        "lastMessageOn": "2026-12-30T05:15:28.263592+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26504d-0",
-            "text": "Nødetatene er på vei til Stavangergata etter melding om røykutviklingen i en leilighet. Det er trolig snakk om tørrkok.",
-            "createdOn": "2026-12-30T04:54:10.5436652+00:00",
-            "updatedOn": "2026-12-30T04:54:10.5908901+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26504d-2",
-            "text": "Brannvesenet har kontroll på stedet, det er snakk om tørrkok. En person har vært i leiligheten, han blir sjekket av ambulanse da han har fått i seg røyk.",
-            "createdOn": "2026-12-30T04:57:47.0568669+00:00",
-            "updatedOn": "2026-12-30T04:57:47.0568669+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26504d-3",
-            "text": "Nødetatene avslutter på stedet. Beboer hadde ikke behov for videre oppfølging fra helsevesenet. Sak opprettes.",
-            "createdOn": "2026-12-30T05:15:28.263592+00:00",
-            "updatedOn": "2026-12-30T05:15:28.263592+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
+    {
+      "title": "Vinmonopolet ligger an til å selge tre millioner liter mindre i år",
+      "link": "https://www.vg.no/nyheter/i/0v451o/vinmonopolet-svekket-kjoepekraft-kan-ha-truffet-salget?utm_medium=rss",
+      "pubDate": "Thu, 31 Dec 2026 08:17:14 GMT"
+    },
+    {
+      "title": "Lastebil kjørte ut: – Fryktelig glatt",
+      "link": "https://www.vg.no/nyheter/i/dJmyAJ/lastebil-kjoerte-ut-fryktelig-glatt?utm_medium=rss",
+      "pubDate": "Thu, 31 Dec 2026 07:48:27 GMT"
+    },
     {
       "title": "Over 20 døde i bussulykke i Tyrkia",
       "link": "https://www.vg.no/nyheter/i/bkzEPe/over-20-doede-i-bussulykke-i-tyrkia?utm_medium=rss",
@@ -3393,16 +3403,6 @@
       "title": "Straffesituasjon skaper reaksjoner i ny United-seier: – Teatralsk",
       "link": "https://www.vg.no/sport/i/R1ykG5/manchester-united-sunderland-2-0?utm_medium=rss",
       "pubDate": "Wed, 30 Dec 2026 21:22:23 GMT"
-    },
-    {
-      "title": "Russland sier at våpenhvilen er trådt i kraft",
-      "link": "https://www.vg.no/nyheter/i/z0raMw/russland-sier-at-vaapenhvilen-er-traadt-i-kraft?utm_medium=rss",
-      "pubDate": "Wed, 30 Dec 2026 21:11:04 GMT"
-    },
-    {
-      "title": "Dovrebanen: Feilen er rettet",
-      "link": "https://www.vg.no/nyheter/i/QrxGr8/dovrebanen-stengt?utm_medium=rss",
-      "pubDate": "Wed, 30 Dec 2026 20:51:57 GMT"
     }
   ],
   "guardian": [
@@ -3510,15 +3510,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2026-12-31T07:48:28.348158+00:00"
+      "updated": "2026-12-31T08:39:02.677829+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2026-12-31T07:48:29.049628+00:00"
+      "updated": "2026-12-31T08:39:03.446714+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2026-12-31T07:48:29.129822+00:00"
+      "updated": "2026-12-31T08:39:03.464217+00:00"
     }
   }
 }
