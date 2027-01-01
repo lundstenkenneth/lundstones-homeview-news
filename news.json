@@ -89,29 +89,6 @@
         ]
       },
       {
-        "id": "27mf08",
-        "district": "Vest Politidistrikt",
-        "districtId": 207,
-        "category": "Brann",
-        "municipality": "Bergen",
-        "area": "Nesttun",
-        "createdOn": "2027-01-01T06:01:11.3240935+00:00",
-        "updatedOn": "2027-01-01T06:01:11.3240935+00:00",
-        "lastMessageOn": "2027-01-01T06:01:11.323887+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "27mf08-0",
-            "text": "Meldt om brann i juledekorasjon inne i bolig. Nå slukket. Politi og brannvesen til stedet.",
-            "createdOn": "2027-01-01T06:01:11.323887+00:00",
-            "updatedOn": "2027-01-01T06:01:11.369037+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
         "id": "27x612",
         "district": "Øst Politidistrikt",
         "districtId": 202,
@@ -128,6 +105,88 @@
             "text": "FV115, Vålerveien. Ca klokken 05:07 fikk politiet melding om bil som hadde kjørt ut, samt tips om at involverte personer ble plukket opp av tredjepart. Patruljen fikk etterhvert kontroll på eier, som erkjente kjøring. Blåste til over lovlig verdi. Politiet oppretter sak.",
             "createdOn": "2027-01-01T05:27:59.9519707+00:00",
             "updatedOn": "2027-01-01T05:28:00.1065394+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "26fjpk",
+        "district": "Møre og Romsdal Politidistrikt",
+        "districtId": 208,
+        "category": "Ulykke",
+        "municipality": "Stranda",
+        "area": "",
+        "createdOn": "2026-12-30T13:30:37.4803005+00:00",
+        "updatedOn": "2027-01-01T09:09:32.4424694+00:00",
+        "lastMessageOn": "2026-12-31T09:31:19.3290061+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "26fjpk-0",
+            "text": "Politiet har rykket ut etter melding om skiulykke på Strandafjellet.",
+            "createdOn": "2026-12-30T13:30:37.4800744+00:00",
+            "updatedOn": "2026-12-30T13:30:37.5286787+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26fjpk-4",
+            "text": "En gutt i tenårene er erklært død etter ulykken.",
+            "createdOn": "2026-12-30T14:36:24.3788065+00:00",
+            "updatedOn": "2026-12-30T14:36:24.3788065+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26fjpk-6",
+            "text": "Den avdøde var i et følge på flere skikjørere. Disse ivaretas nå av kriseteam.",
+            "createdOn": "2026-12-30T14:39:51.3956467+00:00",
+            "updatedOn": "2026-12-30T14:39:51.3956467+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26fjpk-7",
+            "text": "Det blir opprettet en undersøkelsessak - patrulje på stedet etterforsker både teknisk og taktisk. Det er ingenting som tilsier at noe straffbart har skjedd.",
+            "createdOn": "2026-12-30T15:20:54.7327258+00:00",
+            "updatedOn": "2026-12-30T15:20:54.7327258+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "26fjpk-10",
+            "text": "Ulykken skal ha skjedd i forbindelse med skikjøring utenfor preparerte skiløyper.  Det var på Fursetssiden av skitrekket det skjedde.  \n\nPolitiet har foretatt avhør på stedet, og vil gjennomføre flere avhør for om mulig klargjøre årsaken til det som fremstår som en tragisk ulykke.",
+            "createdOn": "2026-12-31T09:31:19.3290061+00:00",
+            "updatedOn": "2026-12-31T09:31:19.3290061+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "27wczp",
+        "district": "Innlandet Politidistrikt",
+        "districtId": 203,
+        "category": "Trafikk",
+        "municipality": "Sør-Aurdal",
+        "area": "Hedalsvegen",
+        "createdOn": "2027-01-01T09:14:12.3287863+00:00",
+        "updatedOn": "2027-01-01T09:21:23.5228312+00:00",
+        "lastMessageOn": "2027-01-01T09:14:12.3285609+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "27wczp-0",
+            "text": "Kl. 08:59; trafikkuhell langs Hedalsvegen. En personbil i grøfta, noe materielle skader, og fører fremstår lettere skadd. Han er nå sikta for ruspåvirket kjøring, mister midlertidig førerkortet og anmeldes.",
+            "createdOn": "2027-01-01T09:14:12.3285609+00:00",
+            "updatedOn": "2027-01-01T09:14:12.4217136+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -357,6 +416,29 @@
             "text": "KL 0653 melder brann at brannen er slukket. 3 høyballer har brent. En hypotese er at fyrverkeri kan ha forårsaket det.",
             "createdOn": "2027-01-01T06:01:19.2847998+00:00",
             "updatedOn": "2027-01-01T06:01:19.2847998+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "27mf08",
+        "district": "Vest Politidistrikt",
+        "districtId": 207,
+        "category": "Brann",
+        "municipality": "Bergen",
+        "area": "Nesttun",
+        "createdOn": "2027-01-01T06:01:11.3240935+00:00",
+        "updatedOn": "2027-01-01T09:40:49.6328189+00:00",
+        "lastMessageOn": "2027-01-01T06:01:11.323887+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "27mf08-0",
+            "text": "Meldt om brann i juledekorasjon inne i bolig. Nå slukket. Politi og brannvesen til stedet.",
+            "createdOn": "2027-01-01T06:01:11.323887+00:00",
+            "updatedOn": "2027-01-01T06:01:11.369037+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -2749,57 +2831,16 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "270pv7",
-        "district": "Nordland Politidistrikt",
-        "districtId": 210,
-        "category": "Ro og orden",
-        "municipality": "Bodø",
-        "area": "Sentrum",
-        "createdOn": "2027-01-01T00:10:36.7549018+00:00",
-        "updatedOn": "2027-01-01T00:10:41.7799108+00:00",
-        "lastMessageOn": "2027-01-01T00:10:36.7541091+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "270pv7-0",
-            "text": "Vi har vært på Comfort Hotell hvor en person har vært truende ovenfor personalet. Han var heller ikke samarbeidsvillig når politiet kom til stedet. Vedkommende innbringes i arrest hvor han får sove ut rusen.",
-            "createdOn": "2027-01-01T00:10:36.7541091+00:00",
-            "updatedOn": "2027-01-01T00:10:36.7986656+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "27nlvn",
-        "district": "Sør-Øst Politidistrikt",
-        "districtId": 204,
-        "category": "Trafikk",
-        "municipality": "Bamble",
-        "area": "Falkåsveien",
-        "createdOn": "2027-01-01T00:10:15.6808518+00:00",
-        "updatedOn": "2027-01-01T00:38:37.8468654+00:00",
-        "lastMessageOn": "2027-01-01T00:10:15.6806409+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "27nlvn-0",
-            "text": "23:58 Melding om mulig promillekjører. Kl 03:30 meldte patruljen at de hadde kontroll på aktuell bil og fører, en mann i 20-åra. Han blåste til godt over lovlig verdi i alkometer. Fremstilles for videre bevisopptak og sak opprettes. Førerkortbeslag.",
-            "createdOn": "2027-01-01T00:10:15.6806409+00:00",
-            "updatedOn": "2027-01-01T00:10:15.8149315+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
+    {
+      "title": "Ole Kvalsvik Settemsdal (16) omkom i skiulykken på Strandafjellet",
+      "link": "https://www.vg.no/nyheter/i/WmqQaQ/ole-kvalsvik-settemsdal-16-omkom-i-skiulykken-paa-strandafjellet?utm_medium=rss",
+      "pubDate": "Fri, 01 Jan 2027 09:30:57 GMT"
+    },
     {
       "title": "Ukraina: Seks drept under nyttårsvåpenhvilen",
       "link": "https://www.vg.no/nyheter/i/oM6jwW/ukraina-seks-drept-under-nyttaarsvaapenhvilen?utm_medium=rss",
@@ -2894,11 +2935,6 @@
       "title": "Kjendisene tar farvel med 2026: Isabelle Eriksen håper på en bedre start enn slutt på året",
       "link": "https://www.vg.no/rampelys/i/M51zmr/kjendisene-tar-farvel-med-2026-isabelle-eriksen-haaper-paa-en-bedre-start-enn-slutt-paa-aaret?utm_medium=rss",
       "pubDate": "Thu, 31 Dec 2026 20:16:47 GMT"
-    },
-    {
-      "title": "Slik unngår du å starte 2027 med bakrussmell",
-      "link": "https://www.vg.no/forbruker/i/KLpd74/slik-kan-du-faa-en-mildere-nyttaarsdag?utm_medium=rss",
-      "pubDate": "Thu, 31 Dec 2026 20:04:53 GMT"
     }
   ],
   "guardian": [
@@ -3006,15 +3042,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2027-01-01T08:52:42.370376+00:00"
+      "updated": "2027-01-01T09:50:50.862300+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2027-01-01T08:52:43.116784+00:00"
+      "updated": "2027-01-01T09:50:51.750789+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2027-01-01T08:52:43.231155+00:00"
+      "updated": "2027-01-01T09:50:51.857150+00:00"
     }
   }
 }
