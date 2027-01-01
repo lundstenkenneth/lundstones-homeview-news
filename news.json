@@ -2,22 +2,22 @@
   "police": {
     "messageThreads": [
       {
-        "id": "27n93p",
-        "district": "Møre og Romsdal Politidistrikt",
-        "districtId": 208,
-        "category": "Skadeverk",
-        "municipality": "Ulstein",
-        "area": "Kyrkjegata",
-        "createdOn": "2027-01-01T04:40:11.0432662+00:00",
-        "updatedOn": "2027-01-01T04:40:11.0432662+00:00",
-        "lastMessageOn": "2027-01-01T04:40:11.0430467+00:00",
+        "id": "277b0p",
+        "district": "Agder Politidistrikt",
+        "districtId": 205,
+        "category": "Brann",
+        "municipality": "Kristiansand",
+        "area": "Søgne",
+        "createdOn": "2027-01-01T05:37:43.4773829+00:00",
+        "updatedOn": "2027-01-01T05:37:43.4773829+00:00",
+        "lastMessageOn": "2027-01-01T05:37:43.4771558+00:00",
         "isActive": true,
         "messages": [
           {
-            "id": "27n93p-0",
-            "text": "Det har blitt utført skadeverk på ett kjøretøy som stod parkert. Politipatrulje var i kontakt med bileier. Gjerningspersonen hadde stukket fra stedet.",
-            "createdOn": "2027-01-01T04:40:11.0430467+00:00",
-            "updatedOn": "2027-01-01T04:40:11.0931747+00:00",
+            "id": "277b0p-0",
+            "text": "Melding om brann i flere høyballer ved Austrus. Brannvesenet er på stedet og starter slukking. Det er ikke fare for spredning.",
+            "createdOn": "2027-01-01T05:37:43.4771558+00:00",
+            "updatedOn": "2027-01-01T05:37:43.5793041+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -25,31 +25,86 @@
         ]
       },
       {
-        "id": "276x58",
-        "district": "Troms Politidistrikt",
-        "districtId": 211,
-        "category": "Ro og orden",
-        "municipality": "Tromsø",
-        "area": "Sentrum",
-        "createdOn": "2027-01-01T04:07:32.9917709+00:00",
-        "updatedOn": "2027-01-01T04:25:33.7030309+00:00",
-        "lastMessageOn": "2027-01-01T04:25:33.7030309+00:00",
+        "id": "27x612",
+        "district": "Øst Politidistrikt",
+        "districtId": 202,
+        "category": "Trafikk",
+        "municipality": "Moss",
+        "area": "Teksnes",
+        "createdOn": "2027-01-01T05:27:59.9521736+00:00",
+        "updatedOn": "2027-01-01T05:27:59.9521736+00:00",
+        "lastMessageOn": "2027-01-01T05:27:59.9519707+00:00",
         "isActive": true,
         "messages": [
           {
-            "id": "276x58-0",
-            "text": "Slagsmål mellom to gutter i Tromsø sentrum. Politiet er på stedet.",
-            "createdOn": "2027-01-01T04:07:32.9915179+00:00",
-            "updatedOn": "2027-01-01T04:07:33.0406476+00:00",
+            "id": "27x612-0",
+            "text": "FV115, Vålerveien. Ca klokken 05:07 fikk politiet melding om bil som hadde kjørt ut, samt tips om at involverte personer ble plukket opp av tredjepart. Patruljen fikk etterhvert kontroll på eier, som erkjente kjøring. Blåste til over lovlig verdi. Politiet oppretter sak.",
+            "createdOn": "2027-01-01T05:27:59.9519707+00:00",
+            "updatedOn": "2027-01-01T05:28:00.1065394+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "27501w",
+        "district": "Sør-Øst Politidistrikt",
+        "districtId": 204,
+        "category": "Trafikk",
+        "municipality": "Drammen",
+        "area": "Rosenkrantzgata",
+        "createdOn": "2027-01-01T05:17:18.6447987+00:00",
+        "updatedOn": "2027-01-01T05:26:16.7155908+00:00",
+        "lastMessageOn": "2027-01-01T05:26:16.7155908+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "27501w-0",
+            "text": "06:11 Nødetatene er på vei etter melding om en hjullaster som har kjørt av veien og truffet et tre. Sjåføren blør fra et kutt i hodet, uavklart skadegrad.",
+            "createdOn": "2027-01-01T05:17:18.6446063+00:00",
+            "updatedOn": "2027-01-01T05:17:18.6960611+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
           },
           {
-            "id": "276x58-1",
-            "text": "Politiet er i kontakt med to unge gutter under 18 år.",
-            "createdOn": "2027-01-01T04:25:33.7030309+00:00",
-            "updatedOn": "2027-01-01T04:25:33.7030309+00:00",
+            "id": "27501w-1",
+            "text": "Nødetatene er framme. Sjåføren blir tilsett av ambulansepersonell og politiet undersøker hendelsesforløpet.",
+            "createdOn": "2027-01-01T05:26:16.7155908+00:00",
+            "updatedOn": "2027-01-01T05:26:16.7155908+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "27jk9g",
+        "district": "Sør-Vest Politidistrikt",
+        "districtId": 206,
+        "category": "Savnet",
+        "municipality": "Sauda",
+        "area": "",
+        "createdOn": "2027-01-01T02:51:19.0598075+00:00",
+        "updatedOn": "2027-01-01T05:06:41.0657801+00:00",
+        "lastMessageOn": "2027-01-01T05:06:41.0657801+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "27jk9g-0",
+            "text": "Politiet har i samråd med HRS, iverksatt en leteaksjon etter en mann i 30-årene som sist ble sett på sin bopel nær Sauda sentrum i 1730-tiden på nyttårsaften. \nInnsatsleder, patruljer og hundepatrulje deltar fra politiet. Frivillige organisasjoner er kalt ut for å delta i søket. Redningshelikopteret er på vei for å bistå fra luften. \n\nBeskrivelse av savnede: Mann i 30 årene, ca. 190 cm høg, ukjent klesdrakt, normal bygning, brunt kort hår.",
+            "createdOn": "2027-01-01T02:51:19.05914+00:00",
+            "updatedOn": "2027-01-01T02:51:19.1071614+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "27jk9g-1",
+            "text": "Det er foreløpig ikke gjort funn av savnede. Søket fortsetter for fullt utover morgenen/dagen. Det søkes både bynært, langs stier og terreng.\nVi henstiller Saudabuen til å sjekke egen eiendom, garasjer og naust.\n\nVed tips/observasjoner, ring 02800. Ved direkte-observasjon av savnede kan nødnummeret 112 benyttes.",
+            "createdOn": "2027-01-01T05:06:41.0657801+00:00",
+            "updatedOn": "2027-01-01T05:06:41.0657801+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -73,167 +128,6 @@
             "text": "Politiet er på Hamang, hvor en bil har krasjet i en rundkjøring. Vi er i kontakt med fører som klager på noe smerter, men fremstår ikke alvorlig. Det er mistanke om kjøring i beruset tilstand.",
             "createdOn": "2027-01-01T04:10:33.2962527+00:00",
             "updatedOn": "2027-01-01T04:10:33.412763+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "27l4ww",
-        "district": "Møre og Romsdal Politidistrikt",
-        "districtId": 208,
-        "category": "Voldshendelse",
-        "municipality": "Ålesund",
-        "area": "Sentrum",
-        "createdOn": "2027-01-01T04:08:41.6422568+00:00",
-        "updatedOn": "2027-01-01T04:08:41.6422568+00:00",
-        "lastMessageOn": "2027-01-01T04:08:41.6420511+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "27l4ww-0",
-            "text": "Tre personer skal ha slått til en annen. Fornærmede fikk ett kutt i ene øret. De mistenkte anmeldes av politiet.",
-            "createdOn": "2027-01-01T04:08:41.6420511+00:00",
-            "updatedOn": "2027-01-01T04:08:41.6871816+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "27hp52",
-        "district": "Møre og Romsdal Politidistrikt",
-        "districtId": 208,
-        "category": "Skadeverk",
-        "municipality": "Ulstein",
-        "area": "Blåhuset",
-        "createdOn": "2027-01-01T03:58:59.8050378+00:00",
-        "updatedOn": "2027-01-01T03:58:59.8050378+00:00",
-        "lastMessageOn": "2027-01-01T03:58:59.8047559+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "27hp52-0",
-            "text": "Politiet fikk melding om ruteknusing ved Blåhuset i Ulsteinvik. Vitner skal ha observert personer som kranglet og løpte fra stedet. Mistenkte ble etter hvert identifisert av politiet. Han erkjente forholdet og ønsker å ordne opp med eieren av bygget.",
-            "createdOn": "2027-01-01T03:58:59.8047559+00:00",
-            "updatedOn": "2027-01-01T03:58:59.8500027+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "274l5g",
-        "district": "Møre og Romsdal Politidistrikt",
-        "districtId": 208,
-        "category": "Voldshendelse",
-        "municipality": "Molde",
-        "area": "",
-        "createdOn": "2027-01-01T03:36:49.2174102+00:00",
-        "updatedOn": "2027-01-01T03:36:49.2174102+00:00",
-        "lastMessageOn": "2027-01-01T03:36:49.2171915+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "274l5g-0",
-            "text": "Patrulje ble sendt til en privat adr. grunnet en voldshendelse. Saken etterforskes videre av politiet.",
-            "createdOn": "2027-01-01T03:36:49.2171915+00:00",
-            "updatedOn": "2027-01-01T03:36:49.261634+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "27dc68",
-        "district": "Møre og Romsdal Politidistrikt",
-        "districtId": 208,
-        "category": "Andre hendelser",
-        "municipality": "Molde",
-        "area": "",
-        "createdOn": "2027-01-01T03:24:21.4307241+00:00",
-        "updatedOn": "2027-01-01T03:24:21.4307241+00:00",
-        "lastMessageOn": "2027-01-01T03:24:21.430529+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "27dc68-0",
-            "text": "Publikum varslet en politipatrulje om en mann som angivelig hadde falt. Patruljen oppsøkte mannen, som riktignok var beruset, men ellers i fin form. Det ble raskt avklart at mannen ikke hadde falt, men frivillig inntatt horisontal stilling for å produsere snøengler i grusen mens han ventet på taxi.",
-            "createdOn": "2027-01-01T03:24:21.430529+00:00",
-            "updatedOn": "2027-01-01T03:25:15.8447818+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Edited"
-          }
-        ]
-      },
-      {
-        "id": "27b17g",
-        "district": "Møre og Romsdal Politidistrikt",
-        "districtId": 208,
-        "category": "Ro og orden",
-        "municipality": "Ørsta",
-        "area": "",
-        "createdOn": "2027-01-01T03:04:00.6210427+00:00",
-        "updatedOn": "2027-01-01T03:04:00.6210427+00:00",
-        "lastMessageOn": "2027-01-01T03:04:00.6208322+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "27b17g-0",
-            "text": "Politiet stanset en fører, som til slutt ble bortvist fra sentrum etter flere advarsler for musikkstøy.",
-            "createdOn": "2027-01-01T03:04:00.6208322+00:00",
-            "updatedOn": "2027-01-01T03:04:00.7468273+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "27mw88",
-        "district": "Møre og Romsdal Politidistrikt",
-        "districtId": 208,
-        "category": "Ro og orden",
-        "municipality": "Ulstein",
-        "area": "",
-        "createdOn": "2027-01-01T02:58:08.7184228+00:00",
-        "updatedOn": "2027-01-01T02:58:08.7184228+00:00",
-        "lastMessageOn": "2027-01-01T02:58:08.7182207+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "27mw88-0",
-            "text": "Politiet ble sendt til stedet etter melding om ett par som kranglet høylytt på åpen gate. Bakgrunnen for krangelen var at hun ikke ønsket å gå hjem, og ba om gratis skyss av politiet. Dette fikk hun avslag på. Paret tok beina fatt og trasket hjem til egen bolig, som bare lå ett steinkast unna.",
-            "createdOn": "2027-01-01T02:58:08.7182207+00:00",
-            "updatedOn": "2027-01-01T02:58:08.8779886+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "27jk9g",
-        "district": "Sør-Vest Politidistrikt",
-        "districtId": 206,
-        "category": "Savnet",
-        "municipality": "Sauda",
-        "area": "",
-        "createdOn": "2027-01-01T02:51:19.0598075+00:00",
-        "updatedOn": "2027-01-01T02:51:19.0598075+00:00",
-        "lastMessageOn": "2027-01-01T02:51:19.05914+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "27jk9g-0",
-            "text": "Politiet har i samråd med HRS, iverksatt en leteaksjon etter en mann i 30-årene som sist ble sett på sin bopel nær Sauda sentrum i 1730-tiden på nyttårsaften. \nInnsatsleder, patruljer og hundepatrulje deltar fra politiet. Frivillige organisasjoner er kalt ut for å delta i søket. Redningshelikopteret er på vei for å bistå fra luften. \n\nBeskrivelse av savnede: Mann i 30 årene, ca. 190 cm høg, ukjent klesdrakt, normal bygning, brunt kort hår.",
-            "createdOn": "2027-01-01T02:51:19.05914+00:00",
-            "updatedOn": "2027-01-01T02:51:19.1071614+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -792,6 +686,212 @@
         ]
       },
       {
+        "id": "27gt2p",
+        "district": "Agder Politidistrikt",
+        "districtId": 205,
+        "category": "Brann",
+        "municipality": "Lindesnes",
+        "area": "Vigeland",
+        "createdOn": "2027-01-01T05:12:33.4005948+00:00",
+        "updatedOn": "2027-01-01T05:35:41.4140267+00:00",
+        "lastMessageOn": "2027-01-01T05:35:22.9390243+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "27gt2p-0",
+            "text": "Melding om brann i container ved næringsbygg på Hestehaven. Politi og brann er på vei til stedet.",
+            "createdOn": "2027-01-01T05:12:33.400392+00:00",
+            "updatedOn": "2027-01-01T05:12:33.4504468+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "27gt2p-1",
+            "text": "Det skal ikke være fare for spredning til nærliggende bygg.",
+            "createdOn": "2027-01-01T05:13:18.0974394+00:00",
+            "updatedOn": "2027-01-01T05:13:18.0974394+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "27gt2p-2",
+            "text": "Brannvesenet er på stedet og brannen er slukket. Det har brent i en container med papir.",
+            "createdOn": "2027-01-01T05:15:32.0810335+00:00",
+            "updatedOn": "2027-01-01T05:15:32.0810335+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "27gt2p-3",
+            "text": "Nødetatene avslutter på stedet. Politiet oppretter sak på forholdet.",
+            "createdOn": "2027-01-01T05:35:22.9390243+00:00",
+            "updatedOn": "2027-01-01T05:35:22.9390243+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "27j31h",
+        "district": "Vest Politidistrikt",
+        "districtId": 207,
+        "category": "Voldshendelse",
+        "municipality": "Bergen",
+        "area": "Olav Kyrres Gate",
+        "createdOn": "2027-01-01T05:18:32.4688466+00:00",
+        "updatedOn": "2027-01-01T05:35:10.1091002+00:00",
+        "lastMessageOn": "2027-01-01T05:18:32.468638+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "27j31h-0",
+            "text": "Patrulje kommet over kvinne i 30-årene. Kutt i hodet. Mulig utsatt for ran. Avhørt og kjørt legevakt for behandling. Vi oppretter sak. Ingen mistenkte pr nå.",
+            "createdOn": "2027-01-01T05:18:32.468638+00:00",
+            "updatedOn": "2027-01-01T05:18:32.5654283+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "276x58",
+        "district": "Troms Politidistrikt",
+        "districtId": 211,
+        "category": "Ro og orden",
+        "municipality": "Tromsø",
+        "area": "Sentrum",
+        "createdOn": "2027-01-01T04:07:32.9917709+00:00",
+        "updatedOn": "2027-01-01T05:05:31.9974832+00:00",
+        "lastMessageOn": "2027-01-01T05:05:29.900992+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "276x58-0",
+            "text": "Slagsmål mellom to gutter i Tromsø sentrum. Politiet er på stedet.",
+            "createdOn": "2027-01-01T04:07:32.9915179+00:00",
+            "updatedOn": "2027-01-01T04:07:33.0406476+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "276x58-1",
+            "text": "Politiet er i kontakt med to unge gutter under 18 år.",
+            "createdOn": "2027-01-01T04:25:33.7030309+00:00",
+            "updatedOn": "2027-01-01T04:25:33.7030309+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "276x58-2",
+            "text": "Politiet er i kontakt med verge. En av personene blir anmeldt for å ikke å ha oppgitt personalia til politiet.",
+            "createdOn": "2027-01-01T05:05:29.900992+00:00",
+            "updatedOn": "2027-01-01T05:05:29.900992+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "272q22",
+        "district": "Sør-Øst Politidistrikt",
+        "districtId": 204,
+        "category": "Ro og orden",
+        "municipality": "Drammen",
+        "area": "Bragernes Torg",
+        "createdOn": "2027-01-01T04:58:31.4591339+00:00",
+        "updatedOn": "2027-01-01T05:17:27.4142524+00:00",
+        "lastMessageOn": "2027-01-01T04:58:31.4589213+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "272q22-0",
+            "text": "05:20 Politiet er på stedet etter melding om slagsmål ble flere involvert. Det er kontroll på situasjonen og politiet tar i mot vitneforklaringer. En mann i 30-åra satte seg kraftig til motverge da patruljen tok kontakt, og blir innsatt arrest. En mann i 20-åra har fått status som fornærmet i saken, mistanke om ribbeinsbrudd. En tredje mann i 20-åra har fått status som mistenkt, kjøres legevakt for sjekk. Det jobbes med å avklare foranledning og hendelsesforløp. Sak opprettes.",
+            "createdOn": "2027-01-01T04:58:31.4589213+00:00",
+            "updatedOn": "2027-01-01T04:58:31.5101262+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "27rm2g",
+        "district": "Sør-Vest Politidistrikt",
+        "districtId": 206,
+        "category": "Brann",
+        "municipality": "Klepp",
+        "area": "Smievegen",
+        "createdOn": "2027-01-01T04:58:24.567105+00:00",
+        "updatedOn": "2027-01-01T05:06:58.5575574+00:00",
+        "lastMessageOn": "2027-01-01T04:58:24.5669001+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "27rm2g-0",
+            "text": "Politi og brann er i Smievegen ifm. en bilbrann. Bilen er utbrent og brannårsaken er ukjent per nå. Politiet gjennomfører avhør av bileier nå, samt sikrer ev. spor og vitneforklaringer.",
+            "createdOn": "2027-01-01T04:58:24.5669001+00:00",
+            "updatedOn": "2027-01-01T04:58:24.6208634+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "27ch3w",
+        "district": "Sør-Vest Politidistrikt",
+        "districtId": 206,
+        "category": "Andre hendelser",
+        "municipality": "Sør-Vest politidistrikt",
+        "area": "",
+        "createdOn": "2027-01-01T04:47:23.6407743+00:00",
+        "updatedOn": "2027-01-01T05:07:15.8301209+00:00",
+        "lastMessageOn": "2027-01-01T04:47:23.6405505+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "27ch3w-0",
+            "text": "Det har vært en svært travel nyttårsnatt, og det er registrert 134 oppdrag/hendelser gjennom natten. Likevel har oppdragene ikke resultert i alvorlige personskader. Flere personer er anmeldt for ordensforstyrrelser, for å ha unnlatt å følge politiets pålegg, samt farlig bruk av fyrverkeri i forbudssoner, og/eller oppskyting i folkemengder. \nPolitiet var også til stede på flere av de kommunale fellesfyrverkeriene. Fra disse ble det ikke meldt om uønskede hendelser.",
+            "createdOn": "2027-01-01T04:47:23.6405505+00:00",
+            "updatedOn": "2027-01-01T04:47:23.6888729+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "27n93p",
+        "district": "Møre og Romsdal Politidistrikt",
+        "districtId": 208,
+        "category": "Skadeverk",
+        "municipality": "Ulstein",
+        "area": "Kyrkjegata",
+        "createdOn": "2027-01-01T04:40:11.0432662+00:00",
+        "updatedOn": "2027-01-01T05:14:12.1890713+00:00",
+        "lastMessageOn": "2027-01-01T04:40:11.0430467+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "27n93p-0",
+            "text": "Det har blitt utført skadeverk på ett kjøretøy som stod parkert. Politipatrulje var i kontakt med bileier. Gjerningspersonen hadde stukket fra stedet.",
+            "createdOn": "2027-01-01T04:40:11.0430467+00:00",
+            "updatedOn": "2027-01-01T04:40:11.0931747+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "279642",
         "district": "Øst Politidistrikt",
         "districtId": 202,
@@ -815,6 +915,29 @@
         ]
       },
       {
+        "id": "27l4ww",
+        "district": "Møre og Romsdal Politidistrikt",
+        "districtId": 208,
+        "category": "Voldshendelse",
+        "municipality": "Ålesund",
+        "area": "Sentrum",
+        "createdOn": "2027-01-01T04:08:41.6422568+00:00",
+        "updatedOn": "2027-01-01T05:14:10.0457765+00:00",
+        "lastMessageOn": "2027-01-01T04:08:41.6420511+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "27l4ww-0",
+            "text": "Tre personer skal ha slått til en annen. Fornærmede fikk ett kutt i ene øret. De mistenkte anmeldes av politiet.",
+            "createdOn": "2027-01-01T04:08:41.6420511+00:00",
+            "updatedOn": "2027-01-01T04:08:41.6871816+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "27ws5p",
         "district": "Sør-Øst Politidistrikt",
         "districtId": 204,
@@ -831,6 +954,29 @@
             "text": "04:25 Vekter meldte om en voldsepisode utenfor et serveringssted. Politiet på stedet undersøkte omstendighetene. To menn i 20-åra har blitt slått av samme mann. En av de fornærmede ble hentet av ambulanse og må trolig sy flere sting. Det er foreløpig ikke kontroll på gjerningspersonen, men det jobbes med å indentifisere vedkommende. Sak opprettes for videre etterforskning.",
             "createdOn": "2027-01-01T04:00:37.8635647+00:00",
             "updatedOn": "2027-01-01T04:00:37.9097409+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "27hp52",
+        "district": "Møre og Romsdal Politidistrikt",
+        "districtId": 208,
+        "category": "Skadeverk",
+        "municipality": "Ulstein",
+        "area": "Blåhuset",
+        "createdOn": "2027-01-01T03:58:59.8050378+00:00",
+        "updatedOn": "2027-01-01T05:14:07.6119941+00:00",
+        "lastMessageOn": "2027-01-01T03:58:59.8047559+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "27hp52-0",
+            "text": "Politiet fikk melding om ruteknusing ved Blåhuset i Ulsteinvik. Vitner skal ha observert personer som kranglet og løpte fra stedet. Mistenkte ble etter hvert identifisert av politiet. Han erkjente forholdet og ønsker å ordne opp med eieren av bygget.",
+            "createdOn": "2027-01-01T03:58:59.8047559+00:00",
+            "updatedOn": "2027-01-01T03:58:59.8500027+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -929,6 +1075,29 @@
         ]
       },
       {
+        "id": "274l5g",
+        "district": "Møre og Romsdal Politidistrikt",
+        "districtId": 208,
+        "category": "Voldshendelse",
+        "municipality": "Molde",
+        "area": "",
+        "createdOn": "2027-01-01T03:36:49.2174102+00:00",
+        "updatedOn": "2027-01-01T05:14:05.122429+00:00",
+        "lastMessageOn": "2027-01-01T03:36:49.2171915+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "274l5g-0",
+            "text": "Patrulje ble sendt til en privat adr. grunnet en voldshendelse. Saken etterforskes videre av politiet.",
+            "createdOn": "2027-01-01T03:36:49.2171915+00:00",
+            "updatedOn": "2027-01-01T03:36:49.261634+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "27sh6w",
         "district": "Troms Politidistrikt",
         "districtId": 211,
@@ -948,6 +1117,29 @@
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "27dc68",
+        "district": "Møre og Romsdal Politidistrikt",
+        "districtId": 208,
+        "category": "Andre hendelser",
+        "municipality": "Molde",
+        "area": "",
+        "createdOn": "2027-01-01T03:24:21.4307241+00:00",
+        "updatedOn": "2027-01-01T05:14:02.6522428+00:00",
+        "lastMessageOn": "2027-01-01T03:24:21.430529+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "27dc68-0",
+            "text": "Publikum varslet en politipatrulje om en mann som angivelig hadde falt. Patruljen oppsøkte mannen, som riktignok var beruset, men ellers i fin form. Det ble raskt avklart at mannen ikke hadde falt, men frivillig inntatt horisontal stilling for å produsere snøengler i grusen mens han ventet på taxi.",
+            "createdOn": "2027-01-01T03:24:21.430529+00:00",
+            "updatedOn": "2027-01-01T03:25:15.8447818+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Edited"
           }
         ]
       },
@@ -1071,6 +1263,29 @@
         ]
       },
       {
+        "id": "27b17g",
+        "district": "Møre og Romsdal Politidistrikt",
+        "districtId": 208,
+        "category": "Ro og orden",
+        "municipality": "Ørsta",
+        "area": "",
+        "createdOn": "2027-01-01T03:04:00.6210427+00:00",
+        "updatedOn": "2027-01-01T05:13:56.9120288+00:00",
+        "lastMessageOn": "2027-01-01T03:04:00.6208322+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "27b17g-0",
+            "text": "Politiet stanset en fører, som til slutt ble bortvist fra sentrum etter flere advarsler for musikkstøy.",
+            "createdOn": "2027-01-01T03:04:00.6208322+00:00",
+            "updatedOn": "2027-01-01T03:04:00.7468273+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "277ws9",
         "district": "Oslo Politidistrikt",
         "districtId": 201,
@@ -1087,6 +1302,29 @@
             "text": "Politiet er på Østre Aker vei, hvor en bil har snurret og kjørt inn i midtdeler. Ingen personskade, men trenger bilberging.",
             "createdOn": "2027-01-01T03:01:52.3469221+00:00",
             "updatedOn": "2027-01-01T03:01:52.3951208+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "27mw88",
+        "district": "Møre og Romsdal Politidistrikt",
+        "districtId": 208,
+        "category": "Ro og orden",
+        "municipality": "Ulstein",
+        "area": "",
+        "createdOn": "2027-01-01T02:58:08.7184228+00:00",
+        "updatedOn": "2027-01-01T05:13:53.6337363+00:00",
+        "lastMessageOn": "2027-01-01T02:58:08.7182207+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "27mw88-0",
+            "text": "Politiet ble sendt til stedet etter melding om ett par som kranglet høylytt på åpen gate. Bakgrunnen for krangelen var at hun ikke ønsket å gå hjem, og ba om gratis skyss av politiet. Dette fikk hun avslag på. Paret tok beina fatt og trasket hjem til egen bolig, som bare lå ett steinkast unna.",
+            "createdOn": "2027-01-01T02:58:08.7182207+00:00",
+            "updatedOn": "2027-01-01T02:58:08.8779886+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -2539,226 +2777,6 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "27nlvn",
-        "district": "Sør-Øst Politidistrikt",
-        "districtId": 204,
-        "category": "Trafikk",
-        "municipality": "Bamble",
-        "area": "Falkåsveien",
-        "createdOn": "2027-01-01T00:10:15.6808518+00:00",
-        "updatedOn": "2027-01-01T00:38:37.8468654+00:00",
-        "lastMessageOn": "2027-01-01T00:10:15.6806409+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "27nlvn-0",
-            "text": "23:58 Melding om mulig promillekjører. Kl 03:30 meldte patruljen at de hadde kontroll på aktuell bil og fører, en mann i 20-åra. Han blåste til godt over lovlig verdi i alkometer. Fremstilles for videre bevisopptak og sak opprettes. Førerkortbeslag.",
-            "createdOn": "2027-01-01T00:10:15.6806409+00:00",
-            "updatedOn": "2027-01-01T00:10:15.8149315+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "278hv1",
-        "district": "Sør-Øst Politidistrikt",
-        "districtId": 204,
-        "category": "Voldshendelse",
-        "municipality": "Porsgrunn",
-        "area": "Stasjonsvegen",
-        "createdOn": "2027-01-01T00:05:20.4429499+00:00",
-        "updatedOn": "2027-01-01T00:07:30.1892118+00:00",
-        "lastMessageOn": "2027-01-01T00:05:20.442731+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "278hv1-0",
-            "text": "23:47 Melding om en svært beruset mann som banket på innringers dør. Mannen var svært sinna og slo innringer i ansiktet. Fornærmede ble ikke alvorlig skadet, kjørt legevakt. Det er ingen kjent relasjon mellom partene. Gjerningspersonen er innbragt til arresten og anmeldes for kroppskrenkelse.",
-            "createdOn": "2027-01-01T00:05:20.442731+00:00",
-            "updatedOn": "2027-01-01T00:05:20.4885072+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "27zcwf",
-        "district": "Troms Politidistrikt",
-        "districtId": 211,
-        "category": "Ro og orden",
-        "municipality": "Tromsø",
-        "area": "Sentrum",
-        "createdOn": "2027-01-01T00:04:53.044747+00:00",
-        "updatedOn": "2027-01-01T00:05:12.1055418+00:00",
-        "lastMessageOn": "2027-01-01T00:04:53.044081+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "27zcwf-0",
-            "text": "Gutt under 18 år forsøkte å komme inn på et utested med en annens ID. Politiet har vær ti kontakt med verge. Gutten ble bortvist fra Tromsø sentrum resten av natten.",
-            "createdOn": "2027-01-01T00:04:53.044081+00:00",
-            "updatedOn": "2027-01-01T00:04:53.1128633+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "27hx1f",
-        "district": "Sør-Øst Politidistrikt",
-        "districtId": 204,
-        "category": "Ro og orden",
-        "municipality": "Drammen",
-        "area": "Bragernes",
-        "createdOn": "2027-01-01T00:01:41.0323799+00:00",
-        "updatedOn": "2027-01-01T00:07:33.875262+00:00",
-        "lastMessageOn": "2027-01-01T00:01:41.0321723+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "27hx1f-0",
-            "text": "00:05 Melding om en utagerende person utenfor et serveringssted. Dyttet på vektere og andre gjester. Patrulje på stedet fikk kontroll på vedkommende, en mann i 30-åra. Innbragt til arresten og anmeldes for ordensforstyrrelse.",
-            "createdOn": "2027-01-01T00:01:41.0321723+00:00",
-            "updatedOn": "2027-01-01T00:01:41.0923167+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26nf9m",
-        "district": "Troms Politidistrikt",
-        "districtId": 211,
-        "category": "Trafikk",
-        "municipality": "Bardu",
-        "area": "Salangsdalen",
-        "createdOn": "2026-12-31T22:40:02.4064749+00:00",
-        "updatedOn": "2027-01-01T00:01:30.8664212+00:00",
-        "lastMessageOn": "2027-01-01T00:01:28.2218102+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26nf9m-0",
-            "text": "En bil har kjørt av veien på E-6 nord for Brandvollkrysset. Nødetatene er på vei til stedet.",
-            "createdOn": "2026-12-31T22:40:02.4062673+00:00",
-            "updatedOn": "2026-12-31T22:40:02.4511534+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26nf9m-1",
-            "text": "Bilfører av alene i bilen. Ikke meldt om personskader.",
-            "createdOn": "2026-12-31T22:47:14.278149+00:00",
-            "updatedOn": "2026-12-31T22:47:14.278149+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26nf9m-2",
-            "text": "Politiet mistenkte at bilfører har kjørt bil i beruset tilstand. Bilfører fremstilles på legevakt for sporsikring.",
-            "createdOn": "2026-12-31T23:10:57.6813992+00:00",
-            "updatedOn": "2026-12-31T23:10:57.6813992+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26nf9m-3",
-            "text": "Politiet har tatt beslag i førerkortet. Sak opprettes.",
-            "createdOn": "2027-01-01T00:01:28.2218102+00:00",
-            "updatedOn": "2027-01-01T00:01:28.2218102+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "273wxf",
-        "district": "Troms Politidistrikt",
-        "districtId": 211,
-        "category": "Ro og orden",
-        "municipality": "Tromsø",
-        "area": "Sentrum",
-        "createdOn": "2027-01-01T00:01:10.5727174+00:00",
-        "updatedOn": "2027-01-01T00:01:32.766945+00:00",
-        "lastMessageOn": "2027-01-01T00:01:10.5723294+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "273wxf-0",
-            "text": "Brannvesenet rykket ut på en automatisk brannalarm i et leilighetsbygg i sentrum. Da de kom til stedet ble de truet av en beruset mann i 20-årene. \n\nPolitiet har kontroll på mannen. Mannen var lite lydhør og nektet å etterkomme pålegg fra politiet. Mannen blir innbrakt til arrest. Politiet oppretter sak på trusler mot brannvesenet og at han ikke etterkom pålegg fra politiet.",
-            "createdOn": "2027-01-01T00:01:10.5723294+00:00",
-            "updatedOn": "2027-01-01T00:01:10.6195514+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "267vpx",
-        "district": "Agder Politidistrikt",
-        "districtId": 205,
-        "category": "Trafikk",
-        "municipality": "Arendal",
-        "area": "Barbudalen",
-        "createdOn": "2026-12-31T23:50:06.9749242+00:00",
-        "updatedOn": "2027-01-01T00:01:11.1096885+00:00",
-        "lastMessageOn": "2027-01-01T00:00:57.8877646+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "267vpx-0",
-            "text": "Melding om trafikkuhell i Barbudalen ved Engekjærveien. Det er ingen personer ved bilen og bilen skal stå delvis i veibanen, til hinder for annen trafikk. Politiet er i kontakt med bileier og bergingsbil er rekvirert.",
-            "createdOn": "2026-12-31T23:50:06.9744824+00:00",
-            "updatedOn": "2026-12-31T23:50:07.0203952+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "267vpx-1",
-            "text": "Bergingsbil har tatt med seg bilen og trafikken går som normalt på stedet.",
-            "createdOn": "2027-01-01T00:00:57.8877646+00:00",
-            "updatedOn": "2027-01-01T00:00:57.8877646+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26ssxv",
-        "district": "Møre og Romsdal Politidistrikt",
-        "districtId": 208,
-        "category": "Ro og orden",
-        "municipality": "Ulstein",
-        "area": "",
-        "createdOn": "2026-12-31T23:59:54.9052835+00:00",
-        "updatedOn": "2027-01-01T02:50:26.7711168+00:00",
-        "lastMessageOn": "2026-12-31T23:59:54.8922083+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26ssxv-0",
-            "text": "En person bortvist fra Ulsteinvik sentrum etter å ha vært involvert i et slagsmål. Ingen personer skadet.",
-            "createdOn": "2026-12-31T23:59:54.8922083+00:00",
-            "updatedOn": "2026-12-31T23:59:54.9518271+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
@@ -2942,43 +2960,43 @@
       "pubDate": "Wed, 30 Dec 2026 05:40:44 GMT"
     },
     {
+      "title": "Mother of girl killed in Melbourne jetski strike calls for greater regulation of water craft",
+      "link": "https://www.theguardian.com/australia-news/2027/jan/01/mother-of-girl-killed-in-melbourne-jetski-strike-calls-regulation-ntwnfb",
+      "pubDate": "Fri, 01 Jan 2027 05:27:42 GMT"
+    },
+    {
+      "title": "NSW woman accused of siphoning $1.1m from elderly friend’s bank accounts",
+      "link": "https://www.theguardian.com/australia-news/2027/jan/01/nsw-woman-accused-of-siphoning-11m-from-elderly-friends-bank-accounts",
+      "pubDate": "Fri, 01 Jan 2027 04:55:18 GMT"
+    },
+    {
+      "title": "Chemist Warehouse says customer data stolen in cyber-attack as it shuts down website",
+      "link": "https://www.theguardian.com/technology/2027/jan/01/chemist-warehouse-says-customer-data-stolen-in-cyber-attack-as-it-shuts-down-website",
+      "pubDate": "Fri, 01 Jan 2027 04:54:27 GMT"
+    },
+    {
+      "title": "One Nation’s NSW leader is opposing datacentres. That could put him at odds with Gina Rinehart",
+      "link": "https://www.theguardian.com/australia-news/2027/jan/01/one-nation-leader-nsw-opposing-datacentres-at-odds-gina-rinehart-ntwnfb",
+      "pubDate": "Fri, 01 Jan 2027 04:49:47 GMT"
+    },
+    {
       "title": "Jarman Impey’s speedboat death to be examined by Victoria police’s marine investigation unit",
       "link": "https://www.theguardian.com/sport/2027/jan/01/jarman-impey-speedboat-death-examined-victoria-police-marine-investigation-unit-ntwnfb",
       "pubDate": "Fri, 01 Jan 2027 02:26:31 GMT"
-    },
-    {
-      "title": "‘Completely and totally inappropriate’: Taipans NBL coach facing ban after foul-mouthed rant at official",
-      "link": "https://www.theguardian.com/sport/2027/jan/01/completely-and-totally-inappropriate-taipans-nbl-coach-facing-ban-after-foul-mouthed-rant-at-official",
-      "pubDate": "Fri, 01 Jan 2027 02:11:14 GMT"
-    },
-    {
-      "title": "Huge crowds brave rain for Sydney’s new year celebrations as police officer hit by illegal firework",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/31/one-million-set-to-descend-on-sydney-harbour-for-new-years-eve-fireworks",
-      "pubDate": "Thu, 31 Dec 2026 19:04:51 GMT"
-    },
-    {
-      "title": "Australian military was authorised to shoot down hijacked planes at 2006 Commonwealth Games, cabinet papers reveal",
-      "link": "https://www.theguardian.com/australia-news/2027/jan/01/australian-military-were-authorised-to-shoot-down-hijacked-planes-at-2006-commonwealth-games-cabinet-papers-reveal",
-      "pubDate": "Thu, 31 Dec 2026 13:05:52 GMT"
-    },
-    {
-      "title": "Nick Minchin casts doubt on 9/11 attacks, saying there is ‘some dispute’ about Pentagon crash",
-      "link": "https://www.theguardian.com/us-news/2027/jan/01/nick-minchin-911-attacks-pentagon-crash-comments-ntwnfb",
-      "pubDate": "Thu, 31 Dec 2026 13:05:51 GMT"
     }
   ],
   "status": {
     "police": {
       "ok": true,
-      "updated": "2027-01-01T04:44:34.684775+00:00"
+      "updated": "2027-01-01T05:42:58.905253+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2027-01-01T04:44:35.326405+00:00"
+      "updated": "2027-01-01T05:42:59.606085+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2027-01-01T04:44:35.432500+00:00"
+      "updated": "2027-01-01T05:42:59.686174+00:00"
     }
   }
 }
