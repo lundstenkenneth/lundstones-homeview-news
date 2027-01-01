@@ -2,22 +2,45 @@
   "police": {
     "messageThreads": [
       {
-        "id": "278gkq",
-        "district": "Vest Politidistrikt",
-        "districtId": 207,
-        "category": "Skadeverk",
-        "municipality": "Bergen",
-        "area": "Kjøkkelvik",
-        "createdOn": "2027-01-01T21:18:04.4708409+00:00",
-        "updatedOn": "2027-01-01T21:18:04.4708409+00:00",
-        "lastMessageOn": "2027-01-01T21:18:04.4706022+00:00",
+        "id": "271jq5",
+        "district": "Sør-Vest Politidistrikt",
+        "districtId": 206,
+        "category": "Trafikk",
+        "municipality": "Haugesund",
+        "area": "Longhammarvegen",
+        "createdOn": "2027-01-01T22:16:23.3498024+00:00",
+        "updatedOn": "2027-01-01T22:16:23.3498024+00:00",
+        "lastMessageOn": "2027-01-01T22:16:23.3495937+00:00",
         "isActive": true,
         "messages": [
           {
-            "id": "278gkq-0",
-            "text": "Kl 2121 meldt om utløst brannalarm på Kjøkkelvik skole. Det er knust en rute og kastet inn fyrverkeri. Dette medførte at alarmen ble utløst. Svimerker på et betonggulv etter fyrverkeri og et mindre vindu som er knust med en stein. Politiet har avsluttet på stedet, pr nå ingen som er mistenkt. Kommunen er varslet.",
-            "createdOn": "2027-01-01T21:18:04.4706022+00:00",
-            "updatedOn": "2027-01-01T21:18:04.5223602+00:00",
+            "id": "271jq5-0",
+            "text": "En mann(19 år) fikk sitt førerkort beslaglagt etter at en annen ung mann stod på ski og holdt et stoppetau som var festet bak bilen. Det var trafikkert og 50 sone på stedet. Sak opprettet (Vtl §3).",
+            "createdOn": "2027-01-01T22:16:23.3495937+00:00",
+            "updatedOn": "2027-01-01T22:16:23.3951112+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "27bsjh",
+        "district": "Trøndelag Politidistrikt",
+        "districtId": 209,
+        "category": "Trafikk",
+        "municipality": "Stjørdal",
+        "area": "Skatval",
+        "createdOn": "2027-01-01T22:01:53.7889932+00:00",
+        "updatedOn": "2027-01-01T22:01:53.7889932+00:00",
+        "lastMessageOn": "2027-01-01T22:01:53.7887706+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "27bsjh-0",
+            "text": "Politiet mottok melding om en bil som hadde veltet. En person i bilen, ikke skadd. Politiet har vært på stedet. Bilen stod stille, så begynte den å gli på isen, havnet i grøfta og rullet rundt på taket. Blir ikke noe sak for politiet. Eier ordner selv med berging.",
+            "createdOn": "2027-01-01T22:01:53.7887706+00:00",
+            "updatedOn": "2027-01-01T22:01:53.9008969+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -57,6 +80,29 @@
         ]
       },
       {
+        "id": "27qxj3",
+        "district": "Øst Politidistrikt",
+        "districtId": 202,
+        "category": "Trafikk",
+        "municipality": "Ås",
+        "area": "Nygårdskrysset",
+        "createdOn": "2027-01-01T22:10:17.0310401+00:00",
+        "updatedOn": "2027-01-01T22:10:24.8136145+00:00",
+        "lastMessageOn": "2027-01-01T22:10:17.030824+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "27qxj3-0",
+            "text": "Politiet stanset bil hvor fører fremstår påvirket. Det ble også funnet mindre mengder narkotika på føreren. Kjøres legevakten for blodprøve og sak opprettet. Førerkortet blir beslaglagt.",
+            "createdOn": "2027-01-01T22:10:17.030824+00:00",
+            "updatedOn": "2027-01-01T22:10:17.0866704+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "27j8lh",
         "district": "Vest Politidistrikt",
         "districtId": 207,
@@ -64,9 +110,9 @@
         "municipality": "Bergen",
         "area": "Formanns Vei",
         "createdOn": "2027-01-01T20:40:07.3826003+00:00",
-        "updatedOn": "2027-01-01T20:48:52.5366984+00:00",
-        "lastMessageOn": "2027-01-01T20:48:52.5366984+00:00",
-        "isActive": true,
+        "updatedOn": "2027-01-01T22:05:18.9805501+00:00",
+        "lastMessageOn": "2027-01-01T22:05:09.8001214+00:00",
+        "isActive": false,
         "messages": [
           {
             "id": "27j8lh-0",
@@ -82,6 +128,84 @@
             "text": "Det er kontroll på stedet, ikke brann, den er slukket. To personer hjemme, de har pustet inn noe røyk og vil få helsetilsyn. Ukjent brannårsak.",
             "createdOn": "2027-01-01T20:48:52.5366984+00:00",
             "updatedOn": "2027-01-01T20:48:52.5366984+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "27j8lh-3",
+            "text": "Vært branntilløp i en oppvaskmaskin, brukt pulverapparat til å slukke med. To personer undersøkt av helse på stedet. Patruljen avsluttet, oppretter sak.",
+            "createdOn": "2027-01-01T22:05:09.8001214+00:00",
+            "updatedOn": "2027-01-01T22:05:09.8001214+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "27pkxw",
+        "district": "Agder Politidistrikt",
+        "districtId": 205,
+        "category": "Trafikk",
+        "municipality": "Lyngdal",
+        "area": "",
+        "createdOn": "2027-01-01T21:58:52.2658051+00:00",
+        "updatedOn": "2027-01-01T21:58:53.4618616+00:00",
+        "lastMessageOn": "2027-01-01T21:58:52.2655373+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "27pkxw-0",
+            "text": "Kl. 2255. Melding om en bil som har kjørt i grøften på FV43 Farsundsveien ved Stranda. Ingen personskade. Bilfører ordner selv med berging av bilen.",
+            "createdOn": "2027-01-01T21:58:52.2655373+00:00",
+            "updatedOn": "2027-01-01T21:58:52.3144596+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "27mlk9",
+        "district": "Troms Politidistrikt",
+        "districtId": 211,
+        "category": "Andre hendelser",
+        "municipality": "Harstad",
+        "area": "Trondenes",
+        "createdOn": "2027-01-01T21:38:37.2472968+00:00",
+        "updatedOn": "2027-01-01T21:38:39.6049967+00:00",
+        "lastMessageOn": "2027-01-01T21:38:37.247066+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "27mlk9-0",
+            "text": "Politiet rykket ut til Trondenes på melding om det som fremstod som utenlandske turister som drev og fotograferte i nærheten av Trondenes leir. Det viste seg å være fem kinesere som opplyste å være på ferie i Norge. Patruljen og operasjonssentralen stolte ikke helt på historien og det viste seg etter hvert at en mann i 20 årene opererer som guide for de fire øvrige i følget. Dette gjør han uten at han har de nødvendige tillatelser og dokumenter for dette. De fire turistene må fortsette ferien i Norge uten sin \"guide\". \"Guiden\" vil bli utvist fra Norge så fort dette lar seg gjøre.",
+            "createdOn": "2027-01-01T21:38:37.247066+00:00",
+            "updatedOn": "2027-01-01T21:38:37.3804321+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "278gkq",
+        "district": "Vest Politidistrikt",
+        "districtId": 207,
+        "category": "Skadeverk",
+        "municipality": "Bergen",
+        "area": "Kjøkkelvik",
+        "createdOn": "2027-01-01T21:18:04.4708409+00:00",
+        "updatedOn": "2027-01-01T22:04:00.3779994+00:00",
+        "lastMessageOn": "2027-01-01T21:18:04.4706022+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "278gkq-0",
+            "text": "Kl 2121 meldt om utløst brannalarm på Kjøkkelvik skole. Det er knust en rute og kastet inn fyrverkeri. Dette medførte at alarmen ble utløst. Svimerker på et betonggulv etter fyrverkeri og et mindre vindu som er knust med en stein. Politiet har avsluttet på stedet, pr nå ingen som er mistenkt. Kommunen er varslet.",
+            "createdOn": "2027-01-01T21:18:04.4706022+00:00",
+            "updatedOn": "2027-01-01T21:18:04.5223602+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -2815,144 +2939,21 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "27dhw2",
-        "district": "Finnmark Politidistrikt",
-        "districtId": 212,
-        "category": "Ro og orden",
-        "municipality": "Alta",
-        "area": "",
-        "createdOn": "2027-01-01T01:45:35.2818463+00:00",
-        "updatedOn": "2027-01-01T06:57:56.7454755+00:00",
-        "lastMessageOn": "2027-01-01T01:45:35.2816513+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "27dhw2-0",
-            "text": "Politiet er kommet over en ungdom som har klart å ta med seg en replika pistol i byen.  Dette er ikke ok, så politiet oppretter sak på ulovlig bevæpning på offentlig sted jfr. strl. §189. Pistolen beslaglagt for inndraging og sak opprettes.",
-            "createdOn": "2027-01-01T01:45:35.2816513+00:00",
-            "updatedOn": "2027-01-01T01:45:35.3284323+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "273fpg",
-        "district": "Troms Politidistrikt",
-        "districtId": 211,
-        "category": "Voldshendelse",
-        "municipality": "Tromsø",
-        "area": "Sentrum",
-        "createdOn": "2027-01-01T00:46:54.0170592+00:00",
-        "updatedOn": "2027-01-01T02:10:59.2657882+00:00",
-        "lastMessageOn": "2027-01-01T01:43:13.0828488+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "273fpg-0",
-            "text": "Voldhendelse på en privat adresse. Politiet er på stedet med flere patruljer. En person fremstår som skadd. Ambulanse er tilkalt.",
-            "createdOn": "2027-01-01T00:46:54.0168123+00:00",
-            "updatedOn": "2027-01-01T00:46:54.0725841+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "273fpg-1",
-            "text": "Politiet har kontroll på stedet.",
-            "createdOn": "2027-01-01T00:57:19.4652526+00:00",
-            "updatedOn": "2027-01-01T00:57:19.4652526+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "273fpg-2",
-            "text": "En person er sendt til legevakt med ambulanse. Skadeomfang er ikke kjent. \n\nPolitiet har pågrepet en mann for voldshendelsen. Mannen utøvde vold mot 2 personer. Mannen er kjørt til arrest.\n\nPolitiet har avhørt flere personer. Det gjenstår flere avhør og etterforskingsskritt som må følges opp.",
-            "createdOn": "2027-01-01T01:43:13.0828488+00:00",
-            "updatedOn": "2027-01-01T01:43:13.0828488+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "27m8h8",
-        "district": "Sør-Øst Politidistrikt",
-        "districtId": 204,
-        "category": "Ro og orden",
-        "municipality": "Skien",
-        "area": "Rådhusplassen",
-        "createdOn": "2027-01-01T01:38:30.9513915+00:00",
-        "updatedOn": "2027-01-01T01:51:51.7496942+00:00",
-        "lastMessageOn": "2027-01-01T01:38:30.951109+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "27m8h8-0",
-            "text": "02:08 Melding om slagsmål mellom 8-10 tenåringsgutter. Patruljen på stedet fikk kontroll på to av de involverte, de andre stakk av. Ingen var skadet og ingen ville anmelde noe. Begge ble bortvist fra sentrum resten av natta.",
-            "createdOn": "2027-01-01T01:38:30.951109+00:00",
-            "updatedOn": "2027-01-01T01:38:31.1508448+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "2775hn",
-        "district": "Trøndelag Politidistrikt",
-        "districtId": 209,
-        "category": "Ro og orden",
-        "municipality": "Verdal",
-        "area": "",
-        "createdOn": "2027-01-01T01:38:13.2432405+00:00",
-        "updatedOn": "2027-01-01T06:47:23.4689607+00:00",
-        "lastMessageOn": "2027-01-01T01:38:13.2430372+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "2775hn-0",
-            "text": "Politiet har bortvist to personer fra Verdal sentrum etter melding om et håndgemeng mellom partene. En av de involverte skal visstnok ha blitt slått i ett kne men de involverte har motstridende forklaringer. Begge partene bortvist fra stedet.",
-            "createdOn": "2027-01-01T01:38:13.2430372+00:00",
-            "updatedOn": "2027-01-01T01:38:13.2924304+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "27x2j1",
-        "district": "Møre og Romsdal Politidistrikt",
-        "districtId": 208,
-        "category": "Ro og orden",
-        "municipality": "Ørsta",
-        "area": "Tik Bar",
-        "createdOn": "2027-01-01T01:29:23.2847583+00:00",
-        "updatedOn": "2027-01-01T02:50:38.2744261+00:00",
-        "lastMessageOn": "2027-01-01T01:29:23.2845475+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "27x2j1-0",
-            "text": "Vektere ved Tik Bar ba om politiets bistand til å få kontroll på en amper mann i 30-årene. Bortvist av politiet fra sentrum resten av natten.",
-            "createdOn": "2027-01-01T01:29:23.2845475+00:00",
-            "updatedOn": "2027-01-01T01:29:23.3337792+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
+    {
+      "title": "Brukerdata på avveie fra norsk fertilitetsklinikk: – Kartlegger omfanget",
+      "link": "https://www.vg.no/nyheter/i/Xo6xgr/norsk-fertilitetsklinikk-hacket-brukerdata-paa-avveie?utm_medium=rss",
+      "pubDate": "Fri, 01 Jan 2027 21:57:58 GMT"
+    },
+    {
+      "title": "Pickford i ordkrig med hissige Everton-fans etter ydmykelse",
+      "link": "https://www.vg.no/sport/i/aGWX74/leeds-stjerne-scoret-mot-gamleklubben-everton-refses-av-ekspertene?utm_medium=rss",
+      "pubDate": "Fri, 01 Jan 2027 21:55:58 GMT"
+    },
     {
       "title": "Landsby begravet i snø – 17-åring funnet i live etter fem dager",
       "link": "https://www.vg.no/nyheter/i/r8WB2R/snoeskred-i-kashmir-17-aar-gammel-gutt-reddet-i-live?utm_medium=rss",
@@ -3042,16 +3043,6 @@
       "title": "Lana Del Rey slipper to album samme dag",
       "link": "https://www.vg.no/rampelys/i/53nPq1/lana-del-rey-utgir-to-nye-album-i-april?utm_medium=rss",
       "pubDate": "Fri, 01 Jan 2027 14:35:50 GMT"
-    },
-    {
-      "title": "Nå har britenes livslange tobakks­salgsforbud startet",
-      "link": "https://www.vg.no/nyheter/i/M514vr/naa-starter-britenes-livslange-tobakkssalgsforbud?utm_medium=rss",
-      "pubDate": "Fri, 01 Jan 2027 12:45:02 GMT"
-    },
-    {
-      "title": "Eksperter advarer mot å «maksimere» ADHD-medisin",
-      "link": "https://www.vg.no/forbruker/i/0vndL2/raadene-som-skal-gi-bedre-effekt-av-adhd-medisin?utm_medium=rss",
-      "pubDate": "Fri, 01 Jan 2027 12:33:46 GMT"
     }
   ],
   "guardian": [
@@ -3131,6 +3122,11 @@
       "pubDate": "Wed, 30 Dec 2026 19:50:05 GMT"
     },
     {
+      "title": "Man in custody after woman dies and another hospitalised after alleged attack in WA",
+      "link": "https://www.theguardian.com/australia-news/2027/jan/02/man-in-custody-after-woman-dies-and-another-hospitalised-after-alleged-attack-in-wa-ntwnfb",
+      "pubDate": "Fri, 01 Jan 2027 21:59:00 GMT"
+    },
+    {
       "title": "Manhunt under way in WA after woman dies and another hospitalised following alleged attack",
       "link": "https://www.theguardian.com/australia-news/2027/jan/01/significant-police-operation-in-hunt-for-allegedly-armed-man-after-person-dies-ntwnfb",
       "pubDate": "Fri, 01 Jan 2027 10:56:01 GMT"
@@ -3149,25 +3145,20 @@
       "title": "NSW woman accused of siphoning $1.1m from elderly friend’s bank accounts",
       "link": "https://www.theguardian.com/australia-news/2027/jan/01/nsw-woman-accused-of-siphoning-11m-from-elderly-friends-bank-accounts",
       "pubDate": "Fri, 01 Jan 2027 04:55:18 GMT"
-    },
-    {
-      "title": "One Nation’s NSW leader is opposing datacentres. That could put him at odds with Gina Rinehart",
-      "link": "https://www.theguardian.com/australia-news/2027/jan/01/one-nation-leader-nsw-opposing-datacentres-at-odds-gina-rinehart-ntwnfb",
-      "pubDate": "Fri, 01 Jan 2027 04:49:47 GMT"
     }
   ],
   "status": {
     "police": {
       "ok": true,
-      "updated": "2027-01-01T21:38:04.293167+00:00"
+      "updated": "2027-01-01T22:21:03.958554+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2027-01-01T21:38:04.679983+00:00"
+      "updated": "2027-01-01T22:21:04.329092+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2027-01-01T21:38:04.724562+00:00"
+      "updated": "2027-01-01T22:21:04.436412+00:00"
     }
   }
 }
