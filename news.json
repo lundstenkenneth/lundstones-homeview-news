@@ -2,22 +2,45 @@
   "police": {
     "messageThreads": [
       {
-        "id": "2728w2",
-        "district": "Sør-Øst Politidistrikt",
-        "districtId": 204,
-        "category": "Brann",
-        "municipality": "Ringerike",
-        "area": "Tosseviksetermyrene",
-        "createdOn": "2027-01-01T13:02:19.0745599+00:00",
-        "updatedOn": "2027-01-01T13:02:19.0745599+00:00",
-        "lastMessageOn": "2027-01-01T13:02:19.0741983+00:00",
+        "id": "27mt91",
+        "district": "Vest Politidistrikt",
+        "districtId": 207,
+        "category": "Trafikk",
+        "municipality": "Bergen",
+        "area": "Lyshorntunnelen",
+        "createdOn": "2027-01-01T14:18:38.8618651+00:00",
+        "updatedOn": "2027-01-01T14:18:38.8618651+00:00",
+        "lastMessageOn": "2027-01-01T14:18:38.861596+00:00",
         "isActive": true,
         "messages": [
           {
-            "id": "2728w2-0",
-            "text": "kl 13:19 melding om brann i kjøretøy. Bilen står ved siden av en hytte i et hytteområde. Eier av bil og andre jobber med slukking selv. Det er ikke meldt om skadde personer og kun bilen det brenner i. Nødetatene er på vei.",
-            "createdOn": "2027-01-01T13:02:19.0741983+00:00",
-            "updatedOn": "2027-01-01T13:02:19.1742369+00:00",
+            "id": "27mt91-0",
+            "text": "Kl 1502 meldt om mulig brann i kjøretøy i Lyshorntunnelen, retning Os. Brann og politi er fremme, viser seg og være et vogntog med tekniske problemer, ingen brann. Sannsynligvis lekkasje av  kjølevæske og overopphetet motor. Tunnelen er stengt i begge retninger.",
+            "createdOn": "2027-01-01T14:18:38.861596+00:00",
+            "updatedOn": "2027-01-01T14:18:56.7506733+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Edited"
+          }
+        ]
+      },
+      {
+        "id": "277xtp",
+        "district": "Sør-Øst Politidistrikt",
+        "districtId": 204,
+        "category": "Trafikk",
+        "municipality": "Gol",
+        "area": "Golreppen",
+        "createdOn": "2027-01-01T14:10:37.7391909+00:00",
+        "updatedOn": "2027-01-01T14:10:37.7391909+00:00",
+        "lastMessageOn": "2027-01-01T14:10:37.7389702+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "277xtp-0",
+            "text": "Klokken 1459:\n\nPolitiet er på stedet i forbindelse med et trafikkulykke på stedet. Det er meldt om front mot front ulykke, det er ikke meldt om alvorlig personskade.\n\nDet er redusert fremkommelighet på stedet som følge av ulykken.\n\nOppdateres.",
+            "createdOn": "2027-01-01T14:10:37.7389702+00:00",
+            "updatedOn": "2027-01-01T14:10:37.7971286+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -25,32 +48,46 @@
         ]
       },
       {
-        "id": "27c2wx",
-        "district": "Øst Politidistrikt",
-        "districtId": 202,
+        "id": "27xtt2",
+        "district": "Sør-Øst Politidistrikt",
+        "districtId": 204,
         "category": "Trafikk",
-        "municipality": "Frogn",
-        "area": "Åsveien",
-        "createdOn": "2027-01-01T12:17:41.40778+00:00",
-        "updatedOn": "2027-01-01T12:36:33.2539243+00:00",
-        "lastMessageOn": "2027-01-01T12:36:33.2539243+00:00",
+        "municipality": "Holmestrand",
+        "area": "Lærumveien",
+        "createdOn": "2027-01-01T14:00:35.6591187+00:00",
+        "updatedOn": "2027-01-01T14:00:35.6591187+00:00",
+        "lastMessageOn": "2027-01-01T14:00:35.6588535+00:00",
         "isActive": true,
         "messages": [
           {
-            "id": "27c2wx-0",
-            "text": "Politiet er på Åsveien litt vest for Klommestein på et trafikkuhell. Enslig kjøretøy har kjørt inn i en lyktestolpe. Det er ikke snakk om personskade, og politiet er fremme sammen med ambulanse. Trafikken flyter greit forbi hendelsen.",
-            "createdOn": "2027-01-01T12:17:41.407561+00:00",
-            "updatedOn": "2027-01-01T12:17:41.5261335+00:00",
+            "id": "27xtt2-0",
+            "text": "Klokken 1430:\n\nNødetatene er på stedet i forbindelse med en trafikkulykke.\n\nDet har skjedd inne på et gårdstun, en person er påkjørt av en traktor og mottar helsehjelp på stedet.\n\nDet er en person involvert i ulykken.",
+            "createdOn": "2027-01-01T14:00:35.6588535+00:00",
+            "updatedOn": "2027-01-01T14:00:35.7076044+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
-          },
+          }
+        ]
+      },
+      {
+        "id": "27jqth",
+        "district": "Vest Politidistrikt",
+        "districtId": 207,
+        "category": "Sjø",
+        "municipality": "Bjørnafjorden",
+        "area": "Ullsundet",
+        "createdOn": "2027-01-01T14:00:18.0144724+00:00",
+        "updatedOn": "2027-01-01T14:00:18.0144724+00:00",
+        "lastMessageOn": "2027-01-01T14:00:17.937598+00:00",
+        "isActive": true,
+        "messages": [
           {
-            "id": "27c2wx-2",
-            "text": "Politipatruljen melder at det er en del slaps og sporete vegbane. Bilen blir berget om kort tid.",
-            "createdOn": "2027-01-01T12:36:33.2539243+00:00",
-            "updatedOn": "2027-01-01T12:36:33.2539243+00:00",
-            "hasImage": false,
+            "id": "27jqth-0",
+            "text": "Politiet har fått melding om en båt som trolig har slitt seg eller kan være stjålet. Den har dukket opp i fjæresteinene i Ullsundet i Bjørnafjorden kommune. Dersom du har kjennskap til båten, kontakt politiet på 02800.",
+            "createdOn": "2027-01-01T14:00:17.937598+00:00",
+            "updatedOn": "2027-01-01T14:00:18.1131532+00:00",
+            "hasImage": true,
             "previouslyIncludedImage": false,
             "type": "Published"
           }
@@ -169,6 +206,88 @@
             "text": "Politiet er nå på stedet og i kontakt med en åpenbart beruset sjåfør. En mann i slutten av tenårene blir tatt med til legevakt for blodprøvetaking.",
             "createdOn": "2027-01-01T07:03:24.054105+00:00",
             "updatedOn": "2027-01-01T07:03:24.054105+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "2728w2",
+        "district": "Sør-Øst Politidistrikt",
+        "districtId": 204,
+        "category": "Brann",
+        "municipality": "Ringerike",
+        "area": "Tosseviksetermyrene",
+        "createdOn": "2027-01-01T13:02:19.0745599+00:00",
+        "updatedOn": "2027-01-01T14:05:34.3724015+00:00",
+        "lastMessageOn": "2027-01-01T14:04:45.1107573+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "2728w2-0",
+            "text": "kl 13:19 melding om brann i kjøretøy. Bilen står ved siden av en hytte i et hytteområde. Eier av bil og andre jobber med slukking selv. Det er ikke meldt om skadde personer og kun bilen det brenner i. Nødetatene er på vei.",
+            "createdOn": "2027-01-01T13:02:19.0741983+00:00",
+            "updatedOn": "2027-01-01T13:02:19.1742369+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "2728w2-2",
+            "text": "Nødetatene er på stedet og det er kontroll på brannen. Det har bent i en personbil. Ukjent årsak til dette pr nå.",
+            "createdOn": "2027-01-01T13:36:59.8200694+00:00",
+            "updatedOn": "2027-01-01T13:36:59.8200694+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "2728w2-3",
+            "text": "Klokken 1437:\n\nDet er ikke meldt om personskade og brannen ble slukket med snø.\n\nFortsatt ukjent årsak, politiet oppretter sak.\n\nNødetatene er ferdig på stedet.",
+            "createdOn": "2027-01-01T14:04:45.1107573+00:00",
+            "updatedOn": "2027-01-01T14:04:45.1107573+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "27c2wx",
+        "district": "Øst Politidistrikt",
+        "districtId": 202,
+        "category": "Trafikk",
+        "municipality": "Frogn",
+        "area": "Åsveien",
+        "createdOn": "2027-01-01T12:17:41.40778+00:00",
+        "updatedOn": "2027-01-01T13:28:58.3381447+00:00",
+        "lastMessageOn": "2027-01-01T13:28:52.3859685+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "27c2wx-0",
+            "text": "Politiet er på Åsveien litt vest for Klommestein på et trafikkuhell. Enslig kjøretøy har kjørt inn i en lyktestolpe. Det er ikke snakk om personskade, og politiet er fremme sammen med ambulanse. Trafikken flyter greit forbi hendelsen.",
+            "createdOn": "2027-01-01T12:17:41.407561+00:00",
+            "updatedOn": "2027-01-01T12:17:41.5261335+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "27c2wx-2",
+            "text": "Politipatruljen melder at det er en del slaps og sporete vegbane. Bilen blir berget om kort tid.",
+            "createdOn": "2027-01-01T12:36:33.2539243+00:00",
+            "updatedOn": "2027-01-01T12:36:33.2539243+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "27c2wx-4",
+            "text": "Bil berget, vegen er åpen for fri ferdsel igjen.",
+            "createdOn": "2027-01-01T13:28:52.3859685+00:00",
+            "updatedOn": "2027-01-01T13:28:52.3859685+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -2649,134 +2768,6 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "272t1j",
-        "district": "Sør-Øst Politidistrikt",
-        "districtId": 204,
-        "category": "Ro og orden",
-        "municipality": "Sandefjord",
-        "area": "Strandpromenaden",
-        "createdOn": "2027-01-01T00:13:03.9016466+00:00",
-        "updatedOn": "2027-01-01T00:35:35.3389433+00:00",
-        "lastMessageOn": "2027-01-01T00:35:32.7748145+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "272t1j-0",
-            "text": "00:45 Patruljen meldte om slagsmål utenfor et serveringssted. En person har noen kutt og kjøres legevakt. Patruljen tar i mot forklaringer og undersøker hendelsesforløpet.",
-            "createdOn": "2027-01-01T00:13:03.9014483+00:00",
-            "updatedOn": "2027-01-01T00:13:03.9512899+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "272t1j-1",
-            "text": "Patruljen har meglet mellom partene og ingen vil anmelde noe.",
-            "createdOn": "2027-01-01T00:35:32.7748145+00:00",
-            "updatedOn": "2027-01-01T00:35:32.7748145+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "27p0q1",
-        "district": "Finnmark Politidistrikt",
-        "districtId": 212,
-        "category": "Ro og orden",
-        "municipality": "Sør-Varanger",
-        "area": "Kirkenes",
-        "createdOn": "2027-01-01T00:34:18.3647537+00:00",
-        "updatedOn": "2027-01-01T07:01:56.3979279+00:00",
-        "lastMessageOn": "2027-01-01T00:34:18.3645406+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "27p0q1-0",
-            "text": "Godt Nytt År.  Politiet har bortvist en ung person fra bysentrum.  Han ble pålagt å holde seg borte frem til kl. 0800.  Dette overholdt han ikke.  Han returnerte tilbake til sentrum hvor politiet ikke var fornøyd med at han ikke etterkom politiets pålegg.  Han innbringes til arresten og der får han bli til han er edru, og ventelig vil få seg forelagt et forelegg for å ikke ha etterkommet politiets pålegg om å holde seg unna bysentrum.  Innsatt i arresten og sak opprettes.",
-            "createdOn": "2027-01-01T00:34:18.3645406+00:00",
-            "updatedOn": "2027-01-01T00:34:18.413999+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26kq2v",
-        "district": "Nordland Politidistrikt",
-        "districtId": 210,
-        "category": "Brann",
-        "municipality": "Bodø",
-        "area": "Kongsdatterveien, Mørkved",
-        "createdOn": "2026-12-31T23:25:54.2810885+00:00",
-        "updatedOn": "2027-01-01T00:34:17.7027419+00:00",
-        "lastMessageOn": "2027-01-01T00:34:13.2140039+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26kq2v-0",
-            "text": "Melding om boligbrann i Kongsdatterveien. Nødetatene er på tur.",
-            "createdOn": "2026-12-31T23:25:54.2808882+00:00",
-            "updatedOn": "2026-12-31T23:25:54.330473+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26kq2v-1",
-            "text": "Vi er på stedet. Skal ha vært fyr i en grill som nå er slukket.  Usikkert enda hva skadeomfanget er. Oppdateres.",
-            "createdOn": "2026-12-31T23:34:49.6108476+00:00",
-            "updatedOn": "2026-12-31T23:34:49.6108476+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26kq2v-2",
-            "text": "Brannen skal ha spredd seg til rekkverket på balkongen. Brannen er slukket. Men brannvesenet sjekker videre at alt er ok.",
-            "createdOn": "2027-01-01T00:02:53.6767939+00:00",
-            "updatedOn": "2027-01-01T00:02:53.6767939+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26kq2v-4",
-            "text": "Da er brannvesenet ferdig. Alt er slukket. Vi har gjort våre undersøkelser. Ingen personer er skadd. Sak blir opprettet.",
-            "createdOn": "2027-01-01T00:34:13.2140039+00:00",
-            "updatedOn": "2027-01-01T00:34:13.2140039+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "27bzqg",
-        "district": "Trøndelag Politidistrikt",
-        "districtId": 209,
-        "category": "Ro og orden",
-        "municipality": "Namsos",
-        "area": "Sentrum",
-        "createdOn": "2027-01-01T00:33:00.462666+00:00",
-        "updatedOn": "2027-01-01T06:47:33.9785872+00:00",
-        "lastMessageOn": "2027-01-01T00:33:00.4624222+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "27bzqg-0",
-            "text": "Politiet har kontroll på en mann som var truende og ønsket å sloss mot vektere på et utested i Namsos sentrum. Mistenkte anmeldes for ordensforstyrrelse og bortvises fra stedet.",
-            "createdOn": "2027-01-01T00:33:00.4624222+00:00",
-            "updatedOn": "2027-01-01T00:33:00.5595147+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
@@ -2910,6 +2901,11 @@
       "pubDate": "Mon, 28 Dec 2026 05:00:10 GMT"
     },
     {
+      "title": "Raúl Castro expresses confidence that Cubans can ‘overcome all obstacles’",
+      "link": "https://www.theguardian.com/world/2027/jan/01/raul-castro-confidence-cubans-overcome-obstacles",
+      "pubDate": "Fri, 01 Jan 2027 13:24:26 GMT"
+    },
+    {
       "title": "Trump seeks use of 1950s anti-communist law to target supporters of Cuban government",
       "link": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-communist-law",
       "pubDate": "Fri, 01 Jan 2027 01:02:27 GMT"
@@ -2928,11 +2924,6 @@
       "title": "Cuba releases dissident arrested shortly after US attack on Havana base",
       "link": "https://www.theguardian.com/world/2026/dec/31/cuban-authorities-release-activist-manuel-cuesta-morua",
       "pubDate": "Thu, 31 Dec 2026 18:24:38 GMT"
-    },
-    {
-      "title": "Trump cannot replicate Venezuela strategy in Cuba, says Florida Republican",
-      "link": "https://www.theguardian.com/world/2026/dec/31/cuban-american-congressman-cuba-government-trump",
-      "pubDate": "Thu, 31 Dec 2026 11:00:49 GMT"
     },
     {
       "title": "China accused of crackdown on unofficial Christian groups in 2026",
@@ -2988,15 +2979,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2027-01-01T13:22:41.383492+00:00"
+      "updated": "2027-01-01T14:26:53.086307+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2027-01-01T13:22:42.136213+00:00"
+      "updated": "2027-01-01T14:26:53.838572+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2027-01-01T13:22:42.238414+00:00"
+      "updated": "2027-01-01T14:26:53.992418+00:00"
     }
   }
 }
