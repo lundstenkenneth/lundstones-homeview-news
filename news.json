@@ -2,22 +2,45 @@
   "police": {
     "messageThreads": [
       {
-        "id": "271jq5",
-        "district": "Sør-Vest Politidistrikt",
-        "districtId": 206,
-        "category": "Trafikk",
-        "municipality": "Haugesund",
-        "area": "Longhammarvegen",
-        "createdOn": "2027-01-01T22:16:23.3498024+00:00",
-        "updatedOn": "2027-01-01T22:16:23.3498024+00:00",
-        "lastMessageOn": "2027-01-01T22:16:23.3495937+00:00",
+        "id": "2749hh",
+        "district": "Agder Politidistrikt",
+        "districtId": 205,
+        "category": "Brann",
+        "municipality": "Kristiansand",
+        "area": "Eg, Sykehuset.",
+        "createdOn": "2027-01-01T22:51:28.1067807+00:00",
+        "updatedOn": "2027-01-01T22:51:28.1067807+00:00",
+        "lastMessageOn": "2027-01-01T22:51:28.1061438+00:00",
         "isActive": true,
         "messages": [
           {
-            "id": "271jq5-0",
-            "text": "En mann(19 år) fikk sitt førerkort beslaglagt etter at en annen ung mann stod på ski og holdt et stoppetau som var festet bak bilen. Det var trafikkert og 50 sone på stedet. Sak opprettet (Vtl §3).",
-            "createdOn": "2027-01-01T22:16:23.3495937+00:00",
-            "updatedOn": "2027-01-01T22:16:23.3951112+00:00",
+            "id": "2749hh-0",
+            "text": "Melding om brann på sykehuset. Skal brenne i et vaske/skyllerom. Politiet på vei til stedet.",
+            "createdOn": "2027-01-01T22:51:28.1061438+00:00",
+            "updatedOn": "2027-01-01T22:51:28.1564476+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "27s6hx",
+        "district": "Sør-Øst Politidistrikt",
+        "districtId": 204,
+        "category": "Trafikk",
+        "municipality": "Drammen",
+        "area": "Bragernes",
+        "createdOn": "2027-01-01T22:47:31.8792521+00:00",
+        "updatedOn": "2027-01-01T22:47:31.8792521+00:00",
+        "lastMessageOn": "2027-01-01T22:47:31.8790545+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "27s6hx-0",
+            "text": "kl 21:59 - Politiet kontrollerte en personbil ført av en mann i 30 årene. Mannen mistenks for kjøring i ruspåvirket tilstand. Han ble fremstilt for prøvetaking og anmeldes for forholdet.",
+            "createdOn": "2027-01-01T22:47:31.8790545+00:00",
+            "updatedOn": "2027-01-01T22:47:31.9288335+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -48,6 +71,29 @@
         ]
       },
       {
+        "id": "27f2j9",
+        "district": "Innlandet Politidistrikt",
+        "districtId": 203,
+        "category": "Trafikk",
+        "municipality": "Hamar",
+        "area": "Sentrum",
+        "createdOn": "2027-01-01T22:38:51.2213643+00:00",
+        "updatedOn": "2027-01-01T22:51:20.0814848+00:00",
+        "lastMessageOn": "2027-01-01T22:38:51.2210491+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "27f2j9-0",
+            "text": "Patruljen stanset kjøretøy hvor fører anmeldes for kjøring uten gyldig førerkort. Bilen ble også avskiltet grunnet historikk på flere lignende forhold.",
+            "createdOn": "2027-01-01T22:38:51.2210491+00:00",
+            "updatedOn": "2027-01-01T22:38:51.2700689+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "27xcl2",
         "district": "Sør-Vest Politidistrikt",
         "districtId": 206,
@@ -55,9 +101,9 @@
         "municipality": "Sola",
         "area": "Austerheimvegen",
         "createdOn": "2027-01-01T20:53:23.9826647+00:00",
-        "updatedOn": "2027-01-01T21:10:47.2592832+00:00",
-        "lastMessageOn": "2027-01-01T21:10:47.2592832+00:00",
-        "isActive": true,
+        "updatedOn": "2027-01-01T22:23:08.3291975+00:00",
+        "lastMessageOn": "2027-01-01T22:23:08.3291975+00:00",
+        "isActive": false,
         "messages": [
           {
             "id": "27xcl2-0",
@@ -73,6 +119,38 @@
             "text": "Brannen er slukket, og det pågår etterslukking. Det brant i en avfallsdunk ved vareleveringen til en dagligvarebutikk. Brannårsaken er uklar, men det kan ha vært fyrverkeri som antente brannen, ettersom det ble meldt om smell fra dunken under slukkearbeidet.\nDet ligger leiligheter over butikken, og brannen kunne ha medført fare for både beboere og bygning dersom den hadde fått utvikle seg.",
             "createdOn": "2027-01-01T21:10:47.2592832+00:00",
             "updatedOn": "2027-01-01T21:10:47.2592832+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "27xcl2-2",
+            "text": "Det opprettes sak.",
+            "createdOn": "2027-01-01T22:23:08.3291975+00:00",
+            "updatedOn": "2027-01-01T22:23:08.3291975+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "271jq5",
+        "district": "Sør-Vest Politidistrikt",
+        "districtId": 206,
+        "category": "Trafikk",
+        "municipality": "Haugesund",
+        "area": "Longhammarvegen",
+        "createdOn": "2027-01-01T22:16:23.3498024+00:00",
+        "updatedOn": "2027-01-01T22:22:30.3290541+00:00",
+        "lastMessageOn": "2027-01-01T22:16:23.3495937+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "271jq5-0",
+            "text": "En mann(19 år) fikk sitt førerkort beslaglagt etter at en annen ung mann stod på ski og holdt et stoppetau som var festet bak bilen. Det var trafikkert og 50 sone på stedet. Sak opprettet (Vtl §3).",
+            "createdOn": "2027-01-01T22:16:23.3495937+00:00",
+            "updatedOn": "2027-01-01T22:16:23.3951112+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -2870,80 +2948,21 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "271qgn",
-        "district": "Troms Politidistrikt",
-        "districtId": 211,
-        "category": "Andre hendelser",
-        "municipality": "Tromsø",
-        "area": "Charlottenlund",
-        "createdOn": "2027-01-01T01:52:02.2450317+00:00",
-        "updatedOn": "2027-01-01T01:59:38.5935127+00:00",
-        "lastMessageOn": "2027-01-01T01:52:02.2448146+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "271qgn-0",
-            "text": "En beruset mann  i 50-årene neket å betale sin taxi regning. Politiet har vært på stedet. Mannen ville ikke betale og sjåfør på drosjen ville ikke anmelde saken. \n\nMannen fikk flere mulighet av politiet til å sette kursen hjem. Mannen var ikke interessert i dette. Politiet har innbrakt mannen til arrest. Det blir ingen videre oppfølging fra politiets side.",
-            "createdOn": "2027-01-01T01:52:02.2448146+00:00",
-            "updatedOn": "2027-01-01T01:52:02.2935209+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "27plg1",
-        "district": "Vest Politidistrikt",
-        "districtId": 207,
-        "category": "Ro og orden",
-        "municipality": "Kinn",
-        "area": "Florø Sentrum",
-        "createdOn": "2027-01-01T01:50:41.8215119+00:00",
-        "updatedOn": "2027-01-01T01:50:47.4148474+00:00",
-        "lastMessageOn": "2027-01-01T01:50:41.8213047+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "27plg1-0",
-            "text": "Meldt om mann som fremviste kniv i bybildet. Ingen direkte trusselsituasjon. Vi har funnet mannen og tatt kontroll på ham. Fratatt kniv og bortvist. Anmeldes for bæring av kniv på offentlig sted.",
-            "createdOn": "2027-01-01T01:50:41.8213047+00:00",
-            "updatedOn": "2027-01-01T01:50:41.8673535+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "27bhhg",
-        "district": "Troms Politidistrikt",
-        "districtId": 211,
-        "category": "Ro og orden",
-        "municipality": "Tromsø",
-        "area": "Sentrum",
-        "createdOn": "2027-01-01T01:46:13.8233236+00:00",
-        "updatedOn": "2027-01-01T01:52:13.1313262+00:00",
-        "lastMessageOn": "2027-01-01T01:46:13.8231016+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "27bhhg-0",
-            "text": "Det kom flere klager på en guttegjeng ved et utested. Politiet har bortvist 4 berusete  personer fra Tromsø sentrum resten av natten.",
-            "createdOn": "2027-01-01T01:46:13.8231016+00:00",
-            "updatedOn": "2027-01-01T01:46:13.8720585+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
+    {
+      "title": "Axios: USA og Israel angriper flere mål i Iran",
+      "link": "https://www.vg.no/nyheter/i/6Pkp3W/eksplosjoner-nordoest-i-iran?utm_medium=rss",
+      "pubDate": "Fri, 01 Jan 2027 22:41:51 GMT"
+    },
+    {
+      "title": "Dartfenomenet Littler suste videre i jakten på ny VM-tittel – klar for semifinale",
+      "link": "https://www.vg.no/sport/i/kM34E9/dartfenomenet-luke-littler-suser-videre-i-jakten-paa-ny-vm-tittel-klar-for-semifinale?utm_medium=rss",
+      "pubDate": "Fri, 01 Jan 2027 22:26:12 GMT"
+    },
     {
       "title": "Brukerdata på avveie fra norsk fertilitetsklinikk: – Kartlegger omfanget",
       "link": "https://www.vg.no/nyheter/i/Xo6xgr/norsk-fertilitetsklinikk-hacket-brukerdata-paa-avveie?utm_medium=rss",
@@ -3033,16 +3052,6 @@
       "title": "Prins William håver inn",
       "link": "https://www.vg.no/rampelys/i/53nPOX/prins-williams-kongelige-pott-21-6-millioner-pund?utm_medium=rss",
       "pubDate": "Fri, 01 Jan 2027 15:20:28 GMT"
-    },
-    {
-      "title": "Rapport: «Hysj»-praksis beskyttet Epsteins hemmeligheter",
-      "link": "https://www.vg.no/nyheter/i/dJmBgB/jeffrey-epstein-dette-skjedde-paa-zorro-ranch?utm_medium=rss",
-      "pubDate": "Fri, 01 Jan 2027 14:53:17 GMT"
-    },
-    {
-      "title": "Lana Del Rey slipper to album samme dag",
-      "link": "https://www.vg.no/rampelys/i/53nPq1/lana-del-rey-utgir-to-nye-album-i-april?utm_medium=rss",
-      "pubDate": "Fri, 01 Jan 2027 14:35:50 GMT"
     }
   ],
   "guardian": [
@@ -3122,7 +3131,7 @@
       "pubDate": "Wed, 30 Dec 2026 19:50:05 GMT"
     },
     {
-      "title": "Man in custody after woman dies and another hospitalised after alleged attack in WA",
+      "title": "Man in custody after woman dies and another hospitalised following alleged attack in WA",
       "link": "https://www.theguardian.com/australia-news/2027/jan/02/man-in-custody-after-woman-dies-and-another-hospitalised-after-alleged-attack-in-wa-ntwnfb",
       "pubDate": "Fri, 01 Jan 2027 21:59:00 GMT"
     },
@@ -3150,15 +3159,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2027-01-01T22:21:03.958554+00:00"
+      "updated": "2027-01-01T22:57:22.147286+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2027-01-01T22:21:04.329092+00:00"
+      "updated": "2027-01-01T22:57:22.832650+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2027-01-01T22:21:04.436412+00:00"
+      "updated": "2027-01-01T22:57:23.001822+00:00"
     }
   }
 }
