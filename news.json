@@ -2,6 +2,75 @@
   "police": {
     "messageThreads": [
       {
+        "id": "27smrx",
+        "district": "Møre og Romsdal Politidistrikt",
+        "districtId": 208,
+        "category": "Brann",
+        "municipality": "Giske",
+        "area": "Vigra",
+        "createdOn": "2027-01-01T15:10:27.4614174+00:00",
+        "updatedOn": "2027-01-01T15:10:27.4614174+00:00",
+        "lastMessageOn": "2027-01-01T15:10:27.4612076+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "27smrx-0",
+            "text": "Melding om brann i terreng. Nødetater på vei til stedet, ukjent omfang pr nå. Oppdateres.",
+            "createdOn": "2027-01-01T15:10:27.4612076+00:00",
+            "updatedOn": "2027-01-01T15:10:27.5056252+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "27fjr9",
+        "district": "Agder Politidistrikt",
+        "districtId": 205,
+        "category": "Innbrudd",
+        "municipality": "Kristiansand",
+        "area": "Sørlandsparken",
+        "createdOn": "2027-01-01T15:06:38.5017717+00:00",
+        "updatedOn": "2027-01-01T15:06:38.5017717+00:00",
+        "lastMessageOn": "2027-01-01T15:06:38.501568+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "27fjr9-0",
+            "text": "Kl. 1539. Melding om at det har vært innbrudd i en bedrift. Stjålet en sykkel og noe verktøy. Politiet undersøker åstedet.",
+            "createdOn": "2027-01-01T15:06:38.501568+00:00",
+            "updatedOn": "2027-01-01T15:06:38.578516+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "271frp",
+        "district": "Møre og Romsdal Politidistrikt",
+        "districtId": 208,
+        "category": "Brann",
+        "municipality": "Sykkylven",
+        "area": "Ikornes",
+        "createdOn": "2027-01-01T15:04:51.7300677+00:00",
+        "updatedOn": "2027-01-01T15:04:51.7300677+00:00",
+        "lastMessageOn": "2027-01-01T15:04:51.7298578+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "271frp-0",
+            "text": "Melding om brann i båt ved småbåthavna. Nødetater på vei til stedet. Oppdateres.",
+            "createdOn": "2027-01-01T15:04:51.7298578+00:00",
+            "updatedOn": "2027-01-01T15:04:51.780028+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "27mt91",
         "district": "Vest Politidistrikt",
         "districtId": 207,
@@ -9,8 +78,8 @@
         "municipality": "Bergen",
         "area": "Lyshorntunnelen",
         "createdOn": "2027-01-01T14:18:38.8618651+00:00",
-        "updatedOn": "2027-01-01T14:18:38.8618651+00:00",
-        "lastMessageOn": "2027-01-01T14:18:38.861596+00:00",
+        "updatedOn": "2027-01-01T14:45:24.2579811+00:00",
+        "lastMessageOn": "2027-01-01T14:45:24.2579811+00:00",
         "isActive": true,
         "messages": [
           {
@@ -21,6 +90,15 @@
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Edited"
+          },
+          {
+            "id": "27mt91-1",
+            "text": "Tung-bilberger er på vei til stedet. Anslått at den vil ankomme ca kl 1630. Trafikken delvis i gang igjen, redusert hastighet. Ett felt stengt. Løpet i nordgående retning er åpent som normalt.",
+            "createdOn": "2027-01-01T14:45:24.2579811+00:00",
+            "updatedOn": "2027-01-01T14:45:24.2579811+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
           }
         ]
       },
@@ -94,22 +172,22 @@
         ]
       },
       {
-        "id": "276gz8",
-        "district": "Trøndelag Politidistrikt",
-        "districtId": 209,
+        "id": "27q9s2",
+        "district": "Agder Politidistrikt",
+        "districtId": 205,
         "category": "Trafikk",
-        "municipality": "Hitra",
-        "area": "",
-        "createdOn": "2027-01-01T10:45:18.7139883+00:00",
-        "updatedOn": "2027-01-01T10:45:18.7139883+00:00",
-        "lastMessageOn": "2027-01-01T10:45:18.713785+00:00",
-        "isActive": true,
+        "municipality": "Kristiansand",
+        "area": "Vågsbygd",
+        "createdOn": "2027-01-01T15:04:37.2877804+00:00",
+        "updatedOn": "2027-01-01T15:04:39.1444685+00:00",
+        "lastMessageOn": "2027-01-01T15:04:37.2875781+00:00",
+        "isActive": false,
         "messages": [
           {
-            "id": "276gz8-0",
-            "text": "En patrulje på Hitra stoppet og kontrollerte en kvinnelig fører i slutten av 40 - årene kl 1135 i dag. Under kontrollen så fikk patruljen mistanke om ruskjøring og fører ble tatt med til utvidet prøve for å bekrefte eller avkrefte mistanken.",
-            "createdOn": "2027-01-01T10:45:18.713785+00:00",
-            "updatedOn": "2027-01-01T10:45:18.8102074+00:00",
+            "id": "27q9s2-0",
+            "text": "Kl. 1408. Mann anmeldt for kjøring med bil i påvirket tilstand. Nødvendige prøver er sikret. Førerkortet beslaglagt.",
+            "createdOn": "2027-01-01T15:04:37.2875781+00:00",
+            "updatedOn": "2027-01-01T15:04:37.3340508+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -117,40 +195,22 @@
         ]
       },
       {
-        "id": "27h727",
-        "district": "Innlandet Politidistrikt",
-        "districtId": 203,
+        "id": "27b6sh",
+        "district": "Troms Politidistrikt",
+        "districtId": 211,
         "category": "Trafikk",
-        "municipality": "Ringsaker",
-        "area": "E6 Rudshøgda",
-        "createdOn": "2027-01-01T08:36:39.7050754+00:00",
-        "updatedOn": "2027-01-01T09:51:15.78314+00:00",
-        "lastMessageOn": "2027-01-01T09:51:15.78314+00:00",
-        "isActive": true,
+        "municipality": "Balsfjord",
+        "area": "E6 Nord For Heia",
+        "createdOn": "2027-01-01T14:59:06.2550183+00:00",
+        "updatedOn": "2027-01-01T14:59:47.1868679+00:00",
+        "lastMessageOn": "2027-01-01T14:59:06.2548259+00:00",
+        "isActive": false,
         "messages": [
           {
-            "id": "27h727-0",
-            "text": "Kl. 09:30; meldt om trafikkulykke E6 Rudshøgda i sørgående kjørefelt. En bil ligger på taket, og nødetatene er straks på stedet. Ikke meldt om alvorlige personskader pr. nå. Oppdateres.",
-            "createdOn": "2027-01-01T08:36:39.7048684+00:00",
-            "updatedOn": "2027-01-01T08:36:39.7508424+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "27h727-1",
-            "text": "E6 Rudshøgda sørgående er åpent i ett felt pr. nå. Nødetatene jobber på stedet - vis hensyn.",
-            "createdOn": "2027-01-01T08:50:23.4395735+00:00",
-            "updatedOn": "2027-01-01T08:50:23.4395735+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "27h727-4",
-            "text": "Kjøretøyet er nå berget, og vi er ferdig på stedet. Det jobbes med utbedring av ulykkesstedet med tanke på nedkjørt lyktestolpe, samt behov for brøyting, og det er derfor noe redusert trafikkflyt sørgående over Rudshøgda.",
-            "createdOn": "2027-01-01T09:51:15.78314+00:00",
-            "updatedOn": "2027-01-01T09:51:15.78314+00:00",
+            "id": "27b6sh-0",
+            "text": "Politiet har mottatt melding om at to reinsdyr har blitt påkjørt rett nord for Heia. De to dyrene skal i følge innringer være døde og har blitt trukket ut av vegen. Trafikken går fint forbi stedet. Vi forsøker å komme i kontakt med eier av reinsdyrene.",
+            "createdOn": "2027-01-01T14:59:06.2548259+00:00",
+            "updatedOn": "2027-01-01T14:59:06.315308+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -158,54 +218,22 @@
         ]
       },
       {
-        "id": "2744h3",
-        "district": "Trøndelag Politidistrikt",
-        "districtId": 209,
-        "category": "Voldshendelse",
-        "municipality": "Trondheim",
+        "id": "273sx5",
+        "district": "Agder Politidistrikt",
+        "districtId": 205,
+        "category": "Redning",
+        "municipality": "Åmli",
         "area": "",
-        "createdOn": "2027-01-01T08:16:46.1794912+00:00",
-        "updatedOn": "2027-01-01T08:16:46.1794912+00:00",
-        "lastMessageOn": "2027-01-01T08:16:46.1792983+00:00",
-        "isActive": true,
+        "createdOn": "2027-01-01T14:26:53.2015184+00:00",
+        "updatedOn": "2027-01-01T14:59:12.8727855+00:00",
+        "lastMessageOn": "2027-01-01T14:26:53.2013188+00:00",
+        "isActive": false,
         "messages": [
           {
-            "id": "2744h3-0",
-            "text": "Politiet har rykket ut med to enheter til Lade Alle i Trondheim etter melding om en voldshendelse. Politiet jobber nå på stedet og er i kontakt med en person som fremstår som lettere skadet. Det var flere meldere til politiet fra adressen og første melding kom inn kl 0730.",
-            "createdOn": "2027-01-01T08:16:46.1792983+00:00",
-            "updatedOn": "2027-01-01T08:16:46.2262248+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "271vpt",
-        "district": "Trøndelag Politidistrikt",
-        "districtId": 209,
-        "category": "Trafikk",
-        "municipality": "Steinkjer",
-        "area": "",
-        "createdOn": "2027-01-01T06:52:23.8142953+00:00",
-        "updatedOn": "2027-01-01T07:03:24.054105+00:00",
-        "lastMessageOn": "2027-01-01T07:03:24.054105+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "271vpt-0",
-            "text": "Politiet rykker kl 0734 ut til Sør Beitstad etter melding om utforkjøring. Innledende melding tyder på at det er en singelulykke og at det er en person i bilen.",
-            "createdOn": "2027-01-01T06:52:23.8141015+00:00",
-            "updatedOn": "2027-01-01T06:52:23.8630577+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "271vpt-1",
-            "text": "Politiet er nå på stedet og i kontakt med en åpenbart beruset sjåfør. En mann i slutten av tenårene blir tatt med til legevakt for blodprøvetaking.",
-            "createdOn": "2027-01-01T07:03:24.054105+00:00",
-            "updatedOn": "2027-01-01T07:03:24.054105+00:00",
+            "id": "273sx5-0",
+            "text": "En mann tok i formiddag kontakt med politiet etter at han hadde overnattet på Storrfjellet. Kommet mye snø i natt og han kom seg ikke ned igjen sikkert etter egne vurderinger. Politiet har i samråd med Hovedrredningssentralen sendt inn mannskap fra frivillige organisasjoner for å bistå mannen med å komme seg ned igjen. Ca. kl. 1520 er mannen trygt nede igjen til bilen. Politiet takker de som bisto med å få mannen ned.",
+            "createdOn": "2027-01-01T14:26:53.2013188+00:00",
+            "updatedOn": "2027-01-01T14:26:53.3524047+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -497,6 +525,70 @@
         ]
       },
       {
+        "id": "276gz8",
+        "district": "Trøndelag Politidistrikt",
+        "districtId": 209,
+        "category": "Trafikk",
+        "municipality": "Hitra",
+        "area": "",
+        "createdOn": "2027-01-01T10:45:18.7139883+00:00",
+        "updatedOn": "2027-01-01T14:49:14.9990278+00:00",
+        "lastMessageOn": "2027-01-01T10:45:18.713785+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "276gz8-0",
+            "text": "En patrulje på Hitra stoppet og kontrollerte en kvinnelig fører i slutten av 40 - årene kl 1135 i dag. Under kontrollen så fikk patruljen mistanke om ruskjøring og fører ble tatt med til utvidet prøve for å bekrefte eller avkrefte mistanken.",
+            "createdOn": "2027-01-01T10:45:18.713785+00:00",
+            "updatedOn": "2027-01-01T10:45:18.8102074+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "27h727",
+        "district": "Innlandet Politidistrikt",
+        "districtId": 203,
+        "category": "Trafikk",
+        "municipality": "Ringsaker",
+        "area": "E6 Rudshøgda",
+        "createdOn": "2027-01-01T08:36:39.7050754+00:00",
+        "updatedOn": "2027-01-01T14:51:53.7084133+00:00",
+        "lastMessageOn": "2027-01-01T09:51:15.78314+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "27h727-0",
+            "text": "Kl. 09:30; meldt om trafikkulykke E6 Rudshøgda i sørgående kjørefelt. En bil ligger på taket, og nødetatene er straks på stedet. Ikke meldt om alvorlige personskader pr. nå. Oppdateres.",
+            "createdOn": "2027-01-01T08:36:39.7048684+00:00",
+            "updatedOn": "2027-01-01T08:36:39.7508424+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "27h727-1",
+            "text": "E6 Rudshøgda sørgående er åpent i ett felt pr. nå. Nødetatene jobber på stedet - vis hensyn.",
+            "createdOn": "2027-01-01T08:50:23.4395735+00:00",
+            "updatedOn": "2027-01-01T08:50:23.4395735+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "27h727-4",
+            "text": "Kjøretøyet er nå berget, og vi er ferdig på stedet. Det jobbes med utbedring av ulykkesstedet med tanke på nedkjørt lyktestolpe, samt behov for brøyting, og det er derfor noe redusert trafikkflyt sørgående over Rudshøgda.",
+            "createdOn": "2027-01-01T09:51:15.78314+00:00",
+            "updatedOn": "2027-01-01T09:51:15.78314+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "27wczp",
         "district": "Innlandet Politidistrikt",
         "districtId": 203,
@@ -545,6 +637,29 @@
             "text": "Hestene er nå tilbake hos eier.",
             "createdOn": "2027-01-01T08:38:24.1958459+00:00",
             "updatedOn": "2027-01-01T08:38:24.1958459+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "2744h3",
+        "district": "Trøndelag Politidistrikt",
+        "districtId": 209,
+        "category": "Voldshendelse",
+        "municipality": "Trondheim",
+        "area": "",
+        "createdOn": "2027-01-01T08:16:46.1794912+00:00",
+        "updatedOn": "2027-01-01T14:49:13.2972081+00:00",
+        "lastMessageOn": "2027-01-01T08:16:46.1792983+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "2744h3-0",
+            "text": "Politiet har rykket ut med to enheter til Lade Alle i Trondheim etter melding om en voldshendelse. Politiet jobber nå på stedet og er i kontakt med en person som fremstår som lettere skadet. Det var flere meldere til politiet fra adressen og første melding kom inn kl 0730.",
+            "createdOn": "2027-01-01T08:16:46.1792983+00:00",
+            "updatedOn": "2027-01-01T08:16:46.2262248+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -632,6 +747,38 @@
             "text": "Politiets innsatsleder melder om at savnede er funnet i god behold.",
             "createdOn": "2027-01-01T07:11:59.5849655+00:00",
             "updatedOn": "2027-01-01T07:11:59.5849655+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "271vpt",
+        "district": "Trøndelag Politidistrikt",
+        "districtId": 209,
+        "category": "Trafikk",
+        "municipality": "Steinkjer",
+        "area": "",
+        "createdOn": "2027-01-01T06:52:23.8142953+00:00",
+        "updatedOn": "2027-01-01T14:49:11.5911647+00:00",
+        "lastMessageOn": "2027-01-01T07:03:24.054105+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "271vpt-0",
+            "text": "Politiet rykker kl 0734 ut til Sør Beitstad etter melding om utforkjøring. Innledende melding tyder på at det er en singelulykke og at det er en person i bilen.",
+            "createdOn": "2027-01-01T06:52:23.8141015+00:00",
+            "updatedOn": "2027-01-01T06:52:23.8630577+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "271vpt-1",
+            "text": "Politiet er nå på stedet og i kontakt med en åpenbart beruset sjåfør. En mann i slutten av tenårene blir tatt med til legevakt for blodprøvetaking.",
+            "createdOn": "2027-01-01T07:03:24.054105+00:00",
+            "updatedOn": "2027-01-01T07:03:24.054105+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -2567,212 +2714,21 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "276rn7",
-        "district": "Finnmark Politidistrikt",
-        "districtId": 212,
-        "category": "Voldshendelse",
-        "municipality": "Vadsø",
-        "area": "",
-        "createdOn": "2027-01-01T00:52:32.1236083+00:00",
-        "updatedOn": "2027-01-01T07:01:16.8264155+00:00",
-        "lastMessageOn": "2027-01-01T00:52:32.1234055+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "276rn7-0",
-            "text": "Politet er kommet over en person som skal være utsatt for vold ved knivstikking.  Vedkommende er behandlet av helse for skaden som ikke er livstruende.  Politiet har iverksatt etterforsking.",
-            "createdOn": "2027-01-01T00:52:32.1234055+00:00",
-            "updatedOn": "2027-01-01T00:52:32.1702041+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "27vnnn",
-        "district": "Troms Politidistrikt",
-        "districtId": 211,
-        "category": "Ro og orden",
-        "municipality": "Harstad",
-        "area": "Sentrum",
-        "createdOn": "2027-01-01T00:50:09.4494703+00:00",
-        "updatedOn": "2027-01-01T00:56:54.95575+00:00",
-        "lastMessageOn": "2027-01-01T00:50:09.4492656+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "27vnnn-0",
-            "text": "En beruset gjest på et utested har dytte til en vekter. Politiet har vært på stedet og bortvist en ung mann fra Harstad sentrum resten av natten.",
-            "createdOn": "2027-01-01T00:50:09.4492656+00:00",
-            "updatedOn": "2027-01-01T00:50:09.4939024+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "26317h",
-        "district": "Oslo Politidistrikt",
-        "districtId": 201,
-        "category": "Trafikk",
-        "municipality": "Oslo",
-        "area": "Sentrum",
-        "createdOn": "2026-12-31T23:29:36.1996289+00:00",
-        "updatedOn": "2027-01-01T01:22:49.9478223+00:00",
-        "lastMessageOn": "2027-01-01T00:48:55.0593823+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26317h-0",
-            "text": "Politiet rykker ut til området ved C. J. Hambros plass, hvor det er meldt om et sammenstøt mellom en personbil og en fotgjenger. Ukjent omfang per nå.",
-            "createdOn": "2026-12-31T23:29:36.199436+00:00",
-            "updatedOn": "2026-12-31T23:29:36.2566208+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26317h-2",
-            "text": "Politiet er på stedet, og i kontakt med de involverte parter.",
-            "createdOn": "2026-12-31T23:34:00.3233819+00:00",
-            "updatedOn": "2026-12-31T23:34:00.3233819+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26317h-3",
-            "text": "Trolig hendelsesforløp er at det har vært et sammenstøt mellom to biler, og som en følge av dette har en passasjer blitt skadet. Fremstår ikke alvorlig skadet.",
-            "createdOn": "2026-12-31T23:45:59.3751469+00:00",
-            "updatedOn": "2026-12-31T23:45:59.3751469+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26317h-4",
-            "text": "Politiet er ferdig på stedet. Førerkort til ene bilfører har blitt tatt i beslag. Sak opprettes.",
-            "createdOn": "2027-01-01T00:48:55.0593823+00:00",
-            "updatedOn": "2027-01-01T00:48:55.0593823+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "27g2sn",
-        "district": "Nordland Politidistrikt",
-        "districtId": 210,
-        "category": "Ro og orden",
-        "municipality": "Bodø",
-        "area": "Sentrum",
-        "createdOn": "2027-01-01T00:13:08.5140954+00:00",
-        "updatedOn": "2027-01-01T00:46:24.0656718+00:00",
-        "lastMessageOn": "2027-01-01T00:46:19.7613457+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "27g2sn-0",
-            "text": "Vi kjører til området Annas Gatekjøkken hvor det skal være slagsmål blant flere.",
-            "createdOn": "2027-01-01T00:13:08.513848+00:00",
-            "updatedOn": "2027-01-01T00:13:08.5616114+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "27g2sn-1",
-            "text": "Ved Paviljongen har patruljen kommet over en gjeng som ypper til bråk. Vi sjekker hva som skjer.",
-            "createdOn": "2027-01-01T00:19:53.9433838+00:00",
-            "updatedOn": "2027-01-01T00:19:53.9433838+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "27g2sn-2",
-            "text": "Totalt fem personer som har lagd bråk. Alle fem er bortvist fra sentrum.",
-            "createdOn": "2027-01-01T00:46:19.7613457+00:00",
-            "updatedOn": "2027-01-01T00:46:19.7613457+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "27k8wv",
-        "district": "Agder Politidistrikt",
-        "districtId": 205,
-        "category": "Trafikk",
-        "municipality": "Kristiansand",
-        "area": "Voiebyen",
-        "createdOn": "2027-01-01T00:04:39.5318122+00:00",
-        "updatedOn": "2027-01-01T00:39:55.8667165+00:00",
-        "lastMessageOn": "2027-01-01T00:39:55.4620993+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "27k8wv-0",
-            "text": "Melding om trafikkuhell i Steindalen. Enslig personbil som har kjørt i autovernet. ikke meldt om personskade men noe trafikale problemer på stedet. Politiet er straks på stedet.",
-            "createdOn": "2027-01-01T00:04:39.5311078+00:00",
-            "updatedOn": "2027-01-01T00:04:39.5961488+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "27k8wv-1",
-            "text": "Bilfører fremstår ikke skadet. Bilberger er rekvirert.",
-            "createdOn": "2027-01-01T00:23:22.6533612+00:00",
-            "updatedOn": "2027-01-01T00:23:22.6533612+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "27k8wv-2",
-            "text": "Bilen er hentet av berger. Fører har truffet en kant i lav hastighet. Det fremstår som et uhell. Politiet oppretter ikke sak på forholdet.",
-            "createdOn": "2027-01-01T00:39:55.4620993+00:00",
-            "updatedOn": "2027-01-01T00:39:55.4620993+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "27d7p7",
-        "district": "Nordland Politidistrikt",
-        "districtId": 210,
-        "category": "Ro og orden",
-        "municipality": "Hadsel",
-        "area": "Stokmarknes",
-        "createdOn": "2027-01-01T00:39:03.8770354+00:00",
-        "updatedOn": "2027-01-01T00:39:06.9444023+00:00",
-        "lastMessageOn": "2027-01-01T00:39:03.8768369+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "27d7p7-0",
-            "text": "Vi har vært på Rødbrygga hvor en person var utagerende. Flere gjester måtte ta kontroll på vedkommende inntil politiet fikk kontroll. Ingen som ønsker og anmelde noe. Men vedkommende er bortvist fra sentrum og Rødbrygga for resten av natten.",
-            "createdOn": "2027-01-01T00:39:03.8768369+00:00",
-            "updatedOn": "2027-01-01T00:39:03.9246074+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
+    {
+      "title": "Rapport: «Hysj»-praksis beskyttet Epsteins hemmeligheter",
+      "link": "https://www.vg.no/nyheter/i/dJmBgB/jeffrey-epstein-dette-skjedde-paa-zorro-ranch?utm_medium=rss",
+      "pubDate": "Fri, 01 Jan 2027 14:53:17 GMT"
+    },
+    {
+      "title": "Lana Del Rey slipper to album samme dag",
+      "link": "https://www.vg.no/rampelys/i/53nPq1/lana-del-rey-utgir-to-nye-album-i-april?utm_medium=rss",
+      "pubDate": "Fri, 01 Jan 2027 14:35:50 GMT"
+    },
     {
       "title": "Nå har britenes livslange tobakks­salgsforbud startet",
       "link": "https://www.vg.no/nyheter/i/M514vr/naa-starter-britenes-livslange-tobakkssalgsforbud?utm_medium=rss",
@@ -2819,7 +2775,7 @@
       "pubDate": "Fri, 01 Jan 2027 09:30:57 GMT"
     },
     {
-      "title": "Ukraina: Seks drept under nyttårsvåpenhvilen",
+      "title": "Flere brudd på skjør våpenhvile i Ukraina",
       "link": "https://www.vg.no/nyheter/i/oM6jwW/ukraina-seks-drept-under-nyttaarsvaapenhvilen?utm_medium=rss",
       "pubDate": "Fri, 01 Jan 2027 08:31:27 GMT"
     },
@@ -2862,16 +2818,6 @@
       "title": "TMZ: Elvis tilbake på scenen – 50 år etter sin død",
       "link": "https://www.vg.no/rampelys/i/oM64O0/elvis-presley-skal-vekkes-til-live-i-las-vegas?utm_medium=rss",
       "pubDate": "Fri, 01 Jan 2027 03:52:23 GMT"
-    },
-    {
-      "title": "Trump ble fortalt at cubanske droner kunne sendes mot Mar-a-Lago",
-      "link": "https://www.vg.no/nyheter/i/KLpOpM/trump-ble-fortalt-at-cubanske-droner-kunne-sendes-mot-mar-a-lago?utm_medium=rss",
-      "pubDate": "Fri, 01 Jan 2027 02:48:01 GMT"
-    },
-    {
-      "title": "Årets nyttårsbarn: Fabian født kl. 00.01",
-      "link": "https://www.vg.no/nyheter/i/2v3LG4/nyttaarsbarnet-paa-soerlandet-sykehus-er-ei-jente?utm_medium=rss",
-      "pubDate": "Fri, 01 Jan 2027 01:41:39 GMT"
     }
   ],
   "guardian": [
@@ -2901,6 +2847,11 @@
       "pubDate": "Mon, 28 Dec 2026 05:00:10 GMT"
     },
     {
+      "title": "London offers ‘message of togetherness’ as world welcomes in new year",
+      "link": "https://www.theguardian.com/lifeandstyle/2027/jan/01/new-year-london-message-of-togetherness-david-attenborough-pope-leo-uae-fireworks",
+      "pubDate": "Fri, 01 Jan 2027 14:59:02 GMT"
+    },
+    {
       "title": "Raúl Castro expresses confidence that Cubans can ‘overcome all obstacles’",
       "link": "https://www.theguardian.com/world/2027/jan/01/raul-castro-confidence-cubans-overcome-obstacles",
       "pubDate": "Fri, 01 Jan 2027 13:24:26 GMT"
@@ -2919,11 +2870,6 @@
       "title": "Trump says US working to get stranded Americans out of Cuba",
       "link": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-americans-stranded",
       "pubDate": "Thu, 31 Dec 2026 20:27:00 GMT"
-    },
-    {
-      "title": "Cuba releases dissident arrested shortly after US attack on Havana base",
-      "link": "https://www.theguardian.com/world/2026/dec/31/cuban-authorities-release-activist-manuel-cuesta-morua",
-      "pubDate": "Thu, 31 Dec 2026 18:24:38 GMT"
     },
     {
       "title": "China accused of crackdown on unofficial Christian groups in 2026",
@@ -2946,9 +2892,9 @@
       "pubDate": "Thu, 31 Dec 2026 05:00:43 GMT"
     },
     {
-      "title": "Dune: Part Three gets China release despite row over Dalai Lama remarks",
-      "link": "https://www.theguardian.com/world/2026/dec/30/dune-part-three-shows-china-despite-row-dalai-lama-remarks",
-      "pubDate": "Wed, 30 Dec 2026 05:40:44 GMT"
+      "title": "Global temperatures rise again as record-breaking El Niño wreaks havoc",
+      "link": "https://www.theguardian.com/environment/2026/dec/30/temperatures-rise-again-el-nino-wreaks-havoc-pacific",
+      "pubDate": "Wed, 30 Dec 2026 19:50:05 GMT"
     },
     {
       "title": "Manhunt under way in WA after woman dies and another hospitalised following alleged attack",
@@ -2979,15 +2925,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2027-01-01T14:26:53.086307+00:00"
+      "updated": "2027-01-01T15:26:04.070832+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2027-01-01T14:26:53.838572+00:00"
+      "updated": "2027-01-01T15:26:04.623335+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2027-01-01T14:26:53.992418+00:00"
+      "updated": "2027-01-01T15:26:04.664292+00:00"
     }
   }
 }
