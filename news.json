@@ -9,8 +9,8 @@
         "municipality": "Ringsaker",
         "area": "E6 Rudshøgda",
         "createdOn": "2027-01-01T08:36:39.7050754+00:00",
-        "updatedOn": "2027-01-01T08:50:23.4395735+00:00",
-        "lastMessageOn": "2027-01-01T08:50:23.4395735+00:00",
+        "updatedOn": "2027-01-01T09:51:15.78314+00:00",
+        "lastMessageOn": "2027-01-01T09:51:15.78314+00:00",
         "isActive": true,
         "messages": [
           {
@@ -27,6 +27,15 @@
             "text": "E6 Rudshøgda sørgående er åpent i ett felt pr. nå. Nødetatene jobber på stedet - vis hensyn.",
             "createdOn": "2027-01-01T08:50:23.4395735+00:00",
             "updatedOn": "2027-01-01T08:50:23.4395735+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "27h727-4",
+            "text": "Kjøretøyet er nå berget, og vi er ferdig på stedet. Det jobbes med utbedring av ulykkesstedet med tanke på nedkjørt lyktestolpe, samt behov for brøyting, og det er derfor noe redusert trafikkflyt sørgående over Rudshøgda.",
+            "createdOn": "2027-01-01T09:51:15.78314+00:00",
+            "updatedOn": "2027-01-01T09:51:15.78314+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -82,29 +91,6 @@
             "text": "Politiet er nå på stedet og i kontakt med en åpenbart beruset sjåfør. En mann i slutten av tenårene blir tatt med til legevakt for blodprøvetaking.",
             "createdOn": "2027-01-01T07:03:24.054105+00:00",
             "updatedOn": "2027-01-01T07:03:24.054105+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "27x612",
-        "district": "Øst Politidistrikt",
-        "districtId": 202,
-        "category": "Trafikk",
-        "municipality": "Moss",
-        "area": "Teksnes",
-        "createdOn": "2027-01-01T05:27:59.9521736+00:00",
-        "updatedOn": "2027-01-01T05:27:59.9521736+00:00",
-        "lastMessageOn": "2027-01-01T05:27:59.9519707+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "27x612-0",
-            "text": "FV115, Vålerveien. Ca klokken 05:07 fikk politiet melding om bil som hadde kjørt ut, samt tips om at involverte personer ble plukket opp av tredjepart. Patruljen fikk etterhvert kontroll på eier, som erkjente kjøring. Blåste til over lovlig verdi. Politiet oppretter sak.",
-            "createdOn": "2027-01-01T05:27:59.9519707+00:00",
-            "updatedOn": "2027-01-01T05:28:00.1065394+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -530,6 +516,29 @@
             "text": "Nødetatene avslutter på stedet. Politiet oppretter sak på forholdet.",
             "createdOn": "2027-01-01T05:35:22.9390243+00:00",
             "updatedOn": "2027-01-01T05:35:22.9390243+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "27x612",
+        "district": "Øst Politidistrikt",
+        "districtId": 202,
+        "category": "Trafikk",
+        "municipality": "Moss",
+        "area": "Teksnes",
+        "createdOn": "2027-01-01T05:27:59.9521736+00:00",
+        "updatedOn": "2027-01-01T09:52:21.1956141+00:00",
+        "lastMessageOn": "2027-01-01T05:27:59.9519707+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "27x612-0",
+            "text": "FV115, Vålerveien. Ca klokken 05:07 fikk politiet melding om bil som hadde kjørt ut, samt tips om at involverte personer ble plukket opp av tredjepart. Patruljen fikk etterhvert kontroll på eier, som erkjente kjøring. Blåste til over lovlig verdi. Politiet oppretter sak.",
+            "createdOn": "2027-01-01T05:27:59.9519707+00:00",
+            "updatedOn": "2027-01-01T05:28:00.1065394+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -2837,6 +2846,16 @@
   },
   "vg": [
     {
+      "title": "Eldrebølgen: – Pårørende knekker sammen",
+      "link": "https://www.vg.no/helse/i/j3dE5e/overlege-paaroerende-i-eldreomsorgen-knekker-sammen?utm_medium=rss",
+      "pubDate": "Fri, 01 Jan 2027 10:24:27 GMT"
+    },
+    {
+      "title": "Stortalentet knust etter ny fiasko",
+      "link": "https://www.vg.no/sport/i/qOR2VE/disket-etter-to-gule-kort?utm_medium=rss",
+      "pubDate": "Fri, 01 Jan 2027 10:22:05 GMT"
+    },
+    {
       "title": "Ole Kvalsvik Settemsdal (16) omkom i skiulykken på Strandafjellet",
       "link": "https://www.vg.no/nyheter/i/WmqQaQ/ole-kvalsvik-settemsdal-16-omkom-i-skiulykken-paa-strandafjellet?utm_medium=rss",
       "pubDate": "Fri, 01 Jan 2027 09:30:57 GMT"
@@ -2925,16 +2944,6 @@
       "title": "Klæbo og Iversen på tour: Stiller med egen privatsjåfør",
       "link": "https://www.vg.no/sport/i/Oy3wXw/groetting-om-klaebo-og-iversen-primadonnaer-begge-to?utm_medium=rss",
       "pubDate": "Thu, 31 Dec 2026 21:26:32 GMT"
-    },
-    {
-      "title": "Fyll og fyrverkeri: – Ungdom skyter mot biler, bygg og hverandre",
-      "link": "https://www.vg.no/nyheter/i/dJm6Wj/fyrverkeritroebbel-flere-steder-i-landet?utm_medium=rss",
-      "pubDate": "Thu, 31 Dec 2026 20:37:29 GMT"
-    },
-    {
-      "title": "Kjendisene tar farvel med 2026: Isabelle Eriksen håper på en bedre start enn slutt på året",
-      "link": "https://www.vg.no/rampelys/i/M51zmr/kjendisene-tar-farvel-med-2026-isabelle-eriksen-haaper-paa-en-bedre-start-enn-slutt-paa-aaret?utm_medium=rss",
-      "pubDate": "Thu, 31 Dec 2026 20:16:47 GMT"
     }
   ],
   "guardian": [
@@ -3042,15 +3051,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2027-01-01T09:50:50.862300+00:00"
+      "updated": "2027-01-01T10:37:33.549885+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2027-01-01T09:50:51.750789+00:00"
+      "updated": "2027-01-01T10:37:34.440422+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2027-01-01T09:50:51.857150+00:00"
+      "updated": "2027-01-01T10:37:34.512566+00:00"
     }
   }
 }
