@@ -2,52 +2,6 @@
   "police": {
     "messageThreads": [
       {
-        "id": "2749hh",
-        "district": "Agder Politidistrikt",
-        "districtId": 205,
-        "category": "Brann",
-        "municipality": "Kristiansand",
-        "area": "Eg, Sykehuset.",
-        "createdOn": "2027-01-01T22:51:28.1067807+00:00",
-        "updatedOn": "2027-01-01T22:51:28.1067807+00:00",
-        "lastMessageOn": "2027-01-01T22:51:28.1061438+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "2749hh-0",
-            "text": "Melding om brann på sykehuset. Skal brenne i et vaske/skyllerom. Politiet på vei til stedet.",
-            "createdOn": "2027-01-01T22:51:28.1061438+00:00",
-            "updatedOn": "2027-01-01T22:51:28.1564476+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "27s6hx",
-        "district": "Sør-Øst Politidistrikt",
-        "districtId": 204,
-        "category": "Trafikk",
-        "municipality": "Drammen",
-        "area": "Bragernes",
-        "createdOn": "2027-01-01T22:47:31.8792521+00:00",
-        "updatedOn": "2027-01-01T22:47:31.8792521+00:00",
-        "lastMessageOn": "2027-01-01T22:47:31.8790545+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "27s6hx-0",
-            "text": "kl 21:59 - Politiet kontrollerte en personbil ført av en mann i 30 årene. Mannen mistenks for kjøring i ruspåvirket tilstand. Han ble fremstilt for prøvetaking og anmeldes for forholdet.",
-            "createdOn": "2027-01-01T22:47:31.8790545+00:00",
-            "updatedOn": "2027-01-01T22:47:31.9288335+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
         "id": "27bsjh",
         "district": "Trøndelag Politidistrikt",
         "districtId": 209,
@@ -64,6 +18,139 @@
             "text": "Politiet mottok melding om en bil som hadde veltet. En person i bilen, ikke skadd. Politiet har vært på stedet. Bilen stod stille, så begynte den å gli på isen, havnet i grøfta og rullet rundt på taket. Blir ikke noe sak for politiet. Eier ordner selv med berging.",
             "createdOn": "2027-01-01T22:01:53.7887706+00:00",
             "updatedOn": "2027-01-01T22:01:53.9008969+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "2749hh",
+        "district": "Agder Politidistrikt",
+        "districtId": 205,
+        "category": "Brann",
+        "municipality": "Kristiansand",
+        "area": "Eg, Sykehuset.",
+        "createdOn": "2027-01-01T22:51:28.1067807+00:00",
+        "updatedOn": "2027-01-01T23:30:37.3802898+00:00",
+        "lastMessageOn": "2027-01-01T23:30:34.6710503+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "2749hh-0",
+            "text": "Melding om brann på sykehuset. Skal brenne i et vaske/skyllerom. Politiet på vei til stedet.",
+            "createdOn": "2027-01-01T22:51:28.1061438+00:00",
+            "updatedOn": "2027-01-01T22:51:28.1564476+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "2749hh-1",
+            "text": "Brannvesen har slukket brann. Noen pasienter har blitt evakuert eller flyttet. Usikkert om det er oppstått skader på person, men foreløpig ikke meldt om dette.",
+            "createdOn": "2027-01-01T23:02:06.7683238+00:00",
+            "updatedOn": "2027-01-01T23:02:06.7683238+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "2749hh-2",
+            "text": "Mindre materielle skader. Politiet avslutter og oppretter sak.",
+            "createdOn": "2027-01-01T23:30:34.6710503+00:00",
+            "updatedOn": "2027-01-01T23:30:34.6710503+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "276mg9",
+        "district": "Sør-Vest Politidistrikt",
+        "districtId": 206,
+        "category": "Trafikk",
+        "municipality": "Eigersund",
+        "area": "E39",
+        "createdOn": "2027-01-01T23:07:20.3378008+00:00",
+        "updatedOn": "2027-01-01T23:07:23.1566143+00:00",
+        "lastMessageOn": "2027-01-01T23:07:20.3376007+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "276mg9-0",
+            "text": "Patrulje stanset bilist som ble målt til 120 km/t i 80-sone. Fører øvelseskjørte og ledsager mistet dermed førerkortet. I tillegg var det to barn som satt usikret i bilen, det blir opprettet sak.",
+            "createdOn": "2027-01-01T23:07:20.3376007+00:00",
+            "updatedOn": "2027-01-01T23:07:20.3893043+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "27whgq",
+        "district": "Sør-Øst Politidistrikt",
+        "districtId": 204,
+        "category": "Trafikk",
+        "municipality": "Drammen",
+        "area": "Tangen",
+        "createdOn": "2027-01-01T23:03:07.0599392+00:00",
+        "updatedOn": "2027-01-01T23:03:28.8074899+00:00",
+        "lastMessageOn": "2027-01-01T23:03:07.0597319+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "27whgq-0",
+            "text": "kl 22:50 - Politiet kontrollerte en personbil ført av en mann i 40 årene. Han mistenkes for kjøring i ruspåvirket tilstand. Han blir fremstilt for prøvetaking og anmeldes for forholdet.",
+            "createdOn": "2027-01-01T23:03:07.0597319+00:00",
+            "updatedOn": "2027-01-01T23:03:07.1117922+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "27hdh3",
+        "district": "Sør-Øst Politidistrikt",
+        "districtId": 204,
+        "category": "Trafikk",
+        "municipality": "Midt-Telemark",
+        "area": "Bø",
+        "createdOn": "2027-01-01T23:00:57.9587745+00:00",
+        "updatedOn": "2027-01-01T23:03:26.8158733+00:00",
+        "lastMessageOn": "2027-01-01T23:00:57.9585563+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "27hdh3-0",
+            "text": "kl 22:01 - Politiet kontrollerte en personbil ført av en mann i 20 årene. Mannen mistenkes for kjøring i ruspåvirket tilstand. Han ble fremstilt for prøvetaking, fikk førerkortet midlertidig beslaglagt og blir anmeldt for forholdet.",
+            "createdOn": "2027-01-01T23:00:57.9585563+00:00",
+            "updatedOn": "2027-01-01T23:00:58.035368+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "27s6hx",
+        "district": "Sør-Øst Politidistrikt",
+        "districtId": 204,
+        "category": "Trafikk",
+        "municipality": "Drammen",
+        "area": "Bragernes",
+        "createdOn": "2027-01-01T22:47:31.8792521+00:00",
+        "updatedOn": "2027-01-01T23:03:24.9833677+00:00",
+        "lastMessageOn": "2027-01-01T22:47:31.8790545+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "27s6hx-0",
+            "text": "kl 21:59 - Politiet kontrollerte en personbil ført av en mann i 30 årene. Mannen mistenks for kjøring i ruspåvirket tilstand. Han ble fremstilt for prøvetaking og anmeldes for forholdet.",
+            "createdOn": "2027-01-01T22:47:31.8790545+00:00",
+            "updatedOn": "2027-01-01T22:47:31.9288335+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -2870,91 +2957,13 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "273fgr",
-        "district": "Sør-Øst Politidistrikt",
-        "districtId": 204,
-        "category": "Voldshendelse",
-        "municipality": "Larvik",
-        "area": "Storgata",
-        "createdOn": "2027-01-01T02:10:16.6642285+00:00",
-        "updatedOn": "2027-01-01T02:17:32.7815737+00:00",
-        "lastMessageOn": "2027-01-01T02:10:16.6639709+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "273fgr-0",
-            "text": "02:45 Patruljen meldte at de grep inn for å stanse et slagsmål mellom flere personer. I forbindelse med dette ble en tjenesteperson slått i ansiktet av en kvinne i 50-åra. Hun innbringes til arresten og anmeldes for vold mot politiet. Ingen personskade.",
-            "createdOn": "2027-01-01T02:10:16.6639709+00:00",
-            "updatedOn": "2027-01-01T02:10:16.7121709+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "27dtg8",
-        "district": "Agder Politidistrikt",
-        "districtId": 205,
-        "category": "Ro og orden",
-        "municipality": "Kristiansand",
-        "area": "Sentrum",
-        "createdOn": "2027-01-01T01:53:28.0695728+00:00",
-        "updatedOn": "2027-01-01T02:02:31.843018+00:00",
-        "lastMessageOn": "2027-01-01T02:02:30.972762+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "27dtg8-0",
-            "text": "Melding om slagsmål i krysset Dronningens gate og Vestre Strand gate. Politiet er på stedet og har kontroll på involverte personer. Det er ikke meldt om alvorlig personskade.",
-            "createdOn": "2027-01-01T01:53:28.0693525+00:00",
-            "updatedOn": "2027-01-01T01:53:28.1186045+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "27dtg8-1",
-            "text": "Tre personer er innbrakt i arrest.",
-            "createdOn": "2027-01-01T02:02:30.972762+00:00",
-            "updatedOn": "2027-01-01T02:02:30.972762+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "27sxfw",
-        "district": "Nordland Politidistrikt",
-        "districtId": 210,
-        "category": "Ro og orden",
-        "municipality": "Bodø",
-        "area": "Sentrum",
-        "createdOn": "2027-01-01T01:54:48.4555671+00:00",
-        "updatedOn": "2027-01-01T01:54:58.1612144+00:00",
-        "lastMessageOn": "2027-01-01T01:54:48.4553657+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "27sxfw-0",
-            "text": "Patruljen har bortvist en person som var kastet ut fra Dama DI. Han var godt beruset og kverulerende. Bortvist til klokken 08:00.",
-            "createdOn": "2027-01-01T01:54:48.4553657+00:00",
-            "updatedOn": "2027-01-01T01:54:48.5017369+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
     {
-      "title": "Axios: USA og Israel angriper flere mål i Iran",
+      "title": "USA og Israel angriper flere mål i Iran",
       "link": "https://www.vg.no/nyheter/i/6Pkp3W/eksplosjoner-nordoest-i-iran?utm_medium=rss",
       "pubDate": "Fri, 01 Jan 2027 22:41:51 GMT"
     },
@@ -3159,15 +3168,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2027-01-01T22:57:22.147286+00:00"
+      "updated": "2027-01-01T23:36:17.684627+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2027-01-01T22:57:22.832650+00:00"
+      "updated": "2027-01-01T23:36:18.201496+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2027-01-01T22:57:23.001822+00:00"
+      "updated": "2027-01-01T23:36:18.333043+00:00"
     }
   }
 }
