@@ -2,6 +2,29 @@
   "police": {
     "messageThreads": [
       {
+        "id": "278gkq",
+        "district": "Vest Politidistrikt",
+        "districtId": 207,
+        "category": "Skadeverk",
+        "municipality": "Bergen",
+        "area": "Kjøkkelvik",
+        "createdOn": "2027-01-01T21:18:04.4708409+00:00",
+        "updatedOn": "2027-01-01T21:18:04.4708409+00:00",
+        "lastMessageOn": "2027-01-01T21:18:04.4706022+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "278gkq-0",
+            "text": "Kl 2121 meldt om utløst brannalarm på Kjøkkelvik skole. Det er knust en rute og kastet inn fyrverkeri. Dette medførte at alarmen ble utløst. Svimerker på et betonggulv etter fyrverkeri og et mindre vindu som er knust med en stein. Politiet har avsluttet på stedet, pr nå ingen som er mistenkt. Kommunen er varslet.",
+            "createdOn": "2027-01-01T21:18:04.4706022+00:00",
+            "updatedOn": "2027-01-01T21:18:04.5223602+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "27xcl2",
         "district": "Sør-Vest Politidistrikt",
         "districtId": 206,
@@ -9,8 +32,8 @@
         "municipality": "Sola",
         "area": "Austerheimvegen",
         "createdOn": "2027-01-01T20:53:23.9826647+00:00",
-        "updatedOn": "2027-01-01T20:53:23.9826647+00:00",
-        "lastMessageOn": "2027-01-01T20:53:23.9823556+00:00",
+        "updatedOn": "2027-01-01T21:10:47.2592832+00:00",
+        "lastMessageOn": "2027-01-01T21:10:47.2592832+00:00",
         "isActive": true,
         "messages": [
           {
@@ -18,6 +41,15 @@
             "text": "Nødetatene er på vei til Austerheimvegen etter melding om brann i eller utenfor bygning. I følge meldingen skal naboer ha klart å slukke mesteparten av brannen med pulverapparat. Oppdateres.",
             "createdOn": "2027-01-01T20:53:23.9823556+00:00",
             "updatedOn": "2027-01-01T20:53:24.0305612+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "27xcl2-1",
+            "text": "Brannen er slukket, og det pågår etterslukking. Det brant i en avfallsdunk ved vareleveringen til en dagligvarebutikk. Brannårsaken er uklar, men det kan ha vært fyrverkeri som antente brannen, ettersom det ble meldt om smell fra dunken under slukkearbeidet.\nDet ligger leiligheter over butikken, og brannen kunne ha medført fare for både beboere og bygning dersom den hadde fått utvikle seg.",
+            "createdOn": "2027-01-01T21:10:47.2592832+00:00",
+            "updatedOn": "2027-01-01T21:10:47.2592832+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -57,97 +89,6 @@
         ]
       },
       {
-        "id": "2755lx",
-        "district": "Øst Politidistrikt",
-        "districtId": 202,
-        "category": "Trafikk",
-        "municipality": "Skiptvet",
-        "area": "",
-        "createdOn": "2027-01-01T20:17:53.4771335+00:00",
-        "updatedOn": "2027-01-01T20:37:08.535515+00:00",
-        "lastMessageOn": "2027-01-01T20:37:08.535515+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "2755lx-0",
-            "text": "Vi rykker ut etter melding om en bil som har kjørt i grøfta i Skiptvet. Fremstår ikke alvorlig.",
-            "createdOn": "2027-01-01T20:17:53.4769257+00:00",
-            "updatedOn": "2027-01-01T20:17:53.557793+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "2755lx-1",
-            "text": "Vi er på stedet og har kontroll på en mistenkt fører. Han er påvirket av alkohol og vil bli fremstilt for blodprøve.",
-            "createdOn": "2027-01-01T20:37:08.535515+00:00",
-            "updatedOn": "2027-01-01T20:37:08.535515+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "27gmq3",
-        "district": "Agder Politidistrikt",
-        "districtId": 205,
-        "category": "Trafikk",
-        "municipality": "Arendal",
-        "area": "",
-        "createdOn": "2027-01-01T19:41:40.0650747+00:00",
-        "updatedOn": "2027-01-01T20:33:05.5885924+00:00",
-        "lastMessageOn": "2027-01-01T20:33:05.5885924+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "27gmq3-0",
-            "text": "Kl. 2026. Melding om trafikkuhell på E18. En bil har kjørt ut.  Østgående retning. Noe øst for Longumkrysset. Bilen skal stå utenfor vegbanen. Ikke meldt om skader på personer pr. nå. Politiet og ambulanse på vei til stedet.",
-            "createdOn": "2027-01-01T19:41:40.0648669+00:00",
-            "updatedOn": "2027-01-01T19:41:40.1115999+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "27gmq3-1",
-            "text": "Bilberger er varslet.",
-            "createdOn": "2027-01-01T19:46:40.331626+00:00",
-            "updatedOn": "2027-01-01T19:46:40.331626+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "27gmq3-2",
-            "text": "Politiet og ambulanse er på stedet.",
-            "createdOn": "2027-01-01T20:18:13.8222574+00:00",
-            "updatedOn": "2027-01-01T20:18:13.8222574+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "27gmq3-3",
-            "text": "Bilberger er på stedet. Ingen skade på person. Startet med å berge bilen. ",
-            "createdOn": "2027-01-01T20:23:11.7253582+00:00",
-            "updatedOn": "2027-01-01T20:24:41.3050374+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Edited"
-          },
-          {
-            "id": "27gmq3-4",
-            "text": "Politiet er ferdige på stedet. Bilfører og bilberger ordner resten.",
-            "createdOn": "2027-01-01T20:33:05.5885924+00:00",
-            "updatedOn": "2027-01-01T20:33:05.5885924+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
         "id": "27t1m9",
         "district": "Øst Politidistrikt",
         "districtId": 202,
@@ -155,9 +96,9 @@
         "municipality": "Rælingen",
         "area": "",
         "createdOn": "2027-01-01T20:16:15.5682933+00:00",
-        "updatedOn": "2027-01-01T20:25:56.0332231+00:00",
-        "lastMessageOn": "2027-01-01T20:25:56.0332231+00:00",
-        "isActive": true,
+        "updatedOn": "2027-01-01T21:10:48.5846896+00:00",
+        "lastMessageOn": "2027-01-01T21:10:04.3905374+00:00",
+        "isActive": false,
         "messages": [
           {
             "id": "27t1m9-0",
@@ -182,6 +123,47 @@
             "text": "Brannvesenet er på stedet og har slukket brannen.",
             "createdOn": "2027-01-01T20:25:56.0332231+00:00",
             "updatedOn": "2027-01-01T20:25:56.0332231+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "27t1m9-5",
+            "text": "Vi avslutter på stedet og oppretter sak. Ingen åpenbar brannårsak.",
+            "createdOn": "2027-01-01T21:10:04.3905374+00:00",
+            "updatedOn": "2027-01-01T21:10:04.3905374+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "2755lx",
+        "district": "Øst Politidistrikt",
+        "districtId": 202,
+        "category": "Trafikk",
+        "municipality": "Skiptvet",
+        "area": "",
+        "createdOn": "2027-01-01T20:17:53.4771335+00:00",
+        "updatedOn": "2027-01-01T21:11:59.8514726+00:00",
+        "lastMessageOn": "2027-01-01T21:09:51.3515396+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "2755lx-0",
+            "text": "Vi rykker ut etter melding om en bil som har kjørt i grøfta i Skiptvet. Fremstår ikke alvorlig.",
+            "createdOn": "2027-01-01T20:17:53.4769257+00:00",
+            "updatedOn": "2027-01-01T20:17:53.557793+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "2755lx-1",
+            "text": "Vi er på stedet og har kontroll på en mistenkt fører. Han er påvirket av alkohol og vil bli fremstilt for blodprøve.",
+            "createdOn": "2027-01-01T20:37:08.535515+00:00",
+            "updatedOn": "2027-01-01T20:37:08.535515+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -255,6 +237,65 @@
             "text": "Oppdatering: Traktoren har sklidd på en bratt strekning i Kirkebakka. Is under nysnøen. Stoppet etter hvert på tvers i vegen. Fører skadet seg mot interiør i traktoren ifm bråstoppen. Traktoren holdt seg på hjula hele tiden. Lite materiell skade. Fører er kjørt Gjøvik sykehus. Sak opprettes.",
             "createdOn": "2027-01-01T20:34:37.5097248+00:00",
             "updatedOn": "2027-01-01T20:34:37.5097248+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "27gmq3",
+        "district": "Agder Politidistrikt",
+        "districtId": 205,
+        "category": "Trafikk",
+        "municipality": "Arendal",
+        "area": "",
+        "createdOn": "2027-01-01T19:41:40.0650747+00:00",
+        "updatedOn": "2027-01-01T21:08:48.9322614+00:00",
+        "lastMessageOn": "2027-01-01T20:33:05.5885924+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "27gmq3-0",
+            "text": "Kl. 2026. Melding om trafikkuhell på E18. En bil har kjørt ut.  Østgående retning. Noe øst for Longumkrysset. Bilen skal stå utenfor vegbanen. Ikke meldt om skader på personer pr. nå. Politiet og ambulanse på vei til stedet.",
+            "createdOn": "2027-01-01T19:41:40.0648669+00:00",
+            "updatedOn": "2027-01-01T19:41:40.1115999+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "27gmq3-1",
+            "text": "Bilberger er varslet.",
+            "createdOn": "2027-01-01T19:46:40.331626+00:00",
+            "updatedOn": "2027-01-01T19:46:40.331626+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "27gmq3-2",
+            "text": "Politiet og ambulanse er på stedet.",
+            "createdOn": "2027-01-01T20:18:13.8222574+00:00",
+            "updatedOn": "2027-01-01T20:18:13.8222574+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "27gmq3-3",
+            "text": "Bilberger er på stedet. Ingen skade på person. Startet med å berge bilen. ",
+            "createdOn": "2027-01-01T20:23:11.7253582+00:00",
+            "updatedOn": "2027-01-01T20:24:41.3050374+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Edited"
+          },
+          {
+            "id": "27gmq3-4",
+            "text": "Politiet er ferdige på stedet. Bilfører og bilberger ordner resten.",
+            "createdOn": "2027-01-01T20:33:05.5885924+00:00",
+            "updatedOn": "2027-01-01T20:33:05.5885924+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -2907,70 +2948,26 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "272kk1",
-        "district": "Vest Politidistrikt",
-        "districtId": 207,
-        "category": "Brann",
-        "municipality": "Bergen",
-        "area": "Verftet",
-        "createdOn": "2027-01-01T01:03:12.4845152+00:00",
-        "updatedOn": "2027-01-01T01:28:28.1172659+00:00",
-        "lastMessageOn": "2027-01-01T01:28:05.6206337+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "272kk1-0",
-            "text": "Nødetatene rykker ut til USF Verftet. Går en brannalarm på stedet og observert røyk.",
-            "createdOn": "2027-01-01T01:03:12.4843091+00:00",
-            "updatedOn": "2027-01-01T01:03:12.5398109+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "272kk1-1",
-            "text": "Arrangement på stedet. Større folkemengde på vei ut av bygget. Ikke bekreftet brann pr nå.",
-            "createdOn": "2027-01-01T01:06:21.6206575+00:00",
-            "updatedOn": "2027-01-01T01:06:21.6206575+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "272kk1-2",
-            "text": "Mulig snakk om scenerøyk. Brannvesenet jobber i bygget.",
-            "createdOn": "2027-01-01T01:07:37.4239346+00:00",
-            "updatedOn": "2027-01-01T01:07:37.4239346+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "272kk1-3",
-            "text": "Ingen brann. Brannalarm skyldes røykmaskin inne i lokalet.",
-            "createdOn": "2027-01-01T01:14:27.5810576+00:00",
-            "updatedOn": "2027-01-01T01:14:27.5810576+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "272kk1-4",
-            "text": "Alarm tilbakestilt og gjestene har fått returnere til bygget. Vi avslutter.",
-            "createdOn": "2027-01-01T01:28:05.6206337+00:00",
-            "updatedOn": "2027-01-01T01:28:05.6206337+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
+    {
+      "title": "Landsby begravet i snø – 17-åring funnet i live etter fem dager",
+      "link": "https://www.vg.no/nyheter/i/r8WB2R/snoeskred-i-kashmir-17-aar-gammel-gutt-reddet-i-live?utm_medium=rss",
+      "pubDate": "Fri, 01 Jan 2027 21:29:53 GMT"
+    },
+    {
+      "title": "Nigel Farage giftet seg i hemmelighet på nyttårsaften",
+      "link": "https://www.vg.no/rampelys/i/pMpJ6E/nigel-farage-giftet-seg-med-laure-ferrari?utm_medium=rss",
+      "pubDate": "Fri, 01 Jan 2027 21:07:04 GMT"
+    },
+    {
+      "title": "Åpenhjertig Freyr: – Vært en vanskelig jul",
+      "link": "https://www.vg.no/sport/i/lMz71L/freyr-alexandersson-julen-har-vaert-vanskelig?utm_medium=rss",
+      "pubDate": "Fri, 01 Jan 2027 20:51:18 GMT"
+    },
     {
       "title": "«Making A Murderer»-tenåring får redusert straff",
       "link": "https://www.vg.no/nyheter/i/vkOvQV/making-a-murderer-livstidsdom-reduseres-for-16-aarig-drapsmann?utm_medium=rss",
@@ -3055,21 +3052,6 @@
       "title": "Eksperter advarer mot å «maksimere» ADHD-medisin",
       "link": "https://www.vg.no/forbruker/i/0vndL2/raadene-som-skal-gi-bedre-effekt-av-adhd-medisin?utm_medium=rss",
       "pubDate": "Fri, 01 Jan 2027 12:33:46 GMT"
-    },
-    {
-      "title": "To drept av fyrverkeri i Tyskland",
-      "link": "https://www.vg.no/nyheter/i/PvykLb/to-drept-av-fyrverkeri-i-tyskland?utm_medium=rss",
-      "pubDate": "Fri, 01 Jan 2027 11:57:54 GMT"
-    },
-    {
-      "title": "Magnus Carlsen (36) skal bli far igjen",
-      "link": "https://www.vg.no/sport/i/vkO4Gj/magnus-carlsen-skal-bli-far-igjen?utm_medium=rss",
-      "pubDate": "Fri, 01 Jan 2027 11:29:20 GMT"
-    },
-    {
-      "title": "Ti personer fikk øyeskader etter fyrverkeri: Barn alvorlig skadet",
-      "link": "https://www.vg.no/nyheter/i/PvykwX/ti-personer-fikk-oeyeskader-av-fyrverkeri-fire-er-alvorlig-skadet?utm_medium=rss",
-      "pubDate": "Fri, 01 Jan 2027 11:13:22 GMT"
     }
   ],
   "guardian": [
@@ -3177,15 +3159,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2027-01-01T20:57:59.632808+00:00"
+      "updated": "2027-01-01T21:38:04.293167+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2027-01-01T20:58:00.122552+00:00"
+      "updated": "2027-01-01T21:38:04.679983+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2027-01-01T20:58:00.242447+00:00"
+      "updated": "2027-01-01T21:38:04.724562+00:00"
     }
   }
 }
