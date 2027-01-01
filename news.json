@@ -2,6 +2,61 @@
   "police": {
     "messageThreads": [
       {
+        "id": "270kn9",
+        "district": "Vest Politidistrikt",
+        "districtId": 207,
+        "category": "Skadeverk",
+        "municipality": "Bergen",
+        "area": "Møhlenpris",
+        "createdOn": "2027-01-01T18:45:29.6020293+00:00",
+        "updatedOn": "2027-01-01T18:45:29.6020293+00:00",
+        "lastMessageOn": "2027-01-01T18:45:29.601824+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "270kn9-0",
+            "text": "Kl 1907 meldt om mulig innbrudd i større bygning der det pågår renovering. Det er knust en rute, uklart om det har vært folk inne. Politiet er på stedet og søker.",
+            "createdOn": "2027-01-01T18:45:29.601824+00:00",
+            "updatedOn": "2027-01-01T18:45:29.6479045+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "27ngnq",
+        "district": "Vest Politidistrikt",
+        "districtId": 207,
+        "category": "Andre hendelser",
+        "municipality": "Voss",
+        "area": "Lønahorgi",
+        "createdOn": "2027-01-01T18:02:45.4715239+00:00",
+        "updatedOn": "2027-01-01T18:16:29.0279995+00:00",
+        "lastMessageOn": "2027-01-01T18:16:29.0279995+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "27ngnq-0",
+            "text": "Kl 1712 mottok politiet mange telefoner om lys i fjellet ved Bodegaen. Det er to personer som sliter med å komme seg ned. De er uskadd, men står fast i fjellet. Politiet var i dialog med de to på telefon og de skulle prøve å ta seg ned på egenhånd. Etter ny kontakt er vurderingen at de to trenger hjelp med å komme seg trygt ned. HRS er varslet og vi jobber med å avklare beste måten å hjelpe de ned på.",
+            "createdOn": "2027-01-01T18:02:45.4713111+00:00",
+            "updatedOn": "2027-01-01T18:02:45.5660827+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "27ngnq-2",
+            "text": "Redningshelikopter er sendt mot stedet.",
+            "createdOn": "2027-01-01T18:16:29.0279995+00:00",
+            "updatedOn": "2027-01-01T18:16:29.0279995+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "2760q9",
         "district": "Sør-Øst Politidistrikt",
         "districtId": 204,
@@ -9,15 +64,47 @@
         "municipality": "Kongsberg",
         "area": "Komnesveien 625",
         "createdOn": "2027-01-01T16:50:20.9013897+00:00",
-        "updatedOn": "2027-01-01T16:50:20.9013897+00:00",
-        "lastMessageOn": "2027-01-01T16:50:20.9011937+00:00",
-        "isActive": true,
+        "updatedOn": "2027-01-01T18:31:52.8330263+00:00",
+        "lastMessageOn": "2027-01-01T18:00:22.6450737+00:00",
+        "isActive": false,
         "messages": [
           {
             "id": "2760q9-0",
             "text": "Klokken 1745:\n\nNødetatene rykker ut etter melding om trafikkulykke. Det er en bil som har kjørt ut av veien med en i bilen.\n\nBilen står nede i en grøft og fører sitter i bilen, fører er våken og prater med innringer til nødetatene.\n\nDet er meldt om veldig glatte kjøreforhold på stedet.\n\nOppdateres.",
             "createdOn": "2027-01-01T16:50:20.9011937+00:00",
             "updatedOn": "2027-01-01T16:50:20.9604785+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "2760q9-1",
+            "text": "Klokken 1900:\n\nBilberger har hentet bilen. Det er ingen personskade og det er ikke mistanke om noe ruskjøring.\n\nDet blir ikke opprettet sak.",
+            "createdOn": "2027-01-01T18:00:22.6450737+00:00",
+            "updatedOn": "2027-01-01T18:00:22.6450737+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "279bp2",
+        "district": "Agder Politidistrikt",
+        "districtId": 205,
+        "category": "Ro og orden",
+        "municipality": "Lindesnes",
+        "area": "Mandal",
+        "createdOn": "2027-01-01T17:59:53.6810042+00:00",
+        "updatedOn": "2027-01-01T17:59:55.1535733+00:00",
+        "lastMessageOn": "2027-01-01T17:59:53.6808061+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "279bp2-0",
+            "text": "Kl. 1810. Meldinger om mann som går midt i vegbanen på Gustav Vigelands vei. Skal ha forsøkt å stoppe biler og slått etter biler. Politiet har tatt kontroll på mannen. Sørget for at han kom seg hjem. Bortvist fra Mandal sentrum til i morgen tidlig.",
+            "createdOn": "2027-01-01T17:59:53.6808061+00:00",
+            "updatedOn": "2027-01-01T17:59:53.728442+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -2762,107 +2849,26 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "27xhr1",
-        "district": "Oslo Politidistrikt",
-        "districtId": 201,
-        "category": "Trafikk",
-        "municipality": "Oslo",
-        "area": "Bogstad",
-        "createdOn": "2027-01-01T00:21:06.706205+00:00",
-        "updatedOn": "2027-01-01T01:22:43.8305852+00:00",
-        "lastMessageOn": "2027-01-01T01:03:51.8838476+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "27xhr1-0",
-            "text": "Nødetatene rykker ut til melding om sammenstøt mellom personbil og person. Den påkjørte skal ligge fastklemt under bilen, men skal være bevisst. Ukjent skadeomfang.",
-            "createdOn": "2027-01-01T00:21:06.7059169+00:00",
-            "updatedOn": "2027-01-01T00:21:06.7504144+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "27xhr1-1",
-            "text": "Personen skal nå være frigitt og tilsees av helsepersonell. Fortsatt bevisst og tilsnakkendes.",
-            "createdOn": "2027-01-01T00:44:55.6145405+00:00",
-            "updatedOn": "2027-01-01T00:44:55.6145405+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "27xhr1-2",
-            "text": "Fremstår ikke som om den påkjørte er påført alvorlig skade. Det blir opprettet sak, men per nå ikke førerkort beslag.",
-            "createdOn": "2027-01-01T01:03:51.8838476+00:00",
-            "updatedOn": "2027-01-01T01:03:51.8838476+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "2707l7",
-        "district": "Troms Politidistrikt",
-        "districtId": 211,
-        "category": "Trafikk",
-        "municipality": "Harstad",
-        "area": "",
-        "createdOn": "2027-01-01T00:55:53.9235466+00:00",
-        "updatedOn": "2027-01-01T01:04:34.8440375+00:00",
-        "lastMessageOn": "2027-01-01T01:03:48.2054352+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "2707l7-0",
-            "text": "Bil har kjørt av veien på Seljestad. Nødetatene er på vei.",
-            "createdOn": "2027-01-01T00:55:53.9233265+00:00",
-            "updatedOn": "2027-01-01T00:55:53.9675486+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "2707l7-1",
-            "text": "En bil har kjørt av veien. Det er veldig glatt på stedet. Bilfører ble ikke skadd i hendelsen. Bilberging er bestilt. \n\nDette er en kommunal vei og trafikken går som normalt.",
-            "createdOn": "2027-01-01T01:03:48.2054352+00:00",
-            "updatedOn": "2027-01-01T01:03:48.2054352+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "27rglg",
-        "district": "Trøndelag Politidistrikt",
-        "districtId": 209,
-        "category": "Trafikk",
-        "municipality": "Stjørdal",
-        "area": "",
-        "createdOn": "2027-01-01T01:02:14.85021+00:00",
-        "updatedOn": "2027-01-01T06:47:28.3100846+00:00",
-        "lastMessageOn": "2027-01-01T01:02:14.8500182+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "27rglg-0",
-            "text": "Politiet har kontroll på en bilfører som har blåst til over lovlig verdi. Kjøres til legevakt for bevissikring og politiet oppretter sak. Førerkortet tas i beslag.",
-            "createdOn": "2027-01-01T01:02:14.8500182+00:00",
-            "updatedOn": "2027-01-01T01:02:14.9245203+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
+    {
+      "title": "Støre hyller Jakob (14) i nyttårstalen",
+      "link": "https://www.vg.no/nyheter/i/AR36ar/jakob-14-hylles-i-stoeres-nyttaarstale?utm_medium=rss",
+      "pubDate": "Fri, 01 Jan 2027 18:30:47 GMT"
+    },
+    {
+      "title": "Britisk ambassadepersonell trekkes ut av Iran",
+      "link": "https://www.vg.no/nyheter/i/aGW55O/storbritannia-trekker-ambassadepersonell-ut-av-iran?utm_medium=rss",
+      "pubDate": "Fri, 01 Jan 2027 18:23:38 GMT"
+    },
+    {
+      "title": "To fast i fjellet ved Voss",
+      "link": "https://www.vg.no/nyheter/i/z0rdvb/to-fast-i-fjellet-ved-voss?utm_medium=rss",
+      "pubDate": "Fri, 01 Jan 2027 18:06:18 GMT"
+    },
     {
       "title": "Klemmen vekker oppsikt etter knallhard dopingkritikk",
       "link": "https://www.vg.no/sport/i/dJmxeq/maja-dahlqvist-slaktet-tyske-victoria-carls-seier-etter-dopingdom-saa-fikk-hun-en-klem-paa-tour-de-ski-aapningen?utm_medium=rss",
@@ -2947,21 +2953,6 @@
       "title": "Ole Kvalsvik Settemsdal (16) omkom i skiulykken på Strandafjellet",
       "link": "https://www.vg.no/nyheter/i/WmqQaQ/ole-kvalsvik-settemsdal-16-omkom-i-skiulykken-paa-strandafjellet?utm_medium=rss",
       "pubDate": "Fri, 01 Jan 2027 09:30:57 GMT"
-    },
-    {
-      "title": "Flere brudd på skjør våpenhvile i Ukraina",
-      "link": "https://www.vg.no/nyheter/i/oM6jwW/ukraina-seks-drept-under-nyttaarsvaapenhvilen?utm_medium=rss",
-      "pubDate": "Fri, 01 Jan 2027 08:31:27 GMT"
-    },
-    {
-      "title": "Råsterk start av de norske herrene – Emil Iversen slått ut",
-      "link": "https://www.vg.no/sport/i/Lo18j9/raasterk-start-av-de-norske-herrene-men-emil-iversen-slaatt-ut?utm_medium=rss",
-      "pubDate": "Fri, 01 Jan 2027 08:19:49 GMT"
-    },
-    {
-      "title": "Norske håp sjanseløse i vindfull Tour de Ski-prolog – italiensk sjokk",
-      "link": "https://www.vg.no/sport/i/6PkmXQ/norske-haap-sjanseloese-i-vindfull-tour-de-ski-prolog-italiensk-sjokk?utm_medium=rss",
-      "pubDate": "Fri, 01 Jan 2027 07:54:40 GMT"
     }
   ],
   "guardian": [
@@ -3069,15 +3060,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2027-01-01T17:54:28.222035+00:00"
+      "updated": "2027-01-01T18:48:00.000791+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2027-01-01T17:54:28.743732+00:00"
+      "updated": "2027-01-01T18:48:00.729781+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2027-01-01T17:54:28.797305+00:00"
+      "updated": "2027-01-01T18:48:00.801162+00:00"
     }
   }
 }
