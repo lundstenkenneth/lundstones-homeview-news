@@ -2,6 +2,93 @@
   "police": {
     "messageThreads": [
       {
+        "id": "27xcl2",
+        "district": "Sør-Vest Politidistrikt",
+        "districtId": 206,
+        "category": "Brann",
+        "municipality": "Sola",
+        "area": "Austerheimvegen",
+        "createdOn": "2027-01-01T20:53:23.9826647+00:00",
+        "updatedOn": "2027-01-01T20:53:23.9826647+00:00",
+        "lastMessageOn": "2027-01-01T20:53:23.9823556+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "27xcl2-0",
+            "text": "Nødetatene er på vei til Austerheimvegen etter melding om brann i eller utenfor bygning. I følge meldingen skal naboer ha klart å slukke mesteparten av brannen med pulverapparat. Oppdateres.",
+            "createdOn": "2027-01-01T20:53:23.9823556+00:00",
+            "updatedOn": "2027-01-01T20:53:24.0305612+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "27j8lh",
+        "district": "Vest Politidistrikt",
+        "districtId": 207,
+        "category": "Brann",
+        "municipality": "Bergen",
+        "area": "Formanns Vei",
+        "createdOn": "2027-01-01T20:40:07.3826003+00:00",
+        "updatedOn": "2027-01-01T20:48:52.5366984+00:00",
+        "lastMessageOn": "2027-01-01T20:48:52.5366984+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "27j8lh-0",
+            "text": "Kl 2136 meldt om brann i vaskemaskin. Skal være folk hjemme som forsøker å slukke. Nødetatene rykker ut til stedet.",
+            "createdOn": "2027-01-01T20:40:07.3823437+00:00",
+            "updatedOn": "2027-01-01T20:40:07.4384453+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "27j8lh-2",
+            "text": "Det er kontroll på stedet, ikke brann, den er slukket. To personer hjemme, de har pustet inn noe røyk og vil få helsetilsyn. Ukjent brannårsak.",
+            "createdOn": "2027-01-01T20:48:52.5366984+00:00",
+            "updatedOn": "2027-01-01T20:48:52.5366984+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "2755lx",
+        "district": "Øst Politidistrikt",
+        "districtId": 202,
+        "category": "Trafikk",
+        "municipality": "Skiptvet",
+        "area": "",
+        "createdOn": "2027-01-01T20:17:53.4771335+00:00",
+        "updatedOn": "2027-01-01T20:37:08.535515+00:00",
+        "lastMessageOn": "2027-01-01T20:37:08.535515+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "2755lx-0",
+            "text": "Vi rykker ut etter melding om en bil som har kjørt i grøfta i Skiptvet. Fremstår ikke alvorlig.",
+            "createdOn": "2027-01-01T20:17:53.4769257+00:00",
+            "updatedOn": "2027-01-01T20:17:53.557793+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "2755lx-1",
+            "text": "Vi er på stedet og har kontroll på en mistenkt fører. Han er påvirket av alkohol og vil bli fremstilt for blodprøve.",
+            "createdOn": "2027-01-01T20:37:08.535515+00:00",
+            "updatedOn": "2027-01-01T20:37:08.535515+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "27gmq3",
         "district": "Agder Politidistrikt",
         "districtId": 205,
@@ -9,8 +96,8 @@
         "municipality": "Arendal",
         "area": "",
         "createdOn": "2027-01-01T19:41:40.0650747+00:00",
-        "updatedOn": "2027-01-01T19:46:40.331626+00:00",
-        "lastMessageOn": "2027-01-01T19:46:40.331626+00:00",
+        "updatedOn": "2027-01-01T20:33:05.5885924+00:00",
+        "lastMessageOn": "2027-01-01T20:33:05.5885924+00:00",
         "isActive": true,
         "messages": [
           {
@@ -30,26 +117,71 @@
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
+          },
+          {
+            "id": "27gmq3-2",
+            "text": "Politiet og ambulanse er på stedet.",
+            "createdOn": "2027-01-01T20:18:13.8222574+00:00",
+            "updatedOn": "2027-01-01T20:18:13.8222574+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "27gmq3-3",
+            "text": "Bilberger er på stedet. Ingen skade på person. Startet med å berge bilen. ",
+            "createdOn": "2027-01-01T20:23:11.7253582+00:00",
+            "updatedOn": "2027-01-01T20:24:41.3050374+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Edited"
+          },
+          {
+            "id": "27gmq3-4",
+            "text": "Politiet er ferdige på stedet. Bilfører og bilberger ordner resten.",
+            "createdOn": "2027-01-01T20:33:05.5885924+00:00",
+            "updatedOn": "2027-01-01T20:33:05.5885924+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
           }
         ]
       },
       {
-        "id": "27rrmh",
-        "district": "Innlandet Politidistrikt",
-        "districtId": 203,
-        "category": "Trafikk",
-        "municipality": "Søndre Land",
-        "area": "Fluberg, Kristenstuvegen.",
-        "createdOn": "2027-01-01T19:21:19.3932785+00:00",
-        "updatedOn": "2027-01-01T19:21:19.3932785+00:00",
-        "lastMessageOn": "2027-01-01T19:21:19.3930834+00:00",
+        "id": "27t1m9",
+        "district": "Øst Politidistrikt",
+        "districtId": 202,
+        "category": "Brann",
+        "municipality": "Rælingen",
+        "area": "",
+        "createdOn": "2027-01-01T20:16:15.5682933+00:00",
+        "updatedOn": "2027-01-01T20:25:56.0332231+00:00",
+        "lastMessageOn": "2027-01-01T20:25:56.0332231+00:00",
         "isActive": true,
         "messages": [
           {
-            "id": "27rrmh-0",
-            "text": "Kl. 2010: Trafikkulykke. En brøytetraktor har sklidd av vegen og trolig veltet/ligger i grøfta. Meldt om det som trolig er lettere skader innledningsvis. Nødetatene er på veg til stedet.",
-            "createdOn": "2027-01-01T19:21:19.3930834+00:00",
-            "updatedOn": "2027-01-01T19:21:19.4407125+00:00",
+            "id": "27t1m9-0",
+            "text": "Nødetatene rykker ut etter melding om en bil som brenner på pendlerparkeringen ved Rælingen kirke.",
+            "createdOn": "2027-01-01T20:16:15.5680721+00:00",
+            "updatedOn": "2027-01-01T20:16:15.6126867+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "27t1m9-1",
+            "text": "Skal ikke være spredningsfare til andre biler.",
+            "createdOn": "2027-01-01T20:19:34.3607547+00:00",
+            "updatedOn": "2027-01-01T20:19:34.3607547+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "27t1m9-4",
+            "text": "Brannvesenet er på stedet og har slukket brannen.",
+            "createdOn": "2027-01-01T20:25:56.0332231+00:00",
+            "updatedOn": "2027-01-01T20:25:56.0332231+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -64,15 +196,65 @@
         "municipality": "Ringsaker",
         "area": "Fv. 213, Turistvegen Ved Bergsodden",
         "createdOn": "2027-01-01T19:17:28.0996417+00:00",
-        "updatedOn": "2027-01-01T19:17:28.0996417+00:00",
-        "lastMessageOn": "2027-01-01T19:17:28.0994338+00:00",
-        "isActive": true,
+        "updatedOn": "2027-01-01T20:36:31.8037023+00:00",
+        "lastMessageOn": "2027-01-01T20:36:29.8107593+00:00",
+        "isActive": false,
         "messages": [
           {
             "id": "27cnnx-0",
             "text": "Kl. 2010: Trafikkulykke med en traktor og en personbil involvert. Ikke avklart om det er noe personskade. Trolig 3 personer involvert. Nødetatene er på veg til stedet.",
             "createdOn": "2027-01-01T19:17:28.0994338+00:00",
             "updatedOn": "2027-01-01T19:17:28.1906246+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "27cnnx-1",
+            "text": "Ulykke knyttet til traktor som har bedrevet privat brøyting på begge sider av fylkesvegen. En passerende bil har kjørt inn i en skuffe på frontlaster. Politiet avhører vitner og involverte og oppretter sak. \n1 person fra personbilen ble tatt med av ambulanse for videre behandling.",
+            "createdOn": "2027-01-01T20:15:35.6398313+00:00",
+            "updatedOn": "2027-01-01T20:15:35.6398313+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "27cnnx-2",
+            "text": "Nødetatene er ferdige på stedet. Bilfører ble også tatt med til legevakt.",
+            "createdOn": "2027-01-01T20:36:29.8107593+00:00",
+            "updatedOn": "2027-01-01T20:36:29.8107593+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "27rrmh",
+        "district": "Innlandet Politidistrikt",
+        "districtId": 203,
+        "category": "Trafikk",
+        "municipality": "Søndre Land",
+        "area": "Fluberg, Kristenstuvegen.",
+        "createdOn": "2027-01-01T19:21:19.3932785+00:00",
+        "updatedOn": "2027-01-01T20:34:48.677365+00:00",
+        "lastMessageOn": "2027-01-01T20:34:37.5097248+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "27rrmh-0",
+            "text": "Kl. 2010: Trafikkulykke. En brøytetraktor har sklidd av vegen og trolig veltet/ligger i grøfta. Meldt om det som trolig er lettere skader innledningsvis. Nødetatene er på veg til stedet.",
+            "createdOn": "2027-01-01T19:21:19.3930834+00:00",
+            "updatedOn": "2027-01-01T19:21:19.4407125+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "27rrmh-1",
+            "text": "Oppdatering: Traktoren har sklidd på en bratt strekning i Kirkebakka. Is under nysnøen. Stoppet etter hvert på tvers i vegen. Fører skadet seg mot interiør i traktoren ifm bråstoppen. Traktoren holdt seg på hjula hele tiden. Lite materiell skade. Fører er kjørt Gjøvik sykehus. Sak opprettes.",
+            "createdOn": "2027-01-01T20:34:37.5097248+00:00",
+            "updatedOn": "2027-01-01T20:34:37.5097248+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -2784,112 +2966,21 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "27jjgn",
-        "district": "Sør-Øst Politidistrikt",
-        "districtId": 204,
-        "category": "Ro og orden",
-        "municipality": "Øvre Eiker",
-        "area": "Vestfossen",
-        "createdOn": "2027-01-01T01:22:18.4395847+00:00",
-        "updatedOn": "2027-01-01T01:22:29.9180698+00:00",
-        "lastMessageOn": "2027-01-01T01:22:18.4393063+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "27jjgn-0",
-            "text": "01:30 Melding om ungdommer som brukte fyrverkeri på en uforsvarlig måte. Politiet på stedet kom i kontakt med fire mindreårige tenåringsgutter. De var var i besittelse av fyrverkeri og knyttes til hendelsen. Fyrverkeriet ble inndratt og destrueres, og foreldre ble varslet.",
-            "createdOn": "2027-01-01T01:22:18.4393063+00:00",
-            "updatedOn": "2027-01-01T01:22:18.4907221+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "275wjw",
-        "district": "Sør-Øst Politidistrikt",
-        "districtId": 204,
-        "category": "Ro og orden",
-        "municipality": "Skien",
-        "area": "Bjørntvedtvegen",
-        "createdOn": "2027-01-01T01:17:31.5241856+00:00",
-        "updatedOn": "2027-01-01T01:22:27.0223554+00:00",
-        "lastMessageOn": "2027-01-01T01:17:31.5239749+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "275wjw-0",
-            "text": "01:40 Melding om en person som hadde gått inn i en bolig og lagt seg til å sove. Beboer kjente ikke vedkommende, det var en helt ukjent person. Patruljen på stedet fikk vekket den berusede mannen i 40-åra. Han stilte seg uforstående til situasjonen og visste ikke hvorfor han hadde gått inn i den aktuelle boligen. Ingen ville anmelde noe og mannen ble kjørt hjem.",
-            "createdOn": "2027-01-01T01:17:31.5239749+00:00",
-            "updatedOn": "2027-01-01T01:17:31.5703522+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "27tsk7",
-        "district": "Øst Politidistrikt",
-        "districtId": 202,
-        "category": "Trafikk",
-        "municipality": "Aurskog-Høland",
-        "area": "Fv115",
-        "createdOn": "2027-01-01T01:15:42.3203219+00:00",
-        "updatedOn": "2027-01-01T01:15:58.2889916+00:00",
-        "lastMessageOn": "2027-01-01T01:15:42.3201191+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "27tsk7-0",
-            "text": "Politipatrulje stanset kjøretøy der fører fremstår ruspåvirket. Kjøres legevakt for blodprøve.",
-            "createdOn": "2027-01-01T01:15:42.3201191+00:00",
-            "updatedOn": "2027-01-01T01:15:42.3646702+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "262f00",
-        "district": "Vest Politidistrikt",
-        "districtId": 207,
-        "category": "Voldshendelse",
-        "municipality": "Bergen",
-        "area": "Nonneseter",
-        "createdOn": "2026-12-31T23:36:21.1845478+00:00",
-        "updatedOn": "2027-01-01T01:13:56.3584011+00:00",
-        "lastMessageOn": "2027-01-01T01:13:49.5198228+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "262f00-0",
-            "text": "kl 2305: mann (19) pågrepet for voldshendelse inne på Bybanen. Mann i 30-årene fornærmet. Slått i ansikt, ikke behov for helsehjelp. Den pågrepne anmeldes også for trusler mot politiet.",
-            "createdOn": "2026-12-31T23:36:21.1843262+00:00",
-            "updatedOn": "2026-12-31T23:36:21.2824524+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "262f00-1",
-            "text": "Mannen anmeldes også for vold mot politiet. Sparket, skallet og spyttet på tjenesteperson.",
-            "createdOn": "2027-01-01T01:13:49.5198228+00:00",
-            "updatedOn": "2027-01-01T01:13:49.5198228+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
+    {
+      "title": "«Making A Murderer»-tenåring får redusert straff",
+      "link": "https://www.vg.no/nyheter/i/vkOvQV/making-a-murderer-livstidsdom-reduseres-for-16-aarig-drapsmann?utm_medium=rss",
+      "pubDate": "Fri, 01 Jan 2027 20:28:48 GMT"
+    },
+    {
+      "title": "Dette preget Ukraina-krigen i 2026",
+      "link": "https://www.vg.no/nyheter/i/R1yeL2/krigen-utenfor-kartet?utm_medium=rss",
+      "pubDate": "Fri, 01 Jan 2027 20:15:21 GMT"
+    },
     {
       "title": "Trine Rein: – Lei meg på vegne av menneskeheten",
       "link": "https://www.vg.no/rampelys/i/vkO40p/dyrevenn-trine-rein-kraftig-ut-mot-fyrverkeri?utm_medium=rss",
@@ -2979,16 +3070,6 @@
       "title": "Ti personer fikk øyeskader etter fyrverkeri: Barn alvorlig skadet",
       "link": "https://www.vg.no/nyheter/i/PvykwX/ti-personer-fikk-oeyeskader-av-fyrverkeri-fire-er-alvorlig-skadet?utm_medium=rss",
       "pubDate": "Fri, 01 Jan 2027 11:13:22 GMT"
-    },
-    {
-      "title": "Klæbo slo tilbake med seier i tour-starten: – Utklassing",
-      "link": "https://www.vg.no/sport/i/8PBrXE/klaebo-slo-tilbake-med-seier-i-tour-starten?utm_medium=rss",
-      "pubDate": "Fri, 01 Jan 2027 10:47:43 GMT"
-    },
-    {
-      "title": "Eldrebølgen: – Pårørende knekker sammen",
-      "link": "https://www.vg.no/helse/i/j3dE5e/overlege-paaroerende-i-eldreomsorgen-knekker-sammen?utm_medium=rss",
-      "pubDate": "Fri, 01 Jan 2027 10:24:27 GMT"
     }
   ],
   "guardian": [
@@ -3096,15 +3177,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2027-01-01T20:14:44.141799+00:00"
+      "updated": "2027-01-01T20:57:59.632808+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2027-01-01T20:14:44.656057+00:00"
+      "updated": "2027-01-01T20:58:00.122552+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2027-01-01T20:14:44.762102+00:00"
+      "updated": "2027-01-01T20:58:00.242447+00:00"
     }
   }
 }
