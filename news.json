@@ -2,45 +2,31 @@
   "police": {
     "messageThreads": [
       {
-        "id": "27smrx",
-        "district": "Møre og Romsdal Politidistrikt",
-        "districtId": 208,
-        "category": "Brann",
-        "municipality": "Giske",
-        "area": "Vigra",
-        "createdOn": "2027-01-01T15:10:27.4614174+00:00",
-        "updatedOn": "2027-01-01T15:10:27.4614174+00:00",
-        "lastMessageOn": "2027-01-01T15:10:27.4612076+00:00",
+        "id": "27hvq2",
+        "district": "Vest Politidistrikt",
+        "districtId": 207,
+        "category": "Trafikk",
+        "municipality": "Kinn",
+        "area": "Nesjane",
+        "createdOn": "2027-01-01T15:52:47.9294303+00:00",
+        "updatedOn": "2027-01-01T16:17:53.9883647+00:00",
+        "lastMessageOn": "2027-01-01T16:17:53.9883647+00:00",
         "isActive": true,
         "messages": [
           {
-            "id": "27smrx-0",
-            "text": "Melding om brann i terreng. Nødetater på vei til stedet, ukjent omfang pr nå. Oppdateres.",
-            "createdOn": "2027-01-01T15:10:27.4612076+00:00",
-            "updatedOn": "2027-01-01T15:10:27.5056252+00:00",
+            "id": "27hvq2-0",
+            "text": "Kl 1635 meldt om trafikkuhell på FV614 Magnhildskarvegen ved Straumsnessundet. En bil involvert, fører alene i bilen. Hevder seg uskadd og har kommet seg ut av bilen. Opplyst at det det er glatt på stedet, at bilen har truffet fjellveggen og at fronten på bilen er knust. Bilen er ikke kjørbar, den blokkerer et kjørefelt og det ligger bildeler i veibanen. Politi og brannvesenet rykker ut.",
+            "createdOn": "2027-01-01T15:52:47.9292303+00:00",
+            "updatedOn": "2027-01-01T15:52:48.0263049+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "27fjr9",
-        "district": "Agder Politidistrikt",
-        "districtId": 205,
-        "category": "Innbrudd",
-        "municipality": "Kristiansand",
-        "area": "Sørlandsparken",
-        "createdOn": "2027-01-01T15:06:38.5017717+00:00",
-        "updatedOn": "2027-01-01T15:06:38.5017717+00:00",
-        "lastMessageOn": "2027-01-01T15:06:38.501568+00:00",
-        "isActive": true,
-        "messages": [
+          },
           {
-            "id": "27fjr9-0",
-            "text": "Kl. 1539. Melding om at det har vært innbrudd i en bedrift. Stjålet en sykkel og noe verktøy. Politiet undersøker åstedet.",
-            "createdOn": "2027-01-01T15:06:38.501568+00:00",
-            "updatedOn": "2027-01-01T15:06:38.578516+00:00",
+            "id": "27hvq2-1",
+            "text": "Politiet er fremme, bekreftet at fører er uskadd. Bilberger er varslet og på vei. Passasje forbi.",
+            "createdOn": "2027-01-01T16:17:53.9883647+00:00",
+            "updatedOn": "2027-01-01T16:17:53.9883647+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -55,8 +41,8 @@
         "municipality": "Sykkylven",
         "area": "Ikornes",
         "createdOn": "2027-01-01T15:04:51.7300677+00:00",
-        "updatedOn": "2027-01-01T15:04:51.7300677+00:00",
-        "lastMessageOn": "2027-01-01T15:04:51.7298578+00:00",
+        "updatedOn": "2027-01-01T16:13:01.2015614+00:00",
+        "lastMessageOn": "2027-01-01T16:13:01.2015614+00:00",
         "isActive": true,
         "messages": [
           {
@@ -67,35 +53,30 @@
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "27mt91",
-        "district": "Vest Politidistrikt",
-        "districtId": 207,
-        "category": "Trafikk",
-        "municipality": "Bergen",
-        "area": "Lyshorntunnelen",
-        "createdOn": "2027-01-01T14:18:38.8618651+00:00",
-        "updatedOn": "2027-01-01T14:45:24.2579811+00:00",
-        "lastMessageOn": "2027-01-01T14:45:24.2579811+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "27mt91-0",
-            "text": "Kl 1502 meldt om mulig brann i kjøretøy i Lyshorntunnelen, retning Os. Brann og politi er fremme, viser seg og være et vogntog med tekniske problemer, ingen brann. Sannsynligvis lekkasje av  kjølevæske og overopphetet motor. Tunnelen er stengt i begge retninger.",
-            "createdOn": "2027-01-01T14:18:38.861596+00:00",
-            "updatedOn": "2027-01-01T14:18:56.7506733+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Edited"
           },
           {
-            "id": "27mt91-1",
-            "text": "Tung-bilberger er på vei til stedet. Anslått at den vil ankomme ca kl 1630. Trafikken delvis i gang igjen, redusert hastighet. Ett felt stengt. Løpet i nordgående retning er åpent som normalt.",
-            "createdOn": "2027-01-01T14:45:24.2579811+00:00",
-            "updatedOn": "2027-01-01T14:45:24.2579811+00:00",
+            "id": "271frp-2",
+            "text": "Båten er 28 fot og overtent. Pr. nå ikke fare for spredning, men det er en del røykutvikling på stedet som går inn over land. Beboere i området bes følge med og lukke vindu. Brannbåt rekvirert.",
+            "createdOn": "2027-01-01T15:32:42.4731651+00:00",
+            "updatedOn": "2027-01-01T15:32:42.4731651+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "271frp-3",
+            "text": "Det er ikke meldt om personskader i forbindelse med hendelsen.",
+            "createdOn": "2027-01-01T15:41:17.9650129+00:00",
+            "updatedOn": "2027-01-01T15:41:17.9650129+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "271frp-4",
+            "text": "Brann melder om kontroll på stedet. Pr. nå er det ukjent brannårsak, og politiet vil opprette sak på forholdet.",
+            "createdOn": "2027-01-01T16:13:01.2015614+00:00",
+            "updatedOn": "2027-01-01T16:13:01.2015614+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -103,22 +84,122 @@
         ]
       },
       {
-        "id": "277xtp",
-        "district": "Sør-Øst Politidistrikt",
-        "districtId": 204,
-        "category": "Trafikk",
-        "municipality": "Gol",
-        "area": "Golreppen",
-        "createdOn": "2027-01-01T14:10:37.7391909+00:00",
-        "updatedOn": "2027-01-01T14:10:37.7391909+00:00",
-        "lastMessageOn": "2027-01-01T14:10:37.7389702+00:00",
+        "id": "27smrx",
+        "district": "Møre og Romsdal Politidistrikt",
+        "districtId": 208,
+        "category": "Brann",
+        "municipality": "Giske",
+        "area": "Vigra",
+        "createdOn": "2027-01-01T15:10:27.4614174+00:00",
+        "updatedOn": "2027-01-01T16:07:03.565791+00:00",
+        "lastMessageOn": "2027-01-01T16:07:03.565791+00:00",
         "isActive": true,
         "messages": [
           {
-            "id": "277xtp-0",
-            "text": "Klokken 1459:\n\nPolitiet er på stedet i forbindelse med et trafikkulykke på stedet. Det er meldt om front mot front ulykke, det er ikke meldt om alvorlig personskade.\n\nDet er redusert fremkommelighet på stedet som følge av ulykken.\n\nOppdateres.",
-            "createdOn": "2027-01-01T14:10:37.7389702+00:00",
-            "updatedOn": "2027-01-01T14:10:37.7971286+00:00",
+            "id": "27smrx-0",
+            "text": "Melding om brann i terreng. Nødetater på vei til stedet, ukjent omfang pr nå. Oppdateres.",
+            "createdOn": "2027-01-01T15:10:27.4612076+00:00",
+            "updatedOn": "2027-01-01T15:10:27.5056252+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "27smrx-2",
+            "text": "Nødetater fremme på stedet. Brenner i terrenget, nordlig vindretning.  Pr. nå ikke vurdert til at det er behov for evakuering.",
+            "createdOn": "2027-01-01T15:27:49.5266735+00:00",
+            "updatedOn": "2027-01-01T15:27:49.5266735+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "27smrx-3",
+            "text": "Brannen har pr nå ikke gått over toppen av Budafjellet og det jobbes med slukkearbeid.",
+            "createdOn": "2027-01-01T15:34:27.1461337+00:00",
+            "updatedOn": "2027-01-01T15:34:27.1461337+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "27smrx-4",
+            "text": "Ut i fra vitnebeskrivelser er det grunn til å tro at brannen kan være påsatt. Politiet vil etterforske saken videre for kartlegge foranledningen til brannen. Brann melder nå kontroll på stedet, og det skal ikke være fare for spredning. Den akutte innsatsen trappes nå gradvis ned.",
+            "createdOn": "2027-01-01T16:07:03.565791+00:00",
+            "updatedOn": "2027-01-01T16:07:03.565791+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "27wzqp",
+        "district": "Agder Politidistrikt",
+        "districtId": 205,
+        "category": "Trafikk",
+        "municipality": "Arendal",
+        "area": "",
+        "createdOn": "2027-01-01T15:55:37.6834195+00:00",
+        "updatedOn": "2027-01-01T16:02:29.3454996+00:00",
+        "lastMessageOn": "2027-01-01T16:02:29.3454996+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "27wzqp-0",
+            "text": "Kl. 1648. Melding om trafikkuhell på E18 mellom Sto og Harebakken. En bil skal ha vært borti autovernet. Ikke meldt om personskade. Politiet er på stedet. Østgående retning. ",
+            "createdOn": "2027-01-01T15:55:37.6832016+00:00",
+            "updatedOn": "2027-01-01T15:55:56.6509419+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Edited"
+          },
+          {
+            "id": "27wzqp-1",
+            "text": "Trafikken går forbi. Bilen står på vegskuldra.",
+            "createdOn": "2027-01-01T15:58:23.9914862+00:00",
+            "updatedOn": "2027-01-01T15:58:23.9914862+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "27wzqp-2",
+            "text": "Punktert på et dekk. Bilberger er varslet.",
+            "createdOn": "2027-01-01T16:02:29.3454996+00:00",
+            "updatedOn": "2027-01-01T16:02:29.3454996+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "27fjr9",
+        "district": "Agder Politidistrikt",
+        "districtId": 205,
+        "category": "Innbrudd",
+        "municipality": "Kristiansand",
+        "area": "Sørlandsparken",
+        "createdOn": "2027-01-01T15:06:38.5017717+00:00",
+        "updatedOn": "2027-01-01T15:39:36.6690492+00:00",
+        "lastMessageOn": "2027-01-01T15:39:35.4346532+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "27fjr9-0",
+            "text": "Kl. 1539. Melding om at det har vært innbrudd i en bedrift. Stjålet en sykkel og noe verktøy. Politiet undersøker åstedet.",
+            "createdOn": "2027-01-01T15:06:38.501568+00:00",
+            "updatedOn": "2027-01-01T15:06:38.578516+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "27fjr9-1",
+            "text": "Politiet er ferdige på stedet. Forholdet anmeldes når man har oversikt over hva som er stjålet.",
+            "createdOn": "2027-01-01T15:39:35.4346532+00:00",
+            "updatedOn": "2027-01-01T15:39:35.4346532+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -133,9 +214,9 @@
         "municipality": "Holmestrand",
         "area": "Lærumveien",
         "createdOn": "2027-01-01T14:00:35.6591187+00:00",
-        "updatedOn": "2027-01-01T14:00:35.6591187+00:00",
-        "lastMessageOn": "2027-01-01T14:00:35.6588535+00:00",
-        "isActive": true,
+        "updatedOn": "2027-01-01T15:37:17.8035302+00:00",
+        "lastMessageOn": "2027-01-01T15:35:03.7210361+00:00",
+        "isActive": false,
         "messages": [
           {
             "id": "27xtt2-0",
@@ -145,27 +226,68 @@
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
+          },
+          {
+            "id": "27xtt2-1",
+            "text": "Klokken 1630:\n\nPolitiet er ferdig på stedet.\n\nForulykkede er kjørt sykehuset i Drammen, og det er besluttet blodprøve med tanke på mistanke kjøring i påvirket tilstand.\n\nPolitiet oppretter sak.",
+            "createdOn": "2027-01-01T15:35:03.7210361+00:00",
+            "updatedOn": "2027-01-01T15:35:03.7210361+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
           }
         ]
       },
       {
-        "id": "27jqth",
-        "district": "Vest Politidistrikt",
-        "districtId": 207,
-        "category": "Sjø",
-        "municipality": "Bjørnafjorden",
-        "area": "Ullsundet",
-        "createdOn": "2027-01-01T14:00:18.0144724+00:00",
-        "updatedOn": "2027-01-01T14:00:18.0144724+00:00",
-        "lastMessageOn": "2027-01-01T14:00:17.937598+00:00",
-        "isActive": true,
+        "id": "277xtp",
+        "district": "Sør-Øst Politidistrikt",
+        "districtId": 204,
+        "category": "Trafikk",
+        "municipality": "Gol",
+        "area": "Golreppen",
+        "createdOn": "2027-01-01T14:10:37.7391909+00:00",
+        "updatedOn": "2027-01-01T15:37:20.4213416+00:00",
+        "lastMessageOn": "2027-01-01T15:32:24.8158453+00:00",
+        "isActive": false,
         "messages": [
           {
-            "id": "27jqth-0",
-            "text": "Politiet har fått melding om en båt som trolig har slitt seg eller kan være stjålet. Den har dukket opp i fjæresteinene i Ullsundet i Bjørnafjorden kommune. Dersom du har kjennskap til båten, kontakt politiet på 02800.",
-            "createdOn": "2027-01-01T14:00:17.937598+00:00",
-            "updatedOn": "2027-01-01T14:00:18.1131532+00:00",
-            "hasImage": true,
+            "id": "277xtp-0",
+            "text": "Klokken 1459:\n\nPolitiet er på stedet i forbindelse med et trafikkulykke på stedet. Det er meldt om front mot front ulykke, det er ikke meldt om alvorlig personskade.\n\nDet er redusert fremkommelighet på stedet som følge av ulykken.\n\nOppdateres.",
+            "createdOn": "2027-01-01T14:10:37.7389702+00:00",
+            "updatedOn": "2027-01-01T14:10:37.7971286+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "277xtp-1",
+            "text": "Klokken 1630:\n\nDet er ikke meldt om ytterligere personskade enn det som var meldt i starten. En person oppsøker legevakt i forbindelse med smerter i et håndledd.\n\nBilene vil bli hentet av bilberger.\n\nPolitiet avslutter på stedet og oppretter sak.",
+            "createdOn": "2027-01-01T15:32:24.8158453+00:00",
+            "updatedOn": "2027-01-01T15:32:24.8158453+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "274qqh",
+        "district": "Agder Politidistrikt",
+        "districtId": 205,
+        "category": "Innbrudd",
+        "municipality": "Kristiansand",
+        "area": "Vardås",
+        "createdOn": "2027-01-01T15:29:21.1155446+00:00",
+        "updatedOn": "2027-01-01T15:29:23.1411207+00:00",
+        "lastMessageOn": "2027-01-01T15:29:21.1153503+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "274qqh-0",
+            "text": "Kl. 1605. Melding om at det skal være brudt opp noen pakkebokser/pakkeautomat tilhørende PostNord ved COOP Vardåsen. Politiet jobber med å varsle PostNord. Uvisst om det er stjålet noen pakker el. fra stedet.",
+            "createdOn": "2027-01-01T15:29:21.1153503+00:00",
+            "updatedOn": "2027-01-01T15:29:21.1644143+00:00",
+            "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
           }
@@ -211,6 +333,38 @@
             "text": "Politiet har mottatt melding om at to reinsdyr har blitt påkjørt rett nord for Heia. De to dyrene skal i følge innringer være døde og har blitt trukket ut av vegen. Trafikken går fint forbi stedet. Vi forsøker å komme i kontakt med eier av reinsdyrene.",
             "createdOn": "2027-01-01T14:59:06.2548259+00:00",
             "updatedOn": "2027-01-01T14:59:06.315308+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "27mt91",
+        "district": "Vest Politidistrikt",
+        "districtId": 207,
+        "category": "Trafikk",
+        "municipality": "Bergen",
+        "area": "Lyshorntunnelen",
+        "createdOn": "2027-01-01T14:18:38.8618651+00:00",
+        "updatedOn": "2027-01-01T15:30:36.5959127+00:00",
+        "lastMessageOn": "2027-01-01T14:45:24.2579811+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "27mt91-0",
+            "text": "Kl 1502 meldt om mulig brann i kjøretøy i Lyshorntunnelen, retning Os. Brann og politi er fremme, viser seg og være et vogntog med tekniske problemer, ingen brann. Sannsynligvis lekkasje av  kjølevæske og overopphetet motor. Tunnelen er stengt i begge retninger.",
+            "createdOn": "2027-01-01T14:18:38.861596+00:00",
+            "updatedOn": "2027-01-01T14:18:56.7506733+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Edited"
+          },
+          {
+            "id": "27mt91-1",
+            "text": "Tung-bilberger er på vei til stedet. Anslått at den vil ankomme ca kl 1630. Trafikken delvis i gang igjen, redusert hastighet. Ett felt stengt. Løpet i nordgående retning er åpent som normalt.",
+            "createdOn": "2027-01-01T14:45:24.2579811+00:00",
+            "updatedOn": "2027-01-01T14:45:24.2579811+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -276,6 +430,29 @@
             "createdOn": "2027-01-01T14:04:45.1107573+00:00",
             "updatedOn": "2027-01-01T14:04:45.1107573+00:00",
             "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "27jqth",
+        "district": "Vest Politidistrikt",
+        "districtId": 207,
+        "category": "Sjø",
+        "municipality": "Bjørnafjorden",
+        "area": "Ullsundet",
+        "createdOn": "2027-01-01T14:00:18.0144724+00:00",
+        "updatedOn": "2027-01-01T15:30:34.3398396+00:00",
+        "lastMessageOn": "2027-01-01T14:00:17.937598+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "27jqth-0",
+            "text": "Politiet har fått melding om en båt som trolig har slitt seg eller kan være stjålet. Den har dukket opp i fjæresteinene i Ullsundet i Bjørnafjorden kommune. Dersom du har kjennskap til båten, kontakt politiet på 02800.",
+            "createdOn": "2027-01-01T14:00:17.937598+00:00",
+            "updatedOn": "2027-01-01T14:00:18.1131532+00:00",
+            "hasImage": true,
             "previouslyIncludedImage": false,
             "type": "Published"
           }
@@ -555,7 +732,7 @@
         "municipality": "Ringsaker",
         "area": "E6 Rudshøgda",
         "createdOn": "2027-01-01T08:36:39.7050754+00:00",
-        "updatedOn": "2027-01-01T14:51:53.7084133+00:00",
+        "updatedOn": "2027-01-01T15:34:25.5680736+00:00",
         "lastMessageOn": "2027-01-01T09:51:15.78314+00:00",
         "isActive": false,
         "messages": [
@@ -2645,80 +2822,21 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "2791m1",
-        "district": "Møre og Romsdal Politidistrikt",
-        "districtId": 208,
-        "category": "Ro og orden",
-        "municipality": "Kristiansund",
-        "area": "",
-        "createdOn": "2027-01-01T00:55:05.6044608+00:00",
-        "updatedOn": "2027-01-01T02:50:35.7829105+00:00",
-        "lastMessageOn": "2027-01-01T00:55:05.6042504+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "2791m1-0",
-            "text": "Slagsmål utenfor utested. Rolig på stedet ved politiets ankomst. Aggressiv person har slått etter dørvakt.",
-            "createdOn": "2027-01-01T00:55:05.6042504+00:00",
-            "updatedOn": "2027-01-01T00:55:05.6487742+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "27zmgl",
-        "district": "Øst Politidistrikt",
-        "districtId": 202,
-        "category": "Tyveri",
-        "municipality": "Rakkestad",
-        "area": "Sentrum",
-        "createdOn": "2027-01-01T00:53:44.5120191+00:00",
-        "updatedOn": "2027-01-01T04:18:28.1635274+00:00",
-        "lastMessageOn": "2027-01-01T00:53:44.5118108+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "27zmgl-0",
-            "text": "Melding fra vekterselskap om pågående innbrudd i butikk. På vei til stedet får vi melding om at en bil som har kjørt av veien. Det viser seg raskt at bilen og 3 personer kan knyttes til innbruddet. De innbringes til sentralarrest.",
-            "createdOn": "2027-01-01T00:53:44.5118108+00:00",
-            "updatedOn": "2027-01-01T00:53:44.5613098+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "27lvmw",
-        "district": "Møre og Romsdal Politidistrikt",
-        "districtId": 208,
-        "category": "Andre hendelser",
-        "municipality": "Kristiansund",
-        "area": "",
-        "createdOn": "2027-01-01T00:52:45.5492058+00:00",
-        "updatedOn": "2027-01-01T02:50:33.3065683+00:00",
-        "lastMessageOn": "2027-01-01T00:52:45.5490084+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "27lvmw-0",
-            "text": "En person har tatt seg inn i en bolig og nekter å forlate. Skal være en nabo. Beruset. Vedkommende har knust et vindu og har et kutt i underarmen. Personen tas med til legevakten. Sak opprettes.",
-            "createdOn": "2027-01-01T00:52:45.5490084+00:00",
-            "updatedOn": "2027-01-01T00:52:45.6527076+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
+    {
+      "title": "Finaleomgangen i nyttårshopprennet avlyst etter vindkaos – Marius Lindvik ble nummer tre",
+      "link": "https://www.vg.no/sport/i/oM6jrm/finaleomgangen-i-nyttaarshopprennet-avlyst-etter-vindkaos-marius-lindvik-ble-nummer-tre?utm_medium=rss",
+      "pubDate": "Fri, 01 Jan 2027 16:11:54 GMT"
+    },
+    {
+      "title": "Prins William håver inn",
+      "link": "https://www.vg.no/rampelys/i/53nPOX/prins-williams-kongelige-pott-21-6-millioner-pund?utm_medium=rss",
+      "pubDate": "Fri, 01 Jan 2027 15:20:28 GMT"
+    },
     {
       "title": "Rapport: «Hysj»-praksis beskyttet Epsteins hemmeligheter",
       "link": "https://www.vg.no/nyheter/i/dJmBgB/jeffrey-epstein-dette-skjedde-paa-zorro-ranch?utm_medium=rss",
@@ -2808,23 +2926,13 @@
       "title": "Flest omkomne fotgjengere siden 2016",
       "link": "https://www.vg.no/nyheter/i/pMpoMX/flest-omkomne-fotgjengere-siden-2016?utm_medium=rss",
       "pubDate": "Fri, 01 Jan 2027 06:20:23 GMT"
-    },
-    {
-      "title": "Langrennsstjerner raser mot nytt system: – Det er jo skremmende",
-      "link": "https://www.vg.no/sport/i/M51VoR/nytt-meldesystem-for-antidoping-faar-musgrave-til-aa-ville-legge-opp-flere-norske-stjerner-reagerer-kraftig?utm_medium=rss",
-      "pubDate": "Fri, 01 Jan 2027 03:56:32 GMT"
-    },
-    {
-      "title": "TMZ: Elvis tilbake på scenen – 50 år etter sin død",
-      "link": "https://www.vg.no/rampelys/i/oM64O0/elvis-presley-skal-vekkes-til-live-i-las-vegas?utm_medium=rss",
-      "pubDate": "Fri, 01 Jan 2027 03:52:23 GMT"
     }
   ],
   "guardian": [
     {
       "title": "DR Congo agrees one-month ‘humanitarian’ ceasefire with rebel groups",
       "link": "https://www.theguardian.com/world/2027/jan/01/dr-congo-ceasefire-rebel-groups",
-      "pubDate": "Fri, 01 Jan 2027 10:45:20 GMT"
+      "pubDate": "Fri, 01 Jan 2027 15:49:49 GMT"
     },
     {
       "title": "After 30 years, is the ANC’s domination of South African politics fading?",
@@ -2925,15 +3033,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2027-01-01T15:26:04.070832+00:00"
+      "updated": "2027-01-01T16:23:39.088620+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2027-01-01T15:26:04.623335+00:00"
+      "updated": "2027-01-01T16:23:39.803602+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2027-01-01T15:26:04.664292+00:00"
+      "updated": "2027-01-01T16:23:39.860067+00:00"
     }
   }
 }
