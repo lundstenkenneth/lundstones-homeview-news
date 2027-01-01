@@ -2,23 +2,46 @@
   "police": {
     "messageThreads": [
       {
-        "id": "279sx2",
-        "district": "Vest Politidistrikt",
-        "districtId": 207,
-        "category": "Savnet",
-        "municipality": "Bjørnafjorden",
-        "area": "Os",
-        "createdOn": "2027-01-01T11:11:59.2489711+00:00",
-        "updatedOn": "2027-01-01T11:11:59.2489711+00:00",
-        "lastMessageOn": "2027-01-01T11:11:59.2480445+00:00",
+        "id": "27c2wx",
+        "district": "Øst Politidistrikt",
+        "districtId": 202,
+        "category": "Trafikk",
+        "municipality": "Frogn",
+        "area": "Åsveien",
+        "createdOn": "2027-01-01T12:17:41.40778+00:00",
+        "updatedOn": "2027-01-01T12:17:41.40778+00:00",
+        "lastMessageOn": "2027-01-01T12:17:41.407561+00:00",
         "isActive": true,
         "messages": [
           {
-            "id": "279sx2-0",
-            "text": "Kl.1200 - Savnet dement kvinne har  vært borte fra Lurane-tunet sykehjem siden tidlig i dag morges. Kvinnen er 64 år, er iført en svart allværsjakke (muligens åpen), sort veske. Kan være iført en lilla ullgenser under jakken. Ca 175-180 cm. Er oppegående og sprek, og kan prate godt for seg ved første inntrykk. Regnes som mobil. Etterlyses med bilde i samråd med pårørende. Ring 112 dersom observasjon eller tips i saken.",
-            "createdOn": "2027-01-01T11:11:59.2480445+00:00",
-            "updatedOn": "2027-01-01T11:11:59.3455512+00:00",
-            "hasImage": true,
+            "id": "27c2wx-0",
+            "text": "Politiet er på Åsveien litt vest for Klommestein på et trafikkuhell. Enslig kjøretøy har kjørt inn i en lyktestolpe. Det er ikke snakk om personskade, og politiet er fremme sammen med ambulanse. Trafikken flyter greit forbi hendelsen.",
+            "createdOn": "2027-01-01T12:17:41.407561+00:00",
+            "updatedOn": "2027-01-01T12:17:41.5261335+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "270x8l",
+        "district": "Sør-Vest Politidistrikt",
+        "districtId": 206,
+        "category": "Trafikk",
+        "municipality": "Stord",
+        "area": "Fitjar",
+        "createdOn": "2027-01-01T12:04:59.1252375+00:00",
+        "updatedOn": "2027-01-01T12:04:59.1252375+00:00",
+        "lastMessageOn": "2027-01-01T12:04:59.1250285+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "270x8l-0",
+            "text": "Nødetatene rykker ut til E39 på Fitjar etter melding om trafikkulykke mellom to biler. Oppdateres.",
+            "createdOn": "2027-01-01T12:04:59.1250285+00:00",
+            "updatedOn": "2027-01-01T12:04:59.1706082+00:00",
+            "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
           }
@@ -144,58 +167,22 @@
         ]
       },
       {
-        "id": "26fjpk",
-        "district": "Møre og Romsdal Politidistrikt",
-        "districtId": 208,
-        "category": "Ulykke",
-        "municipality": "Stranda",
+        "id": "27nwxp",
+        "district": "Finnmark Politidistrikt",
+        "districtId": 212,
+        "category": "Andre hendelser",
+        "municipality": "Hammerfest",
         "area": "",
-        "createdOn": "2026-12-30T13:30:37.4803005+00:00",
-        "updatedOn": "2027-01-01T09:09:32.4424694+00:00",
-        "lastMessageOn": "2026-12-31T09:31:19.3290061+00:00",
-        "isActive": true,
+        "createdOn": "2027-01-01T11:32:29.4639948+00:00",
+        "updatedOn": "2027-01-01T11:32:34.9671719+00:00",
+        "lastMessageOn": "2027-01-01T11:32:29.4637922+00:00",
+        "isActive": false,
         "messages": [
           {
-            "id": "26fjpk-0",
-            "text": "Politiet har rykket ut etter melding om skiulykke på Strandafjellet.",
-            "createdOn": "2026-12-30T13:30:37.4800744+00:00",
-            "updatedOn": "2026-12-30T13:30:37.5286787+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26fjpk-4",
-            "text": "En gutt i tenårene er erklært død etter ulykken.",
-            "createdOn": "2026-12-30T14:36:24.3788065+00:00",
-            "updatedOn": "2026-12-30T14:36:24.3788065+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26fjpk-6",
-            "text": "Den avdøde var i et følge på flere skikjørere. Disse ivaretas nå av kriseteam.",
-            "createdOn": "2026-12-30T14:39:51.3956467+00:00",
-            "updatedOn": "2026-12-30T14:39:51.3956467+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26fjpk-7",
-            "text": "Det blir opprettet en undersøkelsessak - patrulje på stedet etterforsker både teknisk og taktisk. Det er ingenting som tilsier at noe straffbart har skjedd.",
-            "createdOn": "2026-12-30T15:20:54.7327258+00:00",
-            "updatedOn": "2026-12-30T15:20:54.7327258+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26fjpk-10",
-            "text": "Ulykken skal ha skjedd i forbindelse med skikjøring utenfor preparerte skiløyper.  Det var på Fursetssiden av skitrekket det skjedde.  \n\nPolitiet har foretatt avhør på stedet, og vil gjennomføre flere avhør for om mulig klargjøre årsaken til det som fremstår som en tragisk ulykke.",
-            "createdOn": "2026-12-31T09:31:19.3290061+00:00",
-            "updatedOn": "2026-12-31T09:31:19.3290061+00:00",
+            "id": "27nwxp-0",
+            "text": "Politiet har rykket ut etter melding om en drone som fløy innenfor forbudssonen til Hammerfest lufthavn. En turist er anmeldt for flygningen og har fått et forelegg pålydende 12000,-. Dronen er beslaglagt.",
+            "createdOn": "2027-01-01T11:32:29.4637922+00:00",
+            "updatedOn": "2027-01-01T11:32:29.55937+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -2781,68 +2768,23 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "26n01n",
-        "district": "Troms Politidistrikt",
-        "districtId": 211,
-        "category": "Andre hendelser",
-        "municipality": "Tromsø",
-        "area": "Alfheim",
-        "createdOn": "2026-12-31T23:28:55.3110197+00:00",
-        "updatedOn": "2027-01-01T00:23:42.8643392+00:00",
-        "lastMessageOn": "2027-01-01T00:23:36.889824+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "26n01n-0",
-            "text": "Politiet fikk melding om mann med kniv  nærheten av Alfheim. Politiet har mange patruljer på stedet.",
-            "createdOn": "2026-12-31T23:28:55.3095534+00:00",
-            "updatedOn": "2026-12-31T23:28:55.3826847+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26n01n-1",
-            "text": "Politiet har kontroll på en mann. Ikke meldt om personskader.",
-            "createdOn": "2026-12-31T23:29:55.3325295+00:00",
-            "updatedOn": "2026-12-31T23:30:04.7109413+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Edited"
-          },
-          {
-            "id": "26n01n-2",
-            "text": "En beruset mannen i 30-årene er innbrakt til arrest. Politiet oppretter sak og har tatt beslag i en kniv. Politiet vil etterforske saken.  De er på nåværende tidspunkt uvisst hvorfor mannen hadde med seg en kniv.",
-            "createdOn": "2026-12-31T23:56:47.281424+00:00",
-            "updatedOn": "2026-12-31T23:56:47.281424+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "26n01n-3",
-            "text": "I forbindelse med at politiet tok kontroll på mannen måtte politiet truet mannen med bruk av pistol. Mannen etterkom ikke pålegg fra politiet. \n\nMannen forsøkte å skjule et sverd i jakkeermet. \n\nIngen ble skadet i hendelsen.",
-            "createdOn": "2027-01-01T00:23:36.889824+00:00",
-            "updatedOn": "2027-01-01T00:23:36.889824+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
     {
-      "title": "Magnus Carlsen skal bli far igjen",
+      "title": "To drept av fyrverkeri i Tyskland",
+      "link": "https://www.vg.no/nyheter/i/PvykLb/to-drept-av-fyrverkeri-i-tyskland?utm_medium=rss",
+      "pubDate": "Fri, 01 Jan 2027 11:57:54 GMT"
+    },
+    {
+      "title": "Magnus Carlsen (36) skal bli far igjen",
       "link": "https://www.vg.no/sport/i/vkO4Gj/magnus-carlsen-skal-bli-far-igjen?utm_medium=rss",
       "pubDate": "Fri, 01 Jan 2027 11:29:20 GMT"
     },
     {
-      "title": "Ti personer fikk øyeskader av fyrverkeri: Fire er alvorlig skadet",
+      "title": "Ti personer fikk øyeskader etter fyrverkeri: Barn alvorlig skadet",
       "link": "https://www.vg.no/nyheter/i/PvykwX/ti-personer-fikk-oeyeskader-av-fyrverkeri-fire-er-alvorlig-skadet?utm_medium=rss",
       "pubDate": "Fri, 01 Jan 2027 11:13:22 GMT"
     },
@@ -2930,11 +2872,6 @@
       "title": "Person knivstukket i Vadsø",
       "link": "https://www.vg.no/nyheter/i/4Ez5de/person-knivstukket-i-vadsoe?utm_medium=rss",
       "pubDate": "Fri, 01 Jan 2027 01:01:37 GMT"
-    },
-    {
-      "title": "Bruce Willis’ kone: – Mitt livs største kjærlighet",
-      "link": "https://www.vg.no/rampelys/i/wd8wl5/emma-heming-willis-bruce-willis-kan-ikke-si-yippee-ki-yay-lenger?utm_medium=rss",
-      "pubDate": "Fri, 01 Jan 2027 00:32:14 GMT"
     }
   ],
   "guardian": [
@@ -3042,15 +2979,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2027-01-01T11:29:53.078435+00:00"
+      "updated": "2027-01-01T12:18:28.804078+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2027-01-01T11:29:53.584829+00:00"
+      "updated": "2027-01-01T12:18:29.151608+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2027-01-01T11:29:53.687555+00:00"
+      "updated": "2027-01-01T12:18:29.164698+00:00"
     }
   }
 }
