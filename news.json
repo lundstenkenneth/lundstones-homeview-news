@@ -2,22 +2,68 @@
   "police": {
     "messageThreads": [
       {
-        "id": "270kn9",
-        "district": "Vest Politidistrikt",
-        "districtId": 207,
-        "category": "Skadeverk",
-        "municipality": "Bergen",
-        "area": "Møhlenpris",
-        "createdOn": "2027-01-01T18:45:29.6020293+00:00",
-        "updatedOn": "2027-01-01T18:45:29.6020293+00:00",
-        "lastMessageOn": "2027-01-01T18:45:29.601824+00:00",
+        "id": "272wm2",
+        "district": "Agder Politidistrikt",
+        "districtId": 205,
+        "category": "Trafikk",
+        "municipality": "Grimstad",
+        "area": "",
+        "createdOn": "2027-01-01T19:28:09.0900025+00:00",
+        "updatedOn": "2027-01-01T19:28:09.0900025+00:00",
+        "lastMessageOn": "2027-01-01T19:28:09.0897911+00:00",
         "isActive": true,
         "messages": [
           {
-            "id": "270kn9-0",
-            "text": "Kl 1907 meldt om mulig innbrudd i større bygning der det pågår renovering. Det er knust en rute, uklart om det har vært folk inne. Politiet er på stedet og søker.",
-            "createdOn": "2027-01-01T18:45:29.601824+00:00",
-            "updatedOn": "2027-01-01T18:45:29.6479045+00:00",
+            "id": "272wm2-0",
+            "text": "Kl. 2023. Melding om en bil som har sklidd på E18 og gått i autovernet. Ikke meldt om personskader. Ambulanse er på stedet, politiet er på vei. Skjedd vest for Spedalenkrysset retning vest.",
+            "createdOn": "2027-01-01T19:28:09.0897911+00:00",
+            "updatedOn": "2027-01-01T19:28:09.1577959+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "27rrmh",
+        "district": "Innlandet Politidistrikt",
+        "districtId": 203,
+        "category": "Trafikk",
+        "municipality": "Søndre Land",
+        "area": "Fluberg, Kristenstuvegen.",
+        "createdOn": "2027-01-01T19:21:19.3932785+00:00",
+        "updatedOn": "2027-01-01T19:21:19.3932785+00:00",
+        "lastMessageOn": "2027-01-01T19:21:19.3930834+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "27rrmh-0",
+            "text": "Kl. 2010: Trafikkulykke. En brøytetraktor har sklidd av vegen og trolig veltet/ligger i grøfta. Meldt om det som trolig er lettere skader innledningsvis. Nødetatene er på veg til stedet.",
+            "createdOn": "2027-01-01T19:21:19.3930834+00:00",
+            "updatedOn": "2027-01-01T19:21:19.4407125+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "27cnnx",
+        "district": "Innlandet Politidistrikt",
+        "districtId": 203,
+        "category": "Trafikk",
+        "municipality": "Ringsaker",
+        "area": "Fv. 213, Turistvegen Ved Bergsodden",
+        "createdOn": "2027-01-01T19:17:28.0996417+00:00",
+        "updatedOn": "2027-01-01T19:17:28.0996417+00:00",
+        "lastMessageOn": "2027-01-01T19:17:28.0994338+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "27cnnx-0",
+            "text": "Kl. 2010: Trafikkulykke med en traktor og en personbil involvert. Ikke avklart om det er noe personskade. Trolig 3 personer involvert. Nødetatene er på veg til stedet.",
+            "createdOn": "2027-01-01T19:17:28.0994338+00:00",
+            "updatedOn": "2027-01-01T19:17:28.1906246+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -32,8 +78,8 @@
         "municipality": "Voss",
         "area": "Lønahorgi",
         "createdOn": "2027-01-01T18:02:45.4715239+00:00",
-        "updatedOn": "2027-01-01T18:16:29.0279995+00:00",
-        "lastMessageOn": "2027-01-01T18:16:29.0279995+00:00",
+        "updatedOn": "2027-01-01T19:12:37.6282283+00:00",
+        "lastMessageOn": "2027-01-01T19:12:37.6282283+00:00",
         "isActive": true,
         "messages": [
           {
@@ -50,6 +96,47 @@
             "text": "Redningshelikopter er sendt mot stedet.",
             "createdOn": "2027-01-01T18:16:29.0279995+00:00",
             "updatedOn": "2027-01-01T18:16:29.0279995+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "27ngnq-3",
+            "text": "Redningshelikopteret er fremme på stedet og har startet på jobben med å få hentet de to ut.",
+            "createdOn": "2027-01-01T19:12:37.6282283+00:00",
+            "updatedOn": "2027-01-01T19:12:37.6282283+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "270kn9",
+        "district": "Vest Politidistrikt",
+        "districtId": 207,
+        "category": "Skadeverk",
+        "municipality": "Bergen",
+        "area": "Møhlenpris",
+        "createdOn": "2027-01-01T18:45:29.6020293+00:00",
+        "updatedOn": "2027-01-01T19:03:17.3652421+00:00",
+        "lastMessageOn": "2027-01-01T19:03:17.3652421+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "270kn9-0",
+            "text": "Kl 1907 meldt om mulig innbrudd i større bygning der det pågår renovering. Det er knust en rute, uklart om det har vært folk inne. Politiet er på stedet og søker.",
+            "createdOn": "2027-01-01T18:45:29.601824+00:00",
+            "updatedOn": "2027-01-01T18:45:29.6479045+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "270kn9-2",
+            "text": "Vi har søkt igjennom bygget og påtruffet en mistenkt på innsiden.",
+            "createdOn": "2027-01-01T19:03:17.3652421+00:00",
+            "updatedOn": "2027-01-01T19:03:17.3652421+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -2762,93 +2849,6 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "2713pn",
-        "district": "Troms Politidistrikt",
-        "districtId": 211,
-        "category": "Ro og orden",
-        "municipality": "Tromsø",
-        "area": "Sentrum",
-        "createdOn": "2027-01-01T00:37:05.7669679+00:00",
-        "updatedOn": "2027-01-01T01:08:25.0219702+00:00",
-        "lastMessageOn": "2027-01-01T01:08:21.8716727+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "2713pn-0",
-            "text": "Slagsmål i sentrum. Politiet er på stedet med flere patruljer.",
-            "createdOn": "2027-01-01T00:37:05.7667667+00:00",
-            "updatedOn": "2027-01-01T00:37:05.8149606+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "2713pn-1",
-            "text": "Politiet har kontroll og i dialog med partene.",
-            "createdOn": "2027-01-01T00:45:09.8200937+00:00",
-            "updatedOn": "2027-01-01T00:45:09.8200937+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "2713pn-2",
-            "text": "Det var to beruset personer i 20-årnene var involvert i hendelsen. Begge personene er bortvist av politiet fra Tromsø sentrum. \n\nDe fremstår som like gode. De har mulighet å anmelde saken dersom de ønsker dette.",
-            "createdOn": "2027-01-01T01:08:21.8716727+00:00",
-            "updatedOn": "2027-01-01T01:08:21.8716727+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "27gpkn",
-        "district": "Trøndelag Politidistrikt",
-        "districtId": 209,
-        "category": "Voldshendelse",
-        "municipality": "Trondheim",
-        "area": "Sentrum",
-        "createdOn": "2027-01-01T01:07:31.8897993+00:00",
-        "updatedOn": "2027-01-01T06:47:26.2738993+00:00",
-        "lastMessageOn": "2027-01-01T01:07:31.889588+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "27gpkn-0",
-            "text": "Politiet har bortvist en mann fra sentrum etter at han vært involvert i et slagsmål. Fornærmede er kjørt til legevakt med lettere skader.",
-            "createdOn": "2027-01-01T01:07:31.889588+00:00",
-            "updatedOn": "2027-01-01T01:07:32.3113996+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "27hjn1",
-        "district": "Vest Politidistrikt",
-        "districtId": 207,
-        "category": "Ro og orden",
-        "municipality": "Alver",
-        "area": "Isdalstø",
-        "createdOn": "2027-01-01T00:47:31.7019113+00:00",
-        "updatedOn": "2027-01-01T01:07:45.6102845+00:00",
-        "lastMessageOn": "2027-01-01T01:05:46.059106+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "27hjn1-0",
-            "text": "Overstadig beruset mann i 50-årene innbrakt til arrest. Forulempet drosjesjåfør og havnet i konflikt med vitner som ville hjelpe sjåføren. Forsøkte å slå politibetjent. Anmeldes for flere forhold.",
-            "createdOn": "2027-01-01T00:47:31.701711+00:00",
-            "updatedOn": "2027-01-01T00:47:31.7543561+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
@@ -2984,7 +2984,7 @@
     {
       "title": "London offers ‘message of togetherness’ as world welcomes in new year",
       "link": "https://www.theguardian.com/lifeandstyle/2027/jan/01/new-year-london-message-of-togetherness-david-attenborough-pope-leo-uae-fireworks",
-      "pubDate": "Fri, 01 Jan 2027 14:59:02 GMT"
+      "pubDate": "Fri, 01 Jan 2027 14:59:01 GMT"
     },
     {
       "title": "Raúl Castro expresses confidence that Cubans can ‘overcome all obstacles’",
@@ -3060,15 +3060,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2027-01-01T18:48:00.000791+00:00"
+      "updated": "2027-01-01T19:30:49.288404+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2027-01-01T18:48:00.729781+00:00"
+      "updated": "2027-01-01T19:30:49.850057+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2027-01-01T18:48:00.801162+00:00"
+      "updated": "2027-01-01T19:30:49.941671+00:00"
     }
   }
 }
