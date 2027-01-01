@@ -2,6 +2,52 @@
   "police": {
     "messageThreads": [
       {
+        "id": "279sx2",
+        "district": "Vest Politidistrikt",
+        "districtId": 207,
+        "category": "Savnet",
+        "municipality": "Bjørnafjorden",
+        "area": "Os",
+        "createdOn": "2027-01-01T11:11:59.2489711+00:00",
+        "updatedOn": "2027-01-01T11:11:59.2489711+00:00",
+        "lastMessageOn": "2027-01-01T11:11:59.2480445+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "279sx2-0",
+            "text": "Kl.1200 - Savnet dement kvinne har  vært borte fra Lurane-tunet sykehjem siden tidlig i dag morges. Kvinnen er 64 år, er iført en svart allværsjakke (muligens åpen), sort veske. Kan være iført en lilla ullgenser under jakken. Ca 175-180 cm. Er oppegående og sprek, og kan prate godt for seg ved første inntrykk. Regnes som mobil. Etterlyses med bilde i samråd med pårørende. Ring 112 dersom observasjon eller tips i saken.",
+            "createdOn": "2027-01-01T11:11:59.2480445+00:00",
+            "updatedOn": "2027-01-01T11:11:59.3455512+00:00",
+            "hasImage": true,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "276gz8",
+        "district": "Trøndelag Politidistrikt",
+        "districtId": 209,
+        "category": "Trafikk",
+        "municipality": "Hitra",
+        "area": "",
+        "createdOn": "2027-01-01T10:45:18.7139883+00:00",
+        "updatedOn": "2027-01-01T10:45:18.7139883+00:00",
+        "lastMessageOn": "2027-01-01T10:45:18.713785+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "276gz8-0",
+            "text": "En patrulje på Hitra stoppet og kontrollerte en kvinnelig fører i slutten av 40 - årene kl 1135 i dag. Under kontrollen så fikk patruljen mistanke om ruskjøring og fører ble tatt med til utvidet prøve for å bekrefte eller avkrefte mistanken.",
+            "createdOn": "2027-01-01T10:45:18.713785+00:00",
+            "updatedOn": "2027-01-01T10:45:18.8102074+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "27h727",
         "district": "Innlandet Politidistrikt",
         "districtId": 203,
@@ -150,6 +196,52 @@
             "text": "Ulykken skal ha skjedd i forbindelse med skikjøring utenfor preparerte skiløyper.  Det var på Fursetssiden av skitrekket det skjedde.  \n\nPolitiet har foretatt avhør på stedet, og vil gjennomføre flere avhør for om mulig klargjøre årsaken til det som fremstår som en tragisk ulykke.",
             "createdOn": "2026-12-31T09:31:19.3290061+00:00",
             "updatedOn": "2026-12-31T09:31:19.3290061+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "27zpxh",
+        "district": "Troms Politidistrikt",
+        "districtId": 211,
+        "category": "Tyveri",
+        "municipality": "Harstad",
+        "area": "Åsegarden",
+        "createdOn": "2027-01-01T10:58:40.7006309+00:00",
+        "updatedOn": "2027-01-01T11:24:33.2077722+00:00",
+        "lastMessageOn": "2027-01-01T10:58:40.7004244+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "27zpxh-0",
+            "text": "Avholdt promillekontroll der 52 bilførere er kontrollert. Alle som en blåste \"grønt\", og fikk fortsette på sin ferd.",
+            "createdOn": "2027-01-01T10:58:40.7004244+00:00",
+            "updatedOn": "2027-01-01T10:58:40.7913344+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "27lkzx",
+        "district": "Nordland Politidistrikt",
+        "districtId": 210,
+        "category": "Andre hendelser",
+        "municipality": "Evenes",
+        "area": "Evenes Lufthavn",
+        "createdOn": "2027-01-01T10:52:07.1258414+00:00",
+        "updatedOn": "2027-01-01T10:52:10.7316227+00:00",
+        "lastMessageOn": "2027-01-01T10:52:07.1256161+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "27lkzx-0",
+            "text": "Politiet rykker ut til Evenes lufthavn og gjennomførte ruskontroll av besetningen til et SAS fly som skulle fra Evenes lufthavn til Gardermoen. Bakgrunnen for kontrollen var bekymring om at et medlem i flybesetningen fremstod som sløv og mulig ruspåvirket. \nPolitiet gjennomførte en ruskontroll av alle i besetningen uten utslag. \nPolitiet avslutter på stedet.",
+            "createdOn": "2027-01-01T10:52:07.1256161+00:00",
+            "updatedOn": "2027-01-01T10:52:07.223378+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -2739,119 +2831,33 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "27jdsg",
-        "district": "Øst Politidistrikt",
-        "districtId": 202,
-        "category": "Ro og orden",
-        "municipality": "Nordre Follo",
-        "area": "Kolbotn",
-        "createdOn": "2027-01-01T00:16:35.4850502+00:00",
-        "updatedOn": "2027-01-01T00:16:47.4802596+00:00",
-        "lastMessageOn": "2027-01-01T00:16:35.4848087+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "27jdsg-0",
-            "text": "I forbindelse med ansamling av personer ble det hevet en flaske mot politiet, samt brukt fyrverkeri mot en folkemengde.",
-            "createdOn": "2027-01-01T00:16:35.4848087+00:00",
-            "updatedOn": "2027-01-01T00:16:35.5354983+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "27rxtf",
-        "district": "Møre og Romsdal Politidistrikt",
-        "districtId": 208,
-        "category": "Ro og orden",
-        "municipality": "Volda",
-        "area": "",
-        "createdOn": "2027-01-01T00:11:53.5528232+00:00",
-        "updatedOn": "2027-01-01T02:50:29.8826101+00:00",
-        "lastMessageOn": "2027-01-01T00:14:17.7315505+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "27rxtf-0",
-            "text": "En person har avfyrt fyrverkeri mot folkemengde i Volda sentrum. En jente ble truffet på baksiden av ene foten. Hun har oppsøkt legevakt for behandling. Det var flere vitner til hendelsen. Sak opprettes.",
-            "createdOn": "2027-01-01T00:11:53.5526239+00:00",
-            "updatedOn": "2027-01-01T00:11:53.6030154+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "27rxtf-1",
-            "text": "Rettelse: Hendelsen fant sted i Ørsta.",
-            "createdOn": "2027-01-01T00:14:17.7315505+00:00",
-            "updatedOn": "2027-01-01T00:14:17.7315505+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "27t6s7",
-        "district": "Trøndelag Politidistrikt",
-        "districtId": 209,
-        "category": "Voldshendelse",
-        "municipality": "Trondheim",
-        "area": "Flatåsen",
-        "createdOn": "2027-01-01T00:13:32.6941791+00:00",
-        "updatedOn": "2027-01-01T06:47:37.8578411+00:00",
-        "lastMessageOn": "2027-01-01T00:13:32.6939779+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "27t6s7-0",
-            "text": "Politiet har kontroll på en gutt i tenårene som har truet flere personer på Flatåsen skole med en kniv. Mistenkte anmeldes for bæring av kniv på offentlig sted og trusler.",
-            "createdOn": "2027-01-01T00:13:32.6939779+00:00",
-            "updatedOn": "2027-01-01T00:13:32.7857506+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "27cstv",
-        "district": "Øst Politidistrikt",
-        "districtId": 202,
-        "category": "Ulykke",
-        "municipality": "Ullensaker",
-        "area": "Jessheim",
-        "createdOn": "2027-01-01T00:11:13.7209448+00:00",
-        "updatedOn": "2027-01-01T00:36:40.6325997+00:00",
-        "lastMessageOn": "2027-01-01T00:11:13.7207475+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "27cstv-0",
-            "text": "Mindre trafikkulykke i et boligområde, bil kjørt i et gjerde.",
-            "createdOn": "2027-01-01T00:11:13.7207475+00:00",
-            "updatedOn": "2027-01-01T00:11:13.7693241+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
     {
+      "title": "Magnus Carlsen skal bli far igjen",
+      "link": "https://www.vg.no/sport/i/vkO4Gj/magnus-carlsen-skal-bli-far-igjen?utm_medium=rss",
+      "pubDate": "Fri, 01 Jan 2027 11:29:20 GMT"
+    },
+    {
+      "title": "Ti personer fikk øyeskader av fyrverkeri: Fire er alvorlig skadet",
+      "link": "https://www.vg.no/nyheter/i/PvykwX/ti-personer-fikk-oeyeskader-av-fyrverkeri-fire-er-alvorlig-skadet?utm_medium=rss",
+      "pubDate": "Fri, 01 Jan 2027 11:13:22 GMT"
+    },
+    {
+      "title": "Klæbo slo tilbake med seier i tour-starten: – Utklassing",
+      "link": "https://www.vg.no/sport/i/8PBrXE/klaebo-slo-tilbake-med-seier-i-tour-starten?utm_medium=rss",
+      "pubDate": "Fri, 01 Jan 2027 10:47:43 GMT"
+    },
+    {
       "title": "Eldrebølgen: – Pårørende knekker sammen",
       "link": "https://www.vg.no/helse/i/j3dE5e/overlege-paaroerende-i-eldreomsorgen-knekker-sammen?utm_medium=rss",
       "pubDate": "Fri, 01 Jan 2027 10:24:27 GMT"
     },
     {
-      "title": "Stortalentet knust etter ny fiasko",
+      "title": "Hylles etter første pallplass – men ny fiasko for stortalent",
       "link": "https://www.vg.no/sport/i/qOR2VE/disket-etter-to-gule-kort?utm_medium=rss",
       "pubDate": "Fri, 01 Jan 2027 10:22:05 GMT"
     },
@@ -2929,24 +2935,14 @@
       "title": "Bruce Willis’ kone: – Mitt livs største kjærlighet",
       "link": "https://www.vg.no/rampelys/i/wd8wl5/emma-heming-willis-bruce-willis-kan-ikke-si-yippee-ki-yay-lenger?utm_medium=rss",
       "pubDate": "Fri, 01 Jan 2027 00:32:14 GMT"
-    },
-    {
-      "title": "Her hyller Tromsø kong Harald",
-      "link": "https://www.vg.no/rampelys/i/R1yvL8/fjellsiden-i-tromsoe-er-brennende-h8-i-stedet-for-brennende-h5?utm_medium=rss",
-      "pubDate": "Thu, 31 Dec 2026 22:43:51 GMT"
-    },
-    {
-      "title": "Gutt alvorlig skadd i beltevogn-påkjørsel",
-      "link": "https://www.vg.no/nyheter/i/kM32kA/gutt-paakjoert-av-beltevogn-i-buskrud?utm_medium=rss",
-      "pubDate": "Thu, 31 Dec 2026 22:21:03 GMT"
-    },
-    {
-      "title": "Klæbo og Iversen på tour: Stiller med egen privatsjåfør",
-      "link": "https://www.vg.no/sport/i/Oy3wXw/groetting-om-klaebo-og-iversen-primadonnaer-begge-to?utm_medium=rss",
-      "pubDate": "Thu, 31 Dec 2026 21:26:32 GMT"
     }
   ],
   "guardian": [
+    {
+      "title": "DR Congo agrees one-month ‘humanitarian’ ceasefire with rebel groups",
+      "link": "https://www.theguardian.com/world/2027/jan/01/dr-congo-ceasefire-rebel-groups",
+      "pubDate": "Fri, 01 Jan 2027 10:45:20 GMT"
+    },
     {
       "title": "After 30 years, is the ANC’s domination of South African politics fading?",
       "link": "https://www.theguardian.com/world/2026/dec/31/30-years-anc-domination-south-african-politics-fading",
@@ -2966,11 +2962,6 @@
       "title": "‘Controlled chaos’: the South African spinners looking to take motorsport to new heights",
       "link": "https://www.theguardian.com/world/2026/dec/28/south-africa-spinning-motorsport",
       "pubDate": "Mon, 28 Dec 2026 05:00:10 GMT"
-    },
-    {
-      "title": "At least 21 die in Cameroon stadium crush before show by French rapper Tiakola",
-      "link": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon",
-      "pubDate": "Sun, 27 Dec 2026 16:48:23 GMT"
     },
     {
       "title": "Trump seeks use of 1950s anti-communist law to target supporters of Cuban government",
@@ -3023,9 +3014,9 @@
       "pubDate": "Wed, 30 Dec 2026 05:40:44 GMT"
     },
     {
-      "title": "‘Significant’ operation under way in WA as police hunt for allegedly armed man after person dies",
+      "title": "Manhunt under way in WA after woman dies and another hospitalised following alleged attack",
       "link": "https://www.theguardian.com/australia-news/2027/jan/01/significant-police-operation-in-hunt-for-allegedly-armed-man-after-person-dies-ntwnfb",
-      "pubDate": "Fri, 01 Jan 2027 07:48:50 GMT"
+      "pubDate": "Fri, 01 Jan 2027 10:56:01 GMT"
     },
     {
       "title": "Chemist Warehouse says customer data stolen in cyber-attack as it shuts down website",
@@ -3051,15 +3042,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2027-01-01T10:37:33.549885+00:00"
+      "updated": "2027-01-01T11:29:53.078435+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2027-01-01T10:37:34.440422+00:00"
+      "updated": "2027-01-01T11:29:53.584829+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2027-01-01T10:37:34.512566+00:00"
+      "updated": "2027-01-01T11:29:53.687555+00:00"
     }
   }
 }
