@@ -2,6 +2,75 @@
   "police": {
     "messageThreads": [
       {
+        "id": "27w27q",
+        "district": "Sør-Vest Politidistrikt",
+        "districtId": 206,
+        "category": "Ulykke",
+        "municipality": "Strand",
+        "area": "Prekestolen",
+        "createdOn": "2027-01-02T11:52:29.9859414+00:00",
+        "updatedOn": "2027-01-02T12:05:30.3848667+00:00",
+        "lastMessageOn": "2027-01-02T12:05:30.3848667+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "27w27q-2",
+            "text": "Nødetatene er på vei til Preikestolen etter en hendelse. Platået stenges midlertidig mens redningshelikopter opererer i området. Besøkende bes om å følge anvisninger fra nødetatene og holde avstand til innsatsområdet.",
+            "createdOn": "2027-01-02T12:05:30.3848667+00:00",
+            "updatedOn": "2027-01-02T12:05:30.3848667+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "276569",
+        "district": "Agder Politidistrikt",
+        "districtId": 205,
+        "category": "Trafikk",
+        "municipality": "Bykle",
+        "area": "",
+        "createdOn": "2027-01-02T11:52:44.1495792+00:00",
+        "updatedOn": "2027-01-02T11:52:44.1495792+00:00",
+        "lastMessageOn": "2027-01-02T11:52:44.1492263+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "276569-0",
+            "text": "Melding om trafikkuhell på Setesdalsvegen, like ved krysset til Berdalsvegen. Påkjørsel bakfra, to biler og fire personer involvert. Bilene står ikke til hinder for trafikken, fremstår som det ikke er alvorlig personskader. Politi og ambulanse rykker ut.",
+            "createdOn": "2027-01-02T11:52:44.1492263+00:00",
+            "updatedOn": "2027-01-02T11:55:44.7206963+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Edited"
+          }
+        ]
+      },
+      {
+        "id": "27h739",
+        "district": "Innlandet Politidistrikt",
+        "districtId": 203,
+        "category": "Trafikk",
+        "municipality": "Ringebu",
+        "area": "E6 Frya",
+        "createdOn": "2027-01-02T11:44:52.4211863+00:00",
+        "updatedOn": "2027-01-02T11:44:52.4211863+00:00",
+        "lastMessageOn": "2027-01-02T11:44:52.4209838+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "27h739-0",
+            "text": "Kl. 12:37; trafikkulykke, kollisjon mellom to biler, front mot side, 4 personer involvert, ikke meldt om noen alvorlige skader, nødetatene til stedet. Trafikken går forbi, men det er redusert fremkommelighet. Oppdateres.",
+            "createdOn": "2027-01-02T11:44:52.4209838+00:00",
+            "updatedOn": "2027-01-02T11:44:52.468609+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "274w7j",
         "district": "Trøndelag Politidistrikt",
         "districtId": 209,
@@ -9,8 +78,8 @@
         "municipality": "Frøya",
         "area": "",
         "createdOn": "2027-01-02T11:33:44.613963+00:00",
-        "updatedOn": "2027-01-02T11:33:44.613963+00:00",
-        "lastMessageOn": "2027-01-02T11:33:44.6137465+00:00",
+        "updatedOn": "2027-01-02T11:36:44.3381966+00:00",
+        "lastMessageOn": "2027-01-02T11:36:44.3381966+00:00",
         "isActive": true,
         "messages": [
           {
@@ -21,35 +90,12 @@
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "271k8q",
-        "district": "Agder Politidistrikt",
-        "districtId": 205,
-        "category": "Innbrudd",
-        "municipality": "Tvedestrand",
-        "area": "",
-        "createdOn": "2027-01-02T08:10:53.5175964+00:00",
-        "updatedOn": "2027-01-02T10:28:58.4681522+00:00",
-        "lastMessageOn": "2027-01-02T10:28:58.4681522+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "271k8q-0",
-            "text": "Melding om innbrudd i butikk i Hovedgata. Skal ha skjedd i løpet av natta. Knust vindu på stedet. Ukjent pr nå hvor mye som er stjålet. Patrulje vil undersøke åstedet.",
-            "createdOn": "2027-01-02T08:10:53.5173811+00:00",
-            "updatedOn": "2027-01-02T08:10:53.5828528+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
           },
           {
-            "id": "271k8q-2",
-            "text": "Politiet er ferdig på stedet. Har gjennomført åstedsundersøkelse. Blitt sikret videoovervåkning på stedet. Det er borttatt smykker og kontanter til en verdi av ca 10-15.000 kr. Opprettes sak.",
-            "createdOn": "2027-01-02T10:28:58.4681522+00:00",
-            "updatedOn": "2027-01-02T10:28:58.4681522+00:00",
+            "id": "274w7j-1",
+            "text": "Et kjøretøy har kjørt i autovernet ved Timannsvika. Begge kjørefelt er sperret som følge av ulykken.",
+            "createdOn": "2027-01-02T11:36:44.3381966+00:00",
+            "updatedOn": "2027-01-02T11:36:44.3381966+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -108,6 +154,38 @@
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Edited"
+          }
+        ]
+      },
+      {
+        "id": "271k8q",
+        "district": "Agder Politidistrikt",
+        "districtId": 205,
+        "category": "Innbrudd",
+        "municipality": "Tvedestrand",
+        "area": "",
+        "createdOn": "2027-01-02T08:10:53.5175964+00:00",
+        "updatedOn": "2027-01-02T11:49:16.5405884+00:00",
+        "lastMessageOn": "2027-01-02T10:28:58.4681522+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "271k8q-0",
+            "text": "Melding om innbrudd i butikk i Hovedgata. Skal ha skjedd i løpet av natta. Knust vindu på stedet. Ukjent pr nå hvor mye som er stjålet. Patrulje vil undersøke åstedet.",
+            "createdOn": "2027-01-02T08:10:53.5173811+00:00",
+            "updatedOn": "2027-01-02T08:10:53.5828528+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "271k8q-2",
+            "text": "Politiet er ferdig på stedet. Har gjennomført åstedsundersøkelse. Blitt sikret videoovervåkning på stedet. Det er borttatt smykker og kontanter til en verdi av ca 10-15.000 kr. Opprettes sak.",
+            "createdOn": "2027-01-02T10:28:58.4681522+00:00",
+            "updatedOn": "2027-01-02T10:28:58.4681522+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
           }
         ]
       },
@@ -2969,125 +3047,21 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "27czbw",
-        "district": "Agder Politidistrikt",
-        "districtId": 205,
-        "category": "Trafikk",
-        "municipality": "Risør",
-        "area": "E18 Akland",
-        "createdOn": "2027-01-01T02:37:00.9475541+00:00",
-        "updatedOn": "2027-01-01T03:46:59.8826424+00:00",
-        "lastMessageOn": "2027-01-01T03:46:51.3887969+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "27czbw-0",
-            "text": "Melding om trafikkulykke på E18 ved Akland. Personbil med fire personer har kjørt delvis av veien. Det er ikke meldt om alvorlig personskade men politi og ambulanse er på vei til stedet. Bilen står  i veibanen og bergingsbil er rekvirert.",
-            "createdOn": "2027-01-01T02:37:00.9473445+00:00",
-            "updatedOn": "2027-01-01T02:47:57.770631+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Edited"
-          },
-          {
-            "id": "27czbw-1",
-            "text": "Bergingsbil er på stedet.",
-            "createdOn": "2027-01-01T03:37:18.2310899+00:00",
-            "updatedOn": "2027-01-01T03:37:18.2310899+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "27czbw-2",
-            "text": "Involverte personen ble sjekket ut av ambulansepersonell og dimittert. Bergingsbil har tatt med seg bilen og trafikken går som normalt. Politiet oppretter sak på forholdet.",
-            "createdOn": "2027-01-01T03:46:51.3887969+00:00",
-            "updatedOn": "2027-01-01T03:46:51.3887969+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "27zjdg",
-        "district": "Troms Politidistrikt",
-        "districtId": 211,
-        "category": "Ro og orden",
-        "municipality": "Skjervøy",
-        "area": "Sentrum",
-        "createdOn": "2027-01-01T02:25:06.0990827+00:00",
-        "updatedOn": "2027-01-01T03:37:34.8356171+00:00",
-        "lastMessageOn": "2027-01-01T03:37:32.6256055+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "27zjdg-0",
-            "text": "Flere personer involvert i slåsskamp. Politiet er på vei til stedet.",
-            "createdOn": "2027-01-01T02:25:06.0987762+00:00",
-            "updatedOn": "2027-01-01T02:25:06.1746661+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "27zjdg-1",
-            "text": "Politiet er på stedet. Partene hadde forlatt.",
-            "createdOn": "2027-01-01T02:58:52.9224606+00:00",
-            "updatedOn": "2027-01-01T02:58:52.9224606+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "27zjdg-2",
-            "text": "Politiet er i kontakt med involverte parter som har bekreftet krangelen.",
-            "createdOn": "2027-01-01T03:11:47.416886+00:00",
-            "updatedOn": "2027-01-01T03:11:47.416886+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "27zjdg-3",
-            "text": "Ingen av partene er skadd eller vil anmelde hverandre. Ingen videre oppfølging fra politiets side.",
-            "createdOn": "2027-01-01T03:37:32.6256055+00:00",
-            "updatedOn": "2027-01-01T03:37:32.6256055+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "274l5g",
-        "district": "Møre og Romsdal Politidistrikt",
-        "districtId": 208,
-        "category": "Voldshendelse",
-        "municipality": "Molde",
-        "area": "",
-        "createdOn": "2027-01-01T03:36:49.2174102+00:00",
-        "updatedOn": "2027-01-01T05:14:05.122429+00:00",
-        "lastMessageOn": "2027-01-01T03:36:49.2171915+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "274l5g-0",
-            "text": "Patrulje ble sendt til en privat adr. grunnet en voldshendelse. Saken etterforskes videre av politiet.",
-            "createdOn": "2027-01-01T03:36:49.2171915+00:00",
-            "updatedOn": "2027-01-01T03:36:49.261634+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
+    {
+      "title": "Rosenborg henter keeper",
+      "link": "https://www.vg.no/sport/i/7P59dw/rosenborg-henter-leander-oey?utm_medium=rss",
+      "pubDate": "Sat, 02 Jan 2027 11:59:53 GMT"
+    },
+    {
+      "title": "Norges skiskytterherrer fikk trøbbel i Pokljuka – nummer tre på stafetten",
+      "link": "https://www.vg.no/sport/i/2v3M8y/norges-skiskytterherrer-fikk-troebbel-i-pokljuka-nummer-tre-paa-stafetten?utm_medium=rss",
+      "pubDate": "Sat, 02 Jan 2027 11:55:03 GMT"
+    },
     {
       "title": "Irans regime etter angrepene: – Styrket",
       "link": "https://www.vg.no/nyheter/i/yz7Lae/iran-eksperter-vinneren-er-regimet-taperne-er-befolkningen?utm_medium=rss",
@@ -3177,16 +3151,6 @@
       "title": "Vitne til VG: – Hører flyalarmen og smell",
       "link": "https://www.vg.no/nyheter/i/JnEKB4/eisenkot-usa-saa-ikke-flere-diplomatiske-muligheter?utm_medium=rss",
       "pubDate": "Sat, 02 Jan 2027 00:39:12 GMT"
-    },
-    {
-      "title": "USA og Israel angriper Iran: – Langt fra over",
-      "link": "https://www.vg.no/nyheter/i/6Pkp3W/eksplosjoner-nordoest-i-iran?utm_medium=rss",
-      "pubDate": "Fri, 01 Jan 2027 22:41:51 GMT"
-    },
-    {
-      "title": "Dartfenomenet Littler suste videre i jakten på ny VM-tittel – klar for semifinale",
-      "link": "https://www.vg.no/sport/i/kM34E9/dartfenomenet-luke-littler-suser-videre-i-jakten-paa-ny-vm-tittel-klar-for-semifinale?utm_medium=rss",
-      "pubDate": "Fri, 01 Jan 2027 22:26:12 GMT"
     }
   ],
   "guardian": [
@@ -3294,15 +3258,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2027-01-02T11:35:33.416306+00:00"
+      "updated": "2027-01-02T12:08:50.682629+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2027-01-02T11:35:33.984853+00:00"
+      "updated": "2027-01-02T12:08:51.152031+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2027-01-02T11:35:34.025033+00:00"
+      "updated": "2027-01-02T12:08:51.265220+00:00"
     }
   }
 }
