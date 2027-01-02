@@ -2,6 +2,38 @@
   "police": {
     "messageThreads": [
       {
+        "id": "271k8q",
+        "district": "Agder Politidistrikt",
+        "districtId": 205,
+        "category": "Innbrudd",
+        "municipality": "Tvedestrand",
+        "area": "",
+        "createdOn": "2027-01-02T08:10:53.5175964+00:00",
+        "updatedOn": "2027-01-02T10:28:58.4681522+00:00",
+        "lastMessageOn": "2027-01-02T10:28:58.4681522+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "271k8q-0",
+            "text": "Melding om innbrudd i butikk i Hovedgata. Skal ha skjedd i løpet av natta. Knust vindu på stedet. Ukjent pr nå hvor mye som er stjålet. Patrulje vil undersøke åstedet.",
+            "createdOn": "2027-01-02T08:10:53.5173811+00:00",
+            "updatedOn": "2027-01-02T08:10:53.5828528+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "271k8q-2",
+            "text": "Politiet er ferdig på stedet. Har gjennomført åstedsundersøkelse. Blitt sikret videoovervåkning på stedet. Det er borttatt smykker og kontanter til en verdi av ca 10-15.000 kr. Opprettes sak.",
+            "createdOn": "2027-01-02T10:28:58.4681522+00:00",
+            "updatedOn": "2027-01-02T10:28:58.4681522+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "27fp89",
         "district": "Trøndelag Politidistrikt",
         "districtId": 209,
@@ -27,29 +59,6 @@
             "text": "To personer kjøres til sjekk på Grong legevakt. Begge fremstår som lettere skadet.",
             "createdOn": "2027-01-02T09:40:01.3801788+00:00",
             "updatedOn": "2027-01-02T09:40:01.3801788+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "271k8q",
-        "district": "Agder Politidistrikt",
-        "districtId": 205,
-        "category": "Innbrudd",
-        "municipality": "Tvedestrand",
-        "area": "",
-        "createdOn": "2027-01-02T08:10:53.5175964+00:00",
-        "updatedOn": "2027-01-02T08:10:53.5175964+00:00",
-        "lastMessageOn": "2027-01-02T08:10:53.5173811+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "271k8q-0",
-            "text": "Melding om innbrudd i butikk i Hovedgata. Skal ha skjedd i løpet av natta. Knust vindu på stedet. Ukjent pr nå hvor mye som er stjålet. Patrulje vil undersøke åstedet.",
-            "createdOn": "2027-01-02T08:10:53.5173811+00:00",
-            "updatedOn": "2027-01-02T08:10:53.5828528+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -3080,6 +3089,11 @@
   },
   "vg": [
     {
+      "title": "Svensk seier etter monsterrykk – pallplassen glapp for Weng",
+      "link": "https://www.vg.no/sport/i/QrxnLq/tour-de-ski?utm_medium=rss",
+      "pubDate": "Sat, 02 Jan 2027 10:23:19 GMT"
+    },
+    {
       "title": "Trump la ut skryteliste etter angrepet",
       "link": "https://www.vg.no/nyheter/i/r8W0w0/trump-publiserer-kart-over-angrepet-i-iran?utm_medium=rss",
       "pubDate": "Sat, 02 Jan 2027 09:58:33 GMT"
@@ -3173,11 +3187,6 @@
       "title": "Pickford i ordkrig med hissige Everton-fans etter ydmykelse",
       "link": "https://www.vg.no/sport/i/aGWX74/leeds-stjerne-scoret-mot-gamleklubben-everton-refses-av-ekspertene?utm_medium=rss",
       "pubDate": "Fri, 01 Jan 2027 21:55:58 GMT"
-    },
-    {
-      "title": "Landsby begravet i snø – 17-åring funnet i live etter fem dager",
-      "link": "https://www.vg.no/nyheter/i/r8WB2R/snoeskred-i-kashmir-17-aar-gammel-gutt-reddet-i-live?utm_medium=rss",
-      "pubDate": "Fri, 01 Jan 2027 21:29:53 GMT"
     }
   ],
   "guardian": [
@@ -3285,15 +3294,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2027-01-02T10:20:11.324417+00:00"
+      "updated": "2027-01-02T10:55:48.211553+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2027-01-02T10:20:11.701297+00:00"
+      "updated": "2027-01-02T10:55:48.613671+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2027-01-02T10:20:11.895048+00:00"
+      "updated": "2027-01-02T10:55:48.652599+00:00"
     }
   }
 }
