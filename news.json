@@ -57,6 +57,29 @@
         ]
       },
       {
+        "id": "27m4b9",
+        "district": "Innlandet Politidistrikt",
+        "districtId": 203,
+        "category": "Trafikk",
+        "municipality": "Østre Toten",
+        "area": "Lensbygda",
+        "createdOn": "2027-01-02T06:08:30.2207494+00:00",
+        "updatedOn": "2027-01-02T06:08:30.2207494+00:00",
+        "lastMessageOn": "2027-01-02T06:08:30.2205461+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "27m4b9-0",
+            "text": "Kl. 0150: Meldt om enslig personbil som hadde kjørt av vegen langs Lensbygdavegen. Kjøretøyet hadde gått rundt, bilen var forlatt og skiltene tatt av. Patruljen kom etter hvert i kontakt med det som mistenkes å være fører og oppretter sak. Vedkommende hadde heller ikke gyldig førerkort.",
+            "createdOn": "2027-01-02T06:08:30.2205461+00:00",
+            "updatedOn": "2027-01-02T06:10:05.5821742+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Edited"
+          }
+        ]
+      },
+      {
         "id": "2779xk",
         "district": "Sør-Øst Politidistrikt",
         "districtId": 204,
@@ -64,9 +87,9 @@
         "municipality": "Ringerike",
         "area": "Sandbyveien",
         "createdOn": "2027-01-02T06:42:42.1434031+00:00",
-        "updatedOn": "2027-01-02T07:57:42.0223545+00:00",
-        "lastMessageOn": "2027-01-02T07:57:42.0223545+00:00",
-        "isActive": true,
+        "updatedOn": "2027-01-02T10:17:50.9557623+00:00",
+        "lastMessageOn": "2027-01-02T10:17:47.9483091+00:00",
+        "isActive": false,
         "messages": [
           {
             "id": "2779xk-0",
@@ -112,29 +135,38 @@
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
+          },
+          {
+            "id": "2779xk-6",
+            "text": "Politiet er ferdig på stedet. Gomnesveien blir stengt inn til etterslukking er over. Det opprettes sak.",
+            "createdOn": "2027-01-02T10:17:47.9483091+00:00",
+            "updatedOn": "2027-01-02T10:17:47.9483091+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
           }
         ]
       },
       {
-        "id": "27m4b9",
-        "district": "Innlandet Politidistrikt",
-        "districtId": 203,
+        "id": "27ss8x",
+        "district": "Sør-Øst Politidistrikt",
+        "districtId": 204,
         "category": "Trafikk",
-        "municipality": "Østre Toten",
-        "area": "Lensbygda",
-        "createdOn": "2027-01-02T06:08:30.2207494+00:00",
-        "updatedOn": "2027-01-02T06:08:30.2207494+00:00",
-        "lastMessageOn": "2027-01-02T06:08:30.2205461+00:00",
-        "isActive": true,
+        "municipality": "Bamble",
+        "area": "E18",
+        "createdOn": "2027-01-02T10:16:21.0970195+00:00",
+        "updatedOn": "2027-01-02T10:16:27.2946877+00:00",
+        "lastMessageOn": "2027-01-02T10:16:21.096788+00:00",
+        "isActive": false,
         "messages": [
           {
-            "id": "27m4b9-0",
-            "text": "Kl. 0150: Meldt om enslig personbil som hadde kjørt av vegen langs Lensbygdavegen. Kjøretøyet hadde gått rundt, bilen var forlatt og skiltene tatt av. Patruljen kom etter hvert i kontakt med det som mistenkes å være fører og oppretter sak. Vedkommende hadde heller ikke gyldig førerkort.",
-            "createdOn": "2027-01-02T06:08:30.2205461+00:00",
-            "updatedOn": "2027-01-02T06:10:05.5821742+00:00",
+            "id": "27ss8x-0",
+            "text": "09:50 melding fra trafikant som lå bak en annen bil, denne bilen kjørte jevnlig over i motgående felt. Melder fulgte på bak bilen, og patruljen fikk stoppet bilen litt før Breviksbrua. Sak opprettet og beslag av førerkort.",
+            "createdOn": "2027-01-02T10:16:21.096788+00:00",
+            "updatedOn": "2027-01-02T10:16:21.1484111+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
-            "type": "Edited"
+            "type": "Published"
           }
         ]
       },
@@ -3042,34 +3074,16 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "27dc68",
-        "district": "Møre og Romsdal Politidistrikt",
-        "districtId": 208,
-        "category": "Andre hendelser",
-        "municipality": "Molde",
-        "area": "",
-        "createdOn": "2027-01-01T03:24:21.4307241+00:00",
-        "updatedOn": "2027-01-01T05:14:02.6522428+00:00",
-        "lastMessageOn": "2027-01-01T03:24:21.430529+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "27dc68-0",
-            "text": "Publikum varslet en politipatrulje om en mann som angivelig hadde falt. Patruljen oppsøkte mannen, som riktignok var beruset, men ellers i fin form. Det ble raskt avklart at mannen ikke hadde falt, men frivillig inntatt horisontal stilling for å produsere snøengler i grusen mens han ventet på taxi.",
-            "createdOn": "2027-01-01T03:24:21.430529+00:00",
-            "updatedOn": "2027-01-01T03:25:15.8447818+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Edited"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
+    {
+      "title": "Trump la ut skryteliste etter angrepet",
+      "link": "https://www.vg.no/nyheter/i/r8W0w0/trump-publiserer-kart-over-angrepet-i-iran?utm_medium=rss",
+      "pubDate": "Sat, 02 Jan 2027 09:58:33 GMT"
+    },
     {
       "title": "Haaland avslører treningsgrep: – Har ikke tatt benkpress på ti år",
       "link": "https://www.vg.no/sport/i/AR3425/erling-braut-haalands-trening-dette-er-oevelser-de-fleste-ikke-vil-gjoere?utm_medium=rss",
@@ -3164,11 +3178,6 @@
       "title": "Landsby begravet i snø – 17-åring funnet i live etter fem dager",
       "link": "https://www.vg.no/nyheter/i/r8WB2R/snoeskred-i-kashmir-17-aar-gammel-gutt-reddet-i-live?utm_medium=rss",
       "pubDate": "Fri, 01 Jan 2027 21:29:53 GMT"
-    },
-    {
-      "title": "Nigel Farage giftet seg i hemmelighet på nyttårsaften",
-      "link": "https://www.vg.no/rampelys/i/pMpJ6E/nigel-farage-giftet-seg-med-laure-ferrari?utm_medium=rss",
-      "pubDate": "Fri, 01 Jan 2027 21:07:04 GMT"
     }
   ],
   "guardian": [
@@ -3276,15 +3285,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2027-01-02T09:42:47.357399+00:00"
+      "updated": "2027-01-02T10:20:11.324417+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2027-01-02T09:42:47.865102+00:00"
+      "updated": "2027-01-02T10:20:11.701297+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2027-01-02T09:42:48.011109+00:00"
+      "updated": "2027-01-02T10:20:11.895048+00:00"
     }
   }
 }
