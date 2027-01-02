@@ -2,29 +2,6 @@
   "police": {
     "messageThreads": [
       {
-        "id": "27w27q",
-        "district": "Sør-Vest Politidistrikt",
-        "districtId": 206,
-        "category": "Ulykke",
-        "municipality": "Strand",
-        "area": "Prekestolen",
-        "createdOn": "2027-01-02T11:52:29.9859414+00:00",
-        "updatedOn": "2027-01-02T12:05:30.3848667+00:00",
-        "lastMessageOn": "2027-01-02T12:05:30.3848667+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "27w27q-2",
-            "text": "Nødetatene er på vei til Preikestolen etter en hendelse. Platået stenges midlertidig mens redningshelikopter opererer i området. Besøkende bes om å følge anvisninger fra nødetatene og holde avstand til innsatsområdet.",
-            "createdOn": "2027-01-02T12:05:30.3848667+00:00",
-            "updatedOn": "2027-01-02T12:05:30.3848667+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
         "id": "276569",
         "district": "Agder Politidistrikt",
         "districtId": 205,
@@ -32,8 +9,8 @@
         "municipality": "Bykle",
         "area": "",
         "createdOn": "2027-01-02T11:52:44.1495792+00:00",
-        "updatedOn": "2027-01-02T11:52:44.1495792+00:00",
-        "lastMessageOn": "2027-01-02T11:52:44.1492263+00:00",
+        "updatedOn": "2027-01-02T12:45:46.5704193+00:00",
+        "lastMessageOn": "2027-01-02T12:45:46.5704193+00:00",
         "isActive": true,
         "messages": [
           {
@@ -44,26 +21,71 @@
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Edited"
+          },
+          {
+            "id": "276569-1",
+            "text": "Fører av den ene bilen blir undersøkt på Hovden helsehus, de andre er sjekket på stedet og er uskadd. Ulykken skal ha skjedd da den ene bilen skulle svinge av Rv9, ventet på motgående trafikk, og ble påkjørt bakfra. Glatt på stedet.",
+            "createdOn": "2027-01-02T12:25:31.8883199+00:00",
+            "updatedOn": "2027-01-02T12:25:31.8883199+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "276569-2",
+            "text": "Rv9 blir stengt noen minutter mens bilberger fjerner den ene bilen.",
+            "createdOn": "2027-01-02T12:32:51.6451519+00:00",
+            "updatedOn": "2027-01-02T12:32:51.6451519+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "276569-3",
+            "text": "Veien er nå åpen igjen.",
+            "createdOn": "2027-01-02T12:41:23.4509023+00:00",
+            "updatedOn": "2027-01-02T12:41:23.4509023+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "276569-4",
+            "text": "Patrulje har avsluttet. Det opprettes ikke sak.",
+            "createdOn": "2027-01-02T12:45:46.5704193+00:00",
+            "updatedOn": "2027-01-02T12:45:46.5704193+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
           }
         ]
       },
       {
-        "id": "27h739",
-        "district": "Innlandet Politidistrikt",
-        "districtId": 203,
+        "id": "27nl5q",
+        "district": "Trøndelag Politidistrikt",
+        "districtId": 209,
         "category": "Trafikk",
-        "municipality": "Ringebu",
-        "area": "E6 Frya",
-        "createdOn": "2027-01-02T11:44:52.4211863+00:00",
-        "updatedOn": "2027-01-02T11:44:52.4211863+00:00",
-        "lastMessageOn": "2027-01-02T11:44:52.4209838+00:00",
+        "municipality": "Levanger",
+        "area": "",
+        "createdOn": "2027-01-02T12:34:43.3408877+00:00",
+        "updatedOn": "2027-01-02T12:45:29.287312+00:00",
+        "lastMessageOn": "2027-01-02T12:45:29.287312+00:00",
         "isActive": true,
         "messages": [
           {
-            "id": "27h739-0",
-            "text": "Kl. 12:37; trafikkulykke, kollisjon mellom to biler, front mot side, 4 personer involvert, ikke meldt om noen alvorlige skader, nødetatene til stedet. Trafikken går forbi, men det er redusert fremkommelighet. Oppdateres.",
-            "createdOn": "2027-01-02T11:44:52.4209838+00:00",
-            "updatedOn": "2027-01-02T11:44:52.468609+00:00",
+            "id": "27nl5q-0",
+            "text": "Politiet rykker ut til FV753 i Åsenfjorden etter melding om trafikk ulykke. Innledende melding tyder på påkjørsel bakfra og at det ikke er snakk om personskade. Meldingen kom inn til politiet kl 1317.",
+            "createdOn": "2027-01-02T12:34:43.3406199+00:00",
+            "updatedOn": "2027-01-02T12:34:43.3868105+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "27nl5q-1",
+            "text": "Trafikken flyter greit forbi ulykkesstedet og det er ikke behov for bilberging. Politiet oppretter ikke sak da man anser forholdet som en ren forsikringssak.",
+            "createdOn": "2027-01-02T12:45:29.287312+00:00",
+            "updatedOn": "2027-01-02T12:45:29.287312+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -78,8 +100,8 @@
         "municipality": "Frøya",
         "area": "",
         "createdOn": "2027-01-02T11:33:44.613963+00:00",
-        "updatedOn": "2027-01-02T11:36:44.3381966+00:00",
-        "lastMessageOn": "2027-01-02T11:36:44.3381966+00:00",
+        "updatedOn": "2027-01-02T12:27:43.7995208+00:00",
+        "lastMessageOn": "2027-01-02T12:27:43.7995208+00:00",
         "isActive": true,
         "messages": [
           {
@@ -96,6 +118,38 @@
             "text": "Et kjøretøy har kjørt i autovernet ved Timannsvika. Begge kjørefelt er sperret som følge av ulykken.",
             "createdOn": "2027-01-02T11:36:44.3381966+00:00",
             "updatedOn": "2027-01-02T11:36:44.3381966+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "274w7j-2",
+            "text": "To personer kjøres til legevakta på Frøya for en sjekk.",
+            "createdOn": "2027-01-02T12:27:43.7995208+00:00",
+            "updatedOn": "2027-01-02T12:27:43.7995208+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "27w27q",
+        "district": "Sør-Vest Politidistrikt",
+        "districtId": 206,
+        "category": "Ulykke",
+        "municipality": "Strand",
+        "area": "Prekestolen",
+        "createdOn": "2027-01-02T11:52:29.9859414+00:00",
+        "updatedOn": "2027-01-02T12:05:30.3848667+00:00",
+        "lastMessageOn": "2027-01-02T12:05:30.3848667+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "27w27q-2",
+            "text": "Nødetatene er på vei til Preikestolen etter en hendelse. Platået stenges midlertidig mens redningshelikopter opererer i området. Besøkende bes om å følge anvisninger fra nødetatene og holde avstand til innsatsområdet.",
+            "createdOn": "2027-01-02T12:05:30.3848667+00:00",
+            "updatedOn": "2027-01-02T12:05:30.3848667+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -135,25 +189,130 @@
         ]
       },
       {
-        "id": "27m4b9",
+        "id": "279h63",
+        "district": "Troms Politidistrikt",
+        "districtId": 211,
+        "category": "Trafikk",
+        "municipality": "Tromsø",
+        "area": "Tromsøysundtunnelen",
+        "createdOn": "2027-01-02T12:28:38.6240932+00:00",
+        "updatedOn": "2027-01-02T13:08:27.2679826+00:00",
+        "lastMessageOn": "2027-01-02T13:08:26.4574998+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "279h63-0",
+            "text": "Vi er på vei til T2 Tromsøysundtunnelen etter melding om kjøretøystans. Høyre felt er stengt.",
+            "createdOn": "2027-01-02T12:28:38.6238882+00:00",
+            "updatedOn": "2027-01-02T12:28:38.6690549+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "279h63-1",
+            "text": "Bilberging bestilt.",
+            "createdOn": "2027-01-02T12:41:21.4186448+00:00",
+            "updatedOn": "2027-01-02T12:41:21.4186448+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "279h63-2",
+            "text": "Bilen er berget og veien er åpen for normal ferdsel.",
+            "createdOn": "2027-01-02T13:08:26.4574998+00:00",
+            "updatedOn": "2027-01-02T13:08:26.4574998+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "27h739",
         "district": "Innlandet Politidistrikt",
         "districtId": 203,
         "category": "Trafikk",
-        "municipality": "Østre Toten",
-        "area": "Lensbygda",
-        "createdOn": "2027-01-02T06:08:30.2207494+00:00",
-        "updatedOn": "2027-01-02T06:08:30.2207494+00:00",
-        "lastMessageOn": "2027-01-02T06:08:30.2205461+00:00",
-        "isActive": true,
+        "municipality": "Ringebu",
+        "area": "E6 Frya",
+        "createdOn": "2027-01-02T11:44:52.4211863+00:00",
+        "updatedOn": "2027-01-02T13:11:29.7606515+00:00",
+        "lastMessageOn": "2027-01-02T12:46:36.6666348+00:00",
+        "isActive": false,
         "messages": [
           {
-            "id": "27m4b9-0",
-            "text": "Kl. 0150: Meldt om enslig personbil som hadde kjørt av vegen langs Lensbygdavegen. Kjøretøyet hadde gått rundt, bilen var forlatt og skiltene tatt av. Patruljen kom etter hvert i kontakt med det som mistenkes å være fører og oppretter sak. Vedkommende hadde heller ikke gyldig førerkort.",
-            "createdOn": "2027-01-02T06:08:30.2205461+00:00",
-            "updatedOn": "2027-01-02T06:10:05.5821742+00:00",
+            "id": "27h739-0",
+            "text": "Kl. 12:37; trafikkulykke, kollisjon mellom to biler, front mot side, 4 personer involvert, ikke meldt om noen alvorlige skader, nødetatene til stedet. Trafikken går forbi, men det er redusert fremkommelighet. Oppdateres.",
+            "createdOn": "2027-01-02T11:44:52.4209838+00:00",
+            "updatedOn": "2027-01-02T11:44:52.468609+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
-            "type": "Edited"
+            "type": "Published"
+          },
+          {
+            "id": "27h739-2",
+            "text": "Trafikken på E6 går som normalt igjen. Bilene blir berget på et senere tidspunkt.",
+            "createdOn": "2027-01-02T12:46:36.6666348+00:00",
+            "updatedOn": "2027-01-02T12:46:36.6666348+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "27zd6j",
+        "district": "Troms Politidistrikt",
+        "districtId": 211,
+        "category": "Brann",
+        "municipality": "Harstad",
+        "area": "Møkkeland",
+        "createdOn": "2027-01-02T12:11:31.4136028+00:00",
+        "updatedOn": "2027-01-02T12:38:27.9216579+00:00",
+        "lastMessageOn": "2027-01-02T12:38:24.7322098+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "27zd6j-0",
+            "text": "Nødetatene rykker ut etter melding om brann i en bil i en garasje. Bilen er ute av garasjen og det er ingen åpne flammer pr nå. En del røyk på stedet. Ingen spredningsfare og det er ikke meldt om personskader.",
+            "createdOn": "2027-01-02T12:11:31.4134042+00:00",
+            "updatedOn": "2027-01-02T12:11:31.4662954+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "27zd6j-1",
+            "text": "Det er kontroll på stedet. Politiet oppretter sak og foretar vitneavhør. Brannen har formentlig startet i forbindelse med kobling til en motorvarmer.",
+            "createdOn": "2027-01-02T12:38:24.7322098+00:00",
+            "updatedOn": "2027-01-02T12:38:24.7322098+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "27l86z",
+        "district": "Øst Politidistrikt",
+        "districtId": 202,
+        "category": "Andre hendelser",
+        "municipality": "Ullensaker",
+        "area": "Jessheim",
+        "createdOn": "2027-01-02T12:09:10.7220027+00:00",
+        "updatedOn": "2027-01-02T12:10:13.5584925+00:00",
+        "lastMessageOn": "2027-01-02T12:09:10.7218002+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "27l86z-0",
+            "text": "Melding om innbrudd i en bil. To unge personer ble oppdaget, og løp da fra stedet. Vi har hatt flere patruljer i søk, og har nå kontroll på to tenåringer som knyttes til saken. Det viste seg at bilen ikke var brutt opp, men at dørene sto ulåst. Uvisst om noe ble borttatt. Ingen gjenstander funnet på de to. Begge er bortvist fra Jessheim sentrum.",
+            "createdOn": "2027-01-02T12:09:10.7218002+00:00",
+            "updatedOn": "2027-01-02T12:09:10.7718643+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
           }
         ]
       },
@@ -341,6 +500,29 @@
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "27m4b9",
+        "district": "Innlandet Politidistrikt",
+        "districtId": 203,
+        "category": "Trafikk",
+        "municipality": "Østre Toten",
+        "area": "Lensbygda",
+        "createdOn": "2027-01-02T06:08:30.2207494+00:00",
+        "updatedOn": "2027-01-02T13:11:41.8349031+00:00",
+        "lastMessageOn": "2027-01-02T06:08:30.2205461+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "27m4b9-0",
+            "text": "Kl. 0150: Meldt om enslig personbil som hadde kjørt av vegen langs Lensbygdavegen. Kjøretøyet hadde gått rundt, bilen var forlatt og skiltene tatt av. Patruljen kom etter hvert i kontakt med det som mistenkes å være fører og oppretter sak. Vedkommende hadde heller ikke gyldig førerkort.",
+            "createdOn": "2027-01-02T06:08:30.2205461+00:00",
+            "updatedOn": "2027-01-02T06:10:05.5821742+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Edited"
           }
         ]
       },
@@ -2955,103 +3137,16 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "279642",
-        "district": "Øst Politidistrikt",
-        "districtId": 202,
-        "category": "Trafikk",
-        "municipality": "Aurskog-Høland",
-        "area": "Fosser",
-        "createdOn": "2027-01-01T04:17:57.9472359+00:00",
-        "updatedOn": "2027-01-01T04:18:02.3462224+00:00",
-        "lastMessageOn": "2027-01-01T04:17:57.947028+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "279642-0",
-            "text": "Bilist kjørte av veien, ødela en hekk og ble stående fast i en grøft. Store materielle skader. Flere ungdommer skal ha vært i bilen, men ingen kom til skade. Bilberger er på vei til stedet. Ikke mistanke om påvirket kjøring.\nFører anmeldes for kjøring uten gyldig førerkort.",
-            "createdOn": "2027-01-01T04:17:57.947028+00:00",
-            "updatedOn": "2027-01-01T04:17:58.0448315+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "27l4ww",
-        "district": "Møre og Romsdal Politidistrikt",
-        "districtId": 208,
-        "category": "Voldshendelse",
-        "municipality": "Ålesund",
-        "area": "Sentrum",
-        "createdOn": "2027-01-01T04:08:41.6422568+00:00",
-        "updatedOn": "2027-01-01T05:14:10.0457765+00:00",
-        "lastMessageOn": "2027-01-01T04:08:41.6420511+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "27l4ww-0",
-            "text": "Tre personer skal ha slått til en annen. Fornærmede fikk ett kutt i ene øret. De mistenkte anmeldes av politiet.",
-            "createdOn": "2027-01-01T04:08:41.6420511+00:00",
-            "updatedOn": "2027-01-01T04:08:41.6871816+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "27ws5p",
-        "district": "Sør-Øst Politidistrikt",
-        "districtId": 204,
-        "category": "Voldshendelse",
-        "municipality": "Drammen",
-        "area": "Bragernes",
-        "createdOn": "2027-01-01T04:00:37.8637875+00:00",
-        "updatedOn": "2027-01-01T04:01:11.1800614+00:00",
-        "lastMessageOn": "2027-01-01T04:00:37.8635647+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "27ws5p-0",
-            "text": "04:25 Vekter meldte om en voldsepisode utenfor et serveringssted. Politiet på stedet undersøkte omstendighetene. To menn i 20-åra har blitt slått av samme mann. En av de fornærmede ble hentet av ambulanse og må trolig sy flere sting. Det er foreløpig ikke kontroll på gjerningspersonen, men det jobbes med å indentifisere vedkommende. Sak opprettes for videre etterforskning.",
-            "createdOn": "2027-01-01T04:00:37.8635647+00:00",
-            "updatedOn": "2027-01-01T04:00:37.9097409+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "27hp52",
-        "district": "Møre og Romsdal Politidistrikt",
-        "districtId": 208,
-        "category": "Skadeverk",
-        "municipality": "Ulstein",
-        "area": "Blåhuset",
-        "createdOn": "2027-01-01T03:58:59.8050378+00:00",
-        "updatedOn": "2027-01-01T05:14:07.6119941+00:00",
-        "lastMessageOn": "2027-01-01T03:58:59.8047559+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "27hp52-0",
-            "text": "Politiet fikk melding om ruteknusing ved Blåhuset i Ulsteinvik. Vitner skal ha observert personer som kranglet og løpte fra stedet. Mistenkte ble etter hvert identifisert av politiet. Han erkjente forholdet og ønsker å ordne opp med eieren av bygget.",
-            "createdOn": "2027-01-01T03:58:59.8047559+00:00",
-            "updatedOn": "2027-01-01T03:58:59.8500027+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
+    {
+      "title": "Norsk skuffelse i Kranjska Gora - Kristoffersen med katastrofeomgang",
+      "link": "https://www.vg.no/sport/i/JnEPJ8/storslalaam-i-kranskja-gora-lucas-braathen-tok-tredjeplassen?utm_medium=rss",
+      "pubDate": "Sat, 02 Jan 2027 12:49:05 GMT"
+    },
     {
       "title": "Rosenborg henter keeper",
       "link": "https://www.vg.no/sport/i/7P59dw/rosenborg-henter-leander-oey?utm_medium=rss",
@@ -3098,7 +3193,7 @@
       "pubDate": "Sat, 02 Jan 2027 08:33:17 GMT"
     },
     {
-      "title": "Flere land stenger luftrommet for sivil luftfart",
+      "title": "Flere land stenger luftrommet, flyvninger kanselleres",
       "link": "https://www.vg.no/nyheter/i/9BEj45/israel-stenger-luftrommet-for-sivil-luftfart?utm_medium=rss",
       "pubDate": "Sat, 02 Jan 2027 08:22:32 GMT"
     },
@@ -3146,11 +3241,6 @@
       "title": "Elina skulle se på rakettene – ble truffet",
       "link": "https://www.vg.no/nyheter/i/r8W0gK/elina-skulle-se-paa-rakettene-ble-truffet?utm_medium=rss",
       "pubDate": "Sat, 02 Jan 2027 01:09:33 GMT"
-    },
-    {
-      "title": "Vitne til VG: – Hører flyalarmen og smell",
-      "link": "https://www.vg.no/nyheter/i/JnEKB4/eisenkot-usa-saa-ikke-flere-diplomatiske-muligheter?utm_medium=rss",
-      "pubDate": "Sat, 02 Jan 2027 00:39:12 GMT"
     }
   ],
   "guardian": [
@@ -3258,15 +3348,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2027-01-02T12:08:50.682629+00:00"
+      "updated": "2027-01-02T13:13:05.491026+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2027-01-02T12:08:51.152031+00:00"
+      "updated": "2027-01-02T13:13:06.168075+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2027-01-02T12:08:51.265220+00:00"
+      "updated": "2027-01-02T13:13:06.215396+00:00"
     }
   }
 }
