@@ -2,6 +2,29 @@
   "police": {
     "messageThreads": [
       {
+        "id": "271k8q",
+        "district": "Agder Politidistrikt",
+        "districtId": 205,
+        "category": "Innbrudd",
+        "municipality": "Tvedestrand",
+        "area": "",
+        "createdOn": "2027-01-02T08:10:53.5175964+00:00",
+        "updatedOn": "2027-01-02T08:10:53.5175964+00:00",
+        "lastMessageOn": "2027-01-02T08:10:53.5173811+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "271k8q-0",
+            "text": "Melding om innbrudd i butikk i Hovedgata. Skal ha skjedd i løpet av natta. Knust vindu på stedet. Ukjent pr nå hvor mye som er stjålet. Patrulje vil undersøke åstedet.",
+            "createdOn": "2027-01-02T08:10:53.5173811+00:00",
+            "updatedOn": "2027-01-02T08:10:53.5828528+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "2779xk",
         "district": "Sør-Øst Politidistrikt",
         "districtId": 204,
@@ -9,8 +32,8 @@
         "municipality": "Ringerike",
         "area": "Sandbyveien",
         "createdOn": "2027-01-02T06:42:42.1434031+00:00",
-        "updatedOn": "2027-01-02T07:18:16.0990786+00:00",
-        "lastMessageOn": "2027-01-02T07:18:16.0990786+00:00",
+        "updatedOn": "2027-01-02T07:57:42.0223545+00:00",
+        "lastMessageOn": "2027-01-02T07:57:42.0223545+00:00",
         "isActive": true,
         "messages": [
           {
@@ -48,6 +71,15 @@
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
+          },
+          {
+            "id": "2779xk-5",
+            "text": "Det er ikke lenger åpne flammer. En del røyk fortsatt og brannvesenet vil fortsette etterslukking en stund til.",
+            "createdOn": "2027-01-02T07:57:42.0223545+00:00",
+            "updatedOn": "2027-01-02T07:57:42.0223545+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
           }
         ]
       },
@@ -75,22 +107,31 @@
         ]
       },
       {
-        "id": "272fd3",
-        "district": "Møre og Romsdal Politidistrikt",
-        "districtId": 208,
-        "category": "Ro og orden",
-        "municipality": "Ålesund",
-        "area": "Sentrum",
-        "createdOn": "2027-01-02T02:17:25.9424801+00:00",
-        "updatedOn": "2027-01-02T02:17:25.9424801+00:00",
-        "lastMessageOn": "2027-01-02T02:17:25.9422608+00:00",
-        "isActive": true,
+        "id": "27qg93",
+        "district": "Sør-Øst Politidistrikt",
+        "districtId": 204,
+        "category": "Trafikk",
+        "municipality": "Skien",
+        "area": "Luksefjellvegen",
+        "createdOn": "2027-01-02T07:56:04.5630557+00:00",
+        "updatedOn": "2027-01-02T08:20:03.6511692+00:00",
+        "lastMessageOn": "2027-01-02T08:20:02.0441277+00:00",
+        "isActive": false,
         "messages": [
           {
-            "id": "272fd3-0",
-            "text": "En mann i 30-årene bosatt i Ålesund kommune anmeldes for ordensforstyrrelse, urinering på offentlig sted og forulemping av offentlig tjenesteperson. Vedkommende innbringes til politiarrrest.",
-            "createdOn": "2027-01-02T02:17:25.9422608+00:00",
-            "updatedOn": "2027-01-02T02:17:26.0075708+00:00",
+            "id": "27qg93-0",
+            "text": "08:53 melding om trafikkulykke. En bil har kjørt ut. Mindre personskade. Politiet på vei.",
+            "createdOn": "2027-01-02T07:56:04.5628554+00:00",
+            "updatedOn": "2027-01-02T07:56:04.7184345+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "27qg93-2",
+            "text": "Ingen personskade. Politiet ferdig. Ikke sak. Løses med skademelding.",
+            "createdOn": "2027-01-02T08:20:02.0441277+00:00",
+            "updatedOn": "2027-01-02T08:20:02.0441277+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -288,6 +329,29 @@
             "text": "Brannvesenet rykket ut til en boligblokk på Torshov der en brannalarm var utløst. Viste seg å være matlaging som var årsaken til alarmen. Ingen skadet og alle ressurser ledige.",
             "createdOn": "2027-01-02T02:33:18.1103328+00:00",
             "updatedOn": "2027-01-02T02:33:18.1667231+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "272fd3",
+        "district": "Møre og Romsdal Politidistrikt",
+        "districtId": 208,
+        "category": "Ro og orden",
+        "municipality": "Ålesund",
+        "area": "Sentrum",
+        "createdOn": "2027-01-02T02:17:25.9424801+00:00",
+        "updatedOn": "2027-01-02T08:01:45.0479503+00:00",
+        "lastMessageOn": "2027-01-02T02:17:25.9422608+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "272fd3-0",
+            "text": "En mann i 30-årene bosatt i Ålesund kommune anmeldes for ordensforstyrrelse, urinering på offentlig sted og forulemping av offentlig tjenesteperson. Vedkommende innbringes til politiarrrest.",
+            "createdOn": "2027-01-02T02:17:25.9422608+00:00",
+            "updatedOn": "2027-01-02T02:17:26.0075708+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -3010,57 +3074,16 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "27186p",
-        "district": "Troms Politidistrikt",
-        "districtId": 211,
-        "category": "Ro og orden",
-        "municipality": "Tromsø",
-        "area": "Hansjordnesbukta",
-        "createdOn": "2027-01-01T03:21:25.931929+00:00",
-        "updatedOn": "2027-01-01T03:21:29.5492073+00:00",
-        "lastMessageOn": "2027-01-01T03:21:25.9317177+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "27186p-0",
-            "text": "Politiet har innbrakt en beruset mann som yppet til bråk i Hansjordnesbukta. Det var språkproblemer og derfor uvisst hvorfor mannen var så sint.",
-            "createdOn": "2027-01-01T03:21:25.9317177+00:00",
-            "updatedOn": "2027-01-01T03:21:25.980514+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "27p572",
-        "district": "Sør-Øst Politidistrikt",
-        "districtId": 204,
-        "category": "Ro og orden",
-        "municipality": "Sandefjord",
-        "area": "Dronningens Gate",
-        "createdOn": "2027-01-01T03:09:43.9646754+00:00",
-        "updatedOn": "2027-01-01T03:10:09.5287146+00:00",
-        "lastMessageOn": "2027-01-01T03:09:43.9644282+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "27p572-0",
-            "text": "02:40 Patruljen tok kontakt på et festlokale etter melding om støy og forstyrrelse av natteroen. På stedet avdekket patruljen ulovlig skjenking av alkohol. Det opprettes saker på brudd på alkoholloven, forstyrrelse av natteroen og hindring av politiets arbeid.",
-            "createdOn": "2027-01-01T03:09:43.9644282+00:00",
-            "updatedOn": "2027-01-01T03:09:44.036059+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
+    {
+      "title": "Kvinne forsøkt knivstukket: Gjerningsperson ringte politiet selv",
+      "link": "https://www.vg.no/nyheter/i/g30Vla/kvinne-forsoekt-knivstukket?utm_medium=rss",
+      "pubDate": "Sat, 02 Jan 2027 07:51:35 GMT"
+    },
     {
       "title": "Ber trenerne snakke ut med stortalentet: – Går rundt med høye skuldre",
       "link": "https://www.vg.no/sport/i/6Pkma3/kjaeresten-lars-heggen-etter-milla-andreassen-disken-en-god-klem?utm_medium=rss",
@@ -3155,11 +3178,6 @@
       "title": "Årets første «Hver gang vi møtes»: Dette er VGs dom over låtene",
       "link": "https://www.vg.no/rampelys/i/2v3qxy/hver-gang-vi-motes-2027-janove-ottesen-hylles?utm_medium=rss",
       "pubDate": "Fri, 01 Jan 2027 19:29:46 GMT"
-    },
-    {
-      "title": "Glimt-helten Amahl Pellegrino er klubbløs: – Skal spille til jeg er 40",
-      "link": "https://www.vg.no/sport/i/pMpoqX/amahl-pellegrino-staar-uten-kontrakt?utm_medium=rss",
-      "pubDate": "Fri, 01 Jan 2027 19:24:43 GMT"
     }
   ],
   "guardian": [
@@ -3267,15 +3285,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2027-01-02T07:33:37.506750+00:00"
+      "updated": "2027-01-02T08:20:40.151957+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2027-01-02T07:33:37.984955+00:00"
+      "updated": "2027-01-02T08:20:40.660585+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2027-01-02T07:33:38.030389+00:00"
+      "updated": "2027-01-02T08:20:40.725549+00:00"
     }
   }
 }
