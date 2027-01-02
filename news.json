@@ -2,6 +2,29 @@
   "police": {
     "messageThreads": [
       {
+        "id": "272fd3",
+        "district": "Møre og Romsdal Politidistrikt",
+        "districtId": 208,
+        "category": "Ro og orden",
+        "municipality": "Ålesund",
+        "area": "Sentrum",
+        "createdOn": "2027-01-02T02:17:25.9424801+00:00",
+        "updatedOn": "2027-01-02T02:17:25.9424801+00:00",
+        "lastMessageOn": "2027-01-02T02:17:25.9422608+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "272fd3-0",
+            "text": "En mann i 30-årene bosatt i Ålesund kommune anmeldes for ordensforstyrrelse, urinering på offentlig sted og forulemping av offentlig tjenesteperson. Vedkommende innbringes til politiarrrest.",
+            "createdOn": "2027-01-02T02:17:25.9422608+00:00",
+            "updatedOn": "2027-01-02T02:17:26.0075708+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "27n0fq",
         "district": "Trøndelag Politidistrikt",
         "districtId": 209,
@@ -9,8 +32,8 @@
         "municipality": "Levanger",
         "area": "Innherred",
         "createdOn": "2027-01-02T01:25:21.1921903+00:00",
-        "updatedOn": "2027-01-02T01:25:21.1921903+00:00",
-        "lastMessageOn": "2027-01-02T01:25:21.1919906+00:00",
+        "updatedOn": "2027-01-02T01:43:12.3135309+00:00",
+        "lastMessageOn": "2027-01-02T01:43:12.3135309+00:00",
         "isActive": true,
         "messages": [
           {
@@ -18,6 +41,15 @@
             "text": "Brannvesenet og politiet rykker ut til Byavassvegen ved Byavatnet etter melding om bilbrann.",
             "createdOn": "2027-01-02T01:25:21.1919906+00:00",
             "updatedOn": "2027-01-02T01:25:21.2936877+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "27n0fq-2",
+            "text": "Brannvesenet er på stedet. Melder om at personbilen står midt på veien og er fullstendig overtent. Personer som har vært i bilen har kommet seg ut og sitter i en annen bil på stedet.",
+            "createdOn": "2027-01-02T01:43:12.3135309+00:00",
+            "updatedOn": "2027-01-02T01:43:12.3135309+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -41,6 +73,102 @@
             "text": "Politiet mottok melding om en bil som hadde veltet. En person i bilen, ikke skadd. Politiet har vært på stedet. Bilen stod stille, så begynte den å gli på isen, havnet i grøfta og rullet rundt på taket. Blir ikke noe sak for politiet. Eier ordner selv med berging.",
             "createdOn": "2027-01-01T22:01:53.7887706+00:00",
             "updatedOn": "2027-01-01T22:01:53.9008969+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "27rbdj",
+        "district": "Sør-Øst Politidistrikt",
+        "districtId": 204,
+        "category": "Ro og orden",
+        "municipality": "Drammen",
+        "area": "Krokstadelva",
+        "createdOn": "2027-01-02T02:12:12.8605996+00:00",
+        "updatedOn": "2027-01-02T02:12:26.6875921+00:00",
+        "lastMessageOn": "2027-01-02T02:12:12.8603944+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "27rbdj-0",
+            "text": "kl 00:04  - Publikum meldte om to personer som gikk å kjente på dører på parkerte biler. Politiet påtraff de aktuelle personene og kontrollerte en kvinne og en mann i slutten av tenårene. De ble bortvist fra stedet av patruljen.",
+            "createdOn": "2027-01-02T02:12:12.8603944+00:00",
+            "updatedOn": "2027-01-02T02:12:12.9368857+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "2703f9",
+        "district": "Oslo Politidistrikt",
+        "districtId": 201,
+        "category": "Innbrudd",
+        "municipality": "Oslo",
+        "area": "Storgata",
+        "createdOn": "2027-01-02T01:51:06.0904119+00:00",
+        "updatedOn": "2027-01-02T02:09:38.0386939+00:00",
+        "lastMessageOn": "2027-01-02T02:09:12.8865956+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "2703f9-0",
+            "text": "Melding om ett innbrudd i bedrift i Storgata. Alarmsentral varslet politiet og så på kamera at det var en person inne. I det vektere og politiet ankom stedet ble det tatt kontroll på en mann.",
+            "createdOn": "2027-01-02T01:51:06.0902093+00:00",
+            "updatedOn": "2027-01-02T01:51:06.2076325+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "2703f9-1",
+            "text": "Ett nøkkelsett til bedriften ble stjålet i fjor. Mistenkte i denne saken var i besittelse av ett knippe med nøkler som passet til lokalene.",
+            "createdOn": "2027-01-02T01:55:58.3904433+00:00",
+            "updatedOn": "2027-01-02T01:55:58.3904433+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "2703f9-2",
+            "text": "Mistenkte bortvises fra stedet og blir anmeldt. Nøkkelknippe ble tatt fra ham.",
+            "createdOn": "2027-01-02T02:09:12.8865956+00:00",
+            "updatedOn": "2027-01-02T02:09:12.8865956+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "27c6dx",
+        "district": "Oslo Politidistrikt",
+        "districtId": 201,
+        "category": "Ro og orden",
+        "municipality": "Oslo",
+        "area": "Sars' Gate",
+        "createdOn": "2027-01-02T01:54:06.1141225+00:00",
+        "updatedOn": "2027-01-02T02:01:45.7165607+00:00",
+        "lastMessageOn": "2027-01-02T02:01:44.2380277+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "27c6dx-0",
+            "text": "Beboere melder om to menn som roper og skaper uro i området, blant annet klatrer de inn i en UFF-boks på stedet.",
+            "createdOn": "2027-01-02T01:54:06.1139231+00:00",
+            "updatedOn": "2027-01-02T01:54:06.1606698+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "27c6dx-1",
+            "text": "Våre patruljer fikk kontroll på de to mennene som ble satt i marsj vekk fra stedet. Ingen anmeldelse.",
+            "createdOn": "2027-01-02T02:01:44.2380277+00:00",
+            "updatedOn": "2027-01-02T02:01:44.2380277+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -2892,103 +3020,26 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "27tb98",
-        "district": "Nordland Politidistrikt",
-        "districtId": 210,
-        "category": "Ro og orden",
-        "municipality": "Bodø",
-        "area": "Sentrum",
-        "createdOn": "2027-01-01T02:40:37.278075+00:00",
-        "updatedOn": "2027-01-01T02:40:38.9925096+00:00",
-        "lastMessageOn": "2027-01-01T02:40:37.277879+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "27tb98-0",
-            "text": "Patruljen har tatt hånd om en mann som nektet å forlate Dama Di. Han nektet også å oppgi personalia. Innbringes i arrest.",
-            "createdOn": "2027-01-01T02:40:37.277879+00:00",
-            "updatedOn": "2027-01-01T02:40:37.3790997+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "27g79p",
-        "district": "Møre og Romsdal Politidistrikt",
-        "districtId": 208,
-        "category": "Ro og orden",
-        "municipality": "Kristiansund",
-        "area": "",
-        "createdOn": "2027-01-01T02:40:05.6290129+00:00",
-        "updatedOn": "2027-01-01T02:50:45.3324772+00:00",
-        "lastMessageOn": "2027-01-01T02:40:05.6288044+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "27g79p-0",
-            "text": "Slagsmål mellom to personer. Partene ble bortvist fra sentrum. Politiet oppretter sak.",
-            "createdOn": "2027-01-01T02:40:05.6288044+00:00",
-            "updatedOn": "2027-01-01T02:40:05.6744929+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "2724b1",
-        "district": "Finnmark Politidistrikt",
-        "districtId": 212,
-        "category": "Ro og orden",
-        "municipality": "Vardø",
-        "area": "",
-        "createdOn": "2027-01-01T02:39:10.218396+00:00",
-        "updatedOn": "2027-01-01T06:56:41.2276847+00:00",
-        "lastMessageOn": "2027-01-01T02:39:10.2180284+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "2724b1-0",
-            "text": "Politiet er kommet over en person som var bærende på en såkalt kastekniv i byen.  Denne personen har ikke kunnet angi et aktverdig formål og kniven destrueres.",
-            "createdOn": "2027-01-01T02:39:10.2180284+00:00",
-            "updatedOn": "2027-01-01T02:39:10.2649663+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "27r0bg",
-        "district": "Møre og Romsdal Politidistrikt",
-        "districtId": 208,
-        "category": "Ro og orden",
-        "municipality": "Molde",
-        "area": "Kebabhouse",
-        "createdOn": "2027-01-01T02:37:07.6809601+00:00",
-        "updatedOn": "2027-01-01T02:50:43.0046876+00:00",
-        "lastMessageOn": "2027-01-01T02:37:07.6807512+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "27r0bg-0",
-            "text": "Politiet har bortvist en person fra Kebabhouse grunnet ordensforstyrrelse.",
-            "createdOn": "2027-01-01T02:37:07.6807512+00:00",
-            "updatedOn": "2027-01-01T02:37:07.7335565+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
+    {
+      "title": "Iransk TV: Drept i angrepet",
+      "link": "https://www.vg.no/nyheter/i/Wmq9aj/iransk-tv-drept-i-angrepet?utm_medium=rss",
+      "pubDate": "Sat, 02 Jan 2027 02:09:04 GMT"
+    },
+    {
+      "title": "Fly skled av rullebanen i Florida – Fem til sykehus",
+      "link": "https://www.vg.no/nyheter/i/0v4eWM/fly-skled-av-rullebanen-i-florida-fem-til-sykehus?utm_medium=rss",
+      "pubDate": "Sat, 02 Jan 2027 01:41:41 GMT"
+    },
+    {
+      "title": "CNN: USA slapp megabombe over Iran",
+      "link": "https://www.vg.no/nyheter/i/8PB3Od/cnn-usa-slapp-alle-bombers-mor-over-iran?utm_medium=rss",
+      "pubDate": "Sat, 02 Jan 2027 01:40:14 GMT"
+    },
     {
       "title": "Elina skulle se på rakettene – ble truffet",
       "link": "https://www.vg.no/nyheter/i/r8W0gK/elina-skulle-se-paa-rakettene-ble-truffet?utm_medium=rss",
@@ -3073,21 +3124,6 @@
       "title": "Klemmen vekker oppsikt etter knallhard dopingkritikk",
       "link": "https://www.vg.no/sport/i/dJmxeq/maja-dahlqvist-slaktet-tyske-victoria-carls-seier-etter-dopingdom-saa-fikk-hun-en-klem-paa-tour-de-ski-aapningen?utm_medium=rss",
       "pubDate": "Fri, 01 Jan 2027 17:34:24 GMT"
-    },
-    {
-      "title": "Sykehjem-angrepet i Bergen: Retten tror ikke mann i 70-årene ville drepe",
-      "link": "https://www.vg.no/nyheter/i/R1yJp2/retten-betviler-drapsforsoek-paa-kvinne-i-90-aarene?utm_medium=rss",
-      "pubDate": "Fri, 01 Jan 2027 17:30:28 GMT"
-    },
-    {
-      "title": "Syv familie­medlemmer drept: – Vi mistet en liten gutt",
-      "link": "https://www.vg.no/nyheter/i/oM6jqm/gaza-minst-18-drept-i-israelske-angrep?utm_medium=rss",
-      "pubDate": "Fri, 01 Jan 2027 16:51:58 GMT"
-    },
-    {
-      "title": "Fotballspilleren Arthur Sales (24) død etter ulykke på trening",
-      "link": "https://www.vg.no/sport/i/0v4MRM/arthur-sales-doed-mamelodi-sundowns-bekrefter-doedsfallet?utm_medium=rss",
-      "pubDate": "Fri, 01 Jan 2027 16:29:22 GMT"
     }
   ],
   "guardian": [
@@ -3167,6 +3203,11 @@
       "pubDate": "Wed, 30 Dec 2026 19:50:05 GMT"
     },
     {
+      "title": "Perth in line for hottest day of summer as extreme heatwave grips WA and northern Australia",
+      "link": "https://www.theguardian.com/australia-news/2027/jan/02/perth-in-line-for-hottest-day-of-summer-as-extreme-heatwave-grips-wa-and-northern-australia",
+      "pubDate": "Sat, 02 Jan 2027 01:52:09 GMT"
+    },
+    {
       "title": "Man in custody after woman dies and another hospitalised following alleged attack in WA",
       "link": "https://www.theguardian.com/australia-news/2027/jan/02/man-in-custody-after-woman-dies-and-another-hospitalised-after-alleged-attack-in-wa-ntwnfb",
       "pubDate": "Fri, 01 Jan 2027 21:59:00 GMT"
@@ -3185,25 +3226,20 @@
       "title": "Mother of girl killed in Melbourne jetski strike calls for greater regulation of water craft",
       "link": "https://www.theguardian.com/australia-news/2027/jan/01/mother-of-girl-killed-in-melbourne-jetski-strike-calls-regulation-ntwnfb",
       "pubDate": "Fri, 01 Jan 2027 05:27:42 GMT"
-    },
-    {
-      "title": "NSW woman accused of siphoning $1.1m from elderly friend’s bank accounts",
-      "link": "https://www.theguardian.com/australia-news/2027/jan/01/nsw-woman-accused-of-siphoning-11m-from-elderly-friends-bank-accounts",
-      "pubDate": "Fri, 01 Jan 2027 04:55:18 GMT"
     }
   ],
   "status": {
     "police": {
       "ok": true,
-      "updated": "2027-01-02T01:26:30.277275+00:00"
+      "updated": "2027-01-02T02:21:54.724429+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2027-01-02T01:26:30.844577+00:00"
+      "updated": "2027-01-02T02:21:55.319574+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2027-01-02T01:26:30.968471+00:00"
+      "updated": "2027-01-02T02:21:55.464216+00:00"
     }
   }
 }
