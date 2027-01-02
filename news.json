@@ -2,31 +2,49 @@
   "police": {
     "messageThreads": [
       {
-        "id": "27xb37",
-        "district": "Agder Politidistrikt",
-        "districtId": 205,
+        "id": "2779xk",
+        "district": "Sør-Øst Politidistrikt",
+        "districtId": 204,
         "category": "Brann",
-        "municipality": "Risør",
-        "area": "Molandkrysset",
-        "createdOn": "2027-01-02T05:32:41.716304+00:00",
-        "updatedOn": "2027-01-02T06:15:18.9047739+00:00",
-        "lastMessageOn": "2027-01-02T06:15:18.9047739+00:00",
+        "municipality": "Ringerike",
+        "area": "Sandbyveien",
+        "createdOn": "2027-01-02T06:42:42.1434031+00:00",
+        "updatedOn": "2027-01-02T07:18:16.0990786+00:00",
+        "lastMessageOn": "2027-01-02T07:18:16.0990786+00:00",
         "isActive": true,
         "messages": [
           {
-            "id": "27xb37-0",
-            "text": "Brann i parkert lastebil. Overtent. Politiet på vei til stedet.",
-            "createdOn": "2027-01-02T05:32:41.7161084+00:00",
-            "updatedOn": "2027-01-02T05:32:42.2483349+00:00",
+            "id": "2779xk-0",
+            "text": "07:41 Melding om brann i enebolig. Alle skal være ute. Nødetatene på vei.",
+            "createdOn": "2027-01-02T06:42:42.143206+00:00",
+            "updatedOn": "2027-01-02T06:42:42.1949272+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
           },
           {
-            "id": "27xb37-2",
-            "text": "Det er kontroll på brannen, lastebilen er utbrent. Den stod inne på et industriområde. Patrulje har avsluttet og oppretter sak.",
-            "createdOn": "2027-01-02T06:15:18.9047739+00:00",
-            "updatedOn": "2027-01-02T06:15:18.9047739+00:00",
+            "id": "2779xk-2",
+            "text": "Det er åpne flammer på stedet. Brann er i gang med slukking.",
+            "createdOn": "2027-01-02T06:52:29.371652+00:00",
+            "updatedOn": "2027-01-02T06:52:29.371652+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "2779xk-3",
+            "text": "Det er total overtenning av boligen. Det er pr nå ikke fare for de andre husene i nærheten.",
+            "createdOn": "2027-01-02T07:08:21.4849314+00:00",
+            "updatedOn": "2027-01-02T07:08:21.4849314+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "2779xk-4",
+            "text": "Gomnesveien v krysset til Sandbyveien  blir stengt en periode mens brannslukking pågår.",
+            "createdOn": "2027-01-02T07:18:16.0990786+00:00",
+            "updatedOn": "2027-01-02T07:18:16.0990786+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -73,6 +91,38 @@
             "text": "En mann i 30-årene bosatt i Ålesund kommune anmeldes for ordensforstyrrelse, urinering på offentlig sted og forulemping av offentlig tjenesteperson. Vedkommende innbringes til politiarrrest.",
             "createdOn": "2027-01-02T02:17:25.9422608+00:00",
             "updatedOn": "2027-01-02T02:17:26.0075708+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "27xb37",
+        "district": "Agder Politidistrikt",
+        "districtId": 205,
+        "category": "Brann",
+        "municipality": "Risør",
+        "area": "Molandkrysset",
+        "createdOn": "2027-01-02T05:32:41.716304+00:00",
+        "updatedOn": "2027-01-02T07:22:07.8712009+00:00",
+        "lastMessageOn": "2027-01-02T06:15:18.9047739+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "27xb37-0",
+            "text": "Brann i parkert lastebil. Overtent. Politiet på vei til stedet.",
+            "createdOn": "2027-01-02T05:32:41.7161084+00:00",
+            "updatedOn": "2027-01-02T05:32:42.2483349+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "27xb37-2",
+            "text": "Det er kontroll på brannen, lastebilen er utbrent. Den stod inne på et industriområde. Patrulje har avsluttet og oppretter sak.",
+            "createdOn": "2027-01-02T06:15:18.9047739+00:00",
+            "updatedOn": "2027-01-02T06:15:18.9047739+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -3006,43 +3056,16 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "279mc1",
-        "district": "Troms Politidistrikt",
-        "districtId": 211,
-        "category": "Ro og orden",
-        "municipality": "Tromsø",
-        "area": "Sentrum",
-        "createdOn": "2027-01-01T02:26:24.5107092+00:00",
-        "updatedOn": "2027-01-01T03:05:13.7421178+00:00",
-        "lastMessageOn": "2027-01-01T03:05:11.2417612+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "279mc1-0",
-            "text": "En mann har tatt kvelertak og utagert på personer i Tromsø sentrum. Politiet har kontroll på mistenkte.",
-            "createdOn": "2027-01-01T02:26:24.5104726+00:00",
-            "updatedOn": "2027-01-01T02:26:24.5568749+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "279mc1-1",
-            "text": "Ved undersøkelse ser det ut som at en annen mann har kommet bort til mistenkte og eglet opp til bråk. Politiet oppfatter at begge parter har vært delaktig.\n\nPolitiet bortviste mistenkte fra sentrum resten av natten.",
-            "createdOn": "2027-01-01T03:05:11.2417612+00:00",
-            "updatedOn": "2027-01-01T03:05:11.2417612+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
+    {
+      "title": "Ber trenerne snakke ut med stortalentet: – Går rundt med høye skuldre",
+      "link": "https://www.vg.no/sport/i/6Pkma3/kjaeresten-lars-heggen-etter-milla-andreassen-disken-en-god-klem?utm_medium=rss",
+      "pubDate": "Sat, 02 Jan 2027 07:17:23 GMT"
+    },
     {
       "title": "Soulja Boy narkosiktet – risikerer ti års fengsel",
       "link": "https://www.vg.no/rampelys/i/Vx1KBr/soulja-boy-siktet-etter-ny-paagripelse?utm_medium=rss",
@@ -3079,7 +3102,7 @@
       "pubDate": "Sat, 02 Jan 2027 00:39:12 GMT"
     },
     {
-      "title": "USA og Israel angriper flere mål i Iran: – Langt fra over",
+      "title": "USA og Israel angriper Iran: – Langt fra over",
       "link": "https://www.vg.no/nyheter/i/6Pkp3W/eksplosjoner-nordoest-i-iran?utm_medium=rss",
       "pubDate": "Fri, 01 Jan 2027 22:41:51 GMT"
     },
@@ -3137,11 +3160,6 @@
       "title": "Glimt-helten Amahl Pellegrino er klubbløs: – Skal spille til jeg er 40",
       "link": "https://www.vg.no/sport/i/pMpoqX/amahl-pellegrino-staar-uten-kontrakt?utm_medium=rss",
       "pubDate": "Fri, 01 Jan 2027 19:24:43 GMT"
-    },
-    {
-      "title": "Støre hyller Jakob (14) i nyttårstalen",
-      "link": "https://www.vg.no/nyheter/i/AR36ar/jakob-14-hylles-i-stoeres-nyttaarstale?utm_medium=rss",
-      "pubDate": "Fri, 01 Jan 2027 18:30:47 GMT"
     }
   ],
   "guardian": [
@@ -3249,15 +3267,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2027-01-02T06:23:14.989382+00:00"
+      "updated": "2027-01-02T07:33:37.506750+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2027-01-02T06:23:15.566233+00:00"
+      "updated": "2027-01-02T07:33:37.984955+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2027-01-02T06:23:15.679899+00:00"
+      "updated": "2027-01-02T07:33:38.030389+00:00"
     }
   }
 }
