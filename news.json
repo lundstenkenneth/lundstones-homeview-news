@@ -2,6 +2,70 @@
   "police": {
     "messageThreads": [
       {
+        "id": "27ct5z",
+        "district": "Agder Politidistrikt",
+        "districtId": 205,
+        "category": "Trafikk",
+        "municipality": "Hægebostad",
+        "area": "",
+        "createdOn": "2027-01-02T13:35:15.0994632+00:00",
+        "updatedOn": "2027-01-02T14:32:48.839229+00:00",
+        "lastMessageOn": "2027-01-02T14:32:48.839229+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "27ct5z-0",
+            "text": "Melding om trafikkulykke på Laurkrokveien ved Kollemo. Frontkollisjon, to biler og fem personer involvert. Fremstår som det ikke er alvorlige skader. Trafikken står stille på stedet. Politi og ambulanse på vei til stedet.",
+            "createdOn": "2027-01-02T13:35:15.0992423+00:00",
+            "updatedOn": "2027-01-02T13:35:15.1878202+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "27ct5z-2",
+            "text": "De involverte er sjekket ut av helse på stedet. Bilberger er varslet.",
+            "createdOn": "2027-01-02T14:23:00.0369847+00:00",
+            "updatedOn": "2027-01-02T14:23:00.0369847+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "27ct5z-3",
+            "text": "Det er materielle skader på begge bilene som gjør at de må berges.",
+            "createdOn": "2027-01-02T14:32:48.839229+00:00",
+            "updatedOn": "2027-01-02T14:32:48.839229+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "27v639",
+        "district": "Sør-Øst Politidistrikt",
+        "districtId": 204,
+        "category": "Ulykke",
+        "municipality": "Midt-Telemark",
+        "area": "Lifjell Vinterland",
+        "createdOn": "2027-01-02T14:30:35.3791449+00:00",
+        "updatedOn": "2027-01-02T14:30:35.3791449+00:00",
+        "lastMessageOn": "2027-01-02T14:30:35.3789293+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "27v639-0",
+            "text": "Klokken 1520:\n\nNødetatene rykker ut etter melding om en ulykke i skianlegget.\n\nDet er en jente i midten av tenårene som er truffet av en vaier som fra skiheisen på stedet.\n\nSlik politiet forstår situasjonen er det snakk om mindre alvorlige skader på jenta.\n\nNødetatene er ikke fremme og politiet har varslet Statens Havarikommisjon og Jernbanetilsynet for støtte ifm kartlegging av  årsaken til ulykken.\n\nSkisenteret vil holde stengt inntil videre.\n\nOppdateres.",
+            "createdOn": "2027-01-02T14:30:35.3789293+00:00",
+            "updatedOn": "2027-01-02T14:30:35.4309065+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "27rx4j",
         "district": "Oslo Politidistrikt",
         "districtId": 201,
@@ -9,8 +73,8 @@
         "municipality": "Bærum",
         "area": "Kolsås",
         "createdOn": "2027-01-02T13:36:35.837533+00:00",
-        "updatedOn": "2027-01-02T13:48:27.5599852+00:00",
-        "lastMessageOn": "2027-01-02T13:48:27.5599852+00:00",
+        "updatedOn": "2027-01-02T14:20:49.384702+00:00",
+        "lastMessageOn": "2027-01-02T14:20:49.384702+00:00",
         "isActive": true,
         "messages": [
           {
@@ -30,6 +94,38 @@
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
+          },
+          {
+            "id": "27rx4j-4",
+            "text": "Trafikken dirigeres om Gamle Lommedalsvei.\n\nDet er totalt fem personer involvert i ulykken. Kjøres til sykehus/legevakt.",
+            "createdOn": "2027-01-02T14:20:49.384702+00:00",
+            "updatedOn": "2027-01-02T14:20:49.384702+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "27g34q",
+        "district": "Agder Politidistrikt",
+        "districtId": 205,
+        "category": "Trafikk",
+        "municipality": "Kristiansand",
+        "area": "",
+        "createdOn": "2027-01-02T14:17:16.6137059+00:00",
+        "updatedOn": "2027-01-02T14:17:16.6137059+00:00",
+        "lastMessageOn": "2027-01-02T14:17:16.613519+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "27g34q-0",
+            "text": "Kl. 1445. Melding om bil som har fått stans på E18 vestgående. Ved avkjøring til Dyreparken. Politiet på vei for å bistå. Bilberger skal være varslet. Trafikken skal gå forbi.",
+            "createdOn": "2027-01-02T14:17:16.613519+00:00",
+            "updatedOn": "2027-01-02T14:17:16.6616377+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
           }
         ]
       },
@@ -41,9 +137,9 @@
         "municipality": "Oslo",
         "area": "Gamlebyen",
         "createdOn": "2027-01-02T13:42:44.341845+00:00",
-        "updatedOn": "2027-01-02T13:42:44.341845+00:00",
-        "lastMessageOn": "2027-01-02T13:42:44.3415757+00:00",
-        "isActive": true,
+        "updatedOn": "2027-01-02T14:18:50.124309+00:00",
+        "lastMessageOn": "2027-01-02T14:18:12.6860937+00:00",
+        "isActive": false,
         "messages": [
           {
             "id": "27343d-0",
@@ -53,131 +149,12 @@
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "27ct5z",
-        "district": "Agder Politidistrikt",
-        "districtId": 205,
-        "category": "Trafikk",
-        "municipality": "Hægebostad",
-        "area": "",
-        "createdOn": "2027-01-02T13:35:15.0994632+00:00",
-        "updatedOn": "2027-01-02T13:35:15.0994632+00:00",
-        "lastMessageOn": "2027-01-02T13:35:15.0992423+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "27ct5z-0",
-            "text": "Melding om trafikkulykke på Laurkrokveien ved Kollemo. Frontkollisjon, to biler og fem personer involvert. Fremstår som det ikke er alvorlige skader. Trafikken står stille på stedet. Politi og ambulanse på vei til stedet.",
-            "createdOn": "2027-01-02T13:35:15.0992423+00:00",
-            "updatedOn": "2027-01-02T13:35:15.1878202+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "27nl5q",
-        "district": "Trøndelag Politidistrikt",
-        "districtId": 209,
-        "category": "Trafikk",
-        "municipality": "Levanger",
-        "area": "",
-        "createdOn": "2027-01-02T12:34:43.3408877+00:00",
-        "updatedOn": "2027-01-02T12:45:29.287312+00:00",
-        "lastMessageOn": "2027-01-02T12:45:29.287312+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "27nl5q-0",
-            "text": "Politiet rykker ut til FV753 i Åsenfjorden etter melding om trafikk ulykke. Innledende melding tyder på påkjørsel bakfra og at det ikke er snakk om personskade. Meldingen kom inn til politiet kl 1317.",
-            "createdOn": "2027-01-02T12:34:43.3406199+00:00",
-            "updatedOn": "2027-01-02T12:34:43.3868105+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
           },
           {
-            "id": "27nl5q-1",
-            "text": "Trafikken flyter greit forbi ulykkesstedet og det er ikke behov for bilberging. Politiet oppretter ikke sak da man anser forholdet som en ren forsikringssak.",
-            "createdOn": "2027-01-02T12:45:29.287312+00:00",
-            "updatedOn": "2027-01-02T12:45:29.287312+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "274w7j",
-        "district": "Trøndelag Politidistrikt",
-        "districtId": 209,
-        "category": "Trafikk",
-        "municipality": "Frøya",
-        "area": "",
-        "createdOn": "2027-01-02T11:33:44.613963+00:00",
-        "updatedOn": "2027-01-02T12:27:43.7995208+00:00",
-        "lastMessageOn": "2027-01-02T12:27:43.7995208+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "274w7j-0",
-            "text": "Nødetatene rykker kl 1225 ut til melding om trafikk ulykke på Nordfrøyveien på Frøya. Det skal være en bil involvert og ulykken fremstår ikke alvorlig.",
-            "createdOn": "2027-01-02T11:33:44.6137465+00:00",
-            "updatedOn": "2027-01-02T11:33:44.6598302+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "274w7j-1",
-            "text": "Et kjøretøy har kjørt i autovernet ved Timannsvika. Begge kjørefelt er sperret som følge av ulykken.",
-            "createdOn": "2027-01-02T11:36:44.3381966+00:00",
-            "updatedOn": "2027-01-02T11:36:44.3381966+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "274w7j-2",
-            "text": "To personer kjøres til legevakta på Frøya for en sjekk.",
-            "createdOn": "2027-01-02T12:27:43.7995208+00:00",
-            "updatedOn": "2027-01-02T12:27:43.7995208+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "27fp89",
-        "district": "Trøndelag Politidistrikt",
-        "districtId": 209,
-        "category": "Trafikk",
-        "municipality": "Lierne",
-        "area": "",
-        "createdOn": "2027-01-02T08:59:10.6407693+00:00",
-        "updatedOn": "2027-01-02T09:40:01.3801788+00:00",
-        "lastMessageOn": "2027-01-02T09:40:01.3801788+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "27fp89-0",
-            "text": "Ambulanse og politi rykker kl 0940 ut til Lifjellveien i Lierne etter melding om trafikk ulykke. Innledende melding tyder på at det er en bil som har kjørt ut og at det er fire personer i kjøretøyet. Utforkjøringen skal ha skjedd i nærheten av Skjeldbreivatnet.",
-            "createdOn": "2027-01-02T08:59:10.6405763+00:00",
-            "updatedOn": "2027-01-02T08:59:10.7011428+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "27fp89-1",
-            "text": "To personer kjøres til sjekk på Grong legevakt. Begge fremstår som lettere skadet.",
-            "createdOn": "2027-01-02T09:40:01.3801788+00:00",
-            "updatedOn": "2027-01-02T09:40:01.3801788+00:00",
+            "id": "27343d-1",
+            "text": "Som nevnt ingen personskader, og trafikken flyter som normalt på stedet. Vi oppretter sak.",
+            "createdOn": "2027-01-02T14:18:12.6860937+00:00",
+            "updatedOn": "2027-01-02T14:18:12.6860937+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -372,6 +349,38 @@
         ]
       },
       {
+        "id": "27nl5q",
+        "district": "Trøndelag Politidistrikt",
+        "districtId": 209,
+        "category": "Trafikk",
+        "municipality": "Levanger",
+        "area": "",
+        "createdOn": "2027-01-02T12:34:43.3408877+00:00",
+        "updatedOn": "2027-01-02T14:03:11.9994777+00:00",
+        "lastMessageOn": "2027-01-02T12:45:29.287312+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "27nl5q-0",
+            "text": "Politiet rykker ut til FV753 i Åsenfjorden etter melding om trafikk ulykke. Innledende melding tyder på påkjørsel bakfra og at det ikke er snakk om personskade. Meldingen kom inn til politiet kl 1317.",
+            "createdOn": "2027-01-02T12:34:43.3406199+00:00",
+            "updatedOn": "2027-01-02T12:34:43.3868105+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "27nl5q-1",
+            "text": "Trafikken flyter greit forbi ulykkesstedet og det er ikke behov for bilberging. Politiet oppretter ikke sak da man anser forholdet som en ren forsikringssak.",
+            "createdOn": "2027-01-02T12:45:29.287312+00:00",
+            "updatedOn": "2027-01-02T12:45:29.287312+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "27zd6j",
         "district": "Troms Politidistrikt",
         "districtId": 211,
@@ -397,6 +406,47 @@
             "text": "Det er kontroll på stedet. Politiet oppretter sak og foretar vitneavhør. Brannen har formentlig startet i forbindelse med kobling til en motorvarmer.",
             "createdOn": "2027-01-02T12:38:24.7322098+00:00",
             "updatedOn": "2027-01-02T12:38:24.7322098+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "274w7j",
+        "district": "Trøndelag Politidistrikt",
+        "districtId": 209,
+        "category": "Trafikk",
+        "municipality": "Frøya",
+        "area": "",
+        "createdOn": "2027-01-02T11:33:44.613963+00:00",
+        "updatedOn": "2027-01-02T14:03:09.8452542+00:00",
+        "lastMessageOn": "2027-01-02T12:27:43.7995208+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "274w7j-0",
+            "text": "Nødetatene rykker kl 1225 ut til melding om trafikk ulykke på Nordfrøyveien på Frøya. Det skal være en bil involvert og ulykken fremstår ikke alvorlig.",
+            "createdOn": "2027-01-02T11:33:44.6137465+00:00",
+            "updatedOn": "2027-01-02T11:33:44.6598302+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "274w7j-1",
+            "text": "Et kjøretøy har kjørt i autovernet ved Timannsvika. Begge kjørefelt er sperret som følge av ulykken.",
+            "createdOn": "2027-01-02T11:36:44.3381966+00:00",
+            "updatedOn": "2027-01-02T11:36:44.3381966+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "274w7j-2",
+            "text": "To personer kjøres til legevakta på Frøya for en sjekk.",
+            "createdOn": "2027-01-02T12:27:43.7995208+00:00",
+            "updatedOn": "2027-01-02T12:27:43.7995208+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -543,6 +593,38 @@
             "text": "09:50 melding fra trafikant som lå bak en annen bil, denne bilen kjørte jevnlig over i motgående felt. Melder fulgte på bak bilen, og patruljen fikk stoppet bilen litt før Breviksbrua. Sak opprettet og beslag av førerkort.",
             "createdOn": "2027-01-02T10:16:21.096788+00:00",
             "updatedOn": "2027-01-02T10:16:21.1484111+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "27fp89",
+        "district": "Trøndelag Politidistrikt",
+        "districtId": 209,
+        "category": "Trafikk",
+        "municipality": "Lierne",
+        "area": "",
+        "createdOn": "2027-01-02T08:59:10.6407693+00:00",
+        "updatedOn": "2027-01-02T14:03:08.3301446+00:00",
+        "lastMessageOn": "2027-01-02T09:40:01.3801788+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "27fp89-0",
+            "text": "Ambulanse og politi rykker kl 0940 ut til Lifjellveien i Lierne etter melding om trafikk ulykke. Innledende melding tyder på at det er en bil som har kjørt ut og at det er fire personer i kjøretøyet. Utforkjøringen skal ha skjedd i nærheten av Skjeldbreivatnet.",
+            "createdOn": "2027-01-02T08:59:10.6405763+00:00",
+            "updatedOn": "2027-01-02T08:59:10.7011428+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "27fp89-1",
+            "text": "To personer kjøres til sjekk på Grong legevakt. Begge fremstår som lettere skadet.",
+            "createdOn": "2027-01-02T09:40:01.3801788+00:00",
+            "updatedOn": "2027-01-02T09:40:01.3801788+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -3091,77 +3173,23 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "27j31h",
-        "district": "Vest Politidistrikt",
-        "districtId": 207,
-        "category": "Voldshendelse",
-        "municipality": "Bergen",
-        "area": "Olav Kyrres Gate",
-        "createdOn": "2027-01-01T05:18:32.4688466+00:00",
-        "updatedOn": "2027-01-01T05:35:10.1091002+00:00",
-        "lastMessageOn": "2027-01-01T05:18:32.468638+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "27j31h-0",
-            "text": "Patrulje kommet over kvinne i 30-årene. Kutt i hodet. Mulig utsatt for ran. Avhørt og kjørt legevakt for behandling. Vi oppretter sak. Ingen mistenkte pr nå.",
-            "createdOn": "2027-01-01T05:18:32.468638+00:00",
-            "updatedOn": "2027-01-01T05:18:32.5654283+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "276x58",
-        "district": "Troms Politidistrikt",
-        "districtId": 211,
-        "category": "Ro og orden",
-        "municipality": "Tromsø",
-        "area": "Sentrum",
-        "createdOn": "2027-01-01T04:07:32.9917709+00:00",
-        "updatedOn": "2027-01-01T05:05:31.9974832+00:00",
-        "lastMessageOn": "2027-01-01T05:05:29.900992+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "276x58-0",
-            "text": "Slagsmål mellom to gutter i Tromsø sentrum. Politiet er på stedet.",
-            "createdOn": "2027-01-01T04:07:32.9915179+00:00",
-            "updatedOn": "2027-01-01T04:07:33.0406476+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "276x58-1",
-            "text": "Politiet er i kontakt med to unge gutter under 18 år.",
-            "createdOn": "2027-01-01T04:25:33.7030309+00:00",
-            "updatedOn": "2027-01-01T04:25:33.7030309+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "276x58-2",
-            "text": "Politiet er i kontakt med verge. En av personene blir anmeldt for å ikke å ha oppgitt personalia til politiet.",
-            "createdOn": "2027-01-01T05:05:29.900992+00:00",
-            "updatedOn": "2027-01-01T05:05:29.900992+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
     {
-      "title": "Valnes bryter Tour de Ski: – Som å puste piggtråd",
+      "title": "Manchester United ned på jorda etter elleville minutter: – Utrolig, helt utrolig",
+      "link": "https://www.vg.no/sport/i/bkz9Qd/premier-league-manchester-united-tapte-42-mot-brighton?utm_medium=rss",
+      "pubDate": "Sat, 02 Jan 2027 14:24:16 GMT"
+    },
+    {
+      "title": "Ny Klæbo-seier i Tour de Ski - dobbelt norsk på topp",
+      "link": "https://www.vg.no/sport/i/nLwkMm/johannes-hoesflot-klaebo-tok-seieren-paa-20-kilometeren-i-les-rousses?utm_medium=rss",
+      "pubDate": "Sat, 02 Jan 2027 14:09:49 GMT"
+    },
+    {
+      "title": "Valnes bryter Tour de Ski: – Vondt å puste",
       "link": "https://www.vg.no/sport/i/Vx1OQ4/erik-valnes-bryter-tour-de-ski?utm_medium=rss",
       "pubDate": "Sat, 02 Jan 2027 13:50:03 GMT"
     },
@@ -3249,16 +3277,6 @@
       "title": "Soulja Boy narkosiktet – risikerer ti års fengsel",
       "link": "https://www.vg.no/rampelys/i/Vx1KBr/soulja-boy-siktet-etter-ny-paagripelse?utm_medium=rss",
       "pubDate": "Sat, 02 Jan 2027 04:19:36 GMT"
-    },
-    {
-      "title": "Brann i tankskip utenfor Hirtshals",
-      "link": "https://www.vg.no/nyheter/i/Vx1yoW/brann-i-tankskip-utenfor-hirtshals?utm_medium=rss",
-      "pubDate": "Sat, 02 Jan 2027 02:44:01 GMT"
-    },
-    {
-      "title": "Tror Khamenei kan være drept",
-      "link": "https://www.vg.no/nyheter/i/Wmq9aj/iransk-tv-drept-i-angrepet?utm_medium=rss",
-      "pubDate": "Sat, 02 Jan 2027 02:09:04 GMT"
     }
   ],
   "guardian": [
@@ -3366,15 +3384,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2027-01-02T13:59:06.267539+00:00"
+      "updated": "2027-01-02T14:37:27.897079+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2027-01-02T13:59:06.843536+00:00"
+      "updated": "2027-01-02T14:37:28.387695+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2027-01-02T13:59:06.906167+00:00"
+      "updated": "2027-01-02T14:37:28.536761+00:00"
     }
   }
 }
