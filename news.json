@@ -2,6 +2,29 @@
   "police": {
     "messageThreads": [
       {
+        "id": "27n0fq",
+        "district": "Trøndelag Politidistrikt",
+        "districtId": 209,
+        "category": "Brann",
+        "municipality": "Levanger",
+        "area": "Innherred",
+        "createdOn": "2027-01-02T01:25:21.1921903+00:00",
+        "updatedOn": "2027-01-02T01:25:21.1921903+00:00",
+        "lastMessageOn": "2027-01-02T01:25:21.1919906+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "27n0fq-0",
+            "text": "Brannvesenet og politiet rykker ut til Byavassvegen ved Byavatnet etter melding om bilbrann.",
+            "createdOn": "2027-01-02T01:25:21.1919906+00:00",
+            "updatedOn": "2027-01-02T01:25:21.2936877+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "27bsjh",
         "district": "Trøndelag Politidistrikt",
         "districtId": 209,
@@ -18,6 +41,102 @@
             "text": "Politiet mottok melding om en bil som hadde veltet. En person i bilen, ikke skadd. Politiet har vært på stedet. Bilen stod stille, så begynte den å gli på isen, havnet i grøfta og rullet rundt på taket. Blir ikke noe sak for politiet. Eier ordner selv med berging.",
             "createdOn": "2027-01-01T22:01:53.7887706+00:00",
             "updatedOn": "2027-01-01T22:01:53.9008969+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "27ztfh",
+        "district": "Agder Politidistrikt",
+        "districtId": 205,
+        "category": "Trafikk",
+        "municipality": "Kristiansand",
+        "area": "Fv41 Hamresanden",
+        "createdOn": "2027-01-02T00:49:02.5808963+00:00",
+        "updatedOn": "2027-01-02T01:19:33.8327379+00:00",
+        "lastMessageOn": "2027-01-02T01:19:32.2939547+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "27ztfh-0",
+            "text": "Trafikkulykke med en bil involvert. Kjørt inn i en eller flere lyktestolper. Politiet på stedet.",
+            "createdOn": "2027-01-02T00:49:02.5806961+00:00",
+            "updatedOn": "2027-01-02T00:49:02.6299336+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "27ztfh-1",
+            "text": "Fører som er en mann i 20 årene mistenkes for kjøring i ruspåvirket tilstand. Mannen har heller ikke førerkort. Fremstilles legevakt for nødvendige prøver. Sjekket ut av helse på stedet, ingen personskade. Politiet oppretter sak.",
+            "createdOn": "2027-01-02T01:19:32.2939547+00:00",
+            "updatedOn": "2027-01-02T01:19:32.2939547+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "279zf3",
+        "district": "Sør-Øst Politidistrikt",
+        "districtId": 204,
+        "category": "Ro og orden",
+        "municipality": "Drammen",
+        "area": "Strømsø",
+        "createdOn": "2027-01-02T00:54:45.9316406+00:00",
+        "updatedOn": "2027-01-02T01:17:30.2920486+00:00",
+        "lastMessageOn": "2027-01-02T01:17:08.1413594+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "279zf3-0",
+            "text": "kl 01:49 - Ansatte ved en pub meldte om en kraglete kunde som forsøkte å slå etter betjeningen på stedet. Politiet er på stedet og kar kontroll på personen.",
+            "createdOn": "2027-01-02T00:54:45.9314335+00:00",
+            "updatedOn": "2027-01-02T00:54:45.9816263+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "279zf3-1",
+            "text": "kl 01:53 - Mannen ble innbragt til arresten. Under innbringelsen truet han polititjenestepersoner og han fikk endret status til pågrepet og blir anmeldt for forholdet.",
+            "createdOn": "2027-01-02T01:17:08.1413594+00:00",
+            "updatedOn": "2027-01-02T01:17:08.1413594+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "27lqgx",
+        "district": "Agder Politidistrikt",
+        "districtId": 205,
+        "category": "Trafikk",
+        "municipality": "Kristiansand",
+        "area": "Sørlandsparken Avenyen",
+        "createdOn": "2027-01-02T00:37:27.3292668+00:00",
+        "updatedOn": "2027-01-02T00:58:07.4436502+00:00",
+        "lastMessageOn": "2027-01-02T00:58:03.4102954+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "27lqgx-0",
+            "text": "Trafikkulykke med en bil involvert. Kjørt inn i lyktestolpe. Fremstår som mindre eller ingen personskade.. Politiet på stedet.",
+            "createdOn": "2027-01-02T00:37:27.3290673+00:00",
+            "updatedOn": "2027-01-02T00:37:27.3794829+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "27lqgx-1",
+            "text": "Ingen personskade. Politiet avslutter og oppretter sak.",
+            "createdOn": "2027-01-02T00:58:03.4102954+00:00",
+            "updatedOn": "2027-01-02T00:58:03.4102954+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -2865,103 +2984,21 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "270vc8",
-        "district": "Finnmark Politidistrikt",
-        "districtId": 212,
-        "category": "Ro og orden",
-        "municipality": "Alta",
-        "area": "",
-        "createdOn": "2027-01-01T02:29:06.4642671+00:00",
-        "updatedOn": "2027-01-01T02:29:09.5563284+00:00",
-        "lastMessageOn": "2027-01-01T02:29:06.4640469+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "270vc8-0",
-            "text": "En mannsperson har vært uønsket på utesteder i byen.  Han hadde vanskelig for å godta dette.  Han ble videre bortvist av politiet fra bysentrum til kl. 0800.  Han dro tilsynelatende bort, men kom tilbake etter kort tid og da han så politiet la han på sprang.  Politiet anmelder ham for å ikke ha respektert pålegget han var ilagt.  Sak opprettes.",
-            "createdOn": "2027-01-01T02:29:06.4640469+00:00",
-            "updatedOn": "2027-01-01T02:29:06.509387+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "27lfdw",
-        "district": "Møre og Romsdal Politidistrikt",
-        "districtId": 208,
-        "category": "Ro og orden",
-        "municipality": "Kristiansund",
-        "area": "",
-        "createdOn": "2027-01-01T02:24:46.0977762+00:00",
-        "updatedOn": "2027-01-01T02:50:40.7334203+00:00",
-        "lastMessageOn": "2027-01-01T02:24:46.0975714+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "27lfdw-0",
-            "text": "En mann i 20-årene viste finger til en forbikjørende patrulje, som konsekvens ble vedkommende både bortvist og anmeldt. ",
-            "createdOn": "2027-01-01T02:24:46.0975714+00:00",
-            "updatedOn": "2027-01-01T02:25:52.5810423+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Edited"
-          }
-        ]
-      },
-      {
-        "id": "2769d8",
-        "district": "Øst Politidistrikt",
-        "districtId": 202,
-        "category": "Ulykke",
-        "municipality": "Sarpsborg",
-        "area": "Sentrum",
-        "createdOn": "2027-01-01T02:23:33.388917+00:00",
-        "updatedOn": "2027-01-01T06:06:26.0732183+00:00",
-        "lastMessageOn": "2027-01-01T02:23:33.3886882+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "2769d8-0",
-            "text": "Melding om person i vannet ved Sarpsfossen. Redningsaksjon iverksettes.",
-            "createdOn": "2027-01-01T02:23:33.3886882+00:00",
-            "updatedOn": "2027-01-01T02:23:33.5448484+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "27w6dn",
-        "district": "Vest Politidistrikt",
-        "districtId": 207,
-        "category": "Ro og orden",
-        "municipality": "Høyanger",
-        "area": "Nessane",
-        "createdOn": "2027-01-01T02:22:11.5555393+00:00",
-        "updatedOn": "2027-01-01T02:22:15.7294069+00:00",
-        "lastMessageOn": "2027-01-01T02:22:11.555342+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "27w6dn-0",
-            "text": "Meldt om bil hvor det ble skutt fyrverkeri ut av vindu. Truffet andre bilister. Politiet stanset rett bil. Bilfører, mann i 20-årene anmeldes for forholdet.",
-            "createdOn": "2027-01-01T02:22:11.555342+00:00",
-            "updatedOn": "2027-01-01T02:22:11.6017375+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
+    {
+      "title": "Elina skulle se på rakettene – ble truffet",
+      "link": "https://www.vg.no/nyheter/i/r8W0gK/elina-skulle-se-paa-rakettene-ble-truffet?utm_medium=rss",
+      "pubDate": "Sat, 02 Jan 2027 01:09:33 GMT"
+    },
+    {
+      "title": "Vitne til VG: – Hører flyalarmen og smell",
+      "link": "https://www.vg.no/nyheter/i/JnEKB4/eisenkot-usa-saa-ikke-flere-diplomatiske-muligheter?utm_medium=rss",
+      "pubDate": "Sat, 02 Jan 2027 00:39:12 GMT"
+    },
     {
       "title": "USA og Israel angriper flere mål i Iran",
       "link": "https://www.vg.no/nyheter/i/6Pkp3W/eksplosjoner-nordoest-i-iran?utm_medium=rss",
@@ -3051,16 +3088,6 @@
       "title": "Fotballspilleren Arthur Sales (24) død etter ulykke på trening",
       "link": "https://www.vg.no/sport/i/0v4MRM/arthur-sales-doed-mamelodi-sundowns-bekrefter-doedsfallet?utm_medium=rss",
       "pubDate": "Fri, 01 Jan 2027 16:29:22 GMT"
-    },
-    {
-      "title": "Vinddrama for landslagstreneren: – Jeg trodde jeg skulle dø",
-      "link": "https://www.vg.no/sport/i/oM6jrm/finaleomgangen-i-nyttaarshopprennet-avlyst-etter-vindkaos-marius-lindvik-ble-nummer-tre?utm_medium=rss",
-      "pubDate": "Fri, 01 Jan 2027 16:11:54 GMT"
-    },
-    {
-      "title": "Prins William håver inn",
-      "link": "https://www.vg.no/rampelys/i/53nPOX/prins-williams-kongelige-pott-21-6-millioner-pund?utm_medium=rss",
-      "pubDate": "Fri, 01 Jan 2027 15:20:28 GMT"
     }
   ],
   "guardian": [
@@ -3168,15 +3195,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2027-01-02T00:10:23.918223+00:00"
+      "updated": "2027-01-02T01:26:30.277275+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2027-01-02T00:10:24.418473+00:00"
+      "updated": "2027-01-02T01:26:30.844577+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2027-01-02T00:10:24.526161+00:00"
+      "updated": "2027-01-02T01:26:30.968471+00:00"
     }
   }
 }
