@@ -2,29 +2,6 @@
   "police": {
     "messageThreads": [
       {
-        "id": "2781bq",
-        "district": "Sør-Vest Politidistrikt",
-        "districtId": 206,
-        "category": "Innbrudd",
-        "municipality": "Stavanger",
-        "area": "Valberget",
-        "createdOn": "2027-01-02T05:35:09.506606+00:00",
-        "updatedOn": "2027-01-02T05:35:09.506606+00:00",
-        "lastMessageOn": "2027-01-02T05:35:09.5064071+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "2781bq-0",
-            "text": "KL. 0625:L Melding om innbrudd på et utested. Flere patruljer på stedet og undersøker pågår.",
-            "createdOn": "2027-01-02T05:35:09.5064071+00:00",
-            "updatedOn": "2027-01-02T05:35:09.5508728+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
         "id": "27xb37",
         "district": "Agder Politidistrikt",
         "districtId": 205,
@@ -32,8 +9,8 @@
         "municipality": "Risør",
         "area": "Molandkrysset",
         "createdOn": "2027-01-02T05:32:41.716304+00:00",
-        "updatedOn": "2027-01-02T05:32:41.716304+00:00",
-        "lastMessageOn": "2027-01-02T05:32:41.7161084+00:00",
+        "updatedOn": "2027-01-02T06:15:18.9047739+00:00",
+        "lastMessageOn": "2027-01-02T06:15:18.9047739+00:00",
         "isActive": true,
         "messages": [
           {
@@ -44,6 +21,38 @@
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
+          },
+          {
+            "id": "27xb37-2",
+            "text": "Det er kontroll på brannen, lastebilen er utbrent. Den stod inne på et industriområde. Patrulje har avsluttet og oppretter sak.",
+            "createdOn": "2027-01-02T06:15:18.9047739+00:00",
+            "updatedOn": "2027-01-02T06:15:18.9047739+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "27m4b9",
+        "district": "Innlandet Politidistrikt",
+        "districtId": 203,
+        "category": "Trafikk",
+        "municipality": "Østre Toten",
+        "area": "Lensbygda",
+        "createdOn": "2027-01-02T06:08:30.2207494+00:00",
+        "updatedOn": "2027-01-02T06:08:30.2207494+00:00",
+        "lastMessageOn": "2027-01-02T06:08:30.2205461+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "27m4b9-0",
+            "text": "Kl. 0150: Meldt om enslig personbil som hadde kjørt av vegen langs Lensbygdavegen. Kjøretøyet hadde gått rundt, bilen var forlatt og skiltene tatt av. Patruljen kom etter hvert i kontakt med det som mistenkes å være fører og oppretter sak. Vedkommende hadde heller ikke gyldig førerkort.",
+            "createdOn": "2027-01-02T06:08:30.2205461+00:00",
+            "updatedOn": "2027-01-02T06:10:05.5821742+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Edited"
           }
         ]
       },
@@ -64,6 +73,38 @@
             "text": "En mann i 30-årene bosatt i Ålesund kommune anmeldes for ordensforstyrrelse, urinering på offentlig sted og forulemping av offentlig tjenesteperson. Vedkommende innbringes til politiarrrest.",
             "createdOn": "2027-01-02T02:17:25.9422608+00:00",
             "updatedOn": "2027-01-02T02:17:26.0075708+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "2781bq",
+        "district": "Sør-Vest Politidistrikt",
+        "districtId": 206,
+        "category": "Innbrudd",
+        "municipality": "Stavanger",
+        "area": "Valberget",
+        "createdOn": "2027-01-02T05:35:09.506606+00:00",
+        "updatedOn": "2027-01-02T06:07:20.1524231+00:00",
+        "lastMessageOn": "2027-01-02T06:06:02.3190152+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "2781bq-0",
+            "text": "KL. 0625:L Melding om innbrudd på et utested. Flere patruljer på stedet og undersøker pågår.",
+            "createdOn": "2027-01-02T05:35:09.5064071+00:00",
+            "updatedOn": "2027-01-02T05:35:09.5508728+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "2781bq-1",
+            "text": "Politiet har søkt gjennom hele utestedet og ikke sett noen personer.  Vedkommende kan ha tatt seg inn via ulåst dør. Vekter sikrer bygget og informerer eier.",
+            "createdOn": "2027-01-02T06:06:02.3190152+00:00",
+            "updatedOn": "2027-01-02T06:06:02.3190152+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -2997,29 +3038,6 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "27b17g",
-        "district": "Møre og Romsdal Politidistrikt",
-        "districtId": 208,
-        "category": "Ro og orden",
-        "municipality": "Ørsta",
-        "area": "",
-        "createdOn": "2027-01-01T03:04:00.6210427+00:00",
-        "updatedOn": "2027-01-01T05:13:56.9120288+00:00",
-        "lastMessageOn": "2027-01-01T03:04:00.6208322+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "27b17g-0",
-            "text": "Politiet stanset en fører, som til slutt ble bortvist fra sentrum etter flere advarsler for musikkstøy.",
-            "createdOn": "2027-01-01T03:04:00.6208322+00:00",
-            "updatedOn": "2027-01-01T03:04:00.7468273+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
@@ -3203,7 +3221,7 @@
       "pubDate": "Wed, 30 Dec 2026 19:50:05 GMT"
     },
     {
-      "title": "Perth hits 43C as extreme heatwave grips WA and northern Australia",
+      "title": "Perth temperature exceeds 44C as extreme heatwave grips WA and northern Australia",
       "link": "https://www.theguardian.com/australia-news/2027/jan/02/perth-in-line-for-hottest-day-of-summer-as-extreme-heatwave-grips-wa-and-northern-australia",
       "pubDate": "Sat, 02 Jan 2027 04:42:53 GMT"
     },
@@ -3231,15 +3249,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2027-01-02T05:46:40.568161+00:00"
+      "updated": "2027-01-02T06:23:14.989382+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2027-01-02T05:46:41.224399+00:00"
+      "updated": "2027-01-02T06:23:15.566233+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2027-01-02T05:46:41.266671+00:00"
+      "updated": "2027-01-02T06:23:15.679899+00:00"
     }
   }
 }
