@@ -2,58 +2,77 @@
   "police": {
     "messageThreads": [
       {
-        "id": "276569",
-        "district": "Agder Politidistrikt",
-        "districtId": 205,
+        "id": "27rx4j",
+        "district": "Oslo Politidistrikt",
+        "districtId": 201,
         "category": "Trafikk",
-        "municipality": "Bykle",
-        "area": "",
-        "createdOn": "2027-01-02T11:52:44.1495792+00:00",
-        "updatedOn": "2027-01-02T12:45:46.5704193+00:00",
-        "lastMessageOn": "2027-01-02T12:45:46.5704193+00:00",
+        "municipality": "Bærum",
+        "area": "Kolsås",
+        "createdOn": "2027-01-02T13:36:35.837533+00:00",
+        "updatedOn": "2027-01-02T13:48:27.5599852+00:00",
+        "lastMessageOn": "2027-01-02T13:48:27.5599852+00:00",
         "isActive": true,
         "messages": [
           {
-            "id": "276569-0",
-            "text": "Melding om trafikkuhell på Setesdalsvegen, like ved krysset til Berdalsvegen. Påkjørsel bakfra, to biler og fire personer involvert. Bilene står ikke til hinder for trafikken, fremstår som det ikke er alvorlig personskader. Politi og ambulanse rykker ut.",
-            "createdOn": "2027-01-02T11:52:44.1492263+00:00",
-            "updatedOn": "2027-01-02T11:55:44.7206963+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Edited"
-          },
-          {
-            "id": "276569-1",
-            "text": "Fører av den ene bilen blir undersøkt på Hovden helsehus, de andre er sjekket på stedet og er uskadd. Ulykken skal ha skjedd da den ene bilen skulle svinge av Rv9, ventet på motgående trafikk, og ble påkjørt bakfra. Glatt på stedet.",
-            "createdOn": "2027-01-02T12:25:31.8883199+00:00",
-            "updatedOn": "2027-01-02T12:25:31.8883199+00:00",
+            "id": "27rx4j-0",
+            "text": "Nødetatene varslet om trafikkulykke på Lommedalsveien på Kolsås.\nDet skal være tre biler involvert, og materielle skader. Uavklart skadeomfang på personer, men ingen skal være fastklemt.\n\nMedfører trafikale utfordringer.",
+            "createdOn": "2027-01-02T13:36:35.8372525+00:00",
+            "updatedOn": "2027-01-02T13:36:35.8892553+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
           },
           {
-            "id": "276569-2",
-            "text": "Rv9 blir stengt noen minutter mens bilberger fjerner den ene bilen.",
-            "createdOn": "2027-01-02T12:32:51.6451519+00:00",
-            "updatedOn": "2027-01-02T12:32:51.6451519+00:00",
+            "id": "27rx4j-2",
+            "text": "Veien er stengt i begge retninger ved ulykkesstedet. Ambulansepersonell ivaretar de involverte personene.",
+            "createdOn": "2027-01-02T13:48:27.5599852+00:00",
+            "updatedOn": "2027-01-02T13:48:27.5599852+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
-          },
+          }
+        ]
+      },
+      {
+        "id": "27343d",
+        "district": "Oslo Politidistrikt",
+        "districtId": 201,
+        "category": "Trafikk",
+        "municipality": "Oslo",
+        "area": "Gamlebyen",
+        "createdOn": "2027-01-02T13:42:44.341845+00:00",
+        "updatedOn": "2027-01-02T13:42:44.341845+00:00",
+        "lastMessageOn": "2027-01-02T13:42:44.3415757+00:00",
+        "isActive": true,
+        "messages": [
           {
-            "id": "276569-3",
-            "text": "Veien er nå åpen igjen.",
-            "createdOn": "2027-01-02T12:41:23.4509023+00:00",
-            "updatedOn": "2027-01-02T12:41:23.4509023+00:00",
+            "id": "27343d-0",
+            "text": "I krysset Oslo gate og Bispegata har det vært en kollisjon med trikk og personbil involvert. Ingen personskader, og lite trafikale utfordringer som følge av dette.",
+            "createdOn": "2027-01-02T13:42:44.3415757+00:00",
+            "updatedOn": "2027-01-02T13:42:44.4267009+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
-          },
+          }
+        ]
+      },
+      {
+        "id": "27ct5z",
+        "district": "Agder Politidistrikt",
+        "districtId": 205,
+        "category": "Trafikk",
+        "municipality": "Hægebostad",
+        "area": "",
+        "createdOn": "2027-01-02T13:35:15.0994632+00:00",
+        "updatedOn": "2027-01-02T13:35:15.0994632+00:00",
+        "lastMessageOn": "2027-01-02T13:35:15.0992423+00:00",
+        "isActive": true,
+        "messages": [
           {
-            "id": "276569-4",
-            "text": "Patrulje har avsluttet. Det opprettes ikke sak.",
-            "createdOn": "2027-01-02T12:45:46.5704193+00:00",
-            "updatedOn": "2027-01-02T12:45:46.5704193+00:00",
+            "id": "27ct5z-0",
+            "text": "Melding om trafikkulykke på Laurkrokveien ved Kollemo. Frontkollisjon, to biler og fem personer involvert. Fremstår som det ikke er alvorlige skader. Trafikken står stille på stedet. Politi og ambulanse på vei til stedet.",
+            "createdOn": "2027-01-02T13:35:15.0992423+00:00",
+            "updatedOn": "2027-01-02T13:35:15.1878202+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -134,29 +153,6 @@
         ]
       },
       {
-        "id": "27w27q",
-        "district": "Sør-Vest Politidistrikt",
-        "districtId": 206,
-        "category": "Ulykke",
-        "municipality": "Strand",
-        "area": "Prekestolen",
-        "createdOn": "2027-01-02T11:52:29.9859414+00:00",
-        "updatedOn": "2027-01-02T12:05:30.3848667+00:00",
-        "lastMessageOn": "2027-01-02T12:05:30.3848667+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "27w27q-2",
-            "text": "Nødetatene er på vei til Preikestolen etter en hendelse. Platået stenges midlertidig mens redningshelikopter opererer i området. Besøkende bes om å følge anvisninger fra nødetatene og holde avstand til innsatsområdet.",
-            "createdOn": "2027-01-02T12:05:30.3848667+00:00",
-            "updatedOn": "2027-01-02T12:05:30.3848667+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
         "id": "27fp89",
         "district": "Trøndelag Politidistrikt",
         "districtId": 209,
@@ -182,6 +178,61 @@
             "text": "To personer kjøres til sjekk på Grong legevakt. Begge fremstår som lettere skadet.",
             "createdOn": "2027-01-02T09:40:01.3801788+00:00",
             "updatedOn": "2027-01-02T09:40:01.3801788+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "27w27q",
+        "district": "Sør-Vest Politidistrikt",
+        "districtId": 206,
+        "category": "Ulykke",
+        "municipality": "Strand",
+        "area": "Prekestolen",
+        "createdOn": "2027-01-02T11:52:29.9859414+00:00",
+        "updatedOn": "2027-01-02T13:47:09.8352076+00:00",
+        "lastMessageOn": "2027-01-02T13:45:49.3978422+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "27w27q-2",
+            "text": "Nødetatene er på vei til Preikestolen etter en hendelse. Platået stenges midlertidig mens redningshelikopter opererer i området. Besøkende bes om å følge anvisninger fra nødetatene og holde avstand til innsatsområdet.",
+            "createdOn": "2027-01-02T12:05:30.3848667+00:00",
+            "updatedOn": "2027-01-02T12:05:30.3848667+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "27w27q-5",
+            "text": "Redningshelikopteret gjennomførte heiseoperasjoner i forbindelse med hendelsen. Platået ble holdt stengt av hensyn til sikkerheten.\n\nHeiseoperasjonene er nå avsluttet, og platået er igjen åpnet for publikum.\n\nVi takker publikum for forståelsen og for at de respekterte avsperringene og holdt avstand til innsatsområdet under hendelsen.",
+            "createdOn": "2027-01-02T13:45:49.3978422+00:00",
+            "updatedOn": "2027-01-02T13:45:49.3978422+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "270p59",
+        "district": "Sør-Øst Politidistrikt",
+        "districtId": 204,
+        "category": "Ro og orden",
+        "municipality": "Tønsberg",
+        "area": "Farmannstredet",
+        "createdOn": "2027-01-02T13:28:10.2121288+00:00",
+        "updatedOn": "2027-01-02T13:28:17.8207303+00:00",
+        "lastMessageOn": "2027-01-02T13:28:10.2119251+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "270p59-0",
+            "text": "13:32 Melding fra vektere, de hadde tatt kontroll på en mann. Han var tidligere utesteng fra senteret, men nektet å gå da de forsøkte å snakke til han. Politiet måtte bistå med å få han ut. Mannen ble anmeldt for vold mot vekterne, ordensforstyrrelse og bæring av kniv.",
+            "createdOn": "2027-01-02T13:28:10.2119251+00:00",
+            "updatedOn": "2027-01-02T13:28:10.2581683+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -255,6 +306,65 @@
             "text": "Trafikken på E6 går som normalt igjen. Bilene blir berget på et senere tidspunkt.",
             "createdOn": "2027-01-02T12:46:36.6666348+00:00",
             "updatedOn": "2027-01-02T12:46:36.6666348+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "276569",
+        "district": "Agder Politidistrikt",
+        "districtId": 205,
+        "category": "Trafikk",
+        "municipality": "Bykle",
+        "area": "",
+        "createdOn": "2027-01-02T11:52:44.1495792+00:00",
+        "updatedOn": "2027-01-02T13:47:29.4978421+00:00",
+        "lastMessageOn": "2027-01-02T12:45:46.5704193+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "276569-0",
+            "text": "Melding om trafikkuhell på Setesdalsvegen, like ved krysset til Berdalsvegen. Påkjørsel bakfra, to biler og fire personer involvert. Bilene står ikke til hinder for trafikken, fremstår som det ikke er alvorlig personskader. Politi og ambulanse rykker ut.",
+            "createdOn": "2027-01-02T11:52:44.1492263+00:00",
+            "updatedOn": "2027-01-02T11:55:44.7206963+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Edited"
+          },
+          {
+            "id": "276569-1",
+            "text": "Fører av den ene bilen blir undersøkt på Hovden helsehus, de andre er sjekket på stedet og er uskadd. Ulykken skal ha skjedd da den ene bilen skulle svinge av Rv9, ventet på motgående trafikk, og ble påkjørt bakfra. Glatt på stedet.",
+            "createdOn": "2027-01-02T12:25:31.8883199+00:00",
+            "updatedOn": "2027-01-02T12:25:31.8883199+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "276569-2",
+            "text": "Rv9 blir stengt noen minutter mens bilberger fjerner den ene bilen.",
+            "createdOn": "2027-01-02T12:32:51.6451519+00:00",
+            "updatedOn": "2027-01-02T12:32:51.6451519+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "276569-3",
+            "text": "Veien er nå åpen igjen.",
+            "createdOn": "2027-01-02T12:41:23.4509023+00:00",
+            "updatedOn": "2027-01-02T12:41:23.4509023+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "276569-4",
+            "text": "Patrulje har avsluttet. Det opprettes ikke sak.",
+            "createdOn": "2027-01-02T12:45:46.5704193+00:00",
+            "updatedOn": "2027-01-02T12:45:46.5704193+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -3045,105 +3155,28 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "272q22",
-        "district": "Sør-Øst Politidistrikt",
-        "districtId": 204,
-        "category": "Ro og orden",
-        "municipality": "Drammen",
-        "area": "Bragernes Torg",
-        "createdOn": "2027-01-01T04:58:31.4591339+00:00",
-        "updatedOn": "2027-01-01T05:17:27.4142524+00:00",
-        "lastMessageOn": "2027-01-01T04:58:31.4589213+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "272q22-0",
-            "text": "05:20 Politiet er på stedet etter melding om slagsmål ble flere involvert. Det er kontroll på situasjonen og politiet tar i mot vitneforklaringer. En mann i 30-åra satte seg kraftig til motverge da patruljen tok kontakt, og blir innsatt arrest. En mann i 20-åra har fått status som fornærmet i saken, mistanke om ribbeinsbrudd. En tredje mann i 20-åra har fått status som mistenkt, kjøres legevakt for sjekk. Det jobbes med å avklare foranledning og hendelsesforløp. Sak opprettes.",
-            "createdOn": "2027-01-01T04:58:31.4589213+00:00",
-            "updatedOn": "2027-01-01T04:58:31.5101262+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "27rm2g",
-        "district": "Sør-Vest Politidistrikt",
-        "districtId": 206,
-        "category": "Brann",
-        "municipality": "Klepp",
-        "area": "Smievegen",
-        "createdOn": "2027-01-01T04:58:24.567105+00:00",
-        "updatedOn": "2027-01-01T05:06:58.5575574+00:00",
-        "lastMessageOn": "2027-01-01T04:58:24.5669001+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "27rm2g-0",
-            "text": "Politi og brann er i Smievegen ifm. en bilbrann. Bilen er utbrent og brannårsaken er ukjent per nå. Politiet gjennomfører avhør av bileier nå, samt sikrer ev. spor og vitneforklaringer.",
-            "createdOn": "2027-01-01T04:58:24.5669001+00:00",
-            "updatedOn": "2027-01-01T04:58:24.6208634+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "27ch3w",
-        "district": "Sør-Vest Politidistrikt",
-        "districtId": 206,
-        "category": "Andre hendelser",
-        "municipality": "Sør-Vest politidistrikt",
-        "area": "",
-        "createdOn": "2027-01-01T04:47:23.6407743+00:00",
-        "updatedOn": "2027-01-01T05:07:15.8301209+00:00",
-        "lastMessageOn": "2027-01-01T04:47:23.6405505+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "27ch3w-0",
-            "text": "Det har vært en svært travel nyttårsnatt, og det er registrert 134 oppdrag/hendelser gjennom natten. Likevel har oppdragene ikke resultert i alvorlige personskader. Flere personer er anmeldt for ordensforstyrrelser, for å ha unnlatt å følge politiets pålegg, samt farlig bruk av fyrverkeri i forbudssoner, og/eller oppskyting i folkemengder. \nPolitiet var også til stede på flere av de kommunale fellesfyrverkeriene. Fra disse ble det ikke meldt om uønskede hendelser.",
-            "createdOn": "2027-01-01T04:47:23.6405505+00:00",
-            "updatedOn": "2027-01-01T04:47:23.6888729+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
-        "id": "27n93p",
-        "district": "Møre og Romsdal Politidistrikt",
-        "districtId": 208,
-        "category": "Skadeverk",
-        "municipality": "Ulstein",
-        "area": "Kyrkjegata",
-        "createdOn": "2027-01-01T04:40:11.0432662+00:00",
-        "updatedOn": "2027-01-01T05:14:12.1890713+00:00",
-        "lastMessageOn": "2027-01-01T04:40:11.0430467+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "27n93p-0",
-            "text": "Det har blitt utført skadeverk på ett kjøretøy som stod parkert. Politipatrulje var i kontakt med bileier. Gjerningspersonen hadde stukket fra stedet.",
-            "createdOn": "2027-01-01T04:40:11.0430467+00:00",
-            "updatedOn": "2027-01-01T04:40:11.0931747+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
     {
-      "title": "Norsk skuffelse i Kranjska Gora - Kristoffersen med katastrofeomgang",
+      "title": "Valnes bryter Tour de Ski: – Som å puste piggtråd",
+      "link": "https://www.vg.no/sport/i/Vx1OQ4/erik-valnes-bryter-tour-de-ski?utm_medium=rss",
+      "pubDate": "Sat, 02 Jan 2027 13:50:03 GMT"
+    },
+    {
+      "title": "Karlsson om stalkeren: – Tok seg «innenfor murene mine»",
+      "link": "https://www.vg.no/sport/i/AR38lz/karlsson-herjer-i-tour-de-ski-aapner-opp-om-stalkeren-tok-seg-innenfor-murene-mine?utm_medium=rss",
+      "pubDate": "Sat, 02 Jan 2027 13:25:06 GMT"
+    },
+    {
+      "title": "Vanskelige kjøreforhold på Østlandet: – Verste værtypen vi kan ha",
+      "link": "https://www.vg.no/nyheter/i/dJmgvz/vanskelige-kjoereforhold-paa-oestlandet-verste-vaertypen-vi-kan-ha?utm_medium=rss",
+      "pubDate": "Sat, 02 Jan 2027 13:15:38 GMT"
+    },
+    {
+      "title": "Norsk skuffelse i Kranjska Gora – Kristoffersen med katastrofeomgang",
       "link": "https://www.vg.no/sport/i/JnEPJ8/storslalaam-i-kranskja-gora-lucas-braathen-tok-tredjeplassen?utm_medium=rss",
       "pubDate": "Sat, 02 Jan 2027 12:49:05 GMT"
     },
@@ -3226,21 +3259,6 @@
       "title": "Tror Khamenei kan være drept",
       "link": "https://www.vg.no/nyheter/i/Wmq9aj/iransk-tv-drept-i-angrepet?utm_medium=rss",
       "pubDate": "Sat, 02 Jan 2027 02:09:04 GMT"
-    },
-    {
-      "title": "Fly skled av rullebanen i Florida – Fem til sykehus",
-      "link": "https://www.vg.no/nyheter/i/0v4eWM/fly-skled-av-rullebanen-i-florida-fem-til-sykehus?utm_medium=rss",
-      "pubDate": "Sat, 02 Jan 2027 01:41:41 GMT"
-    },
-    {
-      "title": "USA slapp megabombe over Iran",
-      "link": "https://www.vg.no/nyheter/i/8PB3Od/cnn-usa-slapp-alle-bombers-mor-over-iran?utm_medium=rss",
-      "pubDate": "Sat, 02 Jan 2027 01:40:14 GMT"
-    },
-    {
-      "title": "Elina skulle se på rakettene – ble truffet",
-      "link": "https://www.vg.no/nyheter/i/r8W0gK/elina-skulle-se-paa-rakettene-ble-truffet?utm_medium=rss",
-      "pubDate": "Sat, 02 Jan 2027 01:09:33 GMT"
     }
   ],
   "guardian": [
@@ -3348,15 +3366,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2027-01-02T13:13:05.491026+00:00"
+      "updated": "2027-01-02T13:59:06.267539+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2027-01-02T13:13:06.168075+00:00"
+      "updated": "2027-01-02T13:59:06.843536+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2027-01-02T13:13:06.215396+00:00"
+      "updated": "2027-01-02T13:59:06.906167+00:00"
     }
   }
 }
