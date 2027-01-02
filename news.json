@@ -2,6 +2,29 @@
   "police": {
     "messageThreads": [
       {
+        "id": "274w7j",
+        "district": "Trøndelag Politidistrikt",
+        "districtId": 209,
+        "category": "Trafikk",
+        "municipality": "Frøya",
+        "area": "",
+        "createdOn": "2027-01-02T11:33:44.613963+00:00",
+        "updatedOn": "2027-01-02T11:33:44.613963+00:00",
+        "lastMessageOn": "2027-01-02T11:33:44.6137465+00:00",
+        "isActive": true,
+        "messages": [
+          {
+            "id": "274w7j-0",
+            "text": "Nødetatene rykker kl 1225 ut til melding om trafikk ulykke på Nordfrøyveien på Frøya. Det skal være en bil involvert og ulykken fremstår ikke alvorlig.",
+            "createdOn": "2027-01-02T11:33:44.6137465+00:00",
+            "updatedOn": "2027-01-02T11:33:44.6598302+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
         "id": "271k8q",
         "district": "Agder Politidistrikt",
         "districtId": 205,
@@ -3060,36 +3083,23 @@
             "type": "Published"
           }
         ]
-      },
-      {
-        "id": "27sh6w",
-        "district": "Troms Politidistrikt",
-        "districtId": 211,
-        "category": "Ro og orden",
-        "municipality": "Tromsø",
-        "area": "Sentrum",
-        "createdOn": "2027-01-01T03:27:13.9555608+00:00",
-        "updatedOn": "2027-01-01T03:27:16.4652437+00:00",
-        "lastMessageOn": "2027-01-01T03:27:13.9553398+00:00",
-        "isActive": false,
-        "messages": [
-          {
-            "id": "27sh6w-0",
-            "text": "Slagsmål i drosjekøen. Politiet har kontroll på 2 personer. Politiet grep inn før det eskalerte. Begge personene ble bortvist fra Tromsø sentrum.",
-            "createdOn": "2027-01-01T03:27:13.9553398+00:00",
-            "updatedOn": "2027-01-01T03:27:14.0999816+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
       }
     ],
     "hasMoreResults": true
   },
   "vg": [
     {
-      "title": "Svensk seier etter monsterrykk – pallplassen glapp for Weng",
+      "title": "Irans regime etter angrepene: – Styrket",
+      "link": "https://www.vg.no/nyheter/i/yz7Lae/iran-eksperter-vinneren-er-regimet-taperne-er-befolkningen?utm_medium=rss",
+      "pubDate": "Sat, 02 Jan 2027 11:25:31 GMT"
+    },
+    {
+      "title": "Rafael Benítez ansatt som Ipswich-manager",
+      "link": "https://www.vg.no/sport/i/Ebw0oP/rafael-benitez-ansatt-som-ipswich-manager?utm_medium=rss",
+      "pubDate": "Sat, 02 Jan 2027 11:13:53 GMT"
+    },
+    {
+      "title": "Weng-tabbe kostet pallplass: – Rett og slett dum",
       "link": "https://www.vg.no/sport/i/QrxnLq/tour-de-ski?utm_medium=rss",
       "pubDate": "Sat, 02 Jan 2027 10:23:19 GMT"
     },
@@ -3177,16 +3187,6 @@
       "title": "Dartfenomenet Littler suste videre i jakten på ny VM-tittel – klar for semifinale",
       "link": "https://www.vg.no/sport/i/kM34E9/dartfenomenet-luke-littler-suser-videre-i-jakten-paa-ny-vm-tittel-klar-for-semifinale?utm_medium=rss",
       "pubDate": "Fri, 01 Jan 2027 22:26:12 GMT"
-    },
-    {
-      "title": "Brukerdata på avveie fra norsk fertilitetsklinikk: – Kartlegger omfanget",
-      "link": "https://www.vg.no/nyheter/i/Xo6xgr/norsk-fertilitetsklinikk-hacket-brukerdata-paa-avveie?utm_medium=rss",
-      "pubDate": "Fri, 01 Jan 2027 21:57:58 GMT"
-    },
-    {
-      "title": "Pickford i ordkrig med hissige Everton-fans etter ydmykelse",
-      "link": "https://www.vg.no/sport/i/aGWX74/leeds-stjerne-scoret-mot-gamleklubben-everton-refses-av-ekspertene?utm_medium=rss",
-      "pubDate": "Fri, 01 Jan 2027 21:55:58 GMT"
     }
   ],
   "guardian": [
@@ -3294,15 +3294,15 @@
   "status": {
     "police": {
       "ok": true,
-      "updated": "2027-01-02T10:55:48.211553+00:00"
+      "updated": "2027-01-02T11:35:33.416306+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2027-01-02T10:55:48.613671+00:00"
+      "updated": "2027-01-02T11:35:33.984853+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2027-01-02T10:55:48.652599+00:00"
+      "updated": "2027-01-02T11:35:34.025033+00:00"
     }
   }
 }
