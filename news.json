@@ -2,47 +2,6 @@
   "police": {
     "messageThreads": [
       {
-        "id": "27n0fq",
-        "district": "Trøndelag Politidistrikt",
-        "districtId": 209,
-        "category": "Brann",
-        "municipality": "Levanger",
-        "area": "Innherred",
-        "createdOn": "2027-01-02T01:25:21.1921903+00:00",
-        "updatedOn": "2027-01-02T03:24:59.8475777+00:00",
-        "lastMessageOn": "2027-01-02T03:24:59.8475777+00:00",
-        "isActive": true,
-        "messages": [
-          {
-            "id": "27n0fq-0",
-            "text": "Brannvesenet og politiet rykker ut til Byavassvegen ved Byavatnet etter melding om bilbrann.",
-            "createdOn": "2027-01-02T01:25:21.1919906+00:00",
-            "updatedOn": "2027-01-02T01:25:21.2936877+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "27n0fq-2",
-            "text": "Brannvesenet er på stedet. Melder om at personbilen står midt på veien og er fullstendig overtent. Personer som har vært i bilen har kommet seg ut og sitter i en annen bil på stedet.",
-            "createdOn": "2027-01-02T01:43:12.3135309+00:00",
-            "updatedOn": "2027-01-02T01:43:12.3135309+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          },
-          {
-            "id": "27n0fq-3",
-            "text": "Brannvesenet og politi er ferdig på stedet. Bilen er utbrent og hentet av bilberging. Sjåfør av bilen forklarte til politiet at det først luktet svidd under kjøring før det kom røyk og flammer. Han fikk stanset bilen og han og passasjeren kom seg ut. Bilen fikk totalt overtenning. Sjåfør og passasjer var begge menn i 20-årene. Politiet oppretter sak.",
-            "createdOn": "2027-01-02T03:24:59.8475777+00:00",
-            "updatedOn": "2027-01-02T03:24:59.8475777+00:00",
-            "hasImage": false,
-            "previouslyIncludedImage": false,
-            "type": "Published"
-          }
-        ]
-      },
-      {
         "id": "272fd3",
         "district": "Møre og Romsdal Politidistrikt",
         "districtId": 208,
@@ -82,6 +41,47 @@
             "text": "kl 03:28 - Betjening ved en bensinstasjon meldte om en kunde som hadde fått frasjålet mobiltelefon og bankkort fra en bil parkert på utsiden av stasjonen. En ung mann og en kvinne skulle ha forlatt stedet rett i forkant. Politiet oppretter sak på forholdet.",
             "createdOn": "2027-01-02T03:46:15.3320449+00:00",
             "updatedOn": "2027-01-02T03:46:15.4251492+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          }
+        ]
+      },
+      {
+        "id": "27n0fq",
+        "district": "Trøndelag Politidistrikt",
+        "districtId": 209,
+        "category": "Brann",
+        "municipality": "Levanger",
+        "area": "Innherred",
+        "createdOn": "2027-01-02T01:25:21.1921903+00:00",
+        "updatedOn": "2027-01-02T05:04:27.3500401+00:00",
+        "lastMessageOn": "2027-01-02T03:24:59.8475777+00:00",
+        "isActive": false,
+        "messages": [
+          {
+            "id": "27n0fq-0",
+            "text": "Brannvesenet og politiet rykker ut til Byavassvegen ved Byavatnet etter melding om bilbrann.",
+            "createdOn": "2027-01-02T01:25:21.1919906+00:00",
+            "updatedOn": "2027-01-02T01:25:21.2936877+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "27n0fq-2",
+            "text": "Brannvesenet er på stedet. Melder om at personbilen står midt på veien og er fullstendig overtent. Personer som har vært i bilen har kommet seg ut og sitter i en annen bil på stedet.",
+            "createdOn": "2027-01-02T01:43:12.3135309+00:00",
+            "updatedOn": "2027-01-02T01:43:12.3135309+00:00",
+            "hasImage": false,
+            "previouslyIncludedImage": false,
+            "type": "Published"
+          },
+          {
+            "id": "27n0fq-3",
+            "text": "Brannvesenet og politi er ferdig på stedet. Bilen er utbrent og hentet av bilberging. Sjåfør av bilen forklarte til politiet at det først luktet svidd under kjøring før det kom røyk og flammer. Han fikk stanset bilen og han og passasjeren kom seg ut. Bilen fikk totalt overtenning. Sjåfør og passasjer var begge menn i 20-årene. Politiet oppretter sak.",
+            "createdOn": "2027-01-02T03:24:59.8475777+00:00",
+            "updatedOn": "2027-01-02T03:24:59.8475777+00:00",
             "hasImage": false,
             "previouslyIncludedImage": false,
             "type": "Published"
@@ -3026,12 +3026,17 @@
   },
   "vg": [
     {
+      "title": "Soulja Boy narkosiktet – risikerer ti års fengsel",
+      "link": "https://www.vg.no/rampelys/i/Vx1KBr/soulja-boy-siktet-etter-ny-paagripelse?utm_medium=rss",
+      "pubDate": "Sat, 02 Jan 2027 04:19:36 GMT"
+    },
+    {
       "title": "Brann i tankskip utenfor Hirtshals",
       "link": "https://www.vg.no/nyheter/i/Vx1yoW/brann-i-tankskip-utenfor-hirtshals?utm_medium=rss",
       "pubDate": "Sat, 02 Jan 2027 02:44:01 GMT"
     },
     {
-      "title": "Iransk TV: Drept i angrepet",
+      "title": "Tror Khamenei kan være drept",
       "link": "https://www.vg.no/nyheter/i/Wmq9aj/iransk-tv-drept-i-angrepet?utm_medium=rss",
       "pubDate": "Sat, 02 Jan 2027 02:09:04 GMT"
     },
@@ -3119,11 +3124,6 @@
       "title": "Støre hyller Jakob (14) i nyttårstalen",
       "link": "https://www.vg.no/nyheter/i/AR36ar/jakob-14-hylles-i-stoeres-nyttaarstale?utm_medium=rss",
       "pubDate": "Fri, 01 Jan 2027 18:30:47 GMT"
-    },
-    {
-      "title": "Britisk ambassadepersonell trekkes ut av Iran",
-      "link": "https://www.vg.no/nyheter/i/aGW55O/storbritannia-trekker-ambassadepersonell-ut-av-iran?utm_medium=rss",
-      "pubDate": "Fri, 01 Jan 2027 18:23:38 GMT"
     }
   ],
   "guardian": [
@@ -3203,9 +3203,14 @@
       "pubDate": "Wed, 30 Dec 2026 19:50:05 GMT"
     },
     {
-      "title": "Perth in line for hottest day of summer as extreme heatwave grips WA and northern Australia",
+      "title": "Perth hits 43C as extreme heatwave grips WA and northern Australia",
       "link": "https://www.theguardian.com/australia-news/2027/jan/02/perth-in-line-for-hottest-day-of-summer-as-extreme-heatwave-grips-wa-and-northern-australia",
-      "pubDate": "Sat, 02 Jan 2027 01:52:09 GMT"
+      "pubDate": "Sat, 02 Jan 2027 04:42:53 GMT"
+    },
+    {
+      "title": "Albanese says resumption of Middle East conflict ‘deeply concerning’ while calling on Iran to halt attacks",
+      "link": "https://www.theguardian.com/australia-news/2027/jan/02/albanese-says-resumption-of-middle-east-conflict-deeply-concerning-while-calling-on-iran-to-halt-attacks-ntwnfb",
+      "pubDate": "Sat, 02 Jan 2027 03:52:06 GMT"
     },
     {
       "title": "Man in custody after woman dies and another hospitalised following alleged attack in WA",
@@ -3221,25 +3226,20 @@
       "title": "Chemist Warehouse says customer data stolen in cyber-attack as it shuts down website",
       "link": "https://www.theguardian.com/technology/2027/jan/01/chemist-warehouse-says-customer-data-stolen-in-cyber-attack-as-it-shuts-down-website",
       "pubDate": "Fri, 01 Jan 2027 06:58:16 GMT"
-    },
-    {
-      "title": "Mother of girl killed in Melbourne jetski strike calls for greater regulation of water craft",
-      "link": "https://www.theguardian.com/australia-news/2027/jan/01/mother-of-girl-killed-in-melbourne-jetski-strike-calls-regulation-ntwnfb",
-      "pubDate": "Fri, 01 Jan 2027 05:27:42 GMT"
     }
   ],
   "status": {
     "police": {
       "ok": true,
-      "updated": "2027-01-02T04:08:16.930017+00:00"
+      "updated": "2027-01-02T05:05:59.450893+00:00"
     },
     "vg": {
       "ok": true,
-      "updated": "2027-01-02T04:08:17.714518+00:00"
+      "updated": "2027-01-02T05:06:00.038970+00:00"
     },
     "guardian": {
       "ok": true,
-      "updated": "2027-01-02T04:08:17.810020+00:00"
+      "updated": "2027-01-02T05:06:00.190909+00:00"
     }
   }
 }
